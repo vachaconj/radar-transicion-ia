@@ -1149,7 +1149,9 @@ function radar(D){
   /* ---- informe ---- */
   function informe(){const f=R.informe;if(!f)return;$("#rinf").innerHTML=md(f.markdown);$("#rinfsub").textContent=`semana ${f.semana} · se regenera con cada actualización`;
     $("#rcopy").onclick=()=>{navigator.clipboard?.writeText(f.markdown).then(()=>{$("#rcopy").textContent="Copiado";setTimeout(()=>$("#rcopy").textContent="Copiar",1500);},()=>{$("#rcopy").textContent="No se pudo";});};
-    $("#rdl").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([f.markdown],{type:"text/markdown"}));a.download=`informe-radar-${f.semana}.md`;document.body.appendChild(a);a.click();a.remove();};}
+    $("#rdl").onclick=async()=>{const nombre=`informe-radar-${f.semana}.md`;
+      try{const dl=window.claude&&window.claude.use?await window.claude.use("downloads"):null;if(dl){await dl.save({filename:nombre,data:f.markdown});return;}}catch(e){if(window.claude)return;}
+      const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([f.markdown],{type:"text/markdown"}));a.download=`informe-radar-${f.semana}.md`;document.body.appendChild(a);a.click();a.remove();};}
 
   /* ---- mi exposición ---- */
   const GRP={"11":"Dirección","13":"Negocios y finanzas","15":"Informática y matemáticas","17":"Arquitectura e ingeniería","19":"Ciencias","21":"Servicios sociales","23":"Legal","25":"Educación","27":"Arte, diseño y medios","29":"Salud (profesionales)","31":"Salud (apoyo)","33":"Seguridad pública","35":"Alimentación","37":"Limpieza y mantenimiento","39":"Cuidado personal","41":"Ventas","43":"Oficina y administración","45":"Agricultura y pesca","47":"Construcción","49":"Instalación y reparación","51":"Producción","53":"Transporte"};
