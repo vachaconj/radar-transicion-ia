@@ -43,25 +43,36 @@ def main():
         run("ingesta_personas.py")
         run("ingesta_github.py")
         run("ingesta_radar.py")
+        run("ingesta_registros.py")
     run("construir_grafo.py")
     run("radar.py")
+    run("consultoria.py")
     if not publico:
         run("construir_excel_personas.py")
     datos = (AQUI / "datos" / "adn_grafo.json").read_text(encoding="utf-8")
     shutil.copy2(AQUI / "datos" / "adn_grafo.json", AQUI / "portal" / "adn_grafo.json")
+    reg = AQUI / "datos" / "registros_publicos.json"
+    if reg.exists():
+        shutil.copy2(reg, AQUI / "portal" / "registros_publicos.json")
     plantilla = (AQUI / "portal" / "index.html").read_text(encoding="utf-8")
     js = datos.replace("</", "<\\/")
-    cuerpo = plantilla.replace("<script>\n(function(){", f"<script>window.__ADN__={js};</script>\n<script>\n(function(){{", 1)
-    html = ('<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n'
-            '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
-            + cuerpo.replace('<div class="wrap">', '</head>\n<body>\n<div class="wrap">', 1) + "\n</body>\n</html>\n")
+    regjs = reg.read_text(encoding="utf-8").replace("</", "<\\/") if reg.exists() else "null"
+    cuerpo = plantilla.replace("<script>\n(function(){", f"<script>window.__ADN__={js};window.__REG__={regjs};</script>\n<script>\n(function(){{", 1)
+
+    def documento(c):
+        return ('<!doctype html>\n<html lang="es">\n<head>\n'
+                + c.replace('<div class="wrap">', '</head>\n<body>\n<div class="wrap">', 1) + "\n</body>\n</html>\n")
+
+    html = documento(cuerpo)  # archivo autónomo: doble clic, sin servidor
     (AQUI / "ADN_Centro_de_Mando.html").write_text(html, encoding="utf-8")
     print("OK ->", AQUI / "ADN_Centro_de_Mando.html")
-    if publico:  # sitio estático para GitHub Pages
+    if publico:  # sitio estático para GitHub Pages: carga adn_grafo.json y registros_publicos.json por fetch
         sitio = AQUI / "sitio"
         sitio.mkdir(exist_ok=True)
-        (sitio / "index.html").write_text(html, encoding="utf-8")
+        (sitio / "index.html").write_text(documento(plantilla), encoding="utf-8")
         shutil.copy2(AQUI / "datos" / "adn_grafo.json", sitio / "adn_grafo.json")
+        if reg.exists():
+            shutil.copy2(reg, sitio / "registros_publicos.json")
         (sitio / ".nojekyll").write_text("", encoding="utf-8")
         print("OK sitio ->", sitio)
         return

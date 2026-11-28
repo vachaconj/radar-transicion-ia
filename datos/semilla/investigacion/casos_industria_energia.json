@@ -1,0 +1,1476 @@
+[
+ {
+  "id": "S1-PER-01",
+  "sector": "S1",
+  "titulo": "Flota de camiones de acarreo autónomos en Quellaveco",
+  "organizacion": "Anglo American Quellaveco",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2021,
+  "problema": "La operación de una mina a tajo abierto de gran escala exige acarreo continuo con alta exposición del personal a riesgos en la flota pesada.",
+  "solucion": "Desde el pre-minado de 2021 la mina opera camiones Caterpillar 794 AC sin conductor gestionados por el sistema Cat MineStar Command for Hauling, con soporte de Ferreyros. La flota comenzó con 4 unidades de las 27 previstas y luego se amplió. Es la primera flota de acarreo autónomo del Perú.",
+  "tecnologia": [
+   "autónomo",
+   "robótica"
+  ],
+  "proceso": "Acarreo de mineral y desmonte (carguío y transporte)",
+  "autonomia": "alta",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Material acarreado de forma autónoma (hito reconocido por Caterpillar)",
+    "valor": "500 Mt",
+    "fuente": 2
+   },
+   {
+    "metrica": "Tamaño de la flota autónoma",
+    "valor": "34 camiones Cat 794 AC (2026)",
+    "fuente": 2
+   },
+   {
+    "metrica": "Camiones autónomos operando al inicio del pre-minado",
+    "valor": "4 de 27 previstos (mayo 2021)",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Las fuentes no publican indicadores numéricos de seguridad ni de productividad; la operación depende de soporte técnico 24/7 del distribuidor (más de 400 empleados de Ferreyros).",
+  "fuentes": [
+   {
+    "titulo": "Peru: digital milestones keep Quellaveco on course for success",
+    "emisor": "Anglo American",
+    "url": "https://www.angloamerican.com/our-stories/futuresmart-mining/peru-digital-milestones-keep-quellaveco-on-course-for-success",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2021-05-28"
+   },
+   {
+    "titulo": "Caterpillar autonomous 794 AC fleet at Quellaveco passes 500 Mt hauled milestone",
+    "emisor": "International Mining",
+    "url": "https://im-mining.com/2026/06/24/caterpillar-autonomous-794-ac-fleet-at-quellaveco-passes-500-mt-hauled-milestone/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-06-24"
+   }
+  ]
+ },
+ {
+  "id": "S1-PER-02",
+  "sector": "S1",
+  "titulo": "Mantenimiento predictivo con machine learning en la molienda de Quellaveco",
+  "organizacion": "Anglo American Quellaveco",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2025,
+  "problema": "Las paradas no programadas de bombas críticas en el área de molienda afectan la disponibilidad de la planta concentradora.",
+  "solucion": "Con Emerson se desplegó una herramienta de machine learning que analiza datos en tiempo real de los equipos para detectar anomalías y anticipar fallas. El foco inicial son las cuatro bombas principales que envían pulpa a los ciclones, y la empresa planea extenderla a otros componentes.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Mantenimiento de equipos de planta (molienda y clasificación)",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Anticipación en la detección de anomalías",
+    "valor": "semanas de antelación (según la empresa)",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "El alcance inicial es acotado (cuatro bombas); la fuente no cuantifica la reducción de paradas.",
+  "fuentes": [
+   {
+    "titulo": "Quellaveco usa inteligencia artificial para monitorear comportamiento del área de molienda",
+    "emisor": "Energiminas",
+    "url": "https://energiminas.com/2025/03/26/quellaveco-usa-inteligencia-artificial-para-monitorear-comportamiento-del-area-de-molienda",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-03-26"
+   }
+  ]
+ },
+ {
+  "id": "S1-PER-03",
+  "sector": "S1",
+  "titulo": "Machine learning para optimizar molienda y flotación en la concentradora de Antamina",
+  "organizacion": "Compañía Minera Antamina",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2021,
+  "problema": "La variabilidad del mineral polimetálico (cobre-zinc) dificulta mantener la recuperación y el rendimiento óptimos en molienda y flotación diferencial.",
+  "solucion": "Desde agosto de 2021 operan modelos que aprenden del historial de la planta y recomiendan en tiempo real ajustes en molienda SAG y secundaria, clasificación y flotación rougher y cleaner. Usan miles de variables, desde litología y mineralización de la mina hasta la operación de planta. Los desarrolló un equipo multidisciplinario con metodología ágil junto a los usuarios finales.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Procesamiento de minerales (molienda y flotación)",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Mejora en cobre equivalente para dos tipos de mineral (ago-dic 2021)",
+    "valor": "más de 3%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Las mejoras son reportadas por la propia empresa a través de la prensa especializada y no tienen verificación independiente; la empresa las incorporó a sus presupuestos de producción.",
+  "fuentes": [
+   {
+    "titulo": "Antamina: descubre cómo la minera aplica machine learning en su planta de procesos",
+    "emisor": "ProActivo",
+    "url": "https://proactivo.com.pe/antamina-descubre-como-la-minera-aplica-machine-learning-en-su-planta-de-procesos/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2022-09-13"
+   }
+  ]
+ },
+ {
+  "id": "S1-PER-04",
+  "sector": "S1",
+  "titulo": "IA y gemelos digitales en la concentradora de Cuajone",
+  "organizacion": "Southern Peru Copper Corporation",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2021,
+  "problema": "La concentradora de Cuajone, con décadas de operación, requería predecir el comportamiento del mineral entrante y maximizar la producción de cobre.",
+  "solucion": "La empresa digitalizó con sensores la molienda, flotación, espesamiento y recuperación de agua, y construyó modelos virtuales de cada subproceso para predecir el mineral que llega de mina. Con ellos armó un modelo de producción neta de metal para estimar pérdidas y ganancias. Para 2023 reportaba gemelos digitales en todos los molinos primarios de Cuajone.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Procesamiento de minerales (chancado, molienda, flotación, espesamiento, relaves)",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "En 2021 la meta declarada era elevar la producción de cobre entre 1% y 2%, pero las fuentes no reportan resultados logrados.",
+  "fuentes": [
+   {
+    "titulo": "Southern Peru: Digital transformation is increasingly urgent in mining",
+    "emisor": "PERUMIN 35 (Instituto de Ingenieros de Minas del Perú)",
+    "url": "https://perumin.com/perumin35/public/en/noticia/southern-peru-digital-transformation-is-increasingly-urgent-in-mining",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2021-09-21"
+   },
+   {
+    "titulo": "Minería, digitalización e inteligencia artificial: cómo la tecnología mejora la productividad de las mineras peruanas",
+    "emisor": "Gestión",
+    "url": "https://gestion.pe/economia/mercados/mineria-digitalizacion-inteligencia-artificial-smart-mining-como-la-tecnologia-mejora-la-productividad-de-las-mineras-peruanas-minsur-southern-las-bambas-angloamerican-antapaccay-noticia/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2023-05-10"
+   }
+  ]
+ },
+ {
+  "id": "S1-PER-05",
+  "sector": "S1",
+  "titulo": "Cartera de más de 30 iniciativas de IA en operaciones de Minsur",
+  "organizacion": "Minsur",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2023,
+  "problema": "Las paradas de molinos y la variabilidad en la lixiviación afectan la continuidad operativa y la recuperación de metales.",
+  "solucion": "En San Rafael (estaño) se usan modelos predictivos para prevenir paradas de molienda. En Pucamarca (oro) un algoritmo diario optimiza la recuperación gestionando el riesgo de las celdas de lixiviación. También hay un modelo que predice la proporción de finos que sale de la mina.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Procesamiento de minerales y lixiviación",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Iniciativas de IA en cartera",
+    "valor": "más de 30",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La fuente no cuantifica beneficios por iniciativa; la empresa todavía evaluaba gemelos digitales y vehículos autónomos.",
+  "fuentes": [
+   {
+    "titulo": "Minería, digitalización e inteligencia artificial: cómo la tecnología mejora la productividad de las mineras peruanas",
+    "emisor": "Gestión",
+    "url": "https://gestion.pe/economia/mercados/mineria-digitalizacion-inteligencia-artificial-smart-mining-como-la-tecnologia-mejora-la-productividad-de-las-mineras-peruanas-minsur-southern-las-bambas-angloamerican-antapaccay-noticia/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2023-05-10"
+   }
+  ]
+ },
+ {
+  "id": "S1-PER-06",
+  "sector": "S1",
+  "titulo": "Perforación autónoma en Antapaccay",
+  "organizacion": "Antapaccay (Glencore)",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2023,
+  "problema": "La perforación tripulada limita la utilización de los equipos y expone al personal en el tajo.",
+  "solucion": "La mina automatizó progresivamente su flota de perforadoras: dos de cinco ya operaban de forma autónoma y se preveía completar las cinco a fines de 2023. Además usa el sistema SmartRView, que recoge datos para planificar el mantenimiento de vías y reducir tiempos de viaje, combustible y desgaste de neumáticos de los camiones.",
+  "tecnologia": [
+   "autónomo",
+   "analítica"
+  ],
+  "proceso": "Perforación y gestión de vías de acarreo",
+  "autonomia": "alta",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Aumento de la utilización de los equipos de perforación (según la empresa)",
+    "valor": "hasta 70%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Inversión en transformación digital en 2022",
+    "valor": "cerca de US$9 millones (beneficio anual esperado: ~US$7 millones)",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "El beneficio anual de US$7 millones es una expectativa de la empresa y no un resultado auditado.",
+  "fuentes": [
+   {
+    "titulo": "Minería, digitalización e inteligencia artificial: cómo la tecnología mejora la productividad de las mineras peruanas",
+    "emisor": "Gestión",
+    "url": "https://gestion.pe/economia/mercados/mineria-digitalizacion-inteligencia-artificial-smart-mining-como-la-tecnologia-mejora-la-productividad-de-las-mineras-peruanas-minsur-southern-las-bambas-angloamerican-antapaccay-noticia/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2023-05-10"
+   }
+  ]
+ },
+ {
+  "id": "S1-PER-07",
+  "sector": "S1",
+  "titulo": "Centro de Operaciones Digitales remoto de Las Bambas en Lima",
+  "organizacion": "MMG Las Bambas",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2021,
+  "problema": "La mina, en Apurímac y a más de 1.000 km de Lima, necesitaba datos en tiempo real y control remoto de parte de sus operaciones.",
+  "solucion": "Con Nokia y Telefónica se desplegó en 2020 una red privada 4G LTE que conecta sensores y equipos de toda la operación. Sobre ella se montó en Lima un Centro de Operaciones Digitales (fase 1) con roles operativos remotos 24/7, y se ejecutaba una prueba de concepto de perforación remota con Epiroc con miras a automatizarla por completo.",
+  "tecnologia": [
+   "analítica",
+   "autónomo"
+  ],
+  "proceso": "Operación remota de mina y perforación",
+  "autonomia": "parcial",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Roles operativos remotos desde Lima",
+    "valor": "6 (3 activos y 3 en incorporación)",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Los camiones autónomos solo estaban en evaluación de caso de negocio; gemelos digitales e IIoT figuraban como usos futuros.",
+  "fuentes": [
+   {
+    "titulo": "Las Bambas estrena centro de operaciones digitales desde Lima y evalúa usar camiones autónomos",
+    "emisor": "ProActivo",
+    "url": "https://proactivo.com.pe/las-bambas-estrena-centro-de-operaciones-digitales-desde-lima-y-evalua-usar-camiones-autonomos",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2021-04-09"
+   }
+  ]
+ },
+ {
+  "id": "S1-CHL-01",
+  "sector": "S1",
+  "titulo": "Centro Integrado de Operaciones y machine learning para optimizar el procesamiento en Codelco",
+  "organizacion": "Codelco",
+  "tipo_org": "publica",
+  "pais": "CHL",
+  "anio": 2020,
+  "problema": "Minas envejecidas y con leyes en descenso, como Chuquicamata, requieren exprimir más cobre de los procesos existentes.",
+  "solucion": "Codelco creó en su casa matriz un Centro Integrado de Operaciones Estratégico que apoya a tres centros tácticos (Calama, Los Andes y Rancagua) con análisis de desempeño, control avanzado y monitoreo de condición. Un centro de datos digital lanzado en 2020 usa aprendizaje automático con datos del mineral extraído para optimizar el procesamiento, por ejemplo ajustando mezclas.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Planificación y procesamiento de mineral; operación remota",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Aumento de producción en Chuquicamata (según Codelco)",
+    "valor": "~8.000 toneladas",
+    "fuente": 2
+   },
+   {
+    "metrica": "Valor estimado en utilidad anual",
+    "valor": "~US$80 millones",
+    "fuente": 2
+   }
+  ],
+  "riesgos": "Las cifras de beneficio provienen de declaraciones de Codelco recogidas por la prensa.",
+  "fuentes": [
+   {
+    "titulo": "La transformación digital de Codelco se acelera con el nuevo CIO-E",
+    "emisor": "Codelco",
+    "url": "https://codelco.com/prensa/2020/la-transformacion-digital-de-codelco-se-acelera-con-el-nuevo-cio-e-de",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2020-12-07"
+   },
+   {
+    "titulo": "Codelco recurre a IA para extraer más cobre de las minas envejecidas",
+    "emisor": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/2022/08/13/codelco-recurre-a-ia-para-extraer-mas-cobre-de-las-minas-envejecidas/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2022-08-13"
+   }
+  ]
+ },
+ {
+  "id": "S1-CHL-02",
+  "sector": "S1",
+  "titulo": "Rajo totalmente autónomo y analítica en la concentradora de Escondida",
+  "organizacion": "BHP (Minera Escondida)",
+  "tipo_org": "privada",
+  "pais": "CHL",
+  "anio": 2026,
+  "problema": "La caída de leyes y la escala de la mayor mina de cobre del mundo exigen más rendimiento de planta y menos exposición de personas a riesgos.",
+  "solucion": "El rajo Escondida Norte opera con 33 camiones y 11 perforadoras autónomas controladas desde salas remotas. En la concentradora, la analítica sobre más de 1.500 millones de registros diarios detecta señales tempranas, relaciona las características del mineral con el desempeño de planta y recomienda acciones para mejorar la recuperación.",
+  "tecnologia": [
+   "autónomo",
+   "analítica",
+   "ML"
+  ],
+  "proceso": "Acarreo, perforación y procesamiento de minerales",
+  "autonomia": "alta",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Rendimiento de la concentradora frente al segundo semestre del año fiscal 2023",
+    "valor": "+13% (con tecnología y cambios de proceso)",
+    "fuente": 1
+   },
+   {
+    "metrica": "Ahorros atribuidos a soluciones digitales en la mina Spence (BHP)",
+    "valor": "más de 11 GWh y 1,1 millones de m³ de agua",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "El aumento de rendimiento se atribuye a la tecnología junto con cambios de proceso, sin aislar el aporte de la IA.",
+  "fuentes": [
+   {
+    "titulo": "Cómo la IA y los datos están transformando la minería en BHP",
+    "emisor": "Diario Financiero",
+    "url": "https://www.df.cl/como-la-ia-y-los-datos-estan-transformando-la-mineria-en-bhp",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-09-14"
+   }
+  ]
+ },
+ {
+  "id": "S1-AUS-01",
+  "sector": "S1",
+  "titulo": "Control de proceso asistido por IA y gemelo digital en la flotación de Dugald River",
+  "organizacion": "MMG Limited (Dugald River)",
+  "tipo_org": "privada",
+  "pais": "AUS",
+  "anio": 2025,
+  "problema": "Mantener alta la recuperación de zinc sin perder la calidad del concentrado ante la variabilidad de la alimentación.",
+  "solucion": "Hatch y MMG desarrollaron un sistema que combina un gemelo digital del circuito de flotación, control avanzado de procesos, machine learning y conocimiento metalúrgico para ajustar continuamente los setpoints de planta. Es de la misma empresa que opera Las Bambas en el Perú.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Flotación de minerales",
+  "autonomia": "condicional",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Periodo de recuperación de la inversión",
+    "valor": "menos de tres meses",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Fuente del proveedor; no se publican porcentajes de mejora en recuperación ni ley.",
+  "fuentes": [
+   {
+    "titulo": "MMG Dugald River marks one year of sustained results with AI-Assisted Process Control",
+    "emisor": "Hatch",
+    "url": "https://www.hatch.com/About-Us/News-And-Media/2026/07/MMG-Dugald-River-marks-one-year-of-sustained-results-with-AI-Assisted-Process-Control",
+    "tipo": "proveedor",
+    "nivel": "C",
+    "fecha": "2026-07-30"
+   }
+  ]
+ },
+ {
+  "id": "S9-PER-01",
+  "sector": "S9",
+  "titulo": "Inspección con drones e IA en la planta solar Rubí",
+  "organizacion": "Enel Green Power Perú",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2020,
+  "problema": "Las restricciones de acceso de personal por la pandemia dificultaban inspeccionar y mantener grandes plantas renovables.",
+  "solucion": "El equipo de operación y mantenimiento diseñó inspecciones con drones y analizó las imágenes en plataformas con IA para detectar fallas en los paneles. Además usa lentes de realidad aumentada para recibir asesoría remota de expertos.",
+  "tecnologia": [
+   "visión",
+   "ML",
+   "robótica"
+  ],
+  "proceso": "Inspección y mantenimiento de plantas fotovoltaicas",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Paneles solares inspeccionados (agosto 2020)",
+    "valor": "más de 566.000",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La fuente no informa tasas de detección ni ahorros; se planeaba extender la tecnología a otras plantas.",
+  "fuentes": [
+   {
+    "titulo": "Enel Green Power Perú avanza en la digitalización con nuevo sistema para el mantenimiento de planta solar Rubí",
+    "emisor": "ProActivo",
+    "url": "https://proactivo.com.pe/enel-green-power-peru-avanza-en-la-digitalizacion-con-nuevo-sistema-para-el-mantenimiento-de-planta-solar-rubi/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2020-10-26"
+   }
+  ]
+ },
+ {
+  "id": "S9-PER-02",
+  "sector": "S9",
+  "titulo": "Analítica predictiva PRISM sobre 13 centrales de generación de Orygen",
+  "organizacion": "Orygen",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Detectar a tiempo las anomalías en un parque mixto de centrales térmicas, hidráulicas, eólicas y solares para evitar impactos en la operación.",
+  "solucion": "Con AVEVA se implementó PRISM, que monitorea las 13 centrales de la empresa mediante modelos predictivos de anomalías. Es parte de un plan de modernización que incluye SAP S/4HANA y una plataforma comercial que automatiza preventa, facturación y atención.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Operación y mantenimiento de centrales de generación",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Modelos predictivos activos",
+    "valor": "1.041 en 13 centrales",
+    "fuente": 1
+   },
+   {
+    "metrica": "Inversión en el primer año del plan tecnológico",
+    "valor": "US$10 millones",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La fuente no reporta fallas evitadas ni mejoras de disponibilidad.",
+  "fuentes": [
+   {
+    "titulo": "Orygen eleva su estándar operativo y comercial mediante un ecosistema digital propio",
+    "emisor": "Energiminas",
+    "url": "https://energiminas.com/?p=47992",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-06-24"
+   }
+  ]
+ },
+ {
+  "id": "S9-PER-04",
+  "sector": "S9",
+  "titulo": "Pilotos de IA y visión para prevenir accidentes eléctricos en la vía pública",
+  "organizacion": "Pluz Energía Perú",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2025,
+  "problema": "Las construcciones que no respetan las distancias mínimas de seguridad a las redes de media tensión causan accidentes eléctricos, y el mantenimiento preventivo es poco eficiente.",
+  "solucion": "Con cofinanciamiento de ProInnóvate (Ministerio de la Producción), la distribuidora desarrolla tres pilotos con proveedores de Chile, Perú y Suiza. Combinan IA, sensores mecatrónicos, cámaras RGB, algoritmos de identificación de objetos y dispositivos D-PMU para vigilar la red y emitir alertas en tiempo real.",
+  "tecnologia": [
+   "visión",
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Seguridad pública y mantenimiento preventivo de redes de distribución",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "Proyecto en fase de piloto; las cifras disponibles son de inversión (unos S/2 millones en la fase 2) y beneficiarios esperados, no de resultados.",
+  "fuentes": [
+   {
+    "titulo": "Pluz Energía y ProInnóvate impulsan soluciones inteligentes para un servicio eléctrico más confiable",
+    "emisor": "ProActivo",
+    "url": "https://proactivo.com.pe/pluz-energia-y-proinnovate-impulsan-soluciones-inteligentes-para-un-servicio-electrico-mas-confiable/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-01-30"
+   }
+  ]
+ },
+ {
+  "id": "S9-COL-01",
+  "sector": "S9",
+  "titulo": "Centro Autónomo de Despacho de Energía (CADE) de Ecopetrol",
+  "organizacion": "Grupo Ecopetrol (con ISA)",
+  "tipo_org": "mixta",
+  "pais": "COL",
+  "anio": 2026,
+  "problema": "La energía representa cerca del 20% del costo de producir un barril, y elegir entre autogeneración, renovables y red nacional es complejo.",
+  "solucion": "El sistema inteligente CADE, desarrollado con la filial ISA, decide en tiempo real la fuente, la hora y la cantidad de energía que usan las operaciones. Optimiza la mezcla por costo, emisiones y riesgo de suministro desde una sola plataforma. Opera en el campo Rubiales con cinco centros de generación y el sistema interconectado.",
+  "tecnologia": [
+   "ML",
+   "analítica",
+   "agente"
+  ],
+  "proceso": "Gestión y despacho de energía para operaciones petroleras",
+  "autonomia": "condicional",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Capacidad gestionada",
+    "valor": "173 MW (~20% de la demanda del grupo)",
+    "fuente": 1
+   },
+   {
+    "metrica": "Trabajadores capacitados para operarlo",
+    "valor": "60",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La fuente no cuantifica ahorros; se prevé ampliar a 931 MW adicionales.",
+  "fuentes": [
+   {
+    "titulo": "Ecopetrol activa sistema de inteligencia artificial para gestionar su propio suministro de energía",
+    "emisor": "RTVC Noticias",
+    "url": "https://www.rtvcnoticias.com/economia/empresas/ecopetrol-activa-sistema-ia-para-gestionar-su-propia-energia",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-05-04"
+   }
+  ]
+ },
+ {
+  "id": "S9-ESP-01",
+  "sector": "S9",
+  "titulo": "Proyecto RESISTO: IA, sensores y drones autónomos contra incendios y fenómenos extremos en la red de Doñana",
+  "organizacion": "Endesa (e-distribución)",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2024,
+  "problema": "Los vientos fuertes, las altas temperaturas y los incendios ponen en riesgo la red eléctrica en un entorno natural protegido.",
+  "solucion": "Un algoritmo predictivo de machine learning y big data identifica las zonas de mayor riesgo y sigue aprendiendo con los datos. Sensores IoT detectan partículas de un incendio en sus primeros minutos, junto con cámaras térmicas y estaciones meteorológicas. Ante una alerta despegan drones autónomos desde estaciones de carga y envían imágenes a un operador.",
+  "tecnologia": [
+   "ML",
+   "visión",
+   "autónomo",
+   "analítica"
+  ],
+  "proceso": "Resiliencia y vigilancia de redes de distribución",
+  "autonomia": "condicional",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Tecnología instalada (mayo 2024)",
+    "valor": "cerca del 90%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Presupuesto de 1,9 M€ en 26 meses, 65% cofinanciado por la UE; la fuente no publica resultados operativos.",
+  "fuentes": [
+   {
+    "titulo": "Tecnología de vanguardia para reducir la afectación de fenómenos meteorológicos en la red eléctrica",
+    "emisor": "Endesa",
+    "url": "https://www.endesa.com/es/prensa/sala-de-prensa/noticias/sector-energetico/tecnologia-vanguardia-reducir-afectacion-fenomenos-meteorologicos-red-electrica",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2024-05-08"
+   }
+  ]
+ },
+ {
+  "id": "S9-ESP-02",
+  "sector": "S9",
+  "titulo": "IA en distribución, generación y comercialización de Endesa",
+  "organizacion": "Endesa",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2025,
+  "problema": "El fraude eléctrico, la vigilancia de la red y el mantenimiento de centrales demandan detección temprana a gran escala.",
+  "solucion": "En distribución la empresa usa IA desde 2016 para detectar fraude eléctrico y vigilar la red. En generación la aplica desde 2017 al mantenimiento predictivo, al análisis de causas de pérdida de producción y al diagnóstico automático por imagen. La IA generativa da acceso en lenguaje natural a información técnica integrada con SAP y apoya con asistentes en áreas fiscales y de personas.",
+  "tecnologia": [
+   "ML",
+   "visión",
+   "IA generativa",
+   "analítica"
+  ],
+  "proceso": "Detección de fraude, mantenimiento predictivo y atención comercial",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [],
+  "riesgos": "La compañía afirma que muchas soluciones ya están en producción, pero no publica cifras de impacto.",
+  "fuentes": [
+   {
+    "titulo": "La IA, un cambio que aporta eficiencia, seguridad y servicio",
+    "emisor": "Endesa",
+    "url": "https://www.endesa.com/es/prensa/sala-de-prensa/noticias/transicion-energetica/ia-cambio-eficiencia-seguridad-servicio",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2025-08-20"
+   }
+  ]
+ },
+ {
+  "id": "S9-ESP-03",
+  "sector": "S9",
+  "titulo": "Big data e IA con Google Cloud para optimizar la refinería de Tarragona",
+  "organizacion": "Repsol",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2018,
+  "problema": "Optimizar el consumo de energía y recursos de una refinería de 186.000 barriles/día supera la capacidad de los sistemas de control tradicionales, que manejaban unas 30 variables.",
+  "solucion": "Repsol y Google Cloud aplican machine learning gestionado (Cloud ML) para optimizar en conjunto unas 400 variables de la refinería. El objetivo es mejorar la eficiencia energética y el desempeño global de la planta.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Optimización de procesos de refino",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Mejora estimada de margen (proyección, no resultado)",
+    "valor": "0,30 US$ por barril; ~US$20 millones/año",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La cifra económica es una estimación del anuncio de 2018; no se localizó publicación de resultados.",
+  "fuentes": [
+   {
+    "titulo": "Repsol and Google Cloud optimize refinery management with Big Data and Artificial Intelligence",
+    "emisor": "Repsol",
+    "url": "https://repsol.com/en/press-room/press-releases/2018/repsol-and-google-cloud-optimize-refinery-management/index.cshtml",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2018-06-04"
+   }
+  ]
+ },
+ {
+  "id": "S9-ESP-04",
+  "sector": "S9",
+  "titulo": "Estimación automática del tiempo de reposición y reconexión automática en la red de i-DE",
+  "organizacion": "Iberdrola (i-DE Redes Eléctricas Inteligentes)",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2025,
+  "problema": "Ante averías, los clientes no saben cuánto durará el corte y la reposición manual es lenta.",
+  "solucion": "Algoritmos de reconexión automática detectan las faltas de la red y actúan sin intervención del operador. Los clientes registrados en la app de i-DE reciben de forma automática el tiempo estimado de reposición tras una avería, y la IA amplía los datos que se capturan para la toma de decisiones.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Gestión de incidencias y atención al cliente en distribución eléctrica",
+  "autonomia": "condicional",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "Las páginas oficiales de Iberdrola con métricas de precisión no pudieron abrirse (403), por lo que no se incluyen cifras.",
+  "fuentes": [
+   {
+    "titulo": "Ignacio García-Bosch (Iberdrola): en las zonas afectadas por la dana estamos implementando la red del futuro",
+    "emisor": "El Independiente",
+    "url": "https://www.elindependiente.com/futuro/inteligencia-artificial/2025/10/01/ignacio-garcia-bosch-iberdrola-en-las-zonas-afectadas-por-la-dana-estamos-implementando-la-red-del-futuro/amp/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-10-01"
+   }
+  ]
+ },
+ {
+  "id": "S14-PER-01",
+  "sector": "S14",
+  "titulo": "Detección de peatones con IA en la maquinaria del Muelle Norte del Callao",
+  "organizacion": "APM Terminals Callao",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Los puntos ciegos de la maquinaria pesada generan riesgo de atropello de trabajadores en las operaciones de carga.",
+  "solucion": "Se instalaron equipos Blaxtair con sensores, cámaras y algoritmos de IA que analizan en tiempo real los puntos ciegos e identifican personas en zonas de riesgo. Ante un posible choque, emiten alertas sonoras y visuales para el operador y el peatón. Es el primer puerto peruano que lo usa en carga general y contenedores.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Seguridad en operaciones portuarias",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Distancia de detección de peatones",
+    "valor": "7 a 12 metros según el equipo",
+    "fuente": 1
+   },
+   {
+    "metrica": "Inversión",
+    "valor": "S/ 2,2 millones",
+    "fuente": 2
+   }
+  ],
+  "riesgos": "Las fuentes no reportan incidentes evitados.",
+  "fuentes": [
+   {
+    "titulo": "APM Terminals Callao incorpora IA para prevenir accidentes en operaciones portuarias",
+    "emisor": "MundoMarítimo",
+    "url": "https://mundomaritimo.cl/noticias/apm-terminals-callao-incorpora-ia-para-prevenir-accidentes-en-operaciones-portuarias",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-01-02"
+   },
+   {
+    "titulo": "Puerto de Callao es el primero en su tipo en usar inteligencia artificial para prevenir accidentes",
+    "emisor": "Energiminas",
+    "url": "https://energiminas.com/2026/01/02/puerto-de-callao-es-el-primero-en-su-tipo-en-usar-inteligencia-artificial-para-prevenir-accidentes/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-01-02"
+   }
+  ]
+ },
+ {
+  "id": "S14-MEX-01",
+  "sector": "S14",
+  "titulo": "Robots móviles autónomos en el centro de distribución de Hidalgo",
+  "organizacion": "Mercado Libre",
+  "tipo_org": "privada",
+  "pais": "MEX",
+  "anio": 2026,
+  "problema": "El crecimiento del comercio electrónico exige procesar más pedidos con menos desplazamientos manuales en almacén.",
+  "solucion": "El nuevo centro de Villa de Tezontepec arrancó con 240 robots móviles autónomos que levantan cargas de hasta 800 kg y llevan productos a las estaciones de empaque. Así se reduce la caminata del personal y la empresa planea superar los 1.000 robots. Usa un sistema similar al de su centro de Cajamar en Brasil.",
+  "tecnologia": [
+   "robótica",
+   "autónomo"
+  ],
+  "proceso": "Preparación de pedidos y almacenamiento (fulfillment)",
+  "autonomia": "alta",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Robots autónomos al inicio de operación",
+    "valor": "240 (meta: más de 1.000)",
+    "fuente": 1
+   },
+   {
+    "metrica": "Reducción de tiempo de procesamiento en Cajamar (Brasil), según el informe de impacto 2024",
+    "valor": "20% (y 15% de ahorro de espacio)",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La empresa sostiene que los robots no eliminan operarios sino que redistribuyen tareas; las cifras de Cajamar son de otro centro.",
+  "fuentes": [
+   {
+    "titulo": "Robots cambian la operación logística de Mercado Libre en su centro de Hidalgo",
+    "emisor": "The Logistics World",
+    "url": "https://thelogisticsworld.com/actualidad-logistica/robots-cambia-operacion-logistica-mercado-libre-centro-hidalgo/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-11-02"
+   }
+  ]
+ },
+ {
+  "id": "S14-ESP-01",
+  "sector": "S14",
+  "titulo": "Prueba de concepto de mantenimiento predictivo de material rodante con Azure",
+  "organizacion": "Renfe",
+  "tipo_org": "publica",
+  "pais": "ESP",
+  "anio": 2022,
+  "problema": "Las averías del material rodante sacan trenes de servicio en un operador que mueve unos 5.000 trenes diarios.",
+  "solucion": "Renfe y Microsoft firmaron un acuerdo para explorar mantenimiento predictivo con IA, mediante una prueba de concepto que reúne datos históricos de trenes en Azure (analítica e IoT) para anticipar fallas. Se suman gafas HoloLens con asistencia remota para técnicos de mantenimiento.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Mantenimiento de material rodante ferroviario",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "Acuerdo exploratorio; no se publicaron plazos, presupuesto ni resultados.",
+  "fuentes": [
+   {
+    "titulo": "Renfe firma un acuerdo con Microsoft para acelerar su transformación digital",
+    "emisor": "Microsoft News Center España",
+    "url": "https://news.microsoft.com/es-es/2022/03/18/renfe-firma-un-acuerdo-con-microsoft-para-acelerar-su-transformacion-digital/",
+    "tipo": "proveedor",
+    "nivel": "C",
+    "fecha": "2022-03-18"
+   }
+  ]
+ },
+ {
+  "id": "S14-ESP-02",
+  "sector": "S14",
+  "titulo": "IA para el mantenimiento predictivo de vías y desvíos ferroviarios",
+  "organizacion": "Adif",
+  "tipo_org": "publica",
+  "pais": "ESP",
+  "anio": 2021,
+  "problema": "Las fallas en vías y desvíos causan incidencias cuyo origen no siempre es evidente.",
+  "solucion": "Desde un piloto de 2021 en la línea de alta velocidad Córdoba–Málaga (proyecto europeo Transforming Transport), Adif analiza datos de trenes, estado de la infraestructura y meteorología. Hoy usa sensores en trenes auscultadores, vías y puentes para detectar anomalías, y analiza el consumo y el tiempo de respuesta de los motores de los desvíos para predecir fallas.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Mantenimiento de infraestructura ferroviaria",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Inversión en herramientas basadas en IA",
+    "valor": "al menos 3 millones de euros",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La fuente no aclara si el piloto de 2021 se escaló tal cual ni reporta reducción de incidencias.",
+  "fuentes": [
+   {
+    "titulo": "Adif usó inteligencia artificial para testear las vías de Córdoba y evitar incidentes por causas sin relación aparente",
+    "emisor": "Vozpópuli",
+    "url": "https://www.vozpopuli.com/economia/transporte/adif-uso-inteligencia-artificial-para-testear-las-vias-de-cordoba-y-evitar-incidentes-por-causas-sin-relacion-aparente.html",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-01-22"
+   }
+  ]
+ },
+ {
+  "id": "S14-ESP-03",
+  "sector": "S14",
+  "titulo": "Predicción con machine learning del flujo de camiones en el puerto de Valencia",
+  "organizacion": "Autoridad Portuaria de Valencia (Valenciaport)",
+  "tipo_org": "publica",
+  "pais": "ESP",
+  "anio": 2023,
+  "problema": "La congestión en los accesos terrestres y las puertas de las terminales dificulta planificar la operación portuaria.",
+  "solucion": "Con Nextport (división de IA de Moffatt Nichol), el puerto desarrolló una herramienta de machine learning que pronostica cuántos camiones llegarán a cada terminal y si cargan o descargan. Cruza datos portuarios con tamaño de buques, horarios de terminales, meteorología y festivos de terceros países, sobre una plataforma descrita como gemelo digital.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Gestión de accesos terrestres y planificación de terminales",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "Herramienta en fase piloto; no se publicaron métricas de precisión.",
+  "fuentes": [
+   {
+    "titulo": "Valenciaport uses Artificial Intelligence to predict the flow of trucks",
+    "emisor": "Valenciaport",
+    "url": "https://www.valenciaport.com/en/?p=69221",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2023-06-22"
+   }
+  ]
+ },
+ {
+  "id": "S14-NLD-01",
+  "sector": "S14",
+  "titulo": "Planificación del tráfico en el canal de acceso con IA en el puerto de Róterdam",
+  "organizacion": "Autoridad Portuaria de Róterdam",
+  "tipo_org": "publica",
+  "pais": "NLD",
+  "anio": 2025,
+  "problema": "El Harbour Master necesita prever qué buques entrarán y saldrán en las próximas horas para planificar el canal de navegación.",
+  "solucion": "El socio tecnológico BIT desarrolló un modelo entrenado con datos AIS, visitas de buques, reglas de restricción y meteorología. Predice horas reales de llegada y salida y asesora la planificación del canal a 24 horas. Se probó con las terminales APM Terminals Maasvlakte II y Rotterdam World Gateway.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Planificación del tráfico marítimo y operación de terminales",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "El modelo acertó en calados y efectos de corto plazo pero fue menos fiable al predecir salidas con fuentes abiertas; los beneficios aún no se cuantificaban.",
+  "fuentes": [
+   {
+    "titulo": "Case study 2: Fairway traffic planning with AI support (Digital Report 2025)",
+    "emisor": "Port of Rotterdam Authority",
+    "url": "https://publications.portofrotterdam.com/digital-report-2025/case-study-2",
+    "tipo": "informe anual",
+    "nivel": "A",
+    "fecha": "2025"
+   }
+  ]
+ },
+ {
+  "id": "S14-DNK-01",
+  "sector": "S14",
+  "titulo": "Clasificación arancelaria (códigos SA) asistida por IA en la consultoría aduanera de Maersk",
+  "organizacion": "A.P. Moller-Maersk (Global Trade and Customs Consulting)",
+  "tipo_org": "privada",
+  "pais": "DNK",
+  "anio": 2022,
+  "problema": "Clasificar grandes catálogos de mercancías en el Sistema Armonizado es lento y propenso a errores.",
+  "solucion": "Herramientas de IA proponen códigos arancelarios para los productos de los clientes dentro del servicio de asesoría aduanera. Un especialista en comercio verifica cada clasificación antes de entregarla y el procesamiento se hace dentro del entorno de seguridad de datos de Maersk.",
+  "tecnologia": [
+   "ML",
+   "PLN"
+  ],
+  "proceso": "Cumplimiento aduanero y clasificación arancelaria",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "Control humano obligatorio sobre cada propuesta de la IA; la fuente afirma mejoras de exactitud y escalabilidad sin cuantificarlas.",
+  "fuentes": [
+   {
+    "titulo": "AI case study: Maersk",
+    "emisor": "Organización Mundial del Comercio (OMC)",
+    "url": "https://www.wto.org/english/tratop_e/dtt_e/aicasestudy/maersk_e.htm",
+    "tipo": "regulador",
+    "nivel": "B",
+    "fecha": "2026-09"
+   }
+  ]
+ },
+ {
+  "id": "S3-PER-01",
+  "sector": "S3",
+  "titulo": "Data lake corporativo y modelos de ML para energía y compras en la acería de Chimbote",
+  "organizacion": "Siderperú (Grupo Gerdau)",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2024,
+  "problema": "El costo de la energía eléctrica (picos de demanda del horno de arco) y de las materias primas pesa mucho en el costo de producción de acero.",
+  "solucion": "La empresa creó un sistema de gestión de demanda eléctrica basado en ciencia de datos para modular la carga del horno de arco eléctrico, certificado por CONCYTEC. Luego adoptó un data lake corporativo en la nube con AutoML para modelos que predicen la demanda máxima nacional de energía, optimizan el consumo y anticipan el ritmo de compra de materias primas.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Gestión energética y abastecimiento en siderurgia",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "Las fuentes mencionan ahorros y más horas de producción sin cuantificarlos.",
+  "fuentes": [
+   {
+    "titulo": "Siderperú optimiza producción de acero con el uso de gestión de datos e inteligencia artificial",
+    "emisor": "Energiminas",
+    "url": "https://energiminas.com/2024/05/02/siderperu-optimiza-produccion-de-acero-con-el-uso-de-gestion-de-datos-e-inteligencia-artificial",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2024-05-02"
+   },
+   {
+    "titulo": "Siderperú: proyecto de gestión de demanda eléctrica del horno de arco eléctrico certificado por CONCYTEC",
+    "emisor": "Revista Economía",
+    "url": "https://www.revistaeconomia.com/?p=9503",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2021-03-16"
+   }
+  ]
+ },
+ {
+  "id": "S3-PER-02",
+  "sector": "S3",
+  "titulo": "IA para evaluar riesgos ergonómicos en planta",
+  "organizacion": "Siderperú (Grupo Gerdau)",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Los movimientos repetitivos, los sobreesfuerzos y las malas posturas generan lesiones musculoesqueléticas, y evaluarlos a mano es lento.",
+  "solucion": "La empresa usa la herramienta Kinebot, que analiza con IA las posturas y movimientos de los trabajadores para detectar condiciones de riesgo. Los especialistas de salud ocupacional usan sus resultados para rediseñar puestos y definir medidas preventivas.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Seguridad y salud ocupacional en manufactura",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Reducción de riesgos ergonómicos de mayor nivel",
+    "valor": "63%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Tiempo por evaluación",
+    "valor": "de ~3 horas a ~15 minutos",
+    "fuente": 1
+   },
+   {
+    "metrica": "Evaluaciones realizadas / horas ahorradas",
+    "valor": "960 / más de 2.300 horas",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "SIDERPERU reduce en 63% riesgos ergonómicos con inteligencia artificial",
+    "emisor": "Revista Economía",
+    "url": "https://www.revistaeconomia.com/?p=145649",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-11-18"
+   }
+  ]
+ },
+ {
+  "id": "S3-BRA-01",
+  "sector": "S3",
+  "titulo": "Centro de monitoreo y diagnóstico de mantenimiento con IA en la planta de Santa Cruz",
+  "organizacion": "Ternium Brasil",
+  "tipo_org": "privada",
+  "pais": "BRA",
+  "anio": 2021,
+  "problema": "Las fallas imprevistas de equipos críticos en acería, alto horno y termoeléctrica provocan paradas y pérdidas de producción.",
+  "solucion": "En septiembre de 2021 se creó un centro que concentra en línea y en tiempo real el monitoreo de los equipos principales y estandariza su medición. El equipo instrumenta activos y evalúa qué modelos predictivos de IA aplicar a cada caso para anticipar fallas antes de que suenen las alarmas.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Mantenimiento predictivo en siderurgia",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Activos monitoreados en línea",
+    "valor": "23 (meta: 155 en dos años)",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Etapa temprana: los modelos predictivos se estaban evaluando por tipo de activo.",
+  "fuentes": [
+   {
+    "titulo": "Centro de monitoreo de mantenimiento Ternium Brasil",
+    "emisor": "Ternium",
+    "url": "https://ternium.com/es/novedades/noticias/centro-de-monitoreo-de-mantenimiento-ternium-brasi--07250438822",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2022-01-18"
+   }
+  ]
+ },
+ {
+  "id": "S3-MULTI-01",
+  "sector": "S3",
+  "titulo": "Videoanalítica con IA para detectar condiciones inseguras en plantas siderúrgicas",
+  "organizacion": "Ternium",
+  "tipo_org": "privada",
+  "pais": "MULTI",
+  "anio": 2020,
+  "problema": "Eventos como vehículos en movimiento cerca de personas, trabajo bajo cargas suspendidas o ingreso a zonas restringidas causan accidentes graves.",
+  "solucion": "Un sistema de videoanalítica con algoritmos propios detecta esos eventos en tiempo real, captura la imagen y alerta a un supervisor. Durante la pandemia se reentrenó para verificar el distanciamiento de 1,5 m y el uso de mascarilla.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Seguridad industrial",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Cámaras de alta definición conectadas",
+    "valor": "más de 500",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La fuente no precisa la fecha de inicio ni la reducción de incidentes; abarca todos los centros de Ternium (México, Argentina, Brasil, entre otros).",
+  "fuentes": [
+   {
+    "titulo": "Tecnologías al servicio del medio ambiente y la seguridad",
+    "emisor": "Ternium",
+    "url": "https://www.ternium.com/es/novedades/noticias/tecnologias-al-servicio-del-medio-ambiente-y-la-se--24041915920",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2020-07-22"
+   }
+  ]
+ },
+ {
+  "id": "S3-ESP-01",
+  "sector": "S3",
+  "titulo": "Mantenimiento predictivo de pinzas de soldadura de robots en Martorell",
+  "organizacion": "SEAT S.A.",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2021,
+  "problema": "Las fallas de las pinzas de soldadura de los robots detienen la línea de producción de carrocerías.",
+  "solucion": "El equipo de Producción y SEAT:CODE crearon un sistema que procesa los datos de los robots y aplica algoritmos que predicen fallas según el comportamiento de sus variables. Corre en la Digital Production Platform, la nube industrial del Grupo Volkswagen con AWS, por lo que puede extenderse a otras plantas.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Mantenimiento de robots de soldadura en ensamblaje automotriz",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Anticipación de fallas",
+    "valor": "días antes de que ocurran (según la empresa)",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "No se publicaron cifras de reducción de paradas.",
+  "fuentes": [
+   {
+    "titulo": "SEAT S.A. creates a pioneering predictive maintenance system on the Digital Production Platform",
+    "emisor": "SEAT S.A.",
+    "url": "https://www.seat.com/company/news/company/digital-production-platform",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2021-09-20"
+   }
+  ]
+ },
+ {
+  "id": "S3-ESP-02",
+  "sector": "S3",
+  "titulo": "Visión por computador para detectar defectos en las electrovías de la línea de producción",
+  "organizacion": "SEAT S.A. (con Minsait)",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": null,
+  "problema": "Los defectos en las electrovías que transportan carrocerías provocan paradas de línea difíciles de localizar.",
+  "solucion": "Minsait y SEAT definieron los tipos de defecto para entrenar algoritmos de visión e IA. El sistema incluye hardware de captura y procesamiento de imágenes, software que detecta anomalías y localización de fallas mediante códigos QR, para corregirlas de forma preventiva.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Mantenimiento de sistemas de transporte en planta",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "Fuente del proveedor, sin fecha ni cifras de reducción de paradas.",
+  "fuentes": [
+   {
+    "titulo": "The SEAT case: how to implement AI and computer vision to prevent plant downtime",
+    "emisor": "Minsait (Indra)",
+    "url": "https://www.minsait.com/en/projects/the-seat-case-how-to-implement-ai-and-computer-vision-to-prevent-plant-downtime",
+    "tipo": "proveedor",
+    "nivel": "C",
+    "fecha": "s.f."
+   }
+  ]
+ },
+ {
+  "id": "S3-ESP-03",
+  "sector": "S3",
+  "titulo": "NAIA I4.0: diagnóstico de ineficiencias energéticas con machine learning en plantas de estampación",
+  "organizacion": "Gestamp (con TECNALIA)",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2019,
+  "problema": "Los gestores de planta no tenían visibilidad de la relación entre consumos energéticos (electricidad, gas, aire comprimido) y producción.",
+  "solucion": "TECNALIA y Gestamp desarrollaron un sistema que aprende de datos históricos de consumo medidos por planta, proceso y máquina, y modela su relación causal con la producción. Así ayuda al gestor a detectar ineficiencias y ahorrar sin afectar la producción. Se validó desde 2018 en plantas de Gestamp con apoyo del programa Hazitek del Gobierno Vasco.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Gestión energética en manufactura de componentes metálicos",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "En 2019 estaba en fase de desarrollo de producto e industrialización; la nota no cuantifica ahorros. Premiado en los DatSci Awards 2019.",
+  "fuentes": [
+   {
+    "titulo": "Gestamp y TECNALIA, premiados en Europa por su sistema de inteligencia artificial para mejorar la eficiencia energética en una Industria 4.0",
+    "emisor": "TECNALIA",
+    "url": "https://cms.tecnalia.com/uploads/2020/11/NP-TECNALIA-GestampPremioIA.pdf",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2019-09-16"
+   }
+  ]
+ },
+ {
+  "id": "S3-ESP-04",
+  "sector": "S3",
+  "titulo": "IA en control de calidad, logística interna y mantenimiento de proveedores automotrices españoles",
+  "organizacion": "Grupo Antolin y Fersa Bearings",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2024,
+  "problema": "El control de calidad manual genera fatiga y variabilidad, y las paradas imprevistas afectan la producción de componentes.",
+  "solucion": "Antolin automatizó el control de calidad con un proceso estandarizado en sus plantas, reemplazó carretillas manuales por robots móviles autónomos y usa datos IoT para mantenimiento predictivo. Fersa aplica visión artificial, control de calidad automatizado y gemelos digitales para predecir fallas.",
+  "tecnologia": [
+   "visión",
+   "ML",
+   "robótica",
+   "IA generativa"
+  ],
+  "proceso": "Control de calidad, intralogística y mantenimiento",
+  "autonomia": "parcial",
+  "estado": "escalado",
+  "resultados": [],
+  "riesgos": "La fuente solo reporta beneficios cualitativos (productividad, menor fatiga).",
+  "fuentes": [
+   {
+    "titulo": "Antolin, Gestamp and Fersa using AI to improve production operations",
+    "emisor": "Automotive Manufacturing Solutions",
+    "url": "https://www.automotivemanufacturingsolutions.com/digitalisation/antolin-gestamp-and-fersa-using-ai-to-improve-production-operations/532868",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2024-08-13"
+   }
+  ]
+ },
+ {
+  "id": "S15-CHL-01",
+  "sector": "S15",
+  "titulo": "Estimación de rendimiento y calidad de arándanos con agricultura de precisión, IoT y visión artificial",
+  "organizacion": "Hortifrut (con INIA y FIA)",
+  "tipo_org": "mixta",
+  "pais": "CHL",
+  "anio": 2019,
+  "problema": "La estimación tradicional de la producción de arándanos es artesanal y tiene errores de entre 5% y 15% sobre el volumen total.",
+  "solucion": "Entre 2016 y 2019 se creó un sistema de hardware y software con tres etapas. Captura imágenes en puntos de control representativos del predio, estima la calidad en campo y laboratorio, y determina el momento óptimo de cosecha con visión artificial sobre un prototipo de captura autónoma (dron). Una plataforma con imágenes satelitales segmenta el predio por suelo y clima.",
+  "tecnologia": [
+   "visión",
+   "analítica",
+   "autónomo"
+  ],
+  "proceso": "Estimación de cosecha y planificación de mano de obra",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Monto total del proyecto",
+    "valor": "CLP 266.319.040",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "El aumento de exportaciones de alrededor de 10% es una expectativa del proyecto, no un resultado medido.",
+  "fuentes": [
+   {
+    "titulo": "Proyecto Estimación Rendimiento en Arándanos (resumen)",
+    "emisor": "Hortifrut",
+    "url": "https://hortifrut.com/wp-content/uploads/2020/08/hortifrut-innovacion-resumen-proyecto-estimacion-rendimiento-arandanos-1.pdf",
+    "tipo": "informe anual",
+    "nivel": "A",
+    "fecha": "2020"
+   },
+   {
+    "titulo": "Hortifrut incorporará tecnologías para modernizar cosecha de arándanos",
+    "emisor": "Diario Financiero",
+    "url": "https://www.df.cl/empresas/innovacion-y-emprendimiento/noticias/hortifrut-incorporara-tecnologias-para-modernizar-cosecha-de-arandanos",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2016-11-07"
+   }
+  ]
+ },
+ {
+  "id": "S15-PER-01",
+  "sector": "S15",
+  "titulo": "Robot con visión artificial para contar fruta y proyectar la cosecha de arándanos",
+  "organizacion": "Equipo de investigación peruano financiado por Prociencia-Concytec",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "La estimación manual de cosecha tiene errores de 15% a 20% y cubre poca superficie por día.",
+  "solucion": "Un robot con plataforma móvil, cámaras y brazo robótico recorre el campo, captura imágenes y cuenta la fruta con algoritmos de IA y visión artificial. Se validó en simulación y después en campo, sobre arena, piedras, pendientes y condiciones cambiantes de luz.",
+  "tecnologia": [
+   "visión",
+   "ML",
+   "robótica",
+   "autónomo"
+  ],
+  "proceso": "Estimación de cosecha",
+  "autonomia": "parcial",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Precisión en detección y conteo (arándanos / uvas)",
+    "valor": "hasta 92% / ~82%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Error de estimación de cosecha",
+    "valor": "menos de 5% (frente a 15-20% manual)",
+    "fuente": 1
+   },
+   {
+    "metrica": "Cobertura diaria",
+    "valor": "~5 ha (frente a 1-2 ha de una cuadrilla)",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Prototipo: falta validarlo con datos de empresas en condiciones reales antes de escalar.",
+  "fuentes": [
+   {
+    "titulo": "Robot peruano ayuda a predecir la cosecha de arándanos",
+    "emisor": "Agraria.pe",
+    "url": "https://agraria.pe/noticias/robot-peruano-ayuda-a-predecir-la-cosecha-de-arandanos-con-m-43072",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-09-11"
+   }
+  ]
+ },
+ {
+  "id": "S15-PER-02",
+  "sector": "S15",
+  "titulo": "Monitoreo de cultivos agroexportadores con drones, satélite e IA",
+  "organizacion": "SpaceAG",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Las inspecciones de campo aleatorias y los cuadernos en papel no permiten vigilar miles de hectáreas ni detectar a tiempo fallas, plagas o plantas muertas.",
+  "solucion": "La empresa combina drones de ala fija con cámaras para medir estrés hídrico y vigor (NDVI), imágenes satelitales y apps georreferenciadas con reportes automáticos y alertas por WhatsApp. Sobre millones de datos estandarizados aplica IA para detectar plantas muertas, proyectar cosechas y relacionar variables ambientales con enfermedades como la botritis.",
+  "tecnologia": [
+   "visión",
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Monitoreo agronómico, riego y sanidad vegetal",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "La fuente es una entrevista al proveedor y no da cifras por cliente.",
+  "fuentes": [
+   {
+    "titulo": "La transformación del agro peruano: tecnología, innovación y eficiencia",
+    "emisor": "Agraria.pe",
+    "url": "https://agraria.pe/noticias/la-transformacion-del-agro-peruano-tecnologia-innovacion-y-e-41475",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-01-14"
+   }
+  ]
+ },
+ {
+  "id": "S15-USA-01",
+  "sector": "S15",
+  "titulo": "See & Spray: aplicación selectiva de herbicida con visión artificial",
+  "organizacion": "John Deere (clientes agricultores)",
+  "tipo_org": "privada",
+  "pais": "USA",
+  "anio": 2025,
+  "problema": "La aplicación de herbicida en toda la superficie desperdicia producto y eleva costos e impacto ambiental.",
+  "solucion": "Cámaras montadas en el botalón y procesadores a bordo escanean el campo a hasta 15 mph e identifican malezas. Con ExactApply se activan boquillas individuales para aplicar solo donde hay maleza.",
+  "tecnologia": [
+   "visión",
+   "ML",
+   "autónomo"
+  ],
+  "proceso": "Control de malezas y aplicación de agroquímicos",
+  "autonomia": "alta",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Superficie tratada en 2025",
+    "valor": "más de 5 millones de acres",
+    "fuente": 1
+   },
+   {
+    "metrica": "Reducción promedio de herbicida no residual",
+    "valor": "~50%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Mezcla de herbicida ahorrada",
+    "valor": "casi 31 millones de galones",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Cifras promedio reportadas por el fabricante.",
+  "fuentes": [
+   {
+    "titulo": "John Deere customers use See & Spray technology across five million acres in 2025",
+    "emisor": "CropLife",
+    "url": "https://www.croplife.com/smart-tech/john-deere-customers-use-see--spray-technology-across-five-million-acres-in-2025/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-11-06"
+   }
+  ]
+ },
+ {
+  "id": "S13-EST-01",
+  "sector": "S13",
+  "titulo": "AI Leap (TI-Hüpe): IA en la educación secundaria con app de aprendizaje y formación docente",
+  "organizacion": "Fundación AI Leap (Estado de Estonia y sector privado)",
+  "tipo_org": "mixta",
+  "pais": "EST",
+  "anio": 2025,
+  "problema": "La mayoría de los estudiantes ya usaba versiones gratuitas de IA comercial sin orientación pedagógica ni apoyo a los docentes.",
+  "solucion": "El programa nacional da a los estudiantes de 10.º y 11.º grado una app basada en ChatGPT, desarrollada con OpenAI e investigadores estonios, que explica, plantea preguntas guía y da retroalimentación en lugar de respuestas directas. Los docentes de secundaria reciben acceso pagado a ChatGPT o Gemini, formación nacional y comunidades de aprendizaje en cada escuela.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Enseñanza-aprendizaje y desarrollo profesional docente",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Docentes apoyados (2025/26)",
+    "valor": "4.700",
+    "fuente": 1
+   },
+   {
+    "metrica": "Estudiantes con la app (2025/26)",
+    "valor": "20.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "Docentes participantes que usaron IA en su trabajo el primer año",
+    "valor": "94%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "El docente decide cuándo y cómo se usa la app; la Universidad de Tartu evalúa el impacto de largo plazo y el Instituto de la Lengua Estonia la adecuación cultural y lingüística.",
+  "fuentes": [
+   {
+    "titulo": "AI Leap (TI-Hüpe)",
+    "emisor": "AI Leap Foundation",
+    "url": "https://tihupe.ee/en",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026"
+   }
+  ]
+ },
+ {
+  "id": "S13-USA-01",
+  "sector": "S13",
+  "titulo": "Jill Watson: asistente de enseñanza virtual en un curso de maestría en línea",
+  "organizacion": "Georgia Institute of Technology",
+  "tipo_org": "publica",
+  "pais": "USA",
+  "anio": 2016,
+  "problema": "Unos 300 estudiantes publicaban cerca de 10.000 mensajes por semestre en el foro del curso y saturaban a los asistentes humanos con preguntas repetitivas.",
+  "solucion": "Se creó un asistente virtual con tecnologías de la plataforma IBM Watson, entrenado con unas 40.000 preguntas y respuestas históricas del foro. Responde dudas rutinarias como plazos o ubicación de tareas. Publicaba respuestas solo con al menos 97% de certeza y se refinó tras las primeras respuestas irrelevantes.",
+  "tecnologia": [
+   "PLN",
+   "ML"
+  ],
+  "proceso": "Atención de consultas estudiantiles en educación superior en línea",
+  "autonomia": "condicional",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Umbral de confianza para responder sin humano",
+    "valor": "97%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Las primeras respuestas fueron irrelevantes por emparejar palabras clave sin contexto; los estudiantes no sabían que era una IA hasta que se reveló.",
+  "fuentes": [
+   {
+    "titulo": "Artificial Intelligence Course Creates AI Teaching Assistant",
+    "emisor": "Georgia Tech News Center",
+    "url": "https://news.gatech.edu/news/2016/05/09/artificial-intelligence-course-creates-ai-teaching-assistant",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2016-05-09"
+   }
+  ]
+ }
+]

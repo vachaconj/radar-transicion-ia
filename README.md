@@ -11,6 +11,14 @@ Se actualiza solo cada día con GitHub Actions y se publica en GitHub Pages.
 - Además: framework AOF (procesos, arquitectura, ciclo de vida, autonomía), grafo vivo de repositorios, directorio de
   202 personas clave, 120 riesgos ARCS, contraste con el escenario AI 2027, exposición de ocupaciones a la IA y capa por país.
 
+## Consultoría (iteración 10)
+- **IA soberana**: instrumento ESIA de 7 pilares (cómputo y energía, datos, modelos y talento, regulación, seguridad,
+  adopción, alianzas) con modo país y modo organización; perfiles de Perú, América Latina y Europa con hechos citados.
+  Las evaluaciones de clientes se guardan solo en el navegador de quien las hace: nunca se publican.
+- **Bitácora de casos** de automatización en los 19 sectores, cada caso con fuentes de nivel A/B/C, y los registros
+  oficiales de algoritmos de EE. UU. y Reino Unido.
+- **Biblioteca documental**: todas las fuentes del framework, verificadas cada semana, con copia en archive.org.
+
 ## Fuentes
 FRED (St. Louis Fed), Epoch AI (METR, ECI, benchmarks, modelos, hardware, centros de datos), Our World in Data,
 Banco Mundial, Anthropic Economic Index, GitHub, Hugging Face, arXiv, Bluesky y fuentes oficiales de laboratorios.

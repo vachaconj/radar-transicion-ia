@@ -1,0 +1,1750 @@
+[
+ {
+  "id": "S12-PER-01",
+  "sector": "S12",
+  "titulo": "BCP escala la IA generativa a cientos de casos de uso internos y comerciales",
+  "organizacion": "Banco de Crédito del Perú (BCP) – Grupo Credicorp",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "El banco busca crecer por encima del PBI y necesita elevar la productividad de su fuerza comercial, cobranzas y operaciones.",
+  "solucion": "El BCP ha desplegado IA generativa en herramientas para ejecutivos de ventas y cobranzas, chatbots y automatización de procesos. El grupo Credicorp entregó licencias de Copilot a sus colaboradores y explora la IA agéntica para que, a futuro, agentes autónomos gestionen decisiones financieras delegadas por el cliente.",
+  "tecnologia": [
+   "IA generativa",
+   "agente",
+   "RPA"
+  ],
+  "proceso": "Ventas, cobranzas, atención al cliente y productividad interna",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Casos de uso de IA generativa en el BCP",
+    "valor": "alrededor de 250",
+    "fuente": 1
+   },
+   {
+    "metrica": "Licencias de Copilot en Credicorp",
+    "valor": "alrededor de 10.000",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "BCP: Diego Cavero busca crecer más allá del PBI: \"Tenemos 250 casos de uso de IA\"",
+    "emisor": "Gestión",
+    "url": "https://gestion.pe/g-de-gestion/reportaje/bcp-diego-cavero-busca-crecer-mas-alla-del-pbi-tenemos-250-casos-de-uso-de-ia-noticia/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-08-06"
+   }
+  ]
+ },
+ {
+  "id": "S12-PER-02",
+  "sector": "S12",
+  "titulo": "Blue Buddy: asistente de IA generativa para la red de oficinas de BBVA Perú",
+  "organizacion": "BBVA Perú",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Los equipos de atención en oficinas y banca remota invertían mucho tiempo buscando información en manuales, guías operativas y protocolos internos.",
+  "solucion": "BBVA desarrolló Blue Buddy, un asistente de IA generativa que responde en lenguaje natural a las consultas del personal usando la documentación interna sobre productos, campañas, procesos y protocolos. Empezó en banca remota y luego se extendió a toda la red de oficinas; mejora con el uso y la retroalimentación de los empleados.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Atención comercial en oficinas y soporte al empleado",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Consultas atendidas",
+    "valor": "más de 30.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "Nivel de resolución",
+    "valor": "cercano al 80%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Adopción en equipos de atención",
+    "valor": "más del 75%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Blue Buddy, la IA generativa que mejora la atención en oficinas bancarias",
+    "emisor": "BBVA",
+    "url": "https://www.bbva.com/es/pe/innovacion/blue-buddy-la-ia-generativa-que-mejora-la-atencion-en-oficinas-bancarias/",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026-05-25"
+   }
+  ]
+ },
+ {
+  "id": "S12-PER-03",
+  "sector": "S12",
+  "titulo": "Mibanco lleva la banca de microfinanzas a WhatsApp con IA agéntica",
+  "organizacion": "Mibanco – Grupo Credicorp",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Muchos microempresarios no usan apps bancarias y requieren canales simples para abrir cuentas, pedir créditos o pagar.",
+  "solucion": "Mibanco lanzó un servicio de banca conversacional en WhatsApp construido con Amazon Bedrock y Amazon Connect, donde agentes de IA interpretan solicitudes en lenguaje natural, recomiendan productos y ejecutan operaciones. La primera fase cubrió consultas y apertura de cuentas de ahorro; luego se añadieron desembolsos de crédito, pagos de servicios y transferencias interbancarias.",
+  "tecnologia": [
+   "IA generativa",
+   "agente",
+   "PLN"
+  ],
+  "proceso": "Originación de crédito, apertura de cuentas y transacciones",
+  "autonomia": "condicional",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Interacciones (cifras preliminares)",
+    "valor": "más de 357.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "Usuarios que son clientes nuevos sin cuenta previa",
+    "valor": "alrededor del 80%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Créditos desembolsados por el canal",
+    "valor": "más de S/ 10,6 millones",
+    "fuente": 1
+   },
+   {
+    "metrica": "Tiempo por transacción",
+    "valor": "alrededor de 2 minutos",
+    "fuente": 1
+   },
+   {
+    "metrica": "Tiempo de la idea a producción (fase 1)",
+    "valor": "alrededor de 4 meses",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Mibanco lleva la IA agéntica de AWS a WhatsApp para transformar el acceso a las microfinanzas en Perú",
+    "emisor": "Revista Economía",
+    "url": "https://www.revistaeconomia.com/mibanco-lleva-la-ia-agentica-de-aws-a-whatsapp-para-transformar-el-acceso-a-las-microfinanzas-en-peru/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-07-16"
+   }
+  ]
+ },
+ {
+  "id": "S12-PER-04",
+  "sector": "S12",
+  "titulo": "Interbank firma acuerdo con Anthropic para desplegar Claude Enterprise",
+  "organizacion": "Interbank – Intercorp",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "El banco quiere ampliar el uso de IA generativa y agéntica en sus áreas cumpliendo los estándares exigidos a la industria financiera local.",
+  "solucion": "Interbank suscribió un acuerdo directo con Anthropic y, en una primera fase, habilitó Claude Enterprise para un grupo de profesionales del conocimiento y equipos tecnológicos especializados, acompañado de programas de formación para una adopción responsable. El plan es extender gradualmente el acceso a más empleados y procesos.",
+  "tecnologia": [
+   "IA generativa",
+   "agente"
+  ],
+  "proceso": "Productividad interna y procesos de conocimiento",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "El despliegue incluye formación y acompañamiento orientados al uso responsable de la IA.",
+  "fuentes": [
+   {
+    "titulo": "Interbank suscribió acuerdo con Anthropic para fortalecer el uso de inteligencia artificial en el banco",
+    "emisor": "Forbes Perú",
+    "url": "https://forbes.pe/tecnologia/ia/2026-08-11/interbank-suscribio-acuerdo-con-anthropic-para-fortalecer-el-uso-de-inteligencia-artificial-en-el-banco/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-08-11"
+   }
+  ]
+ },
+ {
+  "id": "S12-PER-05",
+  "sector": "S12",
+  "titulo": "MonitorIA: suptech de la SBS para vigilar la conducta de mercado",
+  "organizacion": "Superintendencia de Banca, Seguros y AFP (SBS)",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "El supervisor necesita detectar a tiempo riesgos en la conducta de mercado de las entidades a partir de grandes volúmenes de información dispersa sobre la experiencia de los usuarios.",
+  "solucion": "La SBS desarrolló MonitorIA, una herramienta suptech que procesa con IA y analítica avanzada reclamos, denuncias, menciones en redes sociales, resoluciones sancionadoras y grabaciones de contratación y atención de reclamos. Sirve para alertar riesgos tempranamente y orientar la supervisión basada en evidencia; fue certificada como Buena Práctica en Gestión Pública 2026.",
+  "tecnologia": [
+   "PLN",
+   "analítica"
+  ],
+  "proceso": "Supervisión de conducta de mercado y protección al usuario financiero",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "MonitorIA: herramienta de la SBS usa IA para detectar riesgos en la conducta de mercado",
+    "emisor": "Diario Oficial El Peruano",
+    "url": "https://www.elperuano.pe/noticia/302306-monitoria-herramienta-de-la-sbs-usa-ia-para-detectar-riesgos-en-la-conducta-de-mercado",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-08-11"
+   }
+  ]
+ },
+ {
+  "id": "S12-ESP-01",
+  "sector": "S12",
+  "titulo": "BBVA despliega ChatGPT Enterprise y sus empleados crean miles de GPT",
+  "organizacion": "BBVA",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2024,
+  "problema": "El banco buscaba acelerar la productividad y la innovación de sus empleados con IA generativa de forma gobernada.",
+  "solucion": "Desde mayo de 2024 BBVA repartió licencias de ChatGPT Enterprise en todos los niveles; los empleados crearon GPT propios para tareas como responder consultas legales de clientes, extraer y comparar datos de empresas en análisis de crédito o procesar encuestas de satisfacción en México. Los analistas revisan la salida de la IA antes de usarla.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Asesoría legal interna, análisis de riesgo de crédito, experiencia de cliente",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Licencias distribuidas (fase inicial)",
+    "valor": "3.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "GPT personalizados creados",
+    "valor": "casi 3.000 (unos 700 en la tienda interna)",
+    "fuente": 1
+   },
+   {
+    "metrica": "Usuarios que lo usan semanalmente",
+    "valor": "83%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Consultas legales anuales apoyadas por el GPT legal",
+    "valor": "más de 40.000",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Los analistas de riesgo revisan la salida de la IA para detectar errores.",
+  "fuentes": [
+   {
+    "titulo": "BBVA logra una explosión de innovación entre sus empleados con el despliegue de ChatGPT Enterprise",
+    "emisor": "BBVA",
+    "url": "https://www.bbva.com/es/innovacion/bbva-logra-una-explosion-de-innovacion-entre-sus-empleados-con-el-despliegue-de-chatgpt-enterprise/",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2024-11-21"
+   }
+  ]
+ },
+ {
+  "id": "S12-ESP-02",
+  "sector": "S12",
+  "titulo": "Blue, el asistente de BBVA España que opera cuentas y tarjetas con IA generativa",
+  "organizacion": "BBVA España",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2025,
+  "problema": "Los clientes querían resolver consultas y operaciones habituales sin navegar menús ni esperar a un gestor.",
+  "solucion": "BBVA renovó su asistente virtual Blue con modelos de lenguaje para que los clientes consulten sus finanzas y realicen operaciones de cuentas y tarjetas en lenguaje natural. El asistente se limita a temas bancarios, permite cancelar operaciones o pasar a un gestor humano y usa los datos privados solo dentro de la conversación.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Atención al cliente y operativa de cuentas y tarjetas",
+  "autonomia": "condicional",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Consultas y operativas disponibles al lanzamiento",
+    "valor": "hasta 150 (más de 3.000 preguntas)",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Alcance limitado a temas bancarios, opción de derivar a un gestor humano y datos privados usados solo en la conversación activa.",
+  "fuentes": [
+   {
+    "titulo": "BBVA permitirá gestionar por primera vez en España cuentas y tarjetas con IA",
+    "emisor": "CIO España",
+    "url": "https://www.cio.com/article/3825027/bbva-permitira-gestionar-por-primera-vez-en-espana-cuentas-y-tarjetas-con-ia.html",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-02-14"
+   }
+  ]
+ },
+ {
+  "id": "S12-ESP-03",
+  "sector": "S12",
+  "titulo": "CaixaBank escala la IA generativa a todo el grupo con el proyecto GalaxIA",
+  "organizacion": "CaixaBank",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2024,
+  "problema": "Tras un primer programa piloto (GenIAl), el banco necesitaba llevar los casos de uso de IA generativa a escala en todas sus filiales.",
+  "solucion": "CaixaBank inició una segunda fase con un equipo transversal de más de 100 personas para escalar casos como un asistente cognitivo para empleados, apoyo a gestores en las conversaciones con clientes del 'Muro', generación de código, un asistente para el Contact Center y la clasificación de reclamaciones en atención al cliente. Participan BPI, VidaCaixa, CaixaBank Payments & Consumer y CaixaBank Tech.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Atención al cliente, contact center, reclamaciones y desarrollo de software",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "CaixaBank inicia una segunda fase para desplegar la IA generativa para todo el grupo",
+    "emisor": "CaixaBank",
+    "url": "https://www.caixabank.com/es/actualidad/noticias/caixabank-inicia-una-segunda-fase-para-desplegar-la-ia-generativa-para-todo-el-grupo",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2024-08-14"
+   }
+  ]
+ },
+ {
+  "id": "S12-ESP-04",
+  "sector": "S12",
+  "titulo": "Santander: agentes de automatización, IA de voz y antifraude con impacto medido en negocio",
+  "organizacion": "Banco Santander",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2026,
+  "problema": "El grupo quiere convertirse en un banco 'AI first' y capturar valor medible de la IA en procesos operativos y de servicio.",
+  "solucion": "Santander aplica IA en la gestión de reclamaciones por fraude con tarjeta en Brasil, IA de voz para llamadas de tarjetas en Reino Unido, ML para decidir tarjetas de crédito desde el primer día en España y modelos que procesan alertas antiblanqueo en Openbank. Además tiene más de 280 agentes de automatización en producción en crédito, fraude, KYC y operaciones, y abrió herramientas de IA a toda la plantilla.",
+  "tecnologia": [
+   "IA generativa",
+   "agente",
+   "ML",
+   "PLN",
+   "RPA"
+  ],
+  "proceso": "Fraude, KYC/antiblanqueo, crédito, atención telefónica y desarrollo de software",
+  "autonomia": "parcial",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Velocidad de tramitación de reclamaciones por fraude con tarjeta (Brasil)",
+    "valor": "alrededor de 95% más rápida, hasta 90% automatizada, error inferior al 1%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Agentes de automatización de procesos en producción",
+    "valor": "más de 280",
+    "fuente": 1
+   },
+   {
+    "metrica": "Alertas antiblanqueo procesadas con IA en Openbank",
+    "valor": "alrededor de 100.000 al año",
+    "fuente": 1
+   },
+   {
+    "metrica": "Código desarrollado con IA (junio 2026)",
+    "valor": "40%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Valor de negocio atribuido a IA en el primer trimestre de 2026",
+    "valor": "35 millones de euros",
+    "fuente": 1
+   },
+   {
+    "metrica": "Empleados con acceso a herramientas de IA",
+    "valor": "185.000",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Santander avanza en su estrategia AI first con impacto real en el negocio y da acceso a herramientas de IA a sus 185.000 empleados",
+    "emisor": "Banco Santander",
+    "url": "https://www.santander.com/es/stories/santander-avanza-en-su-estrategia-ai-first-con-impacto-real-en-el-negocio-y-da-acceso-a-herramientas-de-ia-a-sus-185000-empleados",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026-06-22"
+   }
+  ]
+ },
+ {
+  "id": "S12-SWE-01",
+  "sector": "S12",
+  "titulo": "El asistente de IA de Klarna atiende dos tercios de los chats de servicio al cliente",
+  "organizacion": "Klarna",
+  "tipo_org": "privada",
+  "pais": "SWE",
+  "anio": 2024,
+  "problema": "La fintech atendía un volumen masivo de consultas de clientes en decenas de mercados e idiomas con proveedores externos de atención.",
+  "solucion": "Klarna lanzó un asistente basado en modelos de OpenAI que resuelve consultas de clientes 24/7 en más de 35 idiomas y 23 mercados. Los clientes pueden optar por hablar con un agente humano.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Servicio al cliente",
+  "autonomia": "condicional",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Conversaciones en el primer mes",
+    "valor": "2,3 millones (dos tercios de los chats)",
+    "fuente": 1
+   },
+   {
+    "metrica": "Trabajo equivalente",
+    "valor": "700 agentes a tiempo completo",
+    "fuente": 1
+   },
+   {
+    "metrica": "Consultas repetidas",
+    "valor": "-25%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Tiempo de resolución",
+    "valor": "menos de 2 minutos frente a 11",
+    "fuente": 1
+   },
+   {
+    "metrica": "Mejora de beneficio estimada para 2024",
+    "valor": "40 millones de USD",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "El cliente conserva la opción de ser atendido por una persona.",
+  "fuentes": [
+   {
+    "titulo": "Klarna AI assistant handles two-thirds of customer service chats in its first month",
+    "emisor": "Klarna",
+    "url": "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2024-02-27"
+   }
+  ]
+ },
+ {
+  "id": "S12-BRA-01",
+  "sector": "S12",
+  "titulo": "Bradesco crea una plataforma de IA generativa agnóstica de modelos para clientes y call center",
+  "organizacion": "Banco Bradesco",
+  "tipo_org": "privada",
+  "pais": "BRA",
+  "anio": null,
+  "problema": "El banco quería pasar de un chatbot interno para gerentes de agencia a un uso de IA generativa a escala en la atención.",
+  "solucion": "Con apoyo de Bain, Bradesco construyó una plataforma de IA generativa independiente del proveedor de LLM y lanzó un chatbot para clientes, un asistente para agentes del call center y pagos instantáneos por WhatsApp (en piloto).",
+  "tecnologia": [
+   "IA generativa",
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Atención al cliente, call center y pagos",
+  "autonomia": "condicional",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Retención del chatbot de clientes",
+    "valor": "90% (meta 50%)",
+    "fuente": 1
+   },
+   {
+    "metrica": "Precisión de respuestas del chatbot",
+    "valor": "95%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Consultas resueltas sin intervención humana",
+    "valor": "90%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Reducción del tiempo medio de atención en call center (piloto)",
+    "valor": "40%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Tiempo de pago instantáneo vía WhatsApp (piloto)",
+    "valor": "menos de 10 segundos",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Una gran apuesta por la IA generativa coloca a Bradesco a la vanguardia",
+    "emisor": "Bain & Company",
+    "url": "https://www.bain.com/es-co/client-results/ai/bradesco/",
+    "tipo": "proveedor",
+    "nivel": "C",
+    "fecha": "s.f."
+   }
+  ]
+ },
+ {
+  "id": "S12-BRA-02",
+  "sector": "S12",
+  "titulo": "Nubank usa GPT-4o para atención, copiloto de agentes y búsqueda interna",
+  "organizacion": "Nubank (Nu Holdings)",
+  "tipo_org": "privada",
+  "pais": "BRA",
+  "anio": null,
+  "problema": "Con más de 114 millones de clientes en Brasil, México y Colombia, el volumen de consultas exigía escalar la atención sin perder calidad.",
+  "solucion": "Nubank desarrolló con OpenAI un buscador interno con RAG para empleados, un copiloto en tiempo real para agentes del call center, un asistente que responde directamente a clientes (hasta cinco interacciones automáticas antes de derivar a una persona) y pruebas de detección de fraude con visión de GPT-4o bajo supervisión de especialistas.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN",
+   "visión",
+   "agente"
+  ],
+  "proceso": "Atención al cliente, soporte a agentes y prevención de fraude",
+  "autonomia": "condicional",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Chats gestionados por el asistente",
+    "valor": "más de 2 millones al mes",
+    "fuente": 1
+   },
+   {
+    "metrica": "Consultas de nivel 1 resueltas sin agente humano",
+    "valor": "entre 50% y 55%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Tiempo de respuesta en chat",
+    "valor": "-70%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Agentes que usan el copiloto",
+    "valor": "más del 45%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La detección de fraude está en pruebas y opera bajo políticas antifraude y supervisión de especialistas.",
+  "fuentes": [
+   {
+    "titulo": "Nubank (caso de cliente)",
+    "emisor": "OpenAI",
+    "url": "https://openai.com/es-419/index/nubank/",
+    "tipo": "proveedor",
+    "nivel": "C",
+    "fecha": "s.f."
+   }
+  ]
+ },
+ {
+  "id": "S12-BRA-03",
+  "sector": "S12",
+  "titulo": "Itaú lanza ia.i, experiencia conversacional con IA generativa para todos sus productos",
+  "organizacion": "Itaú Unibanco",
+  "tipo_org": "privada",
+  "pais": "BRA",
+  "anio": 2026,
+  "problema": "Los clientes debían navegar menús para encontrar productos y resolver necesidades financieras cotidianas.",
+  "solucion": "Itaú lanzó ia.i, una plataforma en la que el cliente describe su necesidad en lenguaje natural y recibe orientación, recomendaciones de productos y ejecución de transacciones como Pix. Las conversaciones pueden transferirse a un agente humano cuando el caso es complejo o el cliente lo prefiere.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Atención, venta consultiva y transacciones",
+  "autonomia": "condicional",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Clientes con acceso al lanzamiento",
+    "valor": "alrededor de 300.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "Aumento de resolutividad en atención con IA generativa (previo al lanzamiento)",
+    "valor": "20% a 30%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Crecimiento de conversión en jornadas específicas (p. ej., recuperación de crédito)",
+    "valor": "40% a 50%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Se mantiene la derivación a atención humana para casos complejos o por preferencia del cliente.",
+  "fuentes": [
+   {
+    "titulo": "Itaú lança ia.i, nova experiência conversacional com IA generativa",
+    "emisor": "Consumidor Moderno",
+    "url": "https://consumidormoderno.com.br/itau-conversacional-ia-experiencia-cliente/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-07-27"
+   }
+  ]
+ },
+ {
+  "id": "S12-CHL-01",
+  "sector": "S12",
+  "titulo": "Banco de Chile sella alianza con Microsoft y despliega Copilot y soluciones low code",
+  "organizacion": "Banco de Chile",
+  "tipo_org": "privada",
+  "pais": "CHL",
+  "anio": 2025,
+  "problema": "El banco buscaba acelerar la productividad de sus colaboradores y la automatización de tareas internas.",
+  "solucion": "Banco de Chile dio acceso a Copilot Chat a su plantilla y formó a colaboradores que crearon herramientas low code ya en uso, como alertas automáticas ante incidencias, registro de ingresos a instalaciones y análisis de riesgo para clientes frutícolas y ganaderos. La alianza contempla además análisis predictivo, atención al cliente y automatización de procesos.",
+  "tecnologia": [
+   "IA generativa",
+   "RPA",
+   "analítica"
+  ],
+  "proceso": "Productividad interna, gestión de incidencias y análisis de riesgo",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Personas con acceso a Copilot Chat",
+    "valor": "alrededor de 12.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "Colaboradores que crearon soluciones low code en uso",
+    "valor": "150",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Banco de Chile es la primera empresa privada del país en sellar alianza estratégica en inteligencia artificial con Microsoft",
+    "emisor": "Banco de Chile",
+    "url": "https://sitiospublicos.bancochile.cl/nuestro-banco/es/prensa/noticias/detalle/banco-de-chile-es-la-primera-empresa-privada-del-pais-en-sellar-alianza-estrategica-en-inteligencia-artificial-con-microsoft",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2025-10-16"
+   }
+  ]
+ },
+ {
+  "id": "S12-CHL-02",
+  "sector": "S12",
+  "titulo": "BancoEstado incorpora a Vivi, guía hipotecaria con IA, en la plataforma Casaverso",
+  "organizacion": "BancoEstado",
+  "tipo_org": "publica",
+  "pais": "CHL",
+  "anio": 2025,
+  "problema": "Comprar vivienda y acceder a un crédito hipotecario implica procesos y requisitos complejos para el cliente.",
+  "solucion": "BancoEstado lanzó Casaverso, plataforma que reúne búsqueda de viviendas nuevas, simulación de crédito y preaprobación en línea, con Vivi, un asistente de IA que orienta la navegación y responde dudas generales sobre requisitos hipotecarios.",
+  "tecnologia": [
+   "PLN"
+  ],
+  "proceso": "Originación hipotecaria y orientación al cliente",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "Vivi no toma decisiones de crédito ni entrega recomendaciones personalizadas.",
+  "fuentes": [
+   {
+    "titulo": "Casaverso: BancoEstado lanza plataforma digital para acompañar la compra de la casa propia",
+    "emisor": "El Mostrador",
+    "url": "https://www.elmostrador.cl/mercados/2025/12/12/casaverso-bancoestado-lanza-plataforma-digital-para-acompanar-la-compra-de-la-casa-propia/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-12-12"
+   }
+  ]
+ },
+ {
+  "id": "S19-PER-01",
+  "sector": "S19",
+  "titulo": "CURIA: asistente de IA del Poder Judicial para jurisprudencia y redacción de resoluciones",
+  "organizacion": "Poder Judicial del Perú – Quinta Sala de Derecho Constitucional y Social Transitoria de la Corte Suprema",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Jueces y personal jurisdiccional dedican mucho tiempo a buscar jurisprudencia y elaborar resoluciones fundamentadas.",
+  "solucion": "El Poder Judicial implementó CURIA en tres cortes superiores (Penal Especializada, Lima y Lima Norte): un asistente basado en IA generativa que busca en el repositorio de resoluciones, responde sobre normativa, jurisprudencia y doctrina, y apoya el análisis de expedientes y la redacción de resoluciones. El Centro de Investigaciones Judiciales validó su contenido.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Búsqueda de jurisprudencia y elaboración de resoluciones judiciales",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Resoluciones integradas al sistema (enero 2026)",
+    "valor": "más de 500.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "Resoluciones integradas (agosto 2026)",
+    "valor": "más de 800.000",
+    "fuente": 2
+   },
+   {
+    "metrica": "Tiempo de elaboración de una resolución, según el magistrado impulsor",
+    "valor": "alrededor de 1 minuto frente a hasta 3 horas",
+    "fuente": 2
+   }
+  ],
+  "riesgos": "Toda respuesta debe ser verificada por el juez, que conserva la responsabilidad; se advierte contra la deshumanización y se espera una política institucional de uso.",
+  "fuentes": [
+   {
+    "titulo": "Poder Judicial implementa herramienta IA 'Chatbot Curia' en tres cortes superiores",
+    "emisor": "Diario Oficial El Peruano",
+    "url": "https://elperuano.pe/noticia/286434-poder-judicial-implementa-herramienta-ia-chatbot-curia-en-tres-cortes-superiores",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-01-04"
+   },
+   {
+    "titulo": "IA en la justicia: PJ impulsa su uso responsable para agilizar expedientes y mejorar el servicio",
+    "emisor": "Diario Oficial El Peruano",
+    "url": "https://elperuano.pe/noticia/303271-ia-en-la-justicia-pj-impulsa-su-uso-responsable-para-agilizar-expedientes-y-mejorar-el-servicio",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-08-25"
+   }
+  ]
+ },
+ {
+  "id": "S19-PER-02",
+  "sector": "S19",
+  "titulo": "Amauta.Pro: asistente de IA para resoluciones en casos de violencia contra la mujer",
+  "organizacion": "Corte Superior de Justicia de Lima Norte – Poder Judicial del Perú",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Los juzgados que atienden violencia contra la mujer y grupos vulnerables enfrentan alta carga y necesitan emitir resoluciones con rapidez.",
+  "solucion": "La Corte de Lima Norte, a través de su laboratorio de IA, desarrolló Amauta.Pro, un asistente virtual que agiliza la emisión de resoluciones en estos procesos. El Poder Judicial lo presenta junto a otras herramientas propias como IUDEX IA (apoyo a la calificación de demandas en el proceso civil oral) y CURIA.",
+  "tecnologia": [
+   "PLN"
+  ],
+  "proceso": "Emisión de resoluciones en procesos de violencia familiar",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Janet Tello: herramientas IA innovan en la labor judicial",
+    "emisor": "Diario Oficial El Peruano",
+    "url": "https://elperuano.pe/noticia/296109-janet-tello-herramientas-ia-innovan-en-la-labor-judicial",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-05-20"
+   }
+  ]
+ },
+ {
+  "id": "S19-PER-03",
+  "sector": "S19",
+  "titulo": "SUNAT usa big data contra incrementos patrimoniales no justificados y el asistente virtual SOFIA",
+  "organizacion": "Superintendencia Nacional de Aduanas y de Administración Tributaria (SUNAT)",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2018,
+  "problema": "La administración tributaria debe detectar patrimonio no justificado y atender consultas masivas de contribuyentes.",
+  "solucion": "Desde 2018 la SUNAT aplica big data para detectar incrementos patrimoniales no justificados y cuenta con SOFIA, un asistente virtual basado en IA que atiende consultas masivas de contribuyentes en su plataforma. El Tribunal Fiscal evalúa usar IA para agilizar la resolución de casos.",
+  "tecnologia": [
+   "analítica",
+   "PLN",
+   "ML"
+  ],
+  "proceso": "Fiscalización y orientación al contribuyente",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "IA plantea retos para la transformación digital en Sunat y el Tribunal Fiscal",
+    "emisor": "Agencia Andina",
+    "url": "https://andina.pe/agencia/noticia-ia-plantea-retos-para-transformacion-digital-sunat-y-tribunal-fiscal-1029925.aspx",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-05-16"
+   }
+  ]
+ },
+ {
+  "id": "S19-PER-04",
+  "sector": "S19",
+  "titulo": "Indecopi analiza con IA millones de grabaciones de llamadas comerciales",
+  "organizacion": "Instituto Nacional de Defensa de la Competencia y de la Protección de la Propiedad Intelectual (Indecopi)",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2024,
+  "problema": "Verificar si las empresas cuentan con consentimiento previo para llamadas comerciales exige revisar volúmenes de audio imposibles de auditar manualmente.",
+  "solucion": "Indecopi aplica herramientas de IA y ciencia de datos para analizar grabaciones de call centers de bancos, aseguradoras y telecomunicaciones en investigaciones preliminares. En un caso contra un banco, el análisis sustentó la apertura de un procedimiento sancionador de oficio.",
+  "tecnologia": [
+   "PLN",
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Fiscalización de protección al consumidor",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Grabaciones analizadas en un solo caso",
+    "valor": "más de 1 millón",
+    "fuente": 1
+   },
+   {
+    "metrica": "Audios analizados desde 2024 (banca, seguros y telecomunicaciones)",
+    "valor": "más de 7 millones",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "El análisis sustenta investigaciones, pero la infracción solo se determina al cierre del procedimiento administrativo.",
+  "fuentes": [
+   {
+    "titulo": "Scotiabank: Indecopi abre proceso sancionador por presuntas llamadas spam",
+    "emisor": "RPP Noticias",
+    "url": "https://rpp.pe/economia/economia/scotiabank-indecopi-abre-proceso-sancionador-por-presuntas-llamadas-spam-noticia-1656343",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-09-22"
+   }
+  ]
+ },
+ {
+  "id": "S19-PER-05",
+  "sector": "S19",
+  "titulo": "Migraciones automatiza el control migratorio con reconocimiento facial y e-gates",
+  "organizacion": "Superintendencia Nacional de Migraciones",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2024,
+  "problema": "La congestión en el control migratorio del aeropuerto Jorge Chávez en horas punta.",
+  "solucion": "Migraciones instaló quioscos de enrolamiento y puertas electrónicas que, mediante identificación biométrica y reconocimiento facial, comparan el rostro del pasajero con los datos del chip del pasaporte o DNI. Con el prerregistro MigraCheck, adultos peruanos y extranjeros residentes pasan el control en segundos.",
+  "tecnologia": [
+   "visión"
+  ],
+  "proceso": "Control migratorio de pasajeros",
+  "autonomia": "alta",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Equipamiento instalado",
+    "valor": "21 quioscos de enrolamiento y 19 e-gates",
+    "fuente": 1
+   },
+   {
+    "metrica": "Movimientos de entrada y salida registrados desde junio de 2025",
+    "valor": "más de 1,2 millones",
+    "fuente": 2
+   }
+  ],
+  "riesgos": "MigraCheck no reemplaza el control migratorio ni garantiza el ingreso o salida automática; viajeros con menores deben usar módulos convencionales.",
+  "fuentes": [
+   {
+    "titulo": "Migraciones presentó sistema de control migratorio automatizado en el aeropuerto Jorge Chávez",
+    "emisor": "Gestión",
+    "url": "https://gestion.pe/peru/migraciones-presento-sistema-de-control-migratorio-automatizado-en-el-aeropuerto-jorge-chavez-noticia/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2024-12-19"
+   },
+   {
+    "titulo": "¿Viajar sin colas? Más de 1.2 millones agilizan su control con MigraCheck en aeropuerto Jorge Chávez",
+    "emisor": "Diario Oficial El Peruano",
+    "url": "https://elperuano.pe/noticia/291972-viajar-sin-colas-mas-de-12-millones-agilizan-su-control-con-migracheck-en-aeropuerto-jorge-chavez",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-03-24"
+   }
+  ]
+ },
+ {
+  "id": "S19-ESP-01",
+  "sector": "S19",
+  "titulo": "Asistentes virtuales del SII y del IVA de la Agencia Tributaria",
+  "organizacion": "Agencia Estatal de Administración Tributaria (AEAT)",
+  "tipo_org": "publica",
+  "pais": "ESP",
+  "anio": 2019,
+  "problema": "Las consultas de los contribuyentes sobre el Suministro Inmediato de Información y el IVA saturaban los canales de atención.",
+  "solucion": "La AEAT creó un asistente virtual basado en IA para el SII que ofrece información personalizada y, tras esa experiencia, lo extendió al IVA en general para dar asistencia integrada a todos los contribuyentes, junto a otras herramientas como calculadoras y borradores del modelo 303.",
+  "tecnologia": [
+   "PLN",
+   "ML"
+  ],
+  "proceso": "Asistencia e información al contribuyente",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Accesos a los asistentes virtuales de IVA y SII en 2019",
+    "valor": "80.637",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Memoria 2019 – Otros nuevos trámites telemáticos",
+    "emisor": "Agencia Tributaria",
+    "url": "https://sede.agenciatributaria.gob.es/Sede/informacion-institucional/memorias/memoria-2019/4-principales-actuaciones/4_3-fomento-prestacion-servicios-medios-electronicos/4_3_5-otros-nuevos-tramites-telematicos.html",
+    "tipo": "informe anual",
+    "nivel": "A",
+    "fecha": "2019"
+   }
+  ]
+ },
+ {
+  "id": "S19-ESP-02",
+  "sector": "S19",
+  "titulo": "ISSA, asistente virtual con IA de la Seguridad Social",
+  "organizacion": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+  "tipo_org": "publica",
+  "pais": "ESP",
+  "anio": 2020,
+  "problema": "Con oficinas cerradas durante el estado de alarma, las consultas en línea sobre trámites se dispararon.",
+  "solucion": "La Seguridad Social puso en marcha un chatbot con IA y aprendizaje automático, disponible 24/7 en su web, que responde en lenguaje libre a dudas frecuentes sobre pensiones, prestaciones, alta de autónomos, empleo doméstico o informe de vida laboral, con previsión de extenderlo a la sede electrónica y otros canales.",
+  "tecnologia": [
+   "PLN",
+   "ML"
+  ],
+  "proceso": "Atención ciudadana e información de trámites",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "La Seguridad Social estrena un asistente virtual para solucionar las dudas de los ciudadanos",
+    "emisor": "La Moncloa – Gobierno de España",
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/paginas/2020/070520-asistente.aspx",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2020-05-07"
+   }
+  ]
+ },
+ {
+  "id": "S19-ESP-03",
+  "sector": "S19",
+  "titulo": "RisCanvi: algoritmo de evaluación de riesgo de reincidencia en prisiones catalanas",
+  "organizacion": "Departament de Justícia – Generalitat de Catalunya",
+  "tipo_org": "publica",
+  "pais": "ESP",
+  "anio": 2009,
+  "problema": "El sistema penitenciario necesitaba estandarizar la valoración del riesgo de reincidencia y violencia de los internos.",
+  "solucion": "Desde 2009 se usa RisCanvi, que puntúa a cada interno en 43 factores de riesgo agrupados en cinco categorías y lo clasifica en riesgo alto, medio o bajo; las entrevistas se repiten cada seis meses y más de 100 validadores revisan los datos. Los profesionales pueden apartarse del resultado.",
+  "tecnologia": [
+   "analítica",
+   "ML"
+  ],
+  "proceso": "Gestión penitenciaria y decisiones de permisos y libertad",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Personas afectadas directamente (2022)",
+    "valor": "alrededor de 7.713",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Auditorías de 2024 hallaron deficiencias de fiabilidad y opacidad en el cálculo, y subestimación de ciertos riesgos en jóvenes y mujeres; se recomendó reevaluar los modelos.",
+  "fuentes": [
+   {
+    "titulo": "Algorithm used in Catalan prisons has 'substantial deficiencies', audit finds",
+    "emisor": "Euronews",
+    "url": "https://www.euronews.com/next/2024/08/08/algorithm-used-in-catalan-prisons-has-substantial-deficiencies-audit-finds",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2024-08-08"
+   }
+  ]
+ },
+ {
+  "id": "S19-ARG-01",
+  "sector": "S19",
+  "titulo": "Prometea: IA para proyectar dictámenes en el Ministerio Público Fiscal de Buenos Aires",
+  "organizacion": "Ministerio Público Fiscal de la Ciudad Autónoma de Buenos Aires",
+  "tipo_org": "publica",
+  "pais": "ARG",
+  "anio": 2017,
+  "problema": "Las fiscalías emitían gran cantidad de dictámenes repetitivos con plazos procesales estrictos.",
+  "solucion": "Prometea propone borradores de dictamen a partir de cómo se resolvieron casos similares (solo en el fuero contencioso administrativo y tributario), busca normativa y precedentes, y alerta sobre vencimientos de plazos. El fiscal revisa, completa y firma cada borrador.",
+  "tecnologia": [
+   "ML",
+   "PLN"
+  ],
+  "proceso": "Elaboración de dictámenes judiciales y control de plazos",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Dictámenes con Prometea en modo asistente (oct. 2017 – mediados 2020)",
+    "valor": "658",
+    "fuente": 1
+   },
+   {
+    "metrica": "Dictámenes predictivos emitidos",
+    "valor": "149",
+    "fuente": 1
+   },
+   {
+    "metrica": "Coincidencia del fiscal con la propuesta predictiva",
+    "valor": "alrededor del 90%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Riesgo de reproducir errores y sesgos de decisiones pasadas y falta de código abierto; se registraron propuestas incorrectas en casos de personas vulnerables, por lo que la revisión humana es obligatoria.",
+  "fuentes": [
+   {
+    "titulo": "¿Hasta qué punto pueden automatizarse las decisiones judiciales? Enterate cómo funciona el software que ya se usa en la Ciudad de Buenos Aires",
+    "emisor": "Chequeado",
+    "url": "https://chequeado.com/investigaciones/hasta-que-punto-pueden-automatizarse-las-decisiones-judiciales-enterate-como-funciona-el-software-que-ya-se-usa-en-la-ciudad-de-buenos-aires/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2020-10-29"
+   }
+  ]
+ },
+ {
+  "id": "S19-COL-01",
+  "sector": "S19",
+  "titulo": "PretorIA: apoyo con IA a la selección de tutelas en la Corte Constitucional",
+  "organizacion": "Corte Constitucional de Colombia",
+  "tipo_org": "publica",
+  "pais": "COL",
+  "anio": 2020,
+  "problema": "La Corte recibe miles de fallos de tutela diarios para eventual revisión y la preselección manual es inabarcable.",
+  "solucion": "A partir de una prueba de concepto con Prometea, la Corte desarrolló PretorIA, que ayuda a revisar fallos de tutela y a seleccionar y preseleccionar casos según criterios definidos por los magistrados, como apoyo a un paso administrativo.",
+  "tecnologia": [
+   "PLN",
+   "ML"
+  ],
+  "proceso": "Selección de tutelas para revisión",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "Riesgos de opacidad y sesgo si se amplía a valorar hechos o pruebas; el juez conserva la decisión y se exigen transparencia y supervisión (Sentencia T-323 de 2024 y lineamientos del Consejo Superior de la Judicatura).",
+  "fuentes": [
+   {
+    "titulo": "La IA solo debe apoyar las decisiones judiciales, no sustituirlas",
+    "emisor": "Universidad del Rosario",
+    "url": "https://urosario.edu.co/revista-divulgacion-cientifica/ciencia-y-tecnologia/la-ia-solo-debe-apoyar-las-decisiones-judiciales-no-sustituirlas",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026"
+   }
+  ]
+ },
+ {
+  "id": "S19-BRA-01",
+  "sector": "S19",
+  "titulo": "Victor, VitórIA y MarIA: IA de apoyo a la actividad jurisdiccional del STF",
+  "organizacion": "Supremo Tribunal Federal (STF)",
+  "tipo_org": "publica",
+  "pais": "BRA",
+  "anio": 2018,
+  "problema": "El tribunal recibe enormes volúmenes de recursos extraordinarios que deben clasificarse por temas de repercusión general.",
+  "solucion": "El STF usa Victor (2018) para identificar recursos ligados a temas de repercusión general, RAFA 2030 para clasificar procesos por ODS, VitórIA para agrupar procesos por similitud textual y MarIA, de IA generativa, para apoyar análisis y redacción de documentos. Despliega modelos de código abierto en servidores de su propio centro de datos.",
+  "tecnologia": [
+   "ML",
+   "PLN",
+   "IA generativa"
+  ],
+  "proceso": "Triaje y clasificación de recursos, redacción de informes y resúmenes",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [],
+  "riesgos": "La IA es solo apoyo y todo resultado requiere revisión humana; se usan modelos alojados en infraestructura propia para proteger datos sensibles.",
+  "fuentes": [
+   {
+    "titulo": "STF amplia uso de inteligência artificial em apoio à atividade jurisdicional",
+    "emisor": "Supremo Tribunal Federal",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-amplia-uso-de-inteligencia-artificial-em-apoio-a-atividade-jurisdicional/",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2025-09-25"
+   }
+  ]
+ },
+ {
+  "id": "S19-BRA-02",
+  "sector": "S19",
+  "titulo": "Robô ALICE de la CGU detecta riesgos en licitaciones antes de la contratación",
+  "organizacion": "Controladoria-Geral da União (CGU)",
+  "tipo_org": "publica",
+  "pais": "BRA",
+  "anio": 2024,
+  "problema": "Errores e irregularidades en licitaciones federales se detectaban tarde, cuando el contrato ya estaba firmado.",
+  "solucion": "ALICE lee automáticamente documentos de planificación y edictos en Compras.gov.br y en los sistemas de Banco do Brasil y Caixa, y genera alertas de riesgo (por ejemplo, estimaciones de precio incorrectas) para que los gestores corrijan antes de concluir el proceso; también cubre selección de proveedores y gestión de contratos.",
+  "tecnologia": [
+   "PLN",
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Control preventivo de compras públicas",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Procesos de contratación analizados en 2024",
+    "valor": "118.069",
+    "fuente": 1
+   },
+   {
+    "metrica": "Auditorías preventivas",
+    "valor": "206, sobre compras por R$ 25.570 millones",
+    "fuente": 1
+   },
+   {
+    "metrica": "Ahorro por auditorías concluidas en 2024",
+    "valor": "R$ 257,25 millones",
+    "fuente": 1
+   },
+   {
+    "metrica": "Entidades registradas para recibir alertas",
+    "valor": "126",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Órgãos federais economizaram em 2024 257 milhões de reais com apoio do robô Alice da Controladoria-Geral da União",
+    "emisor": "Agência Gov (EBC)",
+    "url": "https://agenciagov.ebc.com.br/noticias/202412/orgaos-federais-economizaram-em-2024-257-milhoes-de-reais-com-apoio-do-robo-alice-da-controladoria-geral-da-uniao",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2024-12-30"
+   }
+  ]
+ },
+ {
+  "id": "S19-MEX-01",
+  "sector": "S19",
+  "titulo": "El SAT usa machine learning y analítica de grafos contra empresas factureras",
+  "organizacion": "Servicio de Administración Tributaria (SAT)",
+  "tipo_org": "publica",
+  "pais": "MEX",
+  "anio": 2024,
+  "problema": "La venta de facturas falsas y la reducción indebida de bases gravables erosionan la recaudación.",
+  "solucion": "Dentro de su Plan Maestro 2024, el SAT aplica aprendizaje automático y analítica de grafos sobre la base de facturas electrónicas (CFDI) para distinguir contribuyentes cumplidos de quienes incurren en prácticas irregulares; los casos detectados se revisan por funcionarios y los comités autorizan las auditorías.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Fiscalización y selección de auditorías",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "La decisión final siempre recae en un servidor público y las auditorías requieren autorización de comités.",
+  "fuentes": [
+   {
+    "titulo": "Así usa el SAT la inteligencia artificial",
+    "emisor": "Expansión",
+    "url": "https://expansion.mx/economia/2024/07/30/inteligencia-artificial-del-sat",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2024-07-30"
+   }
+  ]
+ },
+ {
+  "id": "S19-URY-01",
+  "sector": "S19",
+  "titulo": "AGESIC clasifica automáticamente tickets de su mesa de ayuda con IA",
+  "organizacion": "Agencia de Gobierno Electrónico y Sociedad de la Información y del Conocimiento (AGESIC)",
+  "tipo_org": "publica",
+  "pais": "URY",
+  "anio": 2022,
+  "problema": "Clasificar y asignar manualmente las solicitudes e incidentes de la mesa de ayuda consumía mucho tiempo.",
+  "solucion": "AGESIC desarrolló con software libre un clasificador automático de tickets que los ordena y asigna, además de un buscador semántico que sugiere documentos con significado similar; otros organismos públicos manifestaron interés en adoptarlo.",
+  "tecnologia": [
+   "ML",
+   "PLN"
+  ],
+  "proceso": "Mesa de ayuda y gestión documental",
+  "autonomia": "parcial",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Tickets clasificados",
+    "valor": "más de 21.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "Precisión de clasificación",
+    "valor": "superior al 85%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Inteligencia artificial para optimizar tiempos y mejorar búsquedas",
+    "emisor": "AGESIC – Gobierno de Uruguay",
+    "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/inteligencia-artificial-para-optimizar-tiempos-mejorar-busquedas",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2022-06-01"
+   }
+  ]
+ },
+ {
+  "id": "S19-EST-01",
+  "sector": "S19",
+  "titulo": "Bürokratt: red estatal de asistentes virtuales interoperables de Estonia",
+  "organizacion": "Autoridad del Sistema de Información de Estonia (RIA)",
+  "tipo_org": "publica",
+  "pais": "EST",
+  "anio": 2022,
+  "problema": "Cada agencia tenía canales y chatbots propios, lo que fragmentaba el acceso ciudadano a servicios públicos.",
+  "solucion": "Estonia desarrolla Bürokratt, un asistente virtual para la ciudadanía cuya primera pieza central, las Distributed Message Rooms, gestiona quién puede comunicarse con quién y en qué condiciones entre los asistentes de distintas instituciones. El desarrollo es abierto y se publica en GitHub; el piloto contó con el Ministerio de Economía, Microsoft y Net Group.",
+  "tecnologia": [
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Atención ciudadana multicanal",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Virtual assistant brings the benefits of technologies to every citizen",
+    "emisor": "Information System Authority (RIA), Estonia",
+    "url": "https://ria.ee/en/news/virtual-assistant-brings-benefits-technologies-every-citizen",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2022-11-25"
+   }
+  ]
+ },
+ {
+  "id": "S6-PER-01",
+  "sector": "S6",
+  "titulo": "Plaza Vea y Vivanda automatizan la reposición con IA de Blue Yonder",
+  "organizacion": "Supermercados Peruanos (InRetail)",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2020,
+  "problema": "La cadena necesitaba pronosticar mejor la demanda y reducir mermas, sobre todo en frescos, en una red de más de 500 tiendas.",
+  "solucion": "Supermercados Peruanos adoptó la solución de pronóstico de demanda y reposición de Blue Yonder (plataforma Luminate sobre Azure), que usa IA y machine learning para predecir la demanda, generar pedidos de reposición por tienda y considerar factores externos en categorías frescas y ultrafrescas. Entró en producción en septiembre de 2020.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Pronóstico de demanda y reposición de inventario",
+  "autonomia": "parcial",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "La pandemia distorsionó los pronósticos durante la implementación; el proceso de revisión y control permitió detectar y corregir desviaciones.",
+  "fuentes": [
+   {
+    "titulo": "Perú: Plaza Vea y Vivanda transforman su reposición con inteligencia artificial",
+    "emisor": "Perú Retail",
+    "url": "https://www.peru-retail.com/peru-plaza-vea-y-vivanda-transforman-su-reposicion-con-inteligencia-artificial/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2020-11-10"
+   }
+  ]
+ },
+ {
+  "id": "S6-PER-02",
+  "sector": "S6",
+  "titulo": "Sodimac Perú incorpora un asesor con IA en su ecommerce",
+  "organizacion": "Sodimac Perú (Grupo Falabella)",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Los compradores en línea de mejoramiento del hogar no contaban con la asesoría experta que reciben en tienda física.",
+  "solucion": "Sodimac habilitó en su web un asesor desarrollado con IA, disponible 24/7, que acompaña al cliente durante todo el proceso de compra, como parte de su estrategia omnicanal.",
+  "tecnologia": [
+   "PLN"
+  ],
+  "proceso": "Venta y asesoría en ecommerce",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Sodimac pone en marcha herramienta basada en IA para impulsar ecommerce local de sus tiendas",
+    "emisor": "Gestión",
+    "url": "https://gestion.pe/economia/empresas/sodimac-pone-en-marcha-herramienta-basada-en-ia-para-impulsar-ecommerce-local-de-sus-tiendas-noticia/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-07-17"
+   }
+  ]
+ },
+ {
+  "id": "S6-PER-03",
+  "sector": "S6",
+  "titulo": "Totti, robot guía con IA en un supermercado Tottus",
+  "organizacion": "Hipermercados Tottus (Grupo Falabella)",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2023,
+  "problema": "Mejorar la orientación de los clientes dentro de la tienda y la experiencia de compra.",
+  "solucion": "Tottus presentó en su tienda del Jockey Plaza un robot fabricado por Pudu Robotics que guía a los clientes por los pasillos, con navegación SLAM, pantalla táctil interactiva y detección de obstáculos; se planeaba rotarlo a otras tiendas.",
+  "tecnologia": [
+   "visión",
+   "robótica"
+  ],
+  "proceso": "Atención y orientación en tienda",
+  "autonomia": "alta",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Tottus es el primer supermercado del Perú en utilizar un robot con IA: Totti",
+    "emisor": "Infomercado",
+    "url": "https://infomercado.pe/tottus-es-el-primer-supermercado-del-peru-en-utilizar-un-robot-con-ia-totti-100223-gb/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2023-02-10"
+   }
+  ]
+ },
+ {
+  "id": "S6-CHL-02",
+  "sector": "S6",
+  "titulo": "Jumbo lanza un asistente conversacional con IA que arma el carrito de compras",
+  "organizacion": "Supermercados Jumbo (Cencosud)",
+  "tipo_org": "privada",
+  "pais": "CHL",
+  "anio": 2026,
+  "problema": "Planificar compras para ocasiones, presupuestos o recetas exige buscar y comparar muchos productos uno a uno.",
+  "solucion": "Jumbo incorporó en su app un asistente de IA que convierte pedidos cotidianos (un cumpleaños, la compra semanal, un presupuesto) en un carrito con productos sugeridos, compara marcas y precios, revisa promociones y añade ingredientes de recetas. Complementa el canal de compras por WhatsApp lanzado en junio.",
+  "tecnologia": [
+   "PLN"
+  ],
+  "proceso": "Venta en ecommerce y armado de carrito",
+  "autonomia": "parcial",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Jumbo presenta un asistente con IA que permite armar el carrito de compras mediante conversaciones",
+    "emisor": "Perú Retail",
+    "url": "https://www.peru-retail.com/jumbo-presenta-un-asistente-con-ia-que-permite-armar-el-carrito-de-compras-mediante-conversaciones/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-11-12"
+   }
+  ]
+ },
+ {
+  "id": "S6-BRA-01",
+  "sector": "S6",
+  "titulo": "WhatsApp de la Lu: Magalu vende de extremo a extremo con IA conversacional",
+  "organizacion": "Magazine Luiza (Magalu)",
+  "tipo_org": "privada",
+  "pais": "BRA",
+  "anio": 2025,
+  "problema": "La navegación por menús y filtros en la app genera fricción y limita la conversión.",
+  "solucion": "Magalu habilitó a su asistente Lu en WhatsApp para que el cliente describa lo que busca en conversación; el sistema recomienda como máximo cinco productos según perfil y ubicación y automatiza los pasos de compra hasta el cobro. Los descuentos autónomos aún no están habilitados.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Venta conversacional y cobro",
+  "autonomia": "condicional",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Ventas por el canal en menos de un año",
+    "valor": "más de R$ 100 millones",
+    "fuente": 1
+   },
+   {
+    "metrica": "Conversión frente a la app",
+    "valor": "tres veces mayor",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "WhatsApp do Magalu atrai novos consumidores e conversão é três vezes maior do que no aplicativo",
+    "emisor": "Mercado&Consumo",
+    "url": "https://mercadoeconsumo.com.br/29/09/2026/noticias-varejo/whatsapp-do-magalu-atrai-novos-consumidores-e-conversao-e-tres-vezes-maior-do-que-no-aplicativo/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-09-29"
+   }
+  ]
+ },
+ {
+  "id": "S6-ARG-01",
+  "sector": "S6",
+  "titulo": "GenAds: Mercado Libre genera banners publicitarios con IA para pymes",
+  "organizacion": "Mercado Libre",
+  "tipo_org": "privada",
+  "pais": "ARG",
+  "anio": null,
+  "problema": "Los vendedores pequeños y medianos carecen de capacidad de diseño para crear anuncios gráficos atractivos.",
+  "solucion": "Con el socio Mutt Data, Mercado Libre creó GenAds sobre Amazon Bedrock: selecciona productos de vendedores que activan anuncios display, genera fondos por categoría con Stable Diffusion, usa Claude 3 Sonnet para componer los prompts diarios y filtra solo imágenes que cumplen estándares publicitarios.",
+  "tecnologia": [
+   "IA generativa",
+   "visión"
+  ],
+  "proceso": "Creación de publicidad para vendedores del marketplace",
+  "autonomia": "alta",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Impresiones de anuncios display",
+    "valor": "+45%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Banners de producto generados",
+    "valor": "más de 90.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "CTR frente a anuncios sin GenAds",
+    "valor": "+25%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Países con despliegue",
+    "valor": "7",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Se aplican filtros automáticos de calidad (resolución y encuadre) antes de publicar.",
+  "fuentes": [
+   {
+    "titulo": "Mercado Libre y Mutt Data: caso de éxito GenAds",
+    "emisor": "Amazon Web Services",
+    "url": "https://aws.amazon.com/es/solutions/case-studies/mercado-libre-mutt-data/",
+    "tipo": "proveedor",
+    "nivel": "C",
+    "fecha": "s.f."
+   }
+  ]
+ },
+ {
+  "id": "S6-MEX-01",
+  "sector": "S6",
+  "titulo": "Walmart de México despliega tienda conectada con IA y visión por computadora",
+  "organizacion": "Walmart de México y Centroamérica (Walmex)",
+  "tipo_org": "privada",
+  "pais": "MEX",
+  "anio": 2026,
+  "problema": "Actualizar precios, controlar inventario y detectar faltantes en anaquel consume mucho trabajo manual.",
+  "solucion": "Walmex amplió su alianza con Vusion para implantar EdgeSense, que combina IA, visión por computadora, etiquetas electrónicas y datos en tiempo real, empezando por Walmart Express y luego Supercenters, con un piloto en Bodega Aurrera. El plan prevé más de 1,7 millones de etiquetas electrónicas y más de 180.000 rieles inteligentes.",
+  "tecnologia": [
+   "visión",
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Gestión de precios, inventario y faltantes en tienda",
+  "autonomia": "parcial",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Walmart quiere tiendas que 'piensen solas': así es su nueva estrategia con IA en México",
+    "emisor": "Xataka México",
+    "url": "https://www.xataka.com.mx/empresas-y-economia/walmart-quiere-tiendas-que-piensen-solas-asi-su-nueva-estrategia-ia-mexico",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-04-18"
+   }
+  ]
+ },
+ {
+  "id": "S6-ESP-01",
+  "sector": "S6",
+  "titulo": "Inditex lanza un probador virtual con IA en Zara",
+  "organizacion": "Inditex (Zara)",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2025,
+  "problema": "En la compra online de moda el cliente no puede ver cómo le queda la prenda, lo que genera dudas y devoluciones.",
+  "solucion": "Desde diciembre de 2025 Zara ofrece en su web y app un probador virtual con IA en el que el cliente crea un avatar para ver cómo le sientan los productos; Inditex lo está extendiendo a sus otras cadenas.",
+  "tecnologia": [
+   "visión"
+  ],
+  "proceso": "Experiencia de compra online",
+  "autonomia": "alta",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Sesiones hasta el cierre del ejercicio (31 ene 2026)",
+    "valor": "más de 7 millones",
+    "fuente": 1
+   },
+   {
+    "metrica": "Mercados con el servicio",
+    "valor": "43",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Inditex lleva su 'probador virtual' por IA a todas sus marcas y anuncia nuevas aperturas",
+    "emisor": "FashionUnited",
+    "url": "https://fashionunited.es/noticias/retail/inditex-lleva-su-probador-virtual-por-ia-a-todas-sus-marcas-y-anuncia-nuevas-aperturas-desde-eeuu-al-caribe/2026031148642",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-03-11"
+   }
+  ]
+ },
+ {
+  "id": "S6-ESP-02",
+  "sector": "S6",
+  "titulo": "Atenea: plataforma agéntica propia de Mercadona para desarrollar software",
+  "organizacion": "Mercadona (Mercadona IT)",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2026,
+  "problema": "Los equipos tecnológicos necesitaban acelerar el desarrollo de software manteniendo estándares de calidad propios.",
+  "solucion": "Mercadona IT construyó Atenea, una plataforma de IA agéntica que coordina agentes especializados capaces de ejecutar tareas de forma autónoma dentro del ciclo de desarrollo, incorporando los procesos, herramientas y estándares de calidad de la compañía.",
+  "tecnologia": [
+   "agente",
+   "IA generativa"
+  ],
+  "proceso": "Desarrollo de software interno",
+  "autonomia": "parcial",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Ingenieros que usan la plataforma",
+    "valor": "más de 500",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Mercadona apuesta por Atenea, su propia IA para desarrollar software",
+    "emisor": "Alimarket",
+    "url": "https://www.alimarket.es/alimentacion/noticia_amp/431863/mercadona-apuesta-por-atenea--su-propia-ia-para-desarrollar-software",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-09-30"
+   }
+  ]
+ },
+ {
+  "id": "S6-ESP-03",
+  "sector": "S6",
+  "titulo": "Eroski implanta IA de Relex para previsión de demanda y reaprovisionamiento",
+  "organizacion": "Grupo Eroski",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2026,
+  "problema": "Sincronizar el reabastecimiento entre centros logísticos y tiendas considerando estacionalidad y promociones, evitando roturas y mermas.",
+  "solucion": "Eroski seleccionó la plataforma de Relex Solutions basada en IA para mejorar la previsión de demanda y sincronizar la reposición en su red de distribución y tiendas, con Deloitte como apoyo en la implantación y la gestión del cambio.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Previsión de demanda y reaprovisionamiento",
+  "autonomia": "parcial",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Eroski impulsará con IA su previsión de la demanda y reaprovisionamiento",
+    "emisor": "Alimarket",
+    "url": "https://www.alimarket.es/logistica/noticia_amp/433192/eroski-impulsara-con-ia-su-prevision-de-la-demanda-y-reaprovisionamiento",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-10-27"
+   }
+  ]
+ },
+ {
+  "id": "S6-ESP-04",
+  "sector": "S6",
+  "titulo": "Iker, el chatbot de Alcampo, evoluciona a agente conversacional con IA generativa",
+  "organizacion": "Alcampo",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2024,
+  "problema": "El chatbot original, centrado en recomendar juguetes, no podía resolver consultas complejas de los clientes.",
+  "solucion": "Alcampo, junto a BotsLovers, convirtió a Iker en un agente conversacional con IA generativa que se presenta como avatar 3D, responde preguntas complejas en varios idiomas y mantiene conversaciones apoyándose en múltiples fuentes y documentos de la empresa.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Atención al cliente",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Alcampo uses generative AI to improve chatbot",
+    "emisor": "ESM Magazine",
+    "url": "https://esmmagazine.com/technology/alcampo-uses-generative-ai-to-improve-chatbot-270580",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2024-08-05"
+   }
+  ]
+ },
+ {
+  "id": "S6-ESP-05",
+  "sector": "S6",
+  "titulo": "Carrefour España lanza ai.Carrefour, herramienta de IA para sus empleados",
+  "organizacion": "Carrefour España",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2025,
+  "problema": "La compañía quería facilitar la transición digital de su plantilla para atender mejor al cliente.",
+  "solucion": "Carrefour España lanzó ai.Carrefour, basada en Gemini 2.0, para sus empleados, tras presentar en febrero de 2025 el superagente uno.ia para apoyar decisiones y tareas como reuniones, comunicaciones y presentaciones; prevé añadir funciones de forma progresiva y formar masivamente a la plantilla.",
+  "tecnologia": [
+   "IA generativa",
+   "agente"
+  ],
+  "proceso": "Productividad interna y soporte a la decisión",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Carrefour apuesta por la IA centrada en el usuario final: así es el piloto desplegado en España",
+    "emisor": "CIO España",
+    "url": "https://www.cio.com/article/3952352/carrefour-apuesta-por-la-ia-centrada-en-el-usuario-final-asi-es-el-piloto-desplegado-en-espana.html",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-04-02"
+   }
+  ]
+ },
+ {
+  "id": "S6-FRA-01",
+  "sector": "S6",
+  "titulo": "Hopla: asistente de compras de Carrefour con GPT-4",
+  "organizacion": "Carrefour",
+  "tipo_org": "privada",
+  "pais": "FRA",
+  "anio": 2023,
+  "problema": "Ayudar a los clientes online a componer su compra según presupuesto, restricciones alimentarias y menús.",
+  "solucion": "Carrefour lanzó en carrefour.fr el chatbot Hopla, basado en GPT-4 vía Azure OpenAI (con OpenAI, Bain y Microsoft), que sugiere productos según presupuesto y dieta, propone menús y recetas antidesperdicio y lista productos conectados al buscador hasta la compra. También usó IA generativa para enriquecer fichas de producto de marca propia y apoyar tareas de compras internas.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Venta online, contenido de producto y compras indirectas",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Fichas de producto de marca propia enriquecidas con IA generativa",
+    "valor": "más de 2.000",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Carrefour France implements AI-powered online shopping chatbot",
+    "emisor": "ESM Magazine",
+    "url": "https://esmmagazine.com/retail/carrefour-france-implements-ai-powered-online-shopping-chatbot-242965",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2023-06-15"
+   }
+  ]
+ },
+ {
+  "id": "S6-DEU-01",
+  "sector": "S6",
+  "titulo": "Zalando extiende su asistente de moda con IA a sus 25 mercados",
+  "organizacion": "Zalando",
+  "tipo_org": "privada",
+  "pais": "DEU",
+  "anio": 2024,
+  "problema": "Buscar en un surtido enorme con filtros tradicionales dificulta encontrar prendas para ocasiones concretas.",
+  "solucion": "Zalando ofrece a sus clientes registrados un asistente que da consejo de moda personalizado en el idioma local y permite buscar con peticiones en lenguaje natural considerando ubicación, clima y ocasión; combina modelos propios con LLM de OpenAI. Tras una beta en 2023, en octubre de 2024 llegó a todos sus mercados.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Descubrimiento de producto y asesoría de compra",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Mercados con el asistente",
+    "valor": "25",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Zalando brings its AI-powered assistant to all markets and adds four new cities to its Trend Spotter",
+    "emisor": "Zalando SE",
+    "url": "https://corporate.zalando.com/en/node/10667",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2024-10-01"
+   }
+  ]
+ },
+ {
+  "id": "S6-USA-01",
+  "sector": "S6",
+  "titulo": "Rufus: asistente de compras con IA generativa de Amazon",
+  "organizacion": "Amazon",
+  "tipo_org": "privada",
+  "pais": "USA",
+  "anio": 2024,
+  "problema": "Los clientes necesitan investigar, comparar y resolver dudas sobre productos sin revisar decenas de fichas y reseñas.",
+  "solucion": "Amazon lanzó Rufus, asistente de IA generativa entrenado con su catálogo, reseñas, preguntas de la comunidad e información de la web, que responde preguntas, compara tipos de producto y recomienda según ocasión. Los usuarios califican las respuestas para mejorarlo; en mayo de 2026 pasó a llamarse Alexa for Shopping.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Descubrimiento de producto y asesoría de compra",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Amazon Rufus: AI-powered shopping assistant",
+    "emisor": "Amazon (About Amazon)",
+    "url": "https://www.aboutamazon.com/news/retail/amazon-rufus",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2024-02-01"
+   }
+  ]
+ }
+]

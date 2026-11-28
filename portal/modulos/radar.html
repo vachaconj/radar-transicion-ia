@@ -1,0 +1,42 @@
+  <div class="grid pane" data-pane="radar">
+    <section class="p s12" id="sec-radar" aria-label="Radar de la transición">
+      <div class="ph"><span class="num" style="color:var(--signal)">R0</span><h2>Radar de la transición · IA, economía y civilización</h2><span class="sub" id="rsub">Índice de Transición Agéntica</span><span class="sync" data-sync><span class="lbl">SYNC 0%</span><span class="bar"><i></i></span></span></div>
+      <div class="rd-hero" id="rhero"></div>
+    </section>
+    <section class="p s8" aria-label="Radar polar">
+      <div class="ph"><span class="num" style="color:var(--signal)">R1</span><h2>Radar polar</h2><span class="sub">centro = acelera fuerte · borde = frena · la estela marca dónde estaba hace 3 meses</span></div>
+      <div class="pb"><div class="rd-chips" id="rchips"></div><div class="rd-polar" id="rpolarbox"><canvas id="rpolar" aria-label="Radar polar de indicadores" role="img"></canvas><div class="rd-tip" id="rtip" hidden></div></div><div class="rd-leg" id="rleg"></div></div>
+    </section>
+    <section class="p s4" aria-label="Detalle del indicador">
+      <div class="ph"><span class="num" style="color:var(--signal)">R2</span><h2>Indicador</h2><span class="sub">toca un punto del radar</span></div>
+      <div class="pb rd-det" id="rdet"></div>
+    </section>
+    <section class="p s6" aria-label="Historia del índice">
+      <div class="ph"><span class="num" style="color:var(--signal)">R3</span><h2>Historia del índice</h2><span class="sub">trimestral, reconstruida con los datos de cada fecha</span></div>
+      <div class="pb"><div id="rhist" class="rd-hist"></div></div>
+    </section>
+    <section class="p s6" aria-label="Sectores">
+      <div class="ph"><span class="num" style="color:var(--signal)">R4</span><h2>Sectores</h2><span class="sub">ritmo actual y hace 3 meses (marca) · toca para ver qué hacer</span></div>
+      <div class="pb"><div id="rsec"></div><div class="rd-acc" id="racc"></div></div>
+    </section>
+    <section class="p s12" aria-label="Cadenas de impacto">
+      <div class="ph"><span class="num" style="color:var(--signal)">R5</span><h2>Cadenas de impacto</h2><span class="sub">cómo se transmite el avance de la IA a la economía y la sociedad</span></div>
+      <div class="pb" id="rcad"></div>
+    </section>
+    <section class="p s6" aria-label="Informe semanal">
+      <div class="ph"><span class="num" style="color:var(--signal)">R6</span><h2>Informe semanal</h2><span class="sub" id="rinfsub"></span><span class="rd-btns"><button id="rcopy">Copiar</button><button id="rdl">Descargar .md</button></span></div>
+      <div class="pb rd-md" id="rinf"></div>
+    </section>
+    <section class="p s6" aria-label="Mi exposición">
+      <div class="ph"><span class="num" style="color:var(--signal)">R7</span><h2>Mi exposición</h2><span class="sub">qué parte de las tareas de cada ocupación ya se hace con IA</span></div>
+      <div class="pb"><div class="rd-grp" id="rgrp"></div><input class="q2" id="rq" type="search" placeholder="Busca tu ocupación (en inglés): accountant, nurse, software…" aria-label="Buscar ocupación"><div id="rocc" class="rd-occ"></div><p class="rd-note" id="roccn"></p></div>
+    </section>
+    <section class="p s12" aria-label="Capa por país">
+      <div class="ph"><span class="num" style="color:var(--signal)">R8</span><h2>Capa por país</h2><span class="sub">preparación para la transición · Banco Mundial</span></div>
+      <div class="pb"><div class="rd-psel"><label>País <select id="rpa"></select></label><label>Comparar con <select id="rpb"></select></label><span class="rd-note" id="rpn"></span></div><div class="tbl2"><table id="rpt"></table></div></div>
+    </section>
+    <section class="p s12" aria-label="Metodología">
+      <div class="ph"><span class="num" style="color:var(--signal)">R9</span><h2>Metodología y fuentes</h2><span class="sub">cada número lleva su fuente, su fecha y si entra al índice</span></div>
+      <div class="pb"><div class="rd-met" id="rmet"></div><div class="tbl2"><table id="rmt"></table></div></div>
+    </section>
+  </div>

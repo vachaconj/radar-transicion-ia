@@ -1,0 +1,1124 @@
+{
+  "PER": {
+    "nombre": "Perú",
+    "hechos": [
+      {
+        "pilar": "P4",
+        "hecho": "Perú publicó el 5 de julio de 2023 la Ley 31814, que declara de interés nacional el uso de la IA y nombra a la SGTD de la PCM como autoridad técnico-normativa en IA.",
+        "fecha": "2023-07-05",
+        "fuente": "PER-LEY-31814"
+      },
+      {
+        "pilar": "P4",
+        "hecho": "El Decreto Supremo 115-2025-PCM (9 de septiembre de 2025) reglamentó la Ley 31814 con un esquema de riesgos: usos indebidos prohibidos, usos de riesgo alto con controles y riesgo aceptable.",
+        "fecha": "2025-09-09",
+        "fuente": "PER-DS-115-2025-PCM"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "El reglamento fija plazos escalonados: un año para los poderes del Estado y para salud, educación, justicia, seguridad y finanzas en el sector privado; hasta cuatro años para el resto de usos.",
+        "fecha": "2025-09-09",
+        "fuente": "PER-DS-115-2025-PCM"
+      },
+      {
+        "pilar": "P3",
+        "hecho": "El reglamento crea el Centro Nacional de Innovación Digital e IA y un entorno de pruebas regulatorio, y promueve el desarrollo de código abierto.",
+        "fecha": "2025-09-09",
+        "fuente": "PER-DS-115-2025-PCM"
+      },
+      {
+        "pilar": "P4",
+        "hecho": "La ENIA 2026-2030 se aprobó por RM 152-2026-PCM (publicada el 1 de mayo de 2026); es vinculante para entidades públicas y crea el Oficial de IA y el Catálogo IA Perú.",
+        "fecha": "2026-05-01",
+        "fuente": "PER-RM-152-2026-PCM"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "La propia RM 152-2026-PCM reconoce que la adopción de IA en el Estado es incipiente y fragmentada y que el Perú está por debajo del promedio regional en inversión privada y adopción industrial de IA, según el ILIA 2025.",
+        "fecha": "2026-05-01",
+        "fuente": "PER-RM-152-2026-PCM"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "La ENIA se financia con presupuestos institucionales existentes, sin recursos adicionales del Tesoro Público, igual que el reglamento de la Ley 31814.",
+        "fecha": "2026-05-01",
+        "fuente": "PER-RM-152-2026-PCM"
+      },
+      {
+        "pilar": "P3",
+        "hecho": "La ENIA se organiza en cuatro ejes: talento y capacidades, innovación y emprendimiento, marco ético-regulatorio (con la NTP-ISO/IEC 42001) y participación y cooperación.",
+        "fecha": "2026-05-03",
+        "fuente": "PER-ENIA-EJES"
+      },
+      {
+        "pilar": "P4",
+        "hecho": "En octubre de 2026 la PCM aprobó lineamientos sobre el perfil del Oficial de IA, responsable del Plan de Acción de IA de cada entidad y de supervisar riesgos.",
+        "fecha": "2026-10-21",
+        "fuente": "PER-OFICIAL-IA"
+      },
+      {
+        "pilar": "P2",
+        "hecho": "La Estrategia Nacional de Gobierno de Datos 2026-2030 (RM 049-2026-PCM, 15 de febrero de 2026) exige planes de datos por entidad y un Oficial de Gobierno de Datos.",
+        "fecha": "2026-02-15",
+        "fuente": "PER-RM-049-2026-PCM"
+      },
+      {
+        "pilar": "P2",
+        "hecho": "La protección de datos se rige por la Ley 29733 (2011) y su nuevo reglamento DS 016-2024-JUS, que añade evaluaciones de impacto, Oficial de Datos Personales y reporte de incidentes en 48 horas.",
+        "fecha": "2024-11-30",
+        "fuente": "PER-DS-016-2024-JUS"
+      },
+      {
+        "pilar": "P2",
+        "hecho": "La Plataforma Nacional de Datos Abiertos registraba 3 688 conjuntos de datos de 407 entidades al momento de la consulta.",
+        "fecha": "2026",
+        "fuente": "PER-PNDA"
+      },
+      {
+        "pilar": "P2",
+        "hecho": "Entre enero y junio de 2026 el Centro Nacional de Datos de la PCM realizó 104 asistencias de madurez de datos a 37 entidades públicas.",
+        "fecha": "2026-08-16",
+        "fuente": "PER-MADUREZ-DATOS"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "El Decreto Legislativo 1412 (2018) estableció la gobernanza del gobierno digital (identidad digital, interoperabilidad, seguridad y datos) y la Política Nacional de Transformación Digital al 2030 (DS 085-2023-PCM) fija seis objetivos prioritarios.",
+        "fecha": "2023-07-28",
+        "fuente": "PER-DS-085-2023-PCM"
+      },
+      {
+        "pilar": "P5",
+        "hecho": "El DS 126-2025-PCM (4 de noviembre de 2025) reglamentó el Marco de Confianza Digital: seguridad digital pública y privada, CSIRT nacional del CNSD y notificación obligatoria de incidentes.",
+        "fecha": "2025-11-04",
+        "fuente": "PER-DS-126-2025-PCM"
+      },
+      {
+        "pilar": "P5",
+        "hecho": "La Ley de Ciberdefensa 30999 (2019) recién fue reglamentada en febrero de 2024 mediante el DS 017-2024-PCM, casi cinco años después.",
+        "fecha": "2024-02-13",
+        "fuente": "PER-DS-017-2024-PCM"
+      },
+      {
+        "pilar": "P5",
+        "hecho": "No se identificó un instituto de seguridad de IA ni una ley marco de ciberseguridad civil; la Estrategia Nacional de Ciberseguridad 2026-2028 no pudo verificarse en fuente oficial.",
+        "fecha": "2026",
+        "fuente": "PER-DS-126-2025-PCM"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "El ILIA 2026 indica que Brasil, Ecuador y Chile concentran el 97,4 % de la capacidad regional de GPU, lo que deja al Perú sin capacidad significativa de cómputo para IA registrada.",
+        "fecha": "2026-10-20",
+        "fuente": "LATAM-ILIA-2026"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "En el GAIRI 2025, la infraestructura de IA es uno de los pilares más débiles del Perú (45,52), frente a 90,40 en adopción del sector público.",
+        "fecha": "2026-05",
+        "fuente": "GLOBAL-GAIRI-2025"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "La única evidencia oficial de HPC científico encontrada es el clúster del IGP documentado en 2017, sin capacidad declarada para IA.",
+        "fecha": "2017",
+        "fuente": "PER-IGP-HPC"
+      },
+      {
+        "pilar": "P3",
+        "hecho": "El ILIA 2026 ubica al Perú entre los países donde se concentra la capacidad de investigación en IA de la región, junto con Argentina, Brasil y México.",
+        "fecha": "2026-10-20",
+        "fuente": "LATAM-ILIA-2026"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "La PCM del Perú figura como colaborador estratégico de Latam-GPT, junto con universidades peruanas firmantes.",
+        "fecha": "2026",
+        "fuente": "LATAM-LATAMGPT"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "Perú se adhirió a los Principios de IA de la OCDE como país no miembro, pero no figura entre los miembros del GPAI.",
+        "fecha": "2024-07",
+        "fuente": "GLOBAL-GPAI"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "No se encontró un informe RAM de UNESCO publicado para el Perú, aunque UNESCO ya registra 55 informes RAM en el mundo.",
+        "fecha": "2026",
+        "fuente": "GLOBAL-UNESCO-RAM-META"
+      }
+    ],
+    "indices": [
+      {
+        "indice": "ILIA 2025",
+        "valor": "—",
+        "rango": "7.º de 19",
+        "fuente": "PER-ILIA-NOTA"
+      },
+      {
+        "indice": "ILIA 2026",
+        "valor": "52,7",
+        "rango": "7.º de 20",
+        "fuente": "LATAM-ILIA-2026-RANKING"
+      },
+      {
+        "indice": "Government AI Readiness Index 2025 (Oxford Insights, versión mayo 2026)",
+        "valor": "56,52 (según el texto del informe)",
+        "rango": "60.º de 195",
+        "fuente": "GLOBAL-GAIRI-2025"
+      }
+    ],
+    "niveles": {
+      "P1": 1,
+      "P2": 3,
+      "P3": 2,
+      "P4": 3,
+      "P5": 2,
+      "P6": 3,
+      "P7": 3
+    },
+    "justificacion": {
+      "P1": "No hay capacidad pública de cómputo para IA verificada: el Perú queda fuera del 97,4 % de GPU regional y su pilar de infraestructura en el GAIRI es 45,52.",
+      "P2": "Hay un marco de datos completo (Ley 29733, reglamento 2024, ENGD 2026 y portal con 3 688 datasets), pero la madurez de datos de las entidades recién se está diagnosticando.",
+      "P3": "Existen ejes de talento en la ENIA, participación en Latam-GPT y capacidad de investigación relevante en la región, pero no hay modelo nacional propio ni programas de talento en IA verificados.",
+      "P4": "El marco está definido (ley, reglamento por riesgos, ENIA vinculante y Oficial de IA), pero su implementación es reciente y se financia sin presupuesto adicional.",
+      "P5": "La seguridad digital tiene reglamento desde 2025 y la ciberdefensa desde 2024, pero no hay instituto de seguridad de IA y la dependencia de cómputo y nube externos es total.",
+      "P6": "El GAIRI valora alto la adopción pública (90,40), pero la propia ENIA reconoce adopción incipiente y fragmentada y menos inversión privada que el promedio regional.",
+      "P7": "Adhiere a los Principios de la OCDE y colabora en Latam-GPT, pero no es miembro del GPAI ni tiene un informe RAM de UNESCO verificado."
+    }
+  },
+  "CHL": {
+    "nombre": "Chile",
+    "hechos": [
+      {
+        "pilar": "P4",
+        "hecho": "Chile actualizó su Política Nacional de IA (Decreto 12 de MinCiencia, publicado en enero de 2025), con horizonte hasta 2031 y foco en ética y gobernanza.",
+        "fecha": "2025-01-28",
+        "fuente": "CHL-DEC-12-2025"
+      },
+      {
+        "pilar": "P4",
+        "hecho": "El proyecto de ley que regula sistemas de IA (Boletín 16821-19), ingresado en mayo de 2024 con enfoque de riesgo, sigue en tramitación.",
+        "fecha": "2024-05-07",
+        "fuente": "CHL-PL-IA"
+      },
+      {
+        "pilar": "P2",
+        "hecho": "La Ley 21.719 (diciembre de 2024) moderniza la protección de datos y crea una agencia especializada; su vigencia, prevista para diciembre de 2026, podría postergarse a 2027.",
+        "fecha": "2024-12-13",
+        "fuente": "CHL-LEY-21719"
+      },
+      {
+        "pilar": "P5",
+        "hecho": "La Ley Marco de Ciberseguridad 21.663 (abril de 2024) creó la Agencia Nacional de Ciberseguridad, operativa desde enero de 2025.",
+        "fecha": "2024-04-08",
+        "fuente": "CHL-LEY-21663"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "Chile fue el primer país del mundo en completar la evaluación RAM de UNESCO.",
+        "fecha": "2023",
+        "fuente": "CHL-UNESCO-RAM"
+      },
+      {
+        "pilar": "P3",
+        "hecho": "El CENIA chileno lideró el lanzamiento de Latam-GPT en febrero de 2026, modelo abierto con colaboración de más de una decena de países.",
+        "fecha": "2026-02-10",
+        "fuente": "LATAM-LATAMGPT"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "Chile lidera el ILIA por cuarto año consecutivo con 71,4 puntos.",
+        "fecha": "2026-10-20",
+        "fuente": "LATAM-ILIA-2026-RANKING"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "Chile forma parte, con Brasil y Ecuador, del grupo que concentra el 97,4 % de la capacidad de GPU de la región.",
+        "fecha": "2026-10-20",
+        "fuente": "LATAM-ILIA-2026"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "Chile es miembro del GPAI.",
+        "fecha": "2024-07",
+        "fuente": "GLOBAL-GPAI"
+      }
+    ],
+    "indices": [
+      {
+        "indice": "ILIA 2026",
+        "valor": "71,4",
+        "rango": "1.º de 20",
+        "fuente": "LATAM-ILIA-2026-RANKING"
+      },
+      {
+        "indice": "Government AI Readiness Index 2025 (Oxford Insights, versión mayo 2026)",
+        "valor": "59,30",
+        "rango": "50.º de 195",
+        "fuente": "GLOBAL-GAIRI-2025"
+      }
+    ],
+    "niveles": {
+      "P1": 3,
+      "P2": 3,
+      "P3": 4,
+      "P4": 3,
+      "P5": 4,
+      "P6": 3,
+      "P7": 4
+    },
+    "justificacion": {
+      "P1": "Integra el pequeño grupo regional con capacidad de GPU relevante, aunque lejos de Brasil.",
+      "P2": "Aprobó una ley moderna de datos con agencia propia, pero aún no está vigente.",
+      "P3": "El CENIA lidera Latam-GPT y Chile encabeza el ILIA.",
+      "P4": "Tiene política actualizada, pero su ley de IA sigue en el Congreso.",
+      "P5": "Cuenta con ley marco y agencia de ciberseguridad operativas.",
+      "P6": "Su pilar de adopción pública en el GAIRI (70,76) es intermedio pese a liderar el ILIA.",
+      "P7": "Pionero en RAM de UNESCO, miembro del GPAI y líder de la cooperación regional en Latam-GPT."
+    }
+  },
+  "BRA": {
+    "nombre": "Brasil",
+    "hechos": [
+      {
+        "pilar": "P4",
+        "hecho": "El Plano Brasileiro de IA 2024-2028 prevé unos R$ 23 000 millones en cinco ejes; su versión final se publicó en 2025.",
+        "fecha": "2025-06",
+        "fuente": "BRA-PBIA"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "El PBIA incluye la meta de adquirir un supercomputador de IA entre los más potentes del mundo.",
+        "fecha": "2025-06",
+        "fuente": "BRA-PBIA"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "En noviembre de 2024 el LNCC recibió equipos para ampliar el supercomputador Santos Dumont como primera etapa del PBIA.",
+        "fecha": "2024-11",
+        "fuente": "BRA-SANTOS-DUMONT"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "Brasil concentra el 87,7 % de las GPU y el 92 % de la capacidad de procesamiento de la región.",
+        "fecha": "2026-10-20",
+        "fuente": "LATAM-ILIA-2026"
+      },
+      {
+        "pilar": "P4",
+        "hecho": "El PL 2338/2023 de regulación de la IA fue aprobado por el Senado y remitido a la Cámara en marzo de 2025, donde espera dictamen.",
+        "fecha": "2025-03-17",
+        "fuente": "BRA-PL-2338-2023"
+      },
+      {
+        "pilar": "P2",
+        "hecho": "La LGPD (Ley 13.709/2018) regula los datos personales y crea la ANPD.",
+        "fecha": "2018-08-14",
+        "fuente": "BRA-LGPD"
+      },
+      {
+        "pilar": "P4",
+        "hecho": "Brasil y Colombia son los únicos países de la región cuyas estrategias de IA especifican presupuesto.",
+        "fecha": "2026-10-20",
+        "fuente": "LATAM-ILIA-2026"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "Brasil es el mejor país latinoamericano del GAIRI 2025 (puesto 22) y obtiene 94,78 en adopción del sector público.",
+        "fecha": "2026-05",
+        "fuente": "GLOBAL-GAIRI-2025"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "Brasil es miembro del GPAI y adherente no miembro a los Principios de IA de la OCDE.",
+        "fecha": "2024-07",
+        "fuente": "GLOBAL-GPAI"
+      }
+    ],
+    "indices": [
+      {
+        "indice": "ILIA 2026",
+        "valor": "68,4",
+        "rango": "2.º de 20",
+        "fuente": "LATAM-ILIA-2026-RANKING"
+      },
+      {
+        "indice": "Government AI Readiness Index 2025 (Oxford Insights, versión mayo 2026)",
+        "valor": "69,55",
+        "rango": "22.º de 195",
+        "fuente": "GLOBAL-GAIRI-2025"
+      }
+    ],
+    "niveles": {
+      "P1": 4,
+      "P2": 4,
+      "P3": 3,
+      "P4": 3,
+      "P5": 3,
+      "P6": 4,
+      "P7": 4
+    },
+    "justificacion": {
+      "P1": "Concentra casi toda la capacidad de GPU regional y tiene una hoja de ruta de supercómputo financiada.",
+      "P2": "La LGPD y la ANPD dan un régimen de datos consolidado.",
+      "P3": "El PBIA financia capacidades, pero no se verificó un modelo nacional de referencia.",
+      "P4": "Tiene un plan con presupuesto, pero el marco legal de IA sigue pendiente en la Cámara.",
+      "P5": "El GAIRI le da 67,88 en resiliencia; no se verificó un instituto de seguridad de IA.",
+      "P6": "Lidera la región en adopción pública según el GAIRI.",
+      "P7": "Participa en el GPAI y la OCDE y colabora en Latam-GPT."
+    }
+  },
+  "MEX": {
+    "nombre": "México",
+    "hechos": [
+      {
+        "pilar": "P4",
+        "hecho": "México presentó en abril de 2026 un Plan Nacional de Inteligencia Artificial coordinado por la ATDT.",
+        "fecha": "2026-04",
+        "fuente": "MEX-PLAN-NAC-IA"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "El gobierno anunció Coatlicue, supercomputadora pública de unos 314 PF y 14 480 GPU, que sería la más potente de América Latina.",
+        "fecha": "2026-04",
+        "fuente": "MEX-PLAN-NAC-IA"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "Coatlicue supone unos 6 000 millones de pesos de inversión pública y 24 meses de construcción desde enero de 2026 en el IPN.",
+        "fecha": "2025-11",
+        "fuente": "MEX-COATLICUE"
+      },
+      {
+        "pilar": "P2",
+        "hecho": "En marzo de 2025 se publicó una nueva LFPDPPP que abroga la ley de 2010 y traslada la tutela de derechos a una Secretaría.",
+        "fecha": "2025-03-20",
+        "fuente": "MEX-LFPDPPP-2025"
+      },
+      {
+        "pilar": "P3",
+        "hecho": "La agenda de IA de la ATDT fija la meta de 100 000 certificaciones en IA al 2030.",
+        "fecha": "s.f.",
+        "fuente": "MEX-ATDT-AGENDA-IA"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "México obtiene 52,0 en el ILIA 2026, por debajo de Perú.",
+        "fecha": "2026-10-20",
+        "fuente": "LATAM-ILIA-2026-RANKING"
+      },
+      {
+        "pilar": "P5",
+        "hecho": "En el GAIRI 2025 su pilar de resiliencia es bajo (32,22) y el de capacidad de política es 35,00.",
+        "fecha": "2026-05",
+        "fuente": "GLOBAL-GAIRI-2025"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "México es miembro del GPAI.",
+        "fecha": "2024-07",
+        "fuente": "GLOBAL-GPAI"
+      }
+    ],
+    "indices": [
+      {
+        "indice": "ILIA 2026",
+        "valor": "52,0",
+        "rango": "8.º de 20",
+        "fuente": "LATAM-ILIA-2026-RANKING"
+      },
+      {
+        "indice": "Government AI Readiness Index 2025 (Oxford Insights, versión mayo 2026)",
+        "valor": "—",
+        "rango": "77.º de 195",
+        "fuente": "GLOBAL-GAIRI-2025"
+      }
+    ],
+    "niveles": {
+      "P1": 2,
+      "P2": 3,
+      "P3": 2,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 3
+    },
+    "justificacion": {
+      "P1": "Coatlicue es un proyecto ambicioso pero aún en construcción (previsto hacia 2028).",
+      "P2": "Renovó su ley de datos en 2025, con cambios institucionales recientes.",
+      "P3": "Tiene metas de certificación, sin modelo nacional verificado.",
+      "P4": "Tiene plan nacional reciente pero no ley de IA, y una capacidad de política baja en el GAIRI (35,00).",
+      "P5": "Su pilar de resiliencia en el GAIRI es bajo.",
+      "P6": "Está en la mitad baja del ILIA y en el puesto 77 del GAIRI.",
+      "P7": "Es miembro del GPAI y de la OCDE."
+    }
+  },
+  "COL": {
+    "nombre": "Colombia",
+    "hechos": [
+      {
+        "pilar": "P4",
+        "hecho": "El CONPES 4144 (14 de febrero de 2025) aprobó la Política Nacional de IA al 2030 con seis ejes y 106 acciones.",
+        "fecha": "2025-02-14",
+        "fuente": "COL-CONPES-4144"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "El CONPES 4144 estima una inversión de unos 479 273 millones de pesos.",
+        "fecha": "2025-02-14",
+        "fuente": "COL-CONPES-4144"
+      },
+      {
+        "pilar": "P2",
+        "hecho": "La Ley 1581 de 2012 regula los datos personales bajo supervisión de la SIC y con un Registro Nacional de Bases de Datos.",
+        "fecha": "2012",
+        "fuente": "COL-LEY-1581-2012"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "El MinTIC presenta a Colombia, junto con Chile, como impulsor de Latam-GPT.",
+        "fecha": "s.f.",
+        "fuente": "COL-MINTIC-LATAMGPT"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "Colombia es cuarta en el ILIA 2026 con 56,8 puntos.",
+        "fecha": "2026-10-20",
+        "fuente": "LATAM-ILIA-2026-RANKING"
+      },
+      {
+        "pilar": "P4",
+        "hecho": "El GAIRI 2025 le asigna 80,50 en capacidad de política y la ubica en el puesto 64.",
+        "fecha": "2026-05",
+        "fuente": "GLOBAL-GAIRI-2025"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "Colombia es miembro del GPAI.",
+        "fecha": "2024-07",
+        "fuente": "GLOBAL-GPAI"
+      }
+    ],
+    "indices": [
+      {
+        "indice": "ILIA 2026",
+        "valor": "56,8",
+        "rango": "4.º de 20",
+        "fuente": "LATAM-ILIA-2026-RANKING"
+      },
+      {
+        "indice": "Government AI Readiness Index 2025 (Oxford Insights, versión mayo 2026)",
+        "valor": "—",
+        "rango": "64.º de 195",
+        "fuente": "GLOBAL-GAIRI-2025"
+      }
+    ],
+    "niveles": {
+      "P1": 2,
+      "P2": 3,
+      "P3": 2,
+      "P4": 3,
+      "P5": 2,
+      "P6": 3,
+      "P7": 3
+    },
+    "justificacion": {
+      "P1": "No se verificó capacidad de cómputo para IA significativa; su pilar de infraestructura en el GAIRI es 53,74.",
+      "P2": "Tiene un régimen de datos estable desde 2012.",
+      "P3": "La política incluye talento, pero no se verificó un modelo nacional.",
+      "P4": "Tiene una política CONPES con presupuesto y acciones definidas.",
+      "P5": "Su pilar de resiliencia en el GAIRI es 50,28 y no se verificó un marco específico de seguridad de IA.",
+      "P6": "Está cuarta en el ILIA y tiene adopción pública intermedia (70,70 en el GAIRI).",
+      "P7": "Es miembro del GPAI y coimpulsor de Latam-GPT."
+    }
+  },
+  "ARG": {
+    "nombre": "Argentina",
+    "hechos": [
+      {
+        "pilar": "P1",
+        "hecho": "Argentina opera Clementina XXI en el SMN, con unos 15,7 PFLOPS teóricos y acceso para investigadores y empresas.",
+        "fecha": "s.f.",
+        "fuente": "ARG-CLEMENTINA-XXI"
+      },
+      {
+        "pilar": "P2",
+        "hecho": "La Ley 25.326 de datos personales data de 2000 y está reglamentada por el Decreto 1558/2001.",
+        "fecha": "2000-10-04",
+        "fuente": "ARG-LEY-25326"
+      },
+      {
+        "pilar": "P4",
+        "hecho": "En 2026 la SIGEN aprobó una guía de controles con enfoque de riesgo para proyectos de IA del sector público.",
+        "fecha": "2026",
+        "fuente": "ARG-SIGEN-197-2026"
+      },
+      {
+        "pilar": "P4",
+        "hecho": "El Ministerio de Justicia creó en 2026 una mesa para preparar una estrategia de IA en la justicia.",
+        "fecha": "2026",
+        "fuente": "ARG-MJ-469-2026"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "Argentina obtiene 55,6 en el ILIA 2026.",
+        "fecha": "2026-10-20",
+        "fuente": "LATAM-ILIA-2026-RANKING"
+      },
+      {
+        "pilar": "P5",
+        "hecho": "El GAIRI 2025 le asigna 70,03 en resiliencia y 84,69 en gobernanza.",
+        "fecha": "2026-05",
+        "fuente": "GLOBAL-GAIRI-2025"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "Argentina es miembro del GPAI y adherente no miembro a los Principios de IA de la OCDE.",
+        "fecha": "2024-07",
+        "fuente": "GLOBAL-GPAI"
+      }
+    ],
+    "indices": [
+      {
+        "indice": "ILIA 2026",
+        "valor": "55,6",
+        "rango": "6.º de 20",
+        "fuente": "LATAM-ILIA-2026-RANKING"
+      },
+      {
+        "indice": "Government AI Readiness Index 2025 (Oxford Insights, versión mayo 2026)",
+        "valor": "—",
+        "rango": "56.º de 195",
+        "fuente": "GLOBAL-GAIRI-2025"
+      }
+    ],
+    "niveles": {
+      "P1": 3,
+      "P2": 3,
+      "P3": 3,
+      "P4": 2,
+      "P5": 3,
+      "P6": 2,
+      "P7": 3
+    },
+    "justificacion": {
+      "P1": "Clementina XXI es una capacidad pública real, aunque modesta.",
+      "P2": "Su ley de datos es antigua (2000), sin reforma verificada.",
+      "P3": "El ILIA la cuenta entre los polos de investigación en IA de la región.",
+      "P4": "Solo se verificaron instrumentos sectoriales, sin estrategia nacional vigente.",
+      "P5": "Puntúa alto en resiliencia en el GAIRI.",
+      "P6": "Su desarrollo y difusión en el GAIRI es bajo (32,09).",
+      "P7": "Participa en el GPAI y la OCDE."
+    }
+  },
+  "URY": {
+    "nombre": "Uruguay",
+    "hechos": [
+      {
+        "pilar": "P4",
+        "hecho": "Uruguay aprobó en noviembre de 2024 su Estrategia Nacional de IA 2024-2030, mandatada por el art. 74 de la Ley 20.212.",
+        "fecha": "2024-11-21",
+        "fuente": "URY-ENIA-2024-2030"
+      },
+      {
+        "pilar": "P5",
+        "hecho": "AGESIC aprobó en diciembre de 2024 la Estrategia Nacional de Ciberseguridad 2024-2030.",
+        "fecha": "2024-12",
+        "fuente": "URY-ENC-2024-2030"
+      },
+      {
+        "pilar": "P2",
+        "hecho": "El marco de datos personales se basa en la Ley 18.331 y sus decretos reglamentarios.",
+        "fecha": "2024-12",
+        "fuente": "URY-ENC-2024-2030"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "Uruguay es tercero en el ILIA 2026 con 67,0 puntos, dentro del grupo de países pioneros.",
+        "fecha": "2026-10-20",
+        "fuente": "LATAM-ILIA-2026-RANKING"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "El GAIRI 2025 le asigna 83,22 en adopción del sector público y 84,50 en gobernanza.",
+        "fecha": "2026-05",
+        "fuente": "GLOBAL-GAIRI-2025"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "Uruguay no figura entre los adherentes a los Principios de IA de la OCDE ni entre los miembros del GPAI.",
+        "fecha": "2024-07",
+        "fuente": "GLOBAL-OCDE-PRINCIPIOS"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "Uruguay alberga un hub de fAIr LAC del BID.",
+        "fecha": "s.f.",
+        "fuente": "LATAM-FAIRLAC"
+      }
+    ],
+    "indices": [
+      {
+        "indice": "ILIA 2026",
+        "valor": "67,0",
+        "rango": "3.º de 20",
+        "fuente": "LATAM-ILIA-2026-RANKING"
+      },
+      {
+        "indice": "Government AI Readiness Index 2025 (Oxford Insights, versión mayo 2026)",
+        "valor": "58,47",
+        "rango": "55.º de 195",
+        "fuente": "GLOBAL-GAIRI-2025"
+      }
+    ],
+    "niveles": {
+      "P1": 2,
+      "P2": 4,
+      "P3": 3,
+      "P4": 3,
+      "P5": 3,
+      "P6": 4,
+      "P7": 2
+    },
+    "justificacion": {
+      "P1": "No se verificó capacidad de cómputo para IA significativa (infraestructura de IA en el GAIRI: 56,52).",
+      "P2": "Tiene un marco de datos consolidado y conectado con la estrategia de ciberseguridad.",
+      "P3": "Es pionero en el ILIA, pero su desarrollo y difusión en el GAIRI es bajo (31,19).",
+      "P4": "Su estrategia 2024-2030 tiene base legal, pero no hay ley de IA.",
+      "P5": "Cuenta con una estrategia de ciberseguridad vigente hasta 2030.",
+      "P6": "Tiene alta adopción pública y digitalización estatal.",
+      "P7": "No participa en el GPAI ni en los Principios de la OCDE según OECD.AI."
+    }
+  },
+  "ESP": {
+    "nombre": "España",
+    "hechos": [
+      {
+        "pilar": "P4",
+        "hecho": "España aprobó en mayo de 2024 su Estrategia de IA 2024, con unos 600 M€ movilizados.",
+        "fecha": "2024-05-14",
+        "fuente": "ESP-ESTRATEGIA-IA-2024"
+      },
+      {
+        "pilar": "P3",
+        "hecho": "La estrategia crea ALIA, familia pública de modelos en castellano y lenguas cooficiales con más del 20 % de entrenamiento en esas lenguas.",
+        "fecha": "2024-05-14",
+        "fuente": "ESP-ESTRATEGIA-IA-2024"
+      },
+      {
+        "pilar": "P4",
+        "hecho": "El Real Decreto 729/2023 creó la AESIA, autoridad de supervisión de IA con sede en A Coruña.",
+        "fecha": "2023-09-02",
+        "fuente": "ESP-RD-729-2023-AESIA"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "MareNostrum 5 (BSC) ofrece unos 314 PF pico y es uno de los supercomputadores EuroHPC del top mundial.",
+        "fecha": "2023-12-21",
+        "fuente": "ESP-MARENOSTRUM5"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "El CGPJ aprobó en 2026 una instrucción sobre el uso de IA en la actividad jurisdiccional.",
+        "fecha": "2026-01-28",
+        "fuente": "ESP-CGPJ-INSTR-2-2026"
+      },
+      {
+        "pilar": "P4",
+        "hecho": "España sube al puesto 13 del GAIRI 2025 (desde el 31 en 2024) y el informe destaca la puesta en marcha de su regulador de IA.",
+        "fecha": "2026-05",
+        "fuente": "GLOBAL-GAIRI-2025"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "España es miembro del GPAI y participa en EuroHPC.",
+        "fecha": "2024-07",
+        "fuente": "GLOBAL-GPAI"
+      }
+    ],
+    "indices": [
+      {
+        "indice": "Government AI Readiness Index 2025 (Oxford Insights, versión mayo 2026)",
+        "valor": "—",
+        "rango": "13.º de 195",
+        "fuente": "GLOBAL-GAIRI-2025"
+      }
+    ],
+    "niveles": {
+      "P1": 5,
+      "P2": 4,
+      "P3": 4,
+      "P4": 5,
+      "P5": 4,
+      "P6": 4,
+      "P7": 5
+    },
+    "justificacion": {
+      "P1": "MareNostrum 5 y la AI Factory del BSC sitúan a España entre los líderes de cómputo europeo.",
+      "P2": "Aplica el RGPD, la Data Act y la DGA.",
+      "P3": "ALIA es un programa público de modelos propios.",
+      "P4": "Tiene una agencia de supervisión de IA en funciones desde 2023 y una estrategia vigente, además del AI Act.",
+      "P5": "La AESIA y NIS2 cubren supervisión y ciberseguridad (resiliencia 81,70 en el GAIRI).",
+      "P6": "Tiene adopción pública alta y una regulación sectorial de la justicia.",
+      "P7": "Es miembro del GPAI y la OCDE y socio activo de EuroHPC."
+    }
+  },
+  "FRA": {
+    "nombre": "Francia",
+    "hechos": [
+      {
+        "pilar": "P4",
+        "hecho": "Francia sigue la estrategia nacional de IA iniciada en 2018, que financió institutos 3IA e infraestructura.",
+        "fecha": "2018",
+        "fuente": "FRA-STRATEGIE-IA"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "En la Cumbre de París (febrero de 2025) se anunciaron 109 000 M€ de inversión en IA.",
+        "fecha": "2025-02-10",
+        "fuente": "FRA-SOMMET-IA-2025"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "La extensión de Jean Zay, inaugurada en mayo de 2025, elevó su potencia a unos 125,9 PF.",
+        "fecha": "2025",
+        "fuente": "FRA-JEAN-ZAY"
+      },
+      {
+        "pilar": "P5",
+        "hecho": "En enero de 2025 Francia creó el INESIA (ANSSI, Inria, LNE y PEReN) para evaluar la seguridad de la IA avanzada.",
+        "fecha": "2025-01-31",
+        "fuente": "FRA-INESIA"
+      },
+      {
+        "pilar": "P4",
+        "hecho": "Francia es 2.ª en el GAIRI 2025 con 80,81 puntos, primera de Europa.",
+        "fecha": "2026-05",
+        "fuente": "GLOBAL-GAIRI-2025"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "Francia es miembro del GPAI.",
+        "fecha": "2024-07",
+        "fuente": "GLOBAL-GPAI"
+      }
+    ],
+    "indices": [
+      {
+        "indice": "Government AI Readiness Index 2025 (Oxford Insights, versión mayo 2026)",
+        "valor": "80,81",
+        "rango": "2.º de 195",
+        "fuente": "GLOBAL-GAIRI-2025"
+      }
+    ],
+    "niveles": {
+      "P1": 5,
+      "P2": 4,
+      "P3": 4,
+      "P4": 4,
+      "P5": 5,
+      "P6": 4,
+      "P7": 5
+    },
+    "justificacion": {
+      "P1": "Jean Zay y los anuncios de inversión masiva en cómputo la sitúan entre los líderes.",
+      "P2": "Aplica el marco de datos de la UE.",
+      "P3": "La estrategia 3IA consolida investigación y talento.",
+      "P4": "Tiene una estrategia sostenida desde 2018, con el AI Act como marco legal.",
+      "P5": "Cuenta con el INESIA y la ANSSI.",
+      "P6": "Tiene adopción pública de 97,18 en el GAIRI.",
+      "P7": "Anfitriona de la cumbre de 2025 y miembro del GPAI."
+    }
+  },
+  "DEU": {
+    "nombre": "Alemania",
+    "hechos": [
+      {
+        "pilar": "P1",
+        "hecho": "Alemania inauguró en septiembre de 2025 JUPITER, primer supercomputador exaescala de Europa, con 500 M€ de financiación.",
+        "fecha": "2025-09-05",
+        "fuente": "DEU-JUPITER"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "La JUPITER AI Factory abre el cómputo a start-ups, pymes, industria y sector público.",
+        "fecha": "2025",
+        "fuente": "DEU-JUPITER-AIF"
+      },
+      {
+        "pilar": "P4",
+        "hecho": "La Hightech Agenda Deutschland fija la meta de que el 10 % de la producción económica se base en IA al 2030.",
+        "fecha": "2025",
+        "fuente": "DEU-HTAD-KI"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "El gobierno busca atraer al menos una AI Gigafactory europea, con operación prevista desde mediados de 2027.",
+        "fecha": "2025",
+        "fuente": "DEU-HTAD-KI"
+      },
+      {
+        "pilar": "P3",
+        "hecho": "La agenda prioriza estándares abiertos, modelos de código abierto y datos de entrenamiento abiertos para la soberanía tecnológica.",
+        "fecha": "2025",
+        "fuente": "DEU-HTAD-KI"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "Alemania es 6.ª en el GAIRI 2025.",
+        "fecha": "2026-05",
+        "fuente": "GLOBAL-GAIRI-2025"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "Alemania es miembro del GPAI.",
+        "fecha": "2024-07",
+        "fuente": "GLOBAL-GPAI"
+      }
+    ],
+    "indices": [
+      {
+        "indice": "Government AI Readiness Index 2025 (Oxford Insights, versión mayo 2026)",
+        "valor": "—",
+        "rango": "6.º de 195",
+        "fuente": "GLOBAL-GAIRI-2025"
+      }
+    ],
+    "niveles": {
+      "P1": 5,
+      "P2": 4,
+      "P3": 4,
+      "P4": 4,
+      "P5": 4,
+      "P6": 4,
+      "P7": 5
+    },
+    "justificacion": {
+      "P1": "JUPITER es el sistema más potente de Europa para IA.",
+      "P2": "Aplica el marco de datos de la UE.",
+      "P3": "Apuesta por modelos y datos abiertos; desarrollo y difusión de 66,24 en el GAIRI.",
+      "P4": "Tiene una agenda con metas cuantificadas al 2030.",
+      "P5": "Su resiliencia en el GAIRI es 73,37.",
+      "P6": "Tiene adopción pública de 82,89 en el GAIRI y metas de adopción en pymes.",
+      "P7": "Es miembro del GPAI y actor central de EuroHPC."
+    }
+  },
+  "ITA": {
+    "nombre": "Italia",
+    "hechos": [
+      {
+        "pilar": "P4",
+        "hecho": "Italia publicó la Ley 132/2025, primera ley nacional general de IA alineada con el AI Act.",
+        "fecha": "2025-09-25",
+        "fuente": "ITA-LEGGE-132-2025"
+      },
+      {
+        "pilar": "P5",
+        "hecho": "La ley designa a AgID y a la Agencia de Ciberseguridad Nacional (ACN) como autoridades nacionales de IA.",
+        "fecha": "2025-09-25",
+        "fuente": "ITA-LEGGE-132-2025"
+      },
+      {
+        "pilar": "P4",
+        "hecho": "La Estrategia Italiana de IA 2024-2026 organiza acciones en investigación, administración pública, empresas y formación.",
+        "fecha": "2024-07-22",
+        "fuente": "ITA-STRATEGIA-IA-2024-2026"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "La AI Factory IT4LIA, centrada en el supercomputador Leonardo (Bolonia), presta cómputo a pymes y start-ups desde abril de 2025.",
+        "fecha": "s.f.",
+        "fuente": "ITA-IT4LIA"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "Italia es 25.ª en el GAIRI 2025.",
+        "fecha": "2026-05",
+        "fuente": "GLOBAL-GAIRI-2025"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "Italia es miembro del GPAI.",
+        "fecha": "2024-07",
+        "fuente": "GLOBAL-GPAI"
+      }
+    ],
+    "indices": [
+      {
+        "indice": "Government AI Readiness Index 2025 (Oxford Insights, versión mayo 2026)",
+        "valor": "—",
+        "rango": "25.º de 195",
+        "fuente": "GLOBAL-GAIRI-2025"
+      }
+    ],
+    "niveles": {
+      "P1": 4,
+      "P2": 4,
+      "P3": 3,
+      "P4": 4,
+      "P5": 4,
+      "P6": 3,
+      "P7": 4
+    },
+    "justificacion": {
+      "P1": "Leonardo e IT4LIA aportan cómputo de primer nivel.",
+      "P2": "Aplica el marco de datos de la UE.",
+      "P3": "La estrategia cubre investigación y formación, sin modelo nacional verificado.",
+      "P4": "Tiene ley nacional de IA y estrategia vigente.",
+      "P5": "La ACN es autoridad de IA.",
+      "P6": "Su capacidad de política en el GAIRI es 69,50 y su adopción pública 70,24.",
+      "P7": "Es miembro del GPAI y de EuroHPC."
+    }
+  },
+  "PRT": {
+    "nombre": "Portugal",
+    "hechos": [
+      {
+        "pilar": "P4",
+        "hecho": "Portugal lanzó la Agenda Nacional de IA con más de 400 M€ hasta 2030.",
+        "fecha": "2025",
+        "fuente": "PRT-ANIA"
+      },
+      {
+        "pilar": "P4",
+        "hecho": "La RCM 214/2025 incluye la ANIA en la Estrategia Digital Nacional, con cuatro pilares y más de 30 iniciativas para 2026-2027.",
+        "fecha": "2025-12-29",
+        "fuente": "PRT-RCM-214-2025"
+      },
+      {
+        "pilar": "P3",
+        "hecho": "En julio de 2026 presentó AMALIA, primer modelo abierto en portugués europeo.",
+        "fecha": "2026-07-01",
+        "fuente": "PRT-AMALIA"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "AMALIA se entrenó en Deucalion, MareNostrum 5 e infraestructura EuroHPC.",
+        "fecha": "2026-07-01",
+        "fuente": "PRT-AMALIA"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "La ANIA reserva 25 M€ a la administración pública e incluye un centro de excelencia de IA.",
+        "fecha": "2025",
+        "fuente": "PRT-ANIA"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "Portugal es 28.º en el GAIRI 2025.",
+        "fecha": "2026-05",
+        "fuente": "GLOBAL-GAIRI-2025"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "Portugal es miembro del GPAI.",
+        "fecha": "2024-07",
+        "fuente": "GLOBAL-GPAI"
+      }
+    ],
+    "indices": [
+      {
+        "indice": "Government AI Readiness Index 2025 (Oxford Insights, versión mayo 2026)",
+        "valor": "—",
+        "rango": "28.º de 195",
+        "fuente": "GLOBAL-GAIRI-2025"
+      }
+    ],
+    "niveles": {
+      "P1": 3,
+      "P2": 4,
+      "P3": 3,
+      "P4": 3,
+      "P5": 3,
+      "P6": 3,
+      "P7": 4
+    },
+    "justificacion": {
+      "P1": "Deucalion es modesto y Portugal depende de recursos compartidos de EuroHPC y el BSC.",
+      "P2": "Aplica el marco de datos de la UE.",
+      "P3": "AMALIA es un modelo nacional abierto en sus primeras etapas.",
+      "P4": "La agenda es reciente y su ejecución se prevé para 2026-2027.",
+      "P5": "Su resiliencia en el GAIRI es 69,68.",
+      "P6": "Tiene un presupuesto acotado para el sector público.",
+      "P7": "Es miembro del GPAI y participa en EuroHPC."
+    }
+  },
+  "EU": {
+    "nombre": "Unión Europea (nivel bloque)",
+    "hechos": [
+      {
+        "pilar": "P4",
+        "hecho": "El Reglamento (UE) 2024/1689 (AI Act) establece un marco uniforme basado en riesgos y crea la Oficina de IA.",
+        "fecha": "2024-07-12",
+        "fuente": "EU-AI-ACT"
+      },
+      {
+        "pilar": "P2",
+        "hecho": "La UE combina el RGPD, la Ley de Gobernanza de Datos (aplicable desde 2023) y la Data Act (aplicable desde septiembre de 2025).",
+        "fecha": "2025-09-12",
+        "fuente": "EU-DATA-ACT"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "La red de AI Factories suma 19 fábricas y 13 antenas y al menos 9 nuevos supercomputadores optimizados para IA.",
+        "fecha": "2025",
+        "fuente": "EU-AI-FACTORIES"
+      },
+      {
+        "pilar": "P1",
+        "hecho": "Las AI Gigafactories tendrían unos 100 000 chips cada una; InvestAI busca movilizar 20 000 M€.",
+        "fecha": "2026",
+        "fuente": "EU-AI-GIGAFACTORIES"
+      },
+      {
+        "pilar": "P5",
+        "hecho": "NIS2 armoniza la ciberseguridad de sectores críticos, con transposición hasta octubre de 2024.",
+        "fecha": "2022-12-27",
+        "fuente": "EU-NIS2"
+      },
+      {
+        "pilar": "P5",
+        "hecho": "La Ley Europea de Chips refuerza la cadena de semiconductores mediante Chips for Europe.",
+        "fecha": "2023-09",
+        "fuente": "EU-CHIPS-ACT"
+      },
+      {
+        "pilar": "P6",
+        "hecho": "El AI Continent Action Plan (abril de 2025) articula cómputo, datos, talento y adopción.",
+        "fecha": "2025-04-09",
+        "fuente": "EU-AI-CONTINENT"
+      },
+      {
+        "pilar": "P2",
+        "hecho": "Gaia-X ofrece un marco de confianza para espacios de datos federados.",
+        "fecha": "2021",
+        "fuente": "EU-GAIAX"
+      },
+      {
+        "pilar": "P7",
+        "hecho": "La UE es miembro del GPAI.",
+        "fecha": "2024-07",
+        "fuente": "GLOBAL-GPAI"
+      }
+    ],
+    "indices": [],
+    "niveles": {
+      "P1": 4,
+      "P2": 5,
+      "P3": 3,
+      "P4": 5,
+      "P5": 4,
+      "P6": 3,
+      "P7": 4
+    },
+    "justificacion": {
+      "P1": "Tiene una red de cómputo a escala continental, con gigafactorías aún en convocatoria.",
+      "P2": "Es el marco de datos más completo del mundo.",
+      "P3": "El talento y los modelos dependen sobre todo de los Estados miembros.",
+      "P4": "El AI Act es la referencia regulatoria global.",
+      "P5": "NIS2 y la Ley de Chips existen, pero persiste la dependencia de GPU y nube extranjeras.",
+      "P6": "El plan de adopción es reciente.",
+      "P7": "Coopera en el GPAI y con ALC, por ejemplo en la Alianza Digital UE-ALC."
+    }
+  }
+}
