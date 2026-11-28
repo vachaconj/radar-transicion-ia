@@ -1,12 +1,12 @@
 {
- "generado": "2026-11-28T17:47:52+00:00",
+ "generado": "2026-11-28T17:55:56+00:00",
  "fuente": "api.github.com",
  "orgs": [
   {
    "login": "anthropics",
    "nombre": "Anthropic",
    "repos_publicos": 118,
-   "seguidores": 101638,
+   "seguidores": 101641,
    "activos_7d": 26,
    "url": "https://github.com/anthropics"
   },
@@ -14,7 +14,7 @@
    "login": "openai",
    "nombre": "OpenAI",
    "repos_publicos": 281,
-   "seguidores": 145517,
+   "seguidores": 145519,
    "activos_7d": 23,
    "url": "https://github.com/openai"
   },
@@ -57,7 +57,7 @@
    "org": "anthropics",
    "nombre": "skills",
    "descripcion": "Public repository for Agent Skills",
-   "estrellas": 201843,
+   "estrellas": 201848,
    "forks": 23623,
    "lenguaje": "Python",
    "temas": [
@@ -73,8 +73,8 @@
    "org": "anthropics",
    "nombre": "claude-code",
    "descripcion": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows ",
-   "estrellas": 157385,
-   "forks": 25108,
+   "estrellas": 157384,
+   "forks": 25107,
    "lenguaje": "TypeScript",
    "temas": [],
    "creado": "2025-02-22",
@@ -119,7 +119,7 @@
    "org": "anthropics",
    "nombre": "financial-services",
    "descripcion": "",
-   "estrellas": 41568,
+   "estrellas": 41570,
    "forks": 5799,
    "lenguaje": "Python",
    "temas": [],
@@ -133,7 +133,7 @@
    "org": "anthropics",
    "nombre": "prompt-eng-interactive-tutorial",
    "descripcion": "Anthropic's Interactive Prompt Engineering Tutorial",
-   "estrellas": 39951,
+   "estrellas": 39952,
    "forks": 4465,
    "lenguaje": "Jupyter Notebook",
    "temas": [],
@@ -217,7 +217,7 @@
    "org": "anthropics",
    "nombre": "defending-code-reference-harness",
    "descripcion": "Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize",
-   "estrellas": 7810,
+   "estrellas": 7809,
    "forks": 651,
    "lenguaje": "Python",
    "temas": [
@@ -247,7 +247,7 @@
    "org": "anthropics",
    "nombre": "claude-code-security-review",
    "descripcion": "An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities.",
-   "estrellas": 7179,
+   "estrellas": 7180,
    "forks": 821,
    "lenguaje": "Python",
    "temas": [],
@@ -644,7 +644,7 @@
    "org": "openai",
    "nombre": "whisper",
    "descripcion": "Robust Speech Recognition via Large-Scale Weak Supervision",
-   "estrellas": 113641,
+   "estrellas": 113642,
    "forks": 13765,
    "lenguaje": "Python",
    "temas": [],
@@ -709,7 +709,7 @@
    "nombre": "openai-python",
    "descripcion": "The official Python library for the OpenAI API",
    "estrellas": 32268,
-   "forks": 5790,
+   "forks": 5791,
    "lenguaje": "Python",
    "temas": [
     "openai",
@@ -1088,7 +1088,7 @@
     "typescript"
    ],
    "creado": "2025-05-31",
-   "push": "2026-11-28T17:47:01",
+   "push": "2026-11-28T17:53:24",
    "url": "https://github.com/openai/openai-agents-js",
    "issues": 75
   },
@@ -1285,7 +1285,7 @@
    "org": "google-deepmind",
    "nombre": "alphafold",
    "descripcion": "Open source code for AlphaFold 2.",
-   "estrellas": 14960,
+   "estrellas": 14961,
    "forks": 2963,
    "lenguaje": "Python",
    "temas": [],
@@ -1405,7 +1405,7 @@
    "nombre": "open_spiel",
    "descripcion": "OpenSpiel is a collection of environments and algorithms for research in general reinforcement learning and search/planning in games.",
    "estrellas": 5625,
-   "forks": 1223,
+   "forks": 1222,
    "lenguaje": "Python",
    "temas": [
     "cpp",
@@ -1912,7 +1912,7 @@
    "org": "NVIDIA",
    "nombre": "SkillSpector",
    "descripcion": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills befo",
-   "estrellas": 28038,
+   "estrellas": 28039,
    "forks": 2518,
    "lenguaje": "Python",
    "temas": [
@@ -1990,21 +1990,21 @@
    "org": "NVIDIA",
    "nombre": "auto-ontology",
    "descripcion": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM ",
-   "estrellas": 16448,
+   "estrellas": 16458,
    "forks": 1479,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2026-04-27",
    "push": "2026-11-26T19:13:24",
    "url": "https://github.com/NVIDIA/auto-ontology",
-   "issues": 224
+   "issues": 225
   },
   {
    "id": "NVIDIA/TensorRT-LLM",
    "org": "NVIDIA",
    "nombre": "TensorRT-LLM",
    "descripcion": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT ",
-   "estrellas": 15152,
+   "estrellas": 15151,
    "forks": 2972,
    "lenguaje": "Python",
    "temas": [
@@ -2557,7 +2557,7 @@
    "org": "NVIDIA",
    "nombre": "cuda-python",
    "descripcion": "CUDA Python: Performance meets Productivity",
-   "estrellas": 3424,
+   "estrellas": 3423,
    "forks": 355,
    "lenguaje": "Cython",
    "temas": [],
@@ -2833,14 +2833,14 @@
    "creado": "2025-01-20",
    "push": "2026-11-26T16:23:20",
    "url": "https://github.com/modelcontextprotocol/java-sdk",
-   "issues": 285
+   "issues": 286
   },
   {
    "id": "modelcontextprotocol/ext-apps",
    "org": "modelcontextprotocol",
    "nombre": "ext-apps",
    "descripcion": "Official repo for spec & SDK of MCP Apps protocol - standard for UIs embedded AI chatbots, served by MCP servers",
-   "estrellas": 3169,
+   "estrellas": 3170,
    "forks": 448,
    "lenguaje": "TypeScript",
    "temas": [
@@ -2887,7 +2887,7 @@
    "creado": "2025-07-15",
    "push": "2026-11-27T14:01:53",
    "url": "https://github.com/modelcontextprotocol/php-sdk",
-   "issues": 61
+   "issues": 62
   },
   {
    "id": "modelcontextprotocol/swift-sdk",
@@ -2904,7 +2904,7 @@
    "creado": "2025-02-05",
    "push": "2026-11-28T17:01:40",
    "url": "https://github.com/modelcontextprotocol/swift-sdk",
-   "issues": 105
+   "issues": 106
   },
   {
    "id": "modelcontextprotocol/kotlin-sdk",
@@ -2921,7 +2921,7 @@
    "creado": "2024-12-16",
    "push": "2026-11-27T15:58:14",
    "url": "https://github.com/modelcontextprotocol/kotlin-sdk",
-   "issues": 131
+   "issues": 132
   },
   {
    "id": "modelcontextprotocol/quickstart-resources",
