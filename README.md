@@ -27,6 +27,7 @@ Se actualiza solo cada día con GitHub Actions y se publica en GitHub Pages.
 - Benchmark y criterios de diseño en [DISENO_VISUAL.md](DISENO_VISUAL.md).
 - **Máquina del tiempo**: el radar 3D recorre los trimestres desde 2018, con hitos marcados y su fuente.
 - **Modo presentación**: láminas para clientes (país frente a EE. UU. y China, brechas, sector, casos, hoja de ruta y fuentes), con exportación a PDF y PNG.
+- **Mapas**: soberanía IA por país (ESIA o por pilar), casos por país y matriz sector × autonomía.
 
 ## Fuentes
 FRED (St. Louis Fed), Epoch AI (METR, ECI, benchmarks, modelos, hardware, centros de datos), Our World in Data,

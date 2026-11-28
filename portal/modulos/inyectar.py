@@ -10,13 +10,13 @@ def rep(a,bb,n=1):
     global s
     assert s.count(a)>=1,a[:80]
     s=s.replace(a,bb,n)
-rep("</style>", (aqui/"radar.css").read_text(encoding="utf-8")+(aqui/"consultoria.css").read_text(encoding="utf-8")+(aqui/"exp.css").read_text(encoding="utf-8")+(aqui/"pres.css").read_text(encoding="utf-8")+"</style>")
+rep("</style>", (aqui/"radar.css").read_text(encoding="utf-8")+(aqui/"consultoria.css").read_text(encoding="utf-8")+(aqui/"exp.css").read_text(encoding="utf-8")+(aqui/"pres.css").read_text(encoding="utf-8")+(aqui/"mapas.css").read_text(encoding="utf-8")+"</style>")
 rep('  <div class="grid pane" data-pane="aof">', (aqui/"exp.html").read_text(encoding="utf-8")+(aqui/"radar.html").read_text(encoding="utf-8")+(aqui/"consultoria.html").read_text(encoding="utf-8")+'  <div class="grid pane" data-pane="aof">')
-rep("/* ================= NAVEGACIÓN UNIFICADA", (aqui/"radar.js").read_text(encoding="utf-8")+(aqui/"consultoria.js").read_text(encoding="utf-8")+(aqui/"exp.js").read_text(encoding="utf-8")+(aqui/"pres.js").read_text(encoding="utf-8")+"/* ================= NAVEGACIÓN UNIFICADA")
+rep("/* ================= NAVEGACIÓN UNIFICADA", (aqui/"radar.js").read_text(encoding="utf-8")+(aqui/"consultoria.js").read_text(encoding="utf-8")+(aqui/"exp.js").read_text(encoding="utf-8")+(aqui/"mapas.js").read_text(encoding="utf-8")+(aqui/"pres.js").read_text(encoding="utf-8")+"/* ================= NAVEGACIÓN UNIFICADA")
 rep('const TABS=[["aof","Framework AOF"]','const TABS=[["inicio","Observatorio"],["radar","Radar"],["soberania","Soberanía IA"],["casos","Casos por sector"],["biblioteca","Biblioteca"],["aof","Framework AOF"]')
 rep('if(!TABS.some(x=>x[0]===t))t="aof";','if(!TABS.some(x=>x[0]===t))t="inicio";')
 rep('(location.hash.slice(1)||"aof")','(location.hash.slice(1)||"inicio")')
-rep('ai2027(D); aof(D); nav(D);','ai2027(D); radar(D); consultoria(D); aof(D); nav(D); experiencia(D); presentacion(D);')
+rep('ai2027(D); aof(D); nav(D);','ai2027(D); radar(D); consultoria(D); aof(D); nav(D); mapas(D); experiencia(D); presentacion(D);')
 rep('const tiles=[["Repos vigilados"','const tiles=[["Índice ITA",K.ita||0,"ritmo de la transición",1],["Casos documentados",K.casos||0,"bitácora por sector, con fuente"],["Repos vigilados"')
 rep('<title>AOF · ADN Centro de Mando</title>','<title>AOF · ADN Radar</title>')
 rep('<p>FRAMEWORK AGÉNTICO + CENTRO DE MANDO VIVO</p>','<p>RADAR DE LA TRANSICIÓN · FRAMEWORK AGÉNTICO · CENTRO DE MANDO VIVO</p>')
