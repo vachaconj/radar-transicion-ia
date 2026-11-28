@@ -60,7 +60,7 @@ function xLoop(host,frame){let vis=false,last=performance.now(),raf=0;
 function xRadar3D(host,R,opt={}){const T=THREE,SEC=Object.keys(R.sectores),n=SEC.length,span=2*Math.PI/n,a0=-Math.PI/2-span/2,RAD=10;
   const CAPCOL={"IA":css("--herramientas"),"Economía":css("--infra"),"Civilización":css("--experiencia")};
   const rad=s=>(100-Math.max(0,Math.min(100,s)))/100*RAD,P=(r,a,y=0)=>new T.Vector3(r*Math.cos(a),y,r*Math.sin(a));
-  const ren=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:"high-performance"});ren.setPixelRatio(Math.min(2,devicePixelRatio||1));host.appendChild(ren.domElement);host.classList.add("grab");
+  const ren=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:"high-performance",preserveDrawingBuffer:true});ren.setPixelRatio(Math.min(2,devicePixelRatio||1));host.appendChild(ren.domElement);host.classList.add("grab");
   const sc=new T.Scene();sc.fog=new T.FogExp2(0x070a10,.016);const cam=new T.PerspectiveCamera(opt.fov||40,1,.1,500);
   sc.add(new T.AmbientLight(0xffffff,.55));const dl=new T.DirectionalLight(0xffffff,.85);dl.position.set(12,26,8);sc.add(dl);const pl=new T.PointLight(0xffd34d,1.4,26);pl.position.set(0,3,0);sc.add(pl);
   const halo=xHalo(T),G=new T.Group();sc.add(G);
@@ -77,7 +77,7 @@ function xRadar3D(host,R,opt={}){const T=THREE,SEC=Object.keys(R.sectores),n=SEC
   SEC.forEach((k,j)=>{const a=a0+j*span,s=R.sectores[k];
     if(j%2===0)G.add(new T.Mesh(fan(0,RAD,a,a+span,16),new T.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.022,side:T.DoubleSide,depthWrite:false})));
     G.add(new T.Line(new T.BufferGeometry().setFromPoints([P(0,a,.02),P(RAD+.4,a,.02)]),new T.LineBasicMaterial({color:0x2a3646,transparent:true,opacity:.9})));
-    const lb=xTxt(T,s.nombre,s.score==null?"—":xnf(s.score,0)+" · "+xanillo(s.score).toLowerCase(),{h:opt.compact?.034:.03,c2:xscol(s.score),fijo:true});lb.position.copy(P(RAD+1.7,a+span/2,.6));G.add(lb);labels.push(lb);});
+    const lb=xTxt(T,s.nombre,s.score==null?"—":xnf(s.score,0)+" · "+xanillo(s.score).toLowerCase(),{h:opt.compact?.034:.03,c2:xscol(s.score),fijo:true});lb.position.copy(P(RAD+1.7,a+span/2,.6));G.add(lb);labels.push({lb,k,a});});
   // núcleo
   const core=new T.Mesh(new T.SphereGeometry(.32,24,16),new T.MeshBasicMaterial({color:0xffd34d}));core.position.y=.3;G.add(core);
   const coreH=new T.Sprite(new T.SpriteMaterial({map:halo,color:0xffd34d,transparent:true,blending:T.AdditiveBlending,depthWrite:false,opacity:.9}));coreH.scale.set(3.2,3.2,1);coreH.position.y=.3;G.add(coreH);
@@ -101,7 +101,7 @@ function xRadar3D(host,R,opt={}){const T=THREE,SEC=Object.keys(R.sectores),n=SEC
     const foot=new T.Mesh(new T.CircleGeometry(.42,24).rotateX(-Math.PI/2),new T.MeshBasicMaterial({color:col,transparent:true,opacity:.18,depthWrite:false}));foot.position.copy(base).setY(.025);G.add(foot);
     let trail=null;if(i.antes!=null&&Math.abs(i.antes-i.score)>.5){const g=new T.BufferGeometry().setFromPoints([P(rad(i.antes),a,.04),P(r,a,.04)]);trail=new T.Line(g,new T.LineBasicMaterial({color:0xffffff,transparent:true,opacity:.35}));G.add(trail);
       const gh=new T.Mesh(new T.RingGeometry(.1,.16,16).rotateX(-Math.PI/2),new T.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.45,side:T.DoubleSide}));gh.position.copy(P(rad(i.antes),a,.045));G.add(gh);trail.userData.gh=gh;}
-    const o={i,a,h,m,cap,hs,foot,trail,base,k:pillars.length,vis:true,glow:0};m.userData.o=cap.userData.o=o;pillars.push(o);hit.push(m,cap);});});
+    const o={i,a,h,m,cap,hs,foot,trail,base,k:pillars.length,vis:true,glow:0,s:i.score,ts:i.score,pv:1};m.userData.o=cap.userData.o=o;pillars.push(o);hit.push(m,cap);});});
   const selRing=new T.Mesh(new T.RingGeometry(.55,.7,40).rotateX(-Math.PI/2),new T.MeshBasicMaterial({color:0xffd34d,transparent:true,opacity:.9,side:T.DoubleSide,depthWrite:false}));selRing.visible=false;selRing.position.y=.05;G.add(selRing);
   // cámara, tamaño, interacción
   const V={iso:[opt.r||29,Math.PI/2,.95],top:[opt.r?opt.r*.95:26,Math.PI/2,.09],side:[opt.r?opt.r*.9:25,Math.PI/2,1.36]};
@@ -110,9 +110,9 @@ function xRadar3D(host,R,opt={}){const T=THREE,SEC=Object.keys(R.sectores),n=SEC
   new ResizeObserver(size).observe(host);size();
   const tip=document.createElement("div");tip.className="x3tip";tip.hidden=true;host.appendChild(tip);
   const rc=new T.Raycaster(),mv=new T.Vector2();let hov=null,sel=null;
-  const pick=e=>{const b=ren.domElement.getBoundingClientRect();mv.set((e.clientX-b.left)/b.width*2-1,-(e.clientY-b.top)/b.height*2+1);rc.setFromCamera(mv,cam);const x=rc.intersectObjects(hit.filter(m=>m.userData.o.vis))[0];return x?x.object.userData.o:null;};
+  const pick=e=>{const b=ren.domElement.getBoundingClientRect();mv.set((e.clientX-b.left)/b.width*2-1,-(e.clientY-b.top)/b.height*2+1);rc.setFromCamera(mv,cam);const x=rc.intersectObjects(hit.filter(m=>m.userData.o.vis&&m.userData.o.pv>.3))[0];return x?x.object.userData.o:null;};
   ren.domElement.addEventListener("pointermove",e=>{if(orb.ptr.size&&orb.moved){tip.hidden=true;return;}const o=pick(e);hov=o;host.classList.toggle("hot",!!o);if(!o){tip.hidden=true;return;}const b=host.getBoundingClientRect(),i=o.i;
-    tip.hidden=false;tip.innerHTML=`<b>${esc(i.nombre)}</b>${esc(i.capa)} · ritmo <b style="display:inline;color:${xscol(i.score)}">${xnf(i.score,0)}</b> · ${esc(xanillo(i.score))}<br><span style="color:var(--dim)">${esc(i.fuente||"")}</span>`;
+    const sv=modoT?o.ts:i.score;tip.hidden=false;tip.innerHTML=`<b>${esc(i.nombre)}</b>${esc(i.capa)} · ritmo <b style="display:inline;color:${xscol(sv)}">${xnf(sv,0)}</b> · ${esc(xanillo(sv))}${modoT?` <span style="color:var(--signal)">(${esc(modoT)})</span>`:""}<br><span style="color:var(--dim)">${esc(i.fuente||"")}</span>`;
     tip.style.left=Math.min(e.clientX-b.left+14,b.width-270)+"px";tip.style.top=Math.min(e.clientY-b.top+14,b.height-80)+"px";});
   ren.domElement.addEventListener("pointerleave",()=>{tip.hidden=true;hov=null;});
   orb.onTap=e=>{const o=pick(e);select(o?o.i.id:null,true);};
@@ -122,18 +122,25 @@ function xRadar3D(host,R,opt={}){const T=THREE,SEC=Object.keys(R.sectores),n=SEC
     if(opt.onSelect&&fromUser!==false)opt.onSelect(o?o.i:null);}
   function filter(fn){pillars.forEach(o=>{o.vis=!fn||fn(o.i);const op=o.vis?1:.08;o.m.material.opacity=(o.i.sentido?.92:.55)*op;o.cap.material.opacity=op;o.hs.material.opacity=.55*op;o.foot.material.opacity=.18*op;if(o.trail){o.trail.material.opacity=.35*op;o.trail.userData.gh.material.opacity=.45*op;}});}
   function view(v){const x=V[v]||V.iso;orb.fly(new T.Vector3(0,1,0),x[0],null,x[2]);}
+  // máquina del tiempo: puntuaciones de otra fecha (null = hoy)
+  let modoT=null;
+  function setSectores(m){labels.forEach(L=>{const s=R.sectores[L.k],v=m?m[L.k]:s.score;const nl=xTxt(T,s.nombre,v==null?"—":xnf(v,0)+" · "+xanillo(v).toLowerCase(),{h:opt.compact?.034:.03,c2:xscol(v),fijo:true});nl.position.copy(L.lb.position);G.remove(L.lb);L.lb.material.map.dispose();L.lb.material.dispose();G.add(nl);L.lb=nl;});}
+  function setScores(map,etiqueta,secs){setSectores(map?secs||{}:null);modoT=map?etiqueta||"histórico":null;pillars.forEach(o=>{o.ts=map?(map[o.i.id]??null):o.i.score;if(o.trail){o.trail.visible=!map;o.trail.userData.gh.visible=!map;}});}
   // animación
   let t0=null,sw=0;
   const L=xLoop(host,(dt,t)=>{if(t0==null)t0=t;const e=t-t0;
     if(!RM){sw=(sw+dt*.00075)%(2*Math.PI);swU.uA.value=sw;}
-    pillars.forEach(o=>{const k=RM?1:Math.min(1,Math.max(0,(e-250-o.k*28)/900)),ease=1-Math.pow(1-k,3),hh=Math.max(.001,o.h*ease);
-      o.m.scale.y=hh;o.cap.position.y=hh+.05;o.hs.position.set(o.base.x,hh+.05,o.base.z);
+    const kk=RM?1:1-Math.exp(-dt/160);
+    pillars.forEach(o=>{if(o.ts!=null){o.s+=(o.ts-o.s)*kk;o.pv+=(1-o.pv)*kk;}else o.pv+=(0-o.pv)*kk;
+      o.h=.35+o.s/100*6.2;o.base.copy(P(rad(o.s),o.a));o.m.position.copy(o.base);o.foot.position.set(o.base.x,.025,o.base.z);
+      const k=RM?1:Math.min(1,Math.max(0,(e-250-o.k*28)/900)),ease=1-Math.pow(1-k,3),hh=Math.max(.001,o.h*ease*o.pv);
+      o.m.scale.y=hh;o.cap.position.set(o.base.x,hh+.05,o.base.z);o.cap.scale.setScalar(Math.max(.01,o.pv));o.hs.position.set(o.base.x,hh+.05,o.base.z);o.foot.visible=o.pv>.1;
       let d=((sw-o.a)%(2*Math.PI)+4*Math.PI)%(2*Math.PI);const g=RM?0:Math.exp(-d*5);o.glow=Math.max(g,o.glow*.94);
-      const hl=(o===hov||o===sel)?1:0;o.m.material.emissiveIntensity=.3+o.glow*1.1+hl*.6;const s=1.2+o.glow*1.6+hl*1.2;o.hs.scale.set(s,s,1);});
-    if(selRing.visible){const s=1+.15*Math.sin(t/250);selRing.scale.set(s,1,s);}
+      const hl=(o===hov||o===sel)?1:0;o.m.material.emissiveIntensity=.3+o.glow*1.1+hl*.6;const s=(1.2+o.glow*1.6+hl*1.2)*Math.max(.01,o.pv);o.hs.scale.set(s,s,1);});
+    if(selRing.visible&&sel){const s=1+.15*Math.sin(t/250);selRing.scale.set(s,1,s);selRing.position.set(sel.base.x,.05,sel.base.z);}
     coreH.material.opacity=.7+.25*Math.sin(t/600);
     orb.update(dt);ren.render(sc,cam);});
-  const api={select,filter,view,orb,kick:L.kick,toggleAuto(v){orb.auto=v&&!RM;},zoom:f=>orb.zoom(f)};
+  const api={select,filter,view,orb,setScores,setSectores,kick:L.kick,toggleAuto(v){orb.auto=v&&!RM;},zoom:f=>orb.zoom(f)};
   return api;}
 
 /* ================= GRAFO ADN 3D (fuerzas en 3D) ================= */
@@ -142,7 +149,7 @@ function xGraph3D(host,D,opt={}){const T=THREE,GC=g=>css("--"+g)||"#ffffff";
   const L=D.enlaces.map(e=>[by[e[0]],by[e[1]],e[2]]).filter(e=>e[0]&&e[1]);const adj={};L.forEach(([a,b])=>{(adj[a.id]||=new Set()).add(b.id);(adj[b.id]||=new Set()).add(a.id);});
   const grupos=Object.keys(D.grupos||{});N.forEach(n=>{const gi=Math.max(0,grupos.indexOf(n.grupo)),ga=gi/grupos.length*2*Math.PI,r=20+Math.random()*8,k=n.k*3;X[k]=r*Math.cos(ga)+(Math.random()-.5)*10;X[k+1]=(Math.random()-.5)*18;X[k+2]=r*Math.sin(ga)+(Math.random()-.5)*10;});
   const LK=L.map(([a,b])=>[a.k*3,b.k*3]),pos=n=>new T.Vector3(X[n.k*3],X[n.k*3+1],X[n.k*3+2]);
-  const ren=new T.WebGLRenderer({antialias:true,alpha:true});ren.setPixelRatio(Math.min(2,devicePixelRatio||1));host.appendChild(ren.domElement);host.classList.add("grab");
+  const ren=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});ren.setPixelRatio(Math.min(2,devicePixelRatio||1));host.appendChild(ren.domElement);host.classList.add("grab");
   const sc=new T.Scene();sc.fog=new T.FogExp2(0x070a10,.008);const cam=new T.PerspectiveCamera(45,1,.1,800);
   sc.add(new T.AmbientLight(0xffffff,.6));const dl=new T.DirectionalLight(0xffffff,.8);dl.position.set(30,60,40);sc.add(dl);
   const im=new T.InstancedMesh(new T.SphereGeometry(1,14,10),new T.MeshPhongMaterial({shininess:70}),N.length);const base=[],dim=new T.Color(0x1b2433),tmp=new T.Object3D();
@@ -188,6 +195,15 @@ function xGraph3D(host,D,opt={}){const T=THREE,GC=g=>css("--"+g)||"#ffffff";
   return {select};}
 
 /* ================= EXPERIENCIA: barra, capas, buscador, recorrido, zoom ================= */
+const XHITOS=[
+  ["2022-11-30","OpenAI lanza ChatGPT","La IA generativa llega al gran público.","https://openai.com/index/chatgpt/"],
+  ["2023-03-14","GPT-4","Salto de capacidad en razonamiento y exámenes profesionales.","https://openai.com/index/gpt-4-research/"],
+  ["2024-08-01","Entra en vigor el AI Act de la UE","Primera ley integral de IA, por niveles de riesgo.","https://eur-lex.europa.eu/eli/reg/2024/1689/oj"],
+  ["2024-09-12","Modelos de razonamiento (OpenAI o1)","La IA empieza a «pensar» antes de responder.","https://openai.com/index/learning-to-reason-with-llms/"],
+  ["2025-01-22","DeepSeek-R1","Razonamiento de frontera con pesos abiertos desde China.","https://arxiv.org/abs/2501.12948"],
+  ["2025-07-23","Plan de Acción de IA de EE. UU.","Más de 90 acciones federales: innovación, infraestructura y diplomacia.","https://www.whitehouse.gov/articles/2025/07/white-house-unveils-americas-ai-action-plan/"],
+  ["2025-08-26","China lanza la acción «IA+»","Meta de penetración de agentes y terminales inteligentes.","https://www.gov.cn/zhengce/content/202508/content_7037861.htm"],
+  ["2026-06-23","LineShine (China), n.º 1 del TOP500","Primer superordenador chino en liderar desde 2017, con chips propios.","https://top500.org/lists/top500/2026/06/"]];
 function experiencia(D){
   const R=D.radar,C=D.consultoria||{},wrap=$(".wrap");
   // ---- barra superior
@@ -253,10 +269,14 @@ function experiencia(D){
       <div class="row">${u?`<a class="xbtn" href="${esc(u)}" target="_blank" rel="noopener">Fuente: ${esc(i.fuente)} ↗</a>`:""}<button class="xbtn pri" data-rs="${esc(i.id)}">Ver en el radar →</button></div>`;
     c.classList.add("on");c.querySelector(".x").onclick=()=>{r3&&r3.select(null,false);card(null);};c.querySelector("[data-rs]").onclick=()=>window.RADARsel(i.id);}
   function portada(){if(pinit){r3&&r3.kick();return;}pinit=true;if(!R)return;
-    const v=R.ita.valor;$("#xita").innerHTML=`<span class="v" style="color:${xscol(v)}">${xnf(v,1)}</span><span class="e" style="color:${xscol(v)}">${esc(xanillo(v))}</span><span class="d">Índice de Transición Agéntica · hace 3 meses ${xnf(R.ita.antes,1)} · hace 12 meses ${xnf(R.ita.hace12m,1)}</span>`;
+    const v=R.ita.valor;const hudHoy=()=>{$("#xita").innerHTML=`<span class="v" style="color:${xscol(v)}">${xnf(v,1)}</span><span class="e" style="color:${xscol(v)}">${esc(xanillo(v))}</span><span class="d">Índice de Transición Agéntica · hace 3 meses ${xnf(R.ita.antes,1)} · hace 12 meses ${xnf(R.ita.hace12m,1)}</span>`;};hudHoy();
     const CC={"IA":"--herramientas","Economía":"--infra","Civilización":"--experiencia"};
     $("#xcaps").innerHTML=Object.entries(R.capas).map(([k,c])=>`<div class="xh-cap" style="--c:var(${CC[k]})"><span>${esc(k)}</span><span class="bar"><i style="width:0"></i><u style="left:${c.antes||0}%"></u></span><b style="color:${xscol(c.score)}">${xnf(c.score,1)}</b></div>`).join("");
-    setTimeout(()=>$("#xcaps").querySelectorAll(".bar i").forEach((b,j)=>b.style.width=(Object.values(R.capas)[j].score||0)+"%"),120);
+    const capsHoy=()=>$("#xcaps").querySelectorAll(".xh-cap").forEach((c,j)=>{const sc=Object.values(R.capas)[j].score;c.querySelector(".bar i").style.width=(sc||0)+"%";c.querySelector(":scope>b").textContent=xnf(sc,1);});setTimeout(capsHoy,120);
+    const trim=f=>`T${Math.ceil(+f.slice(5,7)/3)} ${f.slice(0,4)}`,H=R.historia||[],HI=R.historia_ind;
+    window.__xhud=k=>{if(k==null){hudHoy();capsHoy();return;}
+      const h=H[k],iv=h[1];$("#xita").innerHTML=`<span class="v" style="color:${xscol(iv)}">${xnf(iv,1)}</span><span class="e" style="color:${xscol(iv)}">${esc(xanillo(iv))}</span><span class="d">Índice de Transición Agéntica en <b style="color:var(--signal)">${trim(h[0])}</b> · hoy ${xnf(R.ita.valor,1)}</span>`;
+      const ks=Object.keys(R.capas),idx={"IA":2,"Economía":3,"Civilización":4};$("#xcaps").querySelectorAll(".xh-cap").forEach((c,j)=>{const val=h[idx[ks[j]]];c.querySelector(".bar i").style.width=(val||0)+"%";c.querySelector(":scope>b").textContent=xnf(val,1);});};
     $("#xhp").textContent=`Cada columna es uno de los ${R.indicadores.length} indicadores oficiales del radar. Cuanto más cerca del centro y más alta, más acelera; la estela en el suelo marca dónde estaba hace 3 meses. Arrastra para girar y toca una columna para ver su fuente.`;
     $("#xleg").innerHTML=Object.entries(CC).map(([k,c])=>`<span><i style="background:var(${c})"></i>${k}</span>`).join("")+`<span><i style="border:1px solid var(--dim)"></i>hueca = contexto, no entra al índice</span><span>— estela: hace 3 meses</span>`;
     const mov=R.indicadores.filter(i=>i.score!=null&&i.antes!=null).sort((a,b)=>Math.abs(b.score-b.antes)-Math.abs(a.score-a.antes)).slice(0,8);
@@ -267,8 +287,30 @@ function experiencia(D){
     const host=$("#x3d");x3dLoad().then(()=>{r3=xRadar3D(host,R,{onSelect:card,shift:.13});
       $("#xctl").innerHTML=`<button data-v="iso" aria-pressed="true">Perspectiva</button><button data-v="top">Cenital</button><button data-v="side">Perfil</button><button data-z="0.8" aria-label="Acercar">＋</button><button data-z="1.25" aria-label="Alejar">－</button><button data-a aria-pressed="${!RM}">Giro</button>`;
       $("#xctl").onclick=e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.v){r3.view(b.dataset.v);$("#xctl").querySelectorAll("[data-v]").forEach(x=>x.setAttribute("aria-pressed",x===b));}else if(b.dataset.z)r3.zoom(+b.dataset.z);else{const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);r3.toggleAuto(on);}};
+      if(H.length>2&&HI&&HI.s&&HI.s.length===H.length)maquina();
       const h=document.createElement("div");h.className="x3hint";h.textContent=matchMedia("(pointer:coarse)").matches?"Desliza en horizontal para girar · pellizca para acercar":"Arrastra para girar · Ctrl + rueda para acercar · clic en una columna";host.appendChild(h);setTimeout(()=>h.style.opacity=0,6000);
     }).catch(()=>{host.classList.add("x3off");host.innerHTML=`<div class="x3off" style="height:100%">La vista 3D necesita WebGL y la biblioteca three.js (cdnjs). <br>Abre el <a href="#radar" data-go="radar">radar 2D</a>.</div>`;});}
+  // ---- máquina del tiempo
+  function maquina(){const H=R.historia,HI=R.historia_ind,n=H.length,hud=window.__xhud,trim=f=>`T${Math.ceil(+f.slice(5,7)/3)} ${f.slice(0,4)}`;
+    const t0=Date.parse(H[0][0]),t1=Date.parse(H[n-1][0]),fr=f=>(Date.parse(f)-t0)/(t1-t0);
+    const el=document.createElement("div");el.className="xtime";el.setAttribute("aria-label","Máquina del tiempo del radar");
+    el.innerHTML=`<button class="xt-play" aria-label="Reproducir la historia">▶</button><div class="xt-track"><div class="xt-hitos">${XHITOS.map((h,j)=>fr(h[0])>=0&&fr(h[0])<=1?`<button data-h="${j}" style="left:${(fr(h[0])*100).toFixed(2)}%" title="${esc(h[0]+" · "+h[1])}" aria-label="${esc(h[1])}"></button>`:"").join("")}</div><input type="range" min="0" max="${n-1}" value="${n-1}" step="1" aria-label="Trimestre"><div class="xt-ej"><span>${H[0][0].slice(0,4)}</span><span>${H[n-1][0].slice(0,4)}</span></div></div><div class="xt-lbl"><b>Hoy</b><span>ITA ${xnf(R.ita.valor,1)}</span></div>`;
+    const call=document.createElement("div");call.className="xt-call";call.hidden=true;
+    $("#x3dsec").appendChild(el);$("#x3dsec").appendChild(call);
+    const rg=el.querySelector("input"),lbl=el.querySelector(".xt-lbl"),pb=el.querySelector(".xt-play");let k=n-1,tm=null,ultH=null;
+    function hito(k){if(k===n-1){call.hidden=true;ultH=null;return;}const a=k>0?Date.parse(H[k-1][0]):-1e15,b=Date.parse(H[k][0]);const hs=XHITOS.filter(h=>{const d=Date.parse(h[0]);return d>a&&d<=b;});
+      if(!hs.length)return;const h=hs[hs.length-1];if(ultH===h)return;ultH=h;const u=xsafe(h[3]);
+      call.hidden=false;call.innerHTML=`<small>${esc(h[0])} · hito</small><b>${esc(h[1])}</b><span>${esc(h[2])}</span>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">fuente ↗</a>`:""}`;call.classList.remove("pop");void call.offsetWidth;call.classList.add("pop");}
+    function ir(nk,user){k=Math.max(0,Math.min(n-1,nk));rg.value=k;const hoy=k===n-1;
+      r3.setScores(hoy?null:Object.fromEntries(HI.ids.map((id,j)=>[id,HI.s[k][j]])),trim(H[k][0]),H[k][5]);hud(hoy?null:k);
+      lbl.innerHTML=hoy?`<b>Hoy</b><span>ITA ${xnf(R.ita.valor,1)}</span>`:`<b>${trim(H[k][0])}</b><span>ITA ${xnf(H[k][1],1)}</span>`;el.classList.toggle("past",!hoy);hito(k);
+      el.querySelectorAll(".xt-hitos button").forEach(b=>b.classList.toggle("on",Date.parse(XHITOS[+b.dataset.h][0])<=Date.parse(H[k][0])));
+      if(user)parar();}
+    function parar(){if(tm){clearInterval(tm);tm=null;}pb.textContent="▶";pb.setAttribute("aria-label","Reproducir la historia");}
+    function play(){if(tm){parar();return;}if(k>=n-1)ir(0);ultH=null;pb.textContent="❚❚";pb.setAttribute("aria-label","Pausar");tm=setInterval(()=>{if(k>=n-1){parar();return;}ir(k+1);},RM?1500:850);}
+    pb.onclick=play;rg.oninput=()=>ir(+rg.value,true);
+    el.querySelectorAll(".xt-hitos button").forEach(b=>b.onclick=()=>{const d=Date.parse(XHITOS[+b.dataset.h][0]);let j=H.findIndex(x=>Date.parse(x[0])>=d);if(j<0)j=n-1;ultH=null;ir(j,true);});
+    ir(n-1);}
   // ---- radar R1: interruptor 3D/2D
   let r1done=false,r13=null;
   function r1(){if(r1done)return;r1done=true;const box=$("#rpolarbox");if(!box||!x3dOK())return;const ph=box.closest("section").querySelector(".ph");

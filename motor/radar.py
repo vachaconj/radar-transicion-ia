@@ -153,16 +153,20 @@ def main():
     _, _, ita_12 = agregar(hace12, sectores)
 
     # histórico trimestral reconstruido
-    historia = []
+    historia, hist_ind = [], []
+    ids_ind = [i["id"] for i in inds]
     y, q = 2018, 1
     while date(y, 3 * q, 1) <= HOY:
         t = (date(y + (q == 4), (3 * q) % 12 + 1, 1) - timedelta(days=1))
         t = min(t, HOY)
-        s_, c_, i_ = agregar(foto(t.toordinal()), sectores)
+        f_ = foto(t.toordinal())
+        s_, c_, i_ = agregar(f_, sectores)
+        hist_ind.append([(f_[k][1] or {}).get("score") for k in ids_ind])
         historia.append([t.isoformat(), i_, c_.get("IA"), c_.get("Economía"), c_.get("Civilización"), s_])
         y, q = (y + 1, 1) if q == 4 else (y, q + 1)
     if historia[-1][0] != HOY.isoformat():
         historia.append([HOY.isoformat(), ita, cap.get("IA"), cap.get("Economía"), cap.get("Civilización"), sec])
+        hist_ind.append([(ahora[k][1] or {}).get("score") for k in ids_ind])
 
     salida_ind = []
     for i in inds:
@@ -207,7 +211,7 @@ def main():
              "capas": {k: {"score": v, "antes": cap_a.get(k), "peso": PESOS[k]} for k, v in cap.items()},
              "sectores": {k: {"nombre": sectores[k][0], "capa": sectores[k][1], "score": sec.get(k), "antes": sec_a.get(k),
                               "accion": ACCION.get(k, "")} for k in sectores},
-             "pesos": PESOS, "anillos": [n for _, n in ANILLOS], "historia": historia, "indicadores": salida_ind,
+             "pesos": PESOS, "anillos": [n for _, n in ANILLOS], "historia": historia, "historia_ind": {"ids": ids_ind, "s": hist_ind}, "indicadores": salida_ind,
              "cadenas": cadenas, "contexto": contexto, "pais": S.get("pais"), "estado_fuentes": S.get("estado"),
              "metodologia": (__doc__ or "").split("Método (público y reproducible):")[-1].split("Entrada:")[0].strip()}
     radar["informe"] = informe(radar, G)

@@ -224,3 +224,27 @@ body.xz-open{overflow:hidden}
 #xkpis .kpi{border:1px solid var(--line2);border-radius:7px;background:var(--panel2)}
 .xr2 .vivo{margin-left:8px;max-width:38%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media (max-width:860px){.xr2 .vivo{display:none}}
+
+/* máquina del tiempo */
+.xtime{position:absolute;z-index:3;left:max(470px,34%);right:18px;bottom:58px;display:flex;align-items:center;gap:12px;padding:10px 14px;background:rgba(7,10,16,.78);backdrop-filter:blur(8px);border:1px solid var(--line2);border-radius:10px}
+.xtime.past{border-color:rgba(255,211,77,.55);box-shadow:0 0 24px -8px rgba(255,211,77,.5)}
+.xt-play{all:unset;cursor:pointer;width:34px;height:34px;flex:none;display:grid;place-items:center;border-radius:50%;background:var(--signal);color:#111;font-size:.8rem;font-weight:700}
+.xt-play:hover{filter:brightness(1.1)}
+.xt-track{position:relative;flex:1;min-width:0;padding-top:12px}
+.xt-track input{width:100%;margin:0;accent-color:var(--signal)}
+.xt-hitos{position:absolute;left:8px;right:8px;top:0;height:12px}
+.xt-hitos button{all:unset;cursor:pointer;position:absolute;top:0;width:9px;height:9px;margin-left:-4.5px;transform:rotate(45deg);background:var(--line2);border:1px solid var(--dim)}
+.xt-hitos button.on{background:var(--signal);border-color:var(--signal);box-shadow:0 0 8px var(--signal)}
+.xt-ej{display:flex;justify-content:space-between;font-size:.6rem;color:var(--faint)}
+.xt-lbl{flex:none;min-width:84px;text-align:right;display:flex;flex-direction:column}
+.xt-lbl b{font-family:var(--f-disp);font-size:1.05rem;color:var(--signal)}
+.xt-lbl span{font-size:.64rem;color:var(--dim)}
+.xt-call{position:absolute;z-index:4;right:18px;bottom:128px;width:min(340px,40%);background:rgba(8,12,18,.92);border:1px solid var(--signal);border-left-width:3px;border-radius:9px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;font-size:.7rem}
+.xt-call[hidden]{display:none}
+.xt-call small{color:var(--signal);letter-spacing:.1em}
+.xt-call b{font-family:var(--f-disp);font-size:.98rem}
+.xt-call span{color:#aebccb}
+.xt-call a{align-self:flex-start;margin-top:4px}
+.xt-call.pop{animation:xpop .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes xpop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (max-width:860px){.xtime{position:static;order:2;margin:10px 12px 0}.xt-call{position:static;order:2;width:auto;margin:8px 12px 0}}
