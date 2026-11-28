@@ -1,12 +1,12 @@
 {
- "generado": "2026-11-28T06:59:22+00:00",
+ "generado": "2026-11-28T07:12:32+00:00",
  "fuente": "api.github.com",
  "orgs": [
   {
    "login": "anthropics",
    "nombre": "Anthropic",
    "repos_publicos": 118,
-   "seguidores": 101508,
+   "seguidores": 101513,
    "activos_7d": 26,
    "url": "https://github.com/anthropics"
   },
@@ -14,7 +14,7 @@
    "login": "openai",
    "nombre": "OpenAI",
    "repos_publicos": 281,
-   "seguidores": 145462,
+   "seguidores": 145461,
    "activos_7d": 23,
    "url": "https://github.com/openai"
   },
@@ -57,8 +57,8 @@
    "org": "anthropics",
    "nombre": "skills",
    "descripcion": "Public repository for Agent Skills",
-   "estrellas": 201620,
-   "forks": 23598,
+   "estrellas": 201627,
+   "forks": 23597,
    "lenguaje": "Python",
    "temas": [
     "agent-skills"
@@ -80,14 +80,14 @@
    "creado": "2025-02-22",
    "push": "2026-11-27T10:13:55",
    "url": "https://github.com/anthropics/claude-code",
-   "issues": 16562
+   "issues": 16532
   },
   {
    "id": "anthropics/claude-cookbooks",
    "org": "anthropics",
    "nombre": "claude-cookbooks",
    "descripcion": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
-   "estrellas": 55353,
+   "estrellas": 55354,
    "forks": 6746,
    "lenguaje": "Jupyter Notebook",
    "temas": [],
@@ -101,7 +101,7 @@
    "org": "anthropics",
    "nombre": "claude-plugins-official",
    "descripcion": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-   "estrellas": 48495,
+   "estrellas": 48496,
    "forks": 5090,
    "lenguaje": "Python",
    "temas": [
@@ -133,7 +133,7 @@
    "org": "anthropics",
    "nombre": "prompt-eng-interactive-tutorial",
    "descripcion": "Anthropic's Interactive Prompt Engineering Tutorial",
-   "estrellas": 39933,
+   "estrellas": 39934,
    "forks": 4463,
    "lenguaje": "Jupyter Notebook",
    "temas": [],
@@ -147,7 +147,7 @@
    "org": "anthropics",
    "nombre": "knowledge-work-plugins",
    "descripcion": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
-   "estrellas": 37202,
+   "estrellas": 37203,
    "forks": 4137,
    "lenguaje": "Python",
    "temas": [],
@@ -175,7 +175,7 @@
    "org": "anthropics",
    "nombre": "claude-for-legal",
    "descripcion": "A suite of plugins for legal workflows",
-   "estrellas": 10117,
+   "estrellas": 10118,
    "forks": 1993,
    "lenguaje": "Python",
    "temas": [],
@@ -189,7 +189,7 @@
    "org": "anthropics",
    "nombre": "claude-code-action",
    "descripcion": "",
-   "estrellas": 10106,
+   "estrellas": 10107,
    "forks": 2306,
    "lenguaje": "TypeScript",
    "temas": [],
@@ -233,7 +233,7 @@
    "org": "anthropics",
    "nombre": "sandbox-runtime",
    "descripcion": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-   "estrellas": 7308,
+   "estrellas": 7309,
    "forks": 668,
    "lenguaje": "TypeScript",
    "temas": [],
@@ -402,7 +402,7 @@
    "nombre": "claude-agent-sdk-typescript",
    "descripcion": "",
    "estrellas": 1912,
-   "forks": 258,
+   "forks": 259,
    "lenguaje": "Shell",
    "temas": [],
    "creado": "2025-09-27",
@@ -513,7 +513,7 @@
    "org": "anthropics",
    "nombre": "claude-code-playground",
    "descripcion": "",
-   "estrellas": 964,
+   "estrellas": 965,
    "forks": 153,
    "lenguaje": "JavaScript",
    "temas": [],
@@ -637,7 +637,7 @@
    "creado": "2025-04-13",
    "push": "2026-11-28T06:14:08",
    "url": "https://github.com/openai/codex",
-   "issues": 28869
+   "issues": 28872
   },
   {
    "id": "openai/whisper",
@@ -670,7 +670,7 @@
    "creado": "2022-03-11",
    "push": "2026-11-25T01:37:26",
    "url": "https://github.com/openai/openai-cookbook",
-   "issues": 375
+   "issues": 377
   },
   {
    "id": "openai/codex-plugin-cc",
@@ -691,7 +691,7 @@
    "org": "openai",
    "nombre": "CLIP",
    "descripcion": "CLIP (Contrastive Language-Image Pretraining),  Predict the most relevant text snippet given an image",
-   "estrellas": 34676,
+   "estrellas": 34677,
    "forks": 4066,
    "lenguaje": "Jupyter Notebook",
    "temas": [
@@ -761,7 +761,7 @@
    "org": "openai",
    "nombre": "symphony",
    "descripcion": "Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents.",
-   "estrellas": 28193,
+   "estrellas": 28194,
    "forks": 2908,
    "lenguaje": "Elixir",
    "temas": [],
@@ -790,7 +790,7 @@
    "nombre": "gpt-oss",
    "descripcion": "gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI",
    "estrellas": 20573,
-   "forks": 2204,
+   "forks": 2203,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2025-06-23",
@@ -832,7 +832,7 @@
    "nombre": "math",
    "descripcion": "",
    "estrellas": 18577,
-   "forks": 2049,
+   "forks": 2048,
    "lenguaje": "Lean",
    "temas": [],
    "creado": "2026-10-06",
@@ -882,7 +882,7 @@
    "org": "openai",
    "nombre": "shap-e",
    "descripcion": "Generate 3D objects conditioned on text or images",
-   "estrellas": 12267,
+   "estrellas": 12268,
    "forks": 1077,
    "lenguaje": "Python",
    "temas": [],
@@ -1070,7 +1070,7 @@
    "creado": "2024-03-11",
    "push": "2026-04-15T17:10:05",
    "url": "https://github.com/openai/transformer-debugger",
-   "issues": 11
+   "issues": 17
   },
   {
    "id": "openai/openai-agents-js",
@@ -1272,7 +1272,7 @@
    "nombre": "deepmind-research",
    "descripcion": "This repository contains implementations and illustrative code to accompany DeepMind publications",
    "estrellas": 15312,
-   "forks": 2914,
+   "forks": 2913,
    "lenguaje": "Jupyter Notebook",
    "temas": [],
    "creado": "2019-01-15",
@@ -1846,7 +1846,7 @@
    "creado": "2025-05-12",
    "push": "2026-11-27T14:26:31",
    "url": "https://github.com/google-deepmind/formal-conjectures",
-   "issues": 2012
+   "issues": 2013
   },
   {
    "id": "google-deepmind/android_env",
@@ -1967,7 +1967,7 @@
     "transformers"
    ],
    "creado": "2019-03-21",
-   "push": "2026-11-28T06:24:15",
+   "push": "2026-11-28T07:02:03",
    "url": "https://github.com/NVIDIA/Megatron-LM",
    "issues": 2208
   },
@@ -1990,14 +1990,14 @@
    "org": "NVIDIA",
    "nombre": "auto-ontology",
    "descripcion": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM ",
-   "estrellas": 15946,
+   "estrellas": 15956,
    "forks": 1444,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2026-04-27",
    "push": "2026-11-26T19:13:24",
    "url": "https://github.com/NVIDIA/auto-ontology",
-   "issues": 205
+   "issues": 206
   },
   {
    "id": "NVIDIA/TensorRT-LLM",
@@ -2167,7 +2167,7 @@
    "creado": "2017-05-07",
    "push": "2026-11-28T05:01:13",
    "url": "https://github.com/NVIDIA/cudf",
-   "issues": 1464
+   "issues": 1465
   },
   {
    "id": "NVIDIA/cuda-samples",
@@ -2513,8 +2513,8 @@
    "org": "NVIDIA",
    "nombre": "TransformerEngine",
    "descripcion": "A library for accelerating Transformer models on NVIDIA GPUs, including using 8-bit and 4-bit floating point (FP8 and FP4) precision on Hopper, Ada and Blackwell GPUs, to provide better performance wi",
-   "estrellas": 3620,
-   "forks": 908,
+   "estrellas": 3621,
+   "forks": 909,
    "lenguaje": "Python",
    "temas": [
     "cuda",
@@ -2562,7 +2562,7 @@
    "lenguaje": "Cython",
    "temas": [],
    "creado": "2021-06-28",
-   "push": "2026-11-28T04:10:14",
+   "push": "2026-11-28T07:13:16",
    "url": "https://github.com/NVIDIA/cuda-python",
    "issues": 384
   },
@@ -3439,7 +3439,7 @@
    "org": "a2aproject",
    "nombre": "a2a-dotnet",
    "descripcion": "C#/.NET SDK for A2A Protocol",
-   "estrellas": 271,
+   "estrellas": 272,
    "forks": 74,
    "lenguaje": "C#",
    "temas": [],
@@ -3735,6 +3735,14 @@
    "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2"
   },
   {
+   "repo": "NVIDIA/cuda-python",
+   "org": "NVIDIA",
+   "tag": "v12.9.11",
+   "nombre": "Release v12.9.11",
+   "fecha": "2026-11-20T17:37:18",
+   "url": "https://github.com/NVIDIA/cuda-python/releases/tag/v12.9.11"
+  },
+  {
    "repo": "NVIDIA/TensorRT-LLM",
    "org": "NVIDIA",
    "tag": "v1.3.0",
@@ -3757,6 +3765,14 @@
    "nombre": "v1.11.0",
    "fecha": "2026-11-19T04:56:51",
    "url": "https://github.com/modelcontextprotocol/ruby-sdk/releases/tag/v1.11.0"
+  },
+  {
+   "repo": "NVIDIA/cuda-python",
+   "org": "NVIDIA",
+   "tag": "cuda-pathfinder-v1.9.1",
+   "nombre": "cuda-pathfinder v1.9.1",
+   "fecha": "2026-11-19T04:26:52",
+   "url": "https://github.com/NVIDIA/cuda-python/releases/tag/cuda-pathfinder-v1.9.1"
   },
   {
    "repo": "NVIDIA/TensorRT-LLM",
@@ -3783,14 +3799,6 @@
    "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.0.1"
   },
   {
-   "repo": "NVIDIA/cuda-rust",
-   "org": "NVIDIA",
-   "tag": "cuda-oxide/v0.4.0",
-   "nombre": "cuda-oxide v0.4.0",
-   "fecha": "2026-11-11T07:59:14",
-   "url": "https://github.com/NVIDIA/cuda-rust/releases/tag/cuda-oxide/v0.4.0"
-  },
-  {
    "repo": "google-deepmind/mujoco",
    "org": "google-deepmind",
    "tag": "4.0.0",
@@ -3805,14 +3813,6 @@
    "nombre": "v4.0.0",
    "fecha": "2026-11-06T15:32:49",
    "url": "https://github.com/google-deepmind/mujoco_warp/releases/tag/v4.0.0"
-  },
-  {
-   "repo": "NVIDIA/cuda-rust",
-   "org": "NVIDIA",
-   "tag": "cutile-rs/v0.5.0",
-   "nombre": "cuTile Rust 0.5.0",
-   "fecha": "2026-11-05T06:31:39",
-   "url": "https://github.com/NVIDIA/cuda-rust/releases/tag/cutile-rs/v0.5.0"
   },
   {
    "repo": "a2aproject/a2a-dotnet",
