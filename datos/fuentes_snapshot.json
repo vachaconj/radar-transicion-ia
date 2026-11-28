@@ -1,23 +1,23 @@
 {
- "generado": "2026-11-28T17:53:44+00:00",
+ "generado": "2026-11-28T18:55:32+00:00",
  "estado": {
   "Hugging Face Hub": {
    "ok": true,
    "items": 70,
-   "seg": 6.4,
-   "fecha": "2026-11-28T17:53:44+00:00"
+   "seg": 5.5,
+   "fecha": "2026-11-28T18:55:32+00:00"
   },
   "arXiv": {
    "ok": true,
    "items": 50,
-   "seg": 0.2,
-   "fecha": "2026-11-28T17:53:44+00:00"
+   "seg": 0.5,
+   "fecha": "2026-11-28T18:55:32+00:00"
   },
   "Epoch AI": {
    "ok": true,
    "items": 127,
-   "seg": 0.2,
-   "fecha": "2026-11-28T17:53:44+00:00"
+   "seg": 0.1,
+   "fecha": "2026-11-28T18:55:32+00:00"
   }
  },
  "noticias": [
@@ -1267,7 +1267,7 @@
    {
     "id": "thinkingmachines/Inkling-2-Mini",
     "autor": "thinkingmachines",
-    "likes": 6558,
+    "likes": 6561,
     "descargas": 177012,
     "tarea": "image-text-to-text",
     "creado": "2026-11-17T00:26:57",
@@ -1276,7 +1276,7 @@
    {
     "id": "unsloth/Inkling-2-Mini-GGUF",
     "autor": "unsloth",
-    "likes": 1652,
+    "likes": 1653,
     "descargas": 3621301,
     "tarea": "image-text-to-text",
     "creado": "2026-11-20T13:09:48",
@@ -1285,7 +1285,7 @@
    {
     "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "autor": "prism-ml",
-    "likes": 688,
+    "likes": 692,
     "descargas": 473980,
     "tarea": "text-generation",
     "creado": "2026-11-24T16:32:20",
@@ -1294,7 +1294,7 @@
    {
     "id": "SulphurAI/Sulphur-3",
     "autor": "SulphurAI",
-    "likes": 1422,
+    "likes": 1429,
     "descargas": 759937,
     "tarea": "",
     "creado": "2026-10-31T20:31:01",
@@ -1312,7 +1312,7 @@
    {
     "id": "inworld/voice-isolator",
     "autor": "inworld",
-    "likes": 1024,
+    "likes": 1026,
     "descargas": 22810,
     "tarea": "audio-to-audio",
     "creado": "2026-11-14T02:14:35",
@@ -1321,7 +1321,7 @@
    {
     "id": "Lightricks/LTX-2.5",
     "autor": "Lightricks",
-    "likes": 13802,
+    "likes": 13805,
     "descargas": 3088512,
     "tarea": "image-to-video",
     "creado": "2026-07-23T07:55:24",
@@ -1330,7 +1330,7 @@
    {
     "id": "llamaindex/OCRia-nano-1",
     "autor": "llamaindex",
-    "likes": 381,
+    "likes": 383,
     "descargas": 9982,
     "tarea": "image-to-text",
     "creado": "2026-11-03T21:44:40",
@@ -1339,7 +1339,7 @@
    {
     "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
     "autor": "ISTA-DASLab",
-    "likes": 327,
+    "likes": 330,
     "descargas": 97896,
     "tarea": "text-generation",
     "creado": "2026-11-26T13:01:01",
@@ -1348,7 +1348,7 @@
    {
     "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
     "autor": "nvidia",
-    "likes": 356,
+    "likes": 357,
     "descargas": 2042,
     "tarea": "text-to-image",
     "creado": "2026-09-24T21:13:25",
@@ -1357,11 +1357,20 @@
    {
     "id": "strata-engine/Inkling-2-Mini-Strata",
     "autor": "strata-engine",
-    "likes": 322,
+    "likes": 325,
     "descargas": 5018,
     "tarea": "image-text-to-text",
     "creado": "2026-11-21T18:46:06",
     "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata"
+   },
+   {
+    "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+    "autor": "kandinskylab",
+    "likes": 239,
+    "descargas": 974,
+    "tarea": "image-to-image",
+    "creado": "2026-11-24T08:51:19",
+    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
    },
    {
     "id": "sand-ai/MAGI-2-preview",
@@ -1373,15 +1382,6 @@
     "url": "https://huggingface.co/sand-ai/MAGI-2-preview"
    },
    {
-    "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-    "autor": "kandinskylab",
-    "likes": 237,
-    "descargas": 974,
-    "tarea": "image-to-image",
-    "creado": "2026-11-24T08:51:19",
-    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
-   },
-   {
     "id": "apple/DepthPro2",
     "autor": "apple",
     "likes": 1373,
@@ -1389,6 +1389,15 @@
     "tarea": "depth-estimation",
     "creado": "2026-11-03T16:55:03",
     "url": "https://huggingface.co/apple/DepthPro2"
+   },
+   {
+    "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+    "autor": "orcarouter",
+    "likes": 356,
+    "descargas": 22971,
+    "tarea": "text-generation",
+    "creado": "2026-11-23T05:14:32",
+    "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF"
    },
    {
     "id": "baidu/ERNIE-5.5-Flash-Preview",
@@ -1402,25 +1411,16 @@
    {
     "id": "Qwen/Qwen3.8-27B",
     "autor": "Qwen",
-    "likes": 21965,
+    "likes": 21967,
     "descargas": 5595700,
     "tarea": "image-text-to-text",
     "creado": "2026-08-05T08:22:59",
     "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
    },
    {
-    "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
-    "autor": "orcarouter",
-    "likes": 355,
-    "descargas": 22971,
-    "tarea": "text-generation",
-    "creado": "2026-11-23T05:14:32",
-    "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF"
-   },
-   {
     "id": "ai-sage/GigaChat4-708B-A41B",
     "autor": "ai-sage",
-    "likes": 129,
+    "likes": 130,
     "descargas": 644,
     "tarea": "text-generation",
     "creado": "2026-11-20T12:15:30",
@@ -1438,7 +1438,7 @@
    {
     "id": "facebook/sam-3d-body-dinov3",
     "autor": "facebook",
-    "likes": 2199,
+    "likes": 2201,
     "descargas": 22313,
     "tarea": "",
     "creado": "2025-11-17T18:44:24",
@@ -1447,29 +1447,29 @@
    {
     "id": "Lakonik/pi-H3",
     "autor": "Lakonik",
-    "likes": 375,
+    "likes": 377,
     "descargas": 110842,
     "tarea": "image-text-to-video",
     "creado": "2026-11-12T03:39:03",
     "url": "https://huggingface.co/Lakonik/pi-H3"
    },
    {
-    "id": "black-forest-labs/flux-3-image-klein-comfy",
-    "autor": "black-forest-labs",
-    "likes": 4809,
-    "descargas": 830099,
-    "tarea": "image-to-image",
-    "creado": "2026-10-14T12:00:13",
-    "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
-   },
-   {
     "id": "ai-sage/GigaChat4-37B-A4B",
     "autor": "ai-sage",
-    "likes": 109,
+    "likes": 110,
     "descargas": 815,
     "tarea": "text-generation",
     "creado": "2026-11-20T14:13:00",
     "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B"
+   },
+   {
+    "id": "black-forest-labs/flux-3-image-klein-comfy",
+    "autor": "black-forest-labs",
+    "likes": 4810,
+    "descargas": 830099,
+    "tarea": "image-to-image",
+    "creado": "2026-10-14T12:00:13",
+    "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
    },
    {
     "id": "nari-labs/Qwen3.8-27B-NariQ-GGUF",
@@ -1481,31 +1481,22 @@
     "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF"
    },
    {
-    "id": "Sentinel7/h3",
-    "autor": "Sentinel7",
-    "likes": 2298,
-    "descargas": 0,
-    "tarea": "",
-    "creado": "2026-08-06T04:13:52",
-    "url": "https://huggingface.co/Sentinel7/h3"
-   },
-   {
     "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
     "autor": "chatrlabs",
-    "likes": 1072,
+    "likes": 1074,
     "descargas": 636548,
     "tarea": "text-to-image",
     "creado": "2026-11-03T16:13:25",
     "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized"
    },
    {
-    "id": "harness-hub/Qwen3.8-27B-pi-adapted",
-    "autor": "harness-hub",
-    "likes": 1201,
-    "descargas": 4528,
-    "tarea": "image-text-to-text",
-    "creado": "2026-11-16T06:52:31",
-    "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted"
+    "id": "Sentinel7/h3",
+    "autor": "Sentinel7",
+    "likes": 2300,
+    "descargas": 0,
+    "tarea": "",
+    "creado": "2026-08-06T04:13:52",
+    "url": "https://huggingface.co/Sentinel7/h3"
    },
    {
     "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
@@ -1517,9 +1508,18 @@
     "url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF"
    },
    {
+    "id": "harness-hub/Qwen3.8-27B-pi-adapted",
+    "autor": "harness-hub",
+    "likes": 1201,
+    "descargas": 4528,
+    "tarea": "image-text-to-text",
+    "creado": "2026-11-16T06:52:31",
+    "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted"
+   },
+   {
     "id": "facebook/sam3",
     "autor": "facebook",
-    "likes": 8409,
+    "likes": 8410,
     "descargas": 1710912,
     "tarea": "mask-generation",
     "creado": "2025-11-07T05:17:48",
@@ -1566,7 +1566,7 @@
    {
     "id": "inclusionAI/Ming-Image-0.2-Design",
     "autor": "inclusionAI",
-    "likes": 190,
+    "likes": 192,
     "descargas": 714,
     "tarea": "text-to-image",
     "creado": "2026-11-25T04:02:44",
@@ -1710,7 +1710,7 @@
    {
     "id": "thinkingmachines/Inkling-2-Mini",
     "autor": "thinkingmachines",
-    "likes": 6558,
+    "likes": 6561,
     "descargas": 177012,
     "tarea": "image-text-to-text",
     "creado": "2026-11-17T00:26:57",
@@ -1728,7 +1728,7 @@
    {
     "id": "meituan-longcat/LongCat-Video-Avatar-1.6",
     "autor": "meituan-longcat",
-    "likes": 586,
+    "likes": 587,
     "descargas": 6448,
     "tarea": "",
     "creado": "2026-11-13T02:45:33",
@@ -1809,7 +1809,7 @@
    {
     "id": "moonshotai/Kimi-K3.1-Pro",
     "autor": "moonshotai",
-    "likes": 2574,
+    "likes": 2576,
     "descargas": 119872,
     "tarea": "image-text-to-text",
     "creado": "2026-11-02T04:13:51",
@@ -1872,7 +1872,7 @@
    {
     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "autor": "deepseek-ai",
-    "likes": 6829,
+    "likes": 6831,
     "descargas": 552769,
     "tarea": "image-text-to-text",
     "creado": "2026-10-17T02:40:38",
@@ -3521,7 +3521,7 @@
   "OpenAI": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-11-28T17:53:44+00:00"
+   "fecha": "2026-11-28T18:55:32+00:00"
   },
   "Google DeepMind": {
    "ok": false,
@@ -3531,47 +3531,47 @@
   "Google AI": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-11-28T17:53:44+00:00"
+   "fecha": "2026-11-28T18:55:32+00:00"
   },
   "Microsoft Research": {
    "ok": true,
    "items": 10,
-   "fecha": "2026-11-28T17:53:44+00:00"
+   "fecha": "2026-11-28T18:55:32+00:00"
   },
   "Hugging Face": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-11-28T17:53:44+00:00"
+   "fecha": "2026-11-28T18:55:32+00:00"
   },
   "Model Context Protocol": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-11-28T17:53:44+00:00"
+   "fecha": "2026-11-28T18:55:32+00:00"
   },
   "Linux Foundation": {
    "ok": true,
    "items": 10,
-   "fecha": "2026-11-28T17:53:44+00:00"
+   "fecha": "2026-11-28T18:55:32+00:00"
   },
   "NVIDIA Technical Blog": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-11-28T17:53:44+00:00"
+   "fecha": "2026-11-28T18:55:32+00:00"
   },
   "NVIDIA Blog": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-11-28T17:53:44+00:00"
+   "fecha": "2026-11-28T18:55:32+00:00"
   },
   "METR": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-11-28T17:53:44+00:00"
+   "fecha": "2026-11-28T18:55:32+00:00"
   },
   "Anthropic": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-11-28T17:53:44+00:00"
+   "fecha": "2026-11-28T18:55:32+00:00"
   }
  }
 }
