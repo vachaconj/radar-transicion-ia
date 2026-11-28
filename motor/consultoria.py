@@ -36,7 +36,7 @@ PAISES = {"PER": "Perú", "CHL": "Chile", "BRA": "Brasil", "MEX": "México", "CO
           "USA": "Estados Unidos", "EU": "Unión Europea", "LATAM": "América Latina", "GLOBAL": "Global",
           "NLD": "Países Bajos", "SWE": "Suecia", "DNK": "Dinamarca", "FIN": "Finlandia", "IRL": "Irlanda",
           "BEL": "Bélgica", "CHE": "Suiza", "NOR": "Noruega", "AUT": "Austria", "POL": "Polonia", "EST": "Estonia",
-          "MULTI": "Multinacional", "SGP": "Singapur", "IND": "India", "CHN": "China", "JPN": "Japón", "KOR": "Corea del Sur", "ISR": "Israel",
+          "MULTI": "Multinacional", "GLB": "Global", "SGP": "Singapur", "IND": "India", "CHN": "China", "JPN": "Japón", "KOR": "Corea del Sur", "ISR": "Israel",
           "ARE": "Emiratos Árabes Unidos", "SAU": "Arabia Saudita", "CAN": "Canadá", "AUS": "Australia", "DOM": "Rep. Dominicana",
           "GTM": "Guatemala", "SLV": "El Salvador", "HND": "Honduras", "NIC": "Nicaragua", "VEN": "Venezuela", "CUB": "Cuba"}
 
@@ -66,10 +66,11 @@ class Biblioteca:
         self.por_url, self.por_id = {}, {}
 
     def agregar(self, f, uso=None, origen="curada"):
-        url = norm_url(f.get("url"))
+        url = (f.get("url") or "").strip()  # se conserva tal cual (algunas webs exigen la barra final)
+        clave = norm_url(url)  # solo para detectar duplicados
         if not url.startswith("http"):
             return None
-        e = self.por_url.get(url)
+        e = self.por_url.get(clave)
         if not e:
             fid = f.get("id") or "F-" + hashlib.sha1(url.encode()).hexdigest()[:8].upper()
             while fid in self.por_id and self.por_id[fid]["url"] != url:
@@ -79,7 +80,7 @@ class Biblioteca:
                  "fecha": str(f.get("fecha", "") or ""), "url": url, "resumen": f.get("resumen", ""),
                  "pilares": list(f.get("pilares", [])), "sectores": list(f.get("sectores", [])), "aof": list(f.get("aof", [])),
                  "origen": origen, "usos": []}
-            self.por_url[url] = e
+            self.por_url[clave] = e
             self.por_id[fid] = e
         else:  # completa campos vacíos y une etiquetas
             for k in ("titulo", "emisor", "ambito", "nivel", "fecha", "resumen"):
@@ -104,7 +105,7 @@ class Biblioteca:
         if u in self.por_url:
             return self.por_url[u]["id"]
         if u.startswith("http"):
-            return self.agregar({"url": u})
+            return self.agregar({"url": ref.strip()})
         return None
 
 

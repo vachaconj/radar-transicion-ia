@@ -50,11 +50,13 @@ def comprobar(url):
         estado = "bloqueado" if cod == 202 else ("ok" if cod < 400 else "caido")
     except urllib.error.HTTPError as e:
         cod, final = e.code, url
-        estado = "bloqueado" if e.code in (401, 403, 405, 406, 429, 451, 503, 202) else "caido"
+        estado = "bloqueado" if e.code in (400, 401, 403, 405, 406, 429, 451, 503, 202) else "caido"
     except Exception as e:  # DNS, tiempo, TLS
-        n = type(e).__name__
+        razon = getattr(e, "reason", None)
+        n = type(razon).__name__ if razon is not None and not isinstance(razon, str) else type(e).__name__
         cod, final = n, url
-        estado = "sin_respuesta" if n in ("TimeoutError", "RemoteDisconnected", "ConnectionResetError", "IncompleteRead", "timeout") else "caido"
+        # solo un dominio inexistente cuenta como caído; conexiones rechazadas o cortadas = servidor que no responde
+        estado = "caido" if n == "gaierror" else "sin_respuesta"
     return {"estado": estado, "codigo": cod, "final": final if final != url else "", "fecha": ahora().isoformat(timespec="seconds")}
 
 

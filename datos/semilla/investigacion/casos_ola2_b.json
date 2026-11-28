@@ -1,0 +1,1086 @@
+[
+ {
+  "id": "S16-PER-B1",
+  "sector": "S16",
+  "titulo": "Asistente virtual de viajes con IA en el portal oficial Perú Travel",
+  "organizacion": "PromPerú – Ministerio de Comercio Exterior y Turismo (Mincetur)",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Los viajeros internacionales planifican cada vez más sus viajes con herramientas de IA, y el país busca difundir destinos y rutas menos conocidos fuera de los circuitos tradicionales.",
+  "solucion": "PromPerú integró en el portal oficial peru.travel un asistente virtual conversacional con IA que guía al usuario en tiempo real para armar itinerarios personalizados con información oficial. Se presentó como el primer asistente de este tipo en una plataforma nacional de turismo de Sudamérica.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Promoción turística y planificación de viajes",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "Recomendaciones erróneas o desactualizadas pueden afectar la imagen del destino; la fuente no detalla el modelo ni métricas de uso.",
+  "fuentes": [
+   {
+    "titulo": "Mincetur y Promperú presentan el primer asistente virtual de viajes con IA en Sudamérica",
+    "emisor": "El Peruano (diario oficial)",
+    "url": "https://elperuano.pe/noticia/292965-mincetur-y-promperu-presentan-el-primer-asistente-virtual-de-viajes-con-ia-en-sudamerica",
+    "tipo": "prensa",
+    "nivel": "A",
+    "fecha": "2026-04-07"
+   }
+  ]
+ },
+ {
+  "id": "S16-ARG-B1",
+  "sector": "S16",
+  "titulo": "SOFIA: asistente de viajes con IA generativa de Despegar",
+  "organizacion": "Despegar",
+  "tipo_org": "privada",
+  "pais": "ARG",
+  "anio": 2024,
+  "problema": "Planificar un viaje exige comparar destinos, vuelos, alojamientos y paquetes, y la atención humana de ventas y posventa no escala al volumen de una agencia en línea regional.",
+  "solucion": "Despegar lanzó en marzo de 2024 SOFIA, un asistente con IA generativa e interfaz visual adaptativa que acompaña al viajero desde la inspiración hasta el regreso, por texto, voz o imágenes. Puede sugerir destinos, llevar a una compra autogestionada o derivar a un asesor humano de ventas o posventa. Se construyó con GPT-4 y Whisper de OpenAI sobre AWS.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Venta y atención al cliente en agencia de viajes en línea",
+  "autonomia": "parcial",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Conversaciones mensuales (marzo 2026)",
+    "valor": "Más de 1 millón",
+    "fuente": 2
+   },
+   {
+    "metrica": "Participación en procesos de planificación en la plataforma",
+    "valor": "Cerca del 30 %",
+    "fuente": 2
+   },
+   {
+    "metrica": "Interacciones resueltas sin derivar a un humano (métrica interna)",
+    "valor": "80 %",
+    "fuente": 2
+   },
+   {
+    "metrica": "Facturación B2C asociada a interacciones con SOFIA",
+    "valor": "3 %",
+    "fuente": 2
+   },
+   {
+    "metrica": "NPS en interacciones con SOFIA frente al resto",
+    "valor": "+10 puntos",
+    "fuente": 2
+   }
+  ],
+  "riesgos": "Dependencia de un proveedor de modelos externo y riesgo de respuestas incorrectas sobre precios o condiciones de viaje.",
+  "fuentes": [
+   {
+    "titulo": "Despegar revoluciona la industria turística con el primer asistente con IA generativa",
+    "emisor": "Despegar (vía PR Newswire)",
+    "url": "https://www.prnewswire.com/mx/comunicados-de-prensa/despegar-revoluciona-la-industria-turistica-con-el-primer-asistente-con-ia-generativa-302078750.html",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2024-03-04"
+   },
+   {
+    "titulo": "La IA de Despegar llega al millón de conversaciones mensuales",
+    "emisor": "Excélsior",
+    "url": "https://www.excelsior.com.mx/nacional/ia-despegar-llega-millon-conversaciones-mensuales",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-03-26"
+   }
+  ]
+ },
+ {
+  "id": "S16-CHL-B1",
+  "sector": "S16",
+  "titulo": "Agente virtual de IA generativa para planificar viajes en la app de LATAM",
+  "organizacion": "LATAM Airlines Group",
+  "tipo_org": "privada",
+  "pais": "CHL",
+  "anio": 2025,
+  "problema": "Los pasajeros necesitan orientación para elegir destino, fechas, precios y actividades, incluido el uso de millas, lo que recarga los canales de atención.",
+  "solucion": "LATAM lanzó en beta un agente virtual con IA generativa que sugiere destinos según preferencias, organiza actividades y ayuda con la planificación del vuelo, incluidas cotizaciones con millas. Fue desarrollado con Gemini y Vertex AI de Google sobre contenido propio curado y la red de rutas de la aerolínea, y llegó a producción en unos tres meses.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Planificación de viajes y atención al pasajero",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Personas que probaron la versión beta",
+    "valor": "52.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "Tiempo hasta producción",
+    "valor": "Unos tres meses",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Información de tarifas o disponibilidad desactualizada podría generar reclamos.",
+  "fuentes": [
+   {
+    "titulo": "LATAM anunció inteligencia artificial para planear viajes que llegará al país en junio",
+    "emisor": "La República (Colombia)",
+    "url": "https://www.larepublica.co/empresas/latam-anuncio-inteligencia-artificial-para-planear-viajes-que-llegara-al-pais-en-junio-4227206",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-09-17"
+   }
+  ]
+ },
+ {
+  "id": "S16-ESP-B1",
+  "sector": "S16",
+  "titulo": "Agentes de IA generativa en atención al cliente y operaciones de Iberia",
+  "organizacion": "Iberia (IAG)",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2025,
+  "problema": "Una aerolínea con millones de pasajeros necesita personalizar la atención en web y mensajería y ganar eficiencia en mantenimiento y contact center.",
+  "solucion": "Iberia despliega agentes de IA generativa sobre Amazon Bedrock: un asistente de viaje en el área Mi Iberia que da recomendaciones personalizadas, asistentes de servicio al cliente, análisis de sentimiento en el contact center y herramientas para ingenieros de mantenimiento. Más de la mitad de sus agentes atienden interacciones directas con clientes por web y WhatsApp.",
+  "tecnologia": [
+   "IA generativa",
+   "agente",
+   "PLN",
+   "ML"
+  ],
+  "proceso": "Atención al cliente, contact center y mantenimiento",
+  "autonomia": "parcial",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Agentes de IA generativa en producción (junio 2025)",
+    "valor": "Más de 10",
+    "fuente": 1
+   },
+   {
+    "metrica": "Agentes de IA al cierre de 2025",
+    "valor": "23 (9 en 2024)",
+    "fuente": 2
+   },
+   {
+    "metrica": "Parte del EBIT atribuida a la IA (2025, según la aerolínea)",
+    "valor": "8 %",
+    "fuente": 2
+   }
+  ],
+  "riesgos": "La cifra de EBIT es autodeclarada; dependencia de un proveedor de nube.",
+  "fuentes": [
+   {
+    "titulo": "Iberia y AWS: aviación, nube e inteligencia artificial",
+    "emisor": "Amazon Web Services (sala de prensa)",
+    "url": "https://press.aboutamazon.com/es/noticias/aws/2025/6/iberia-aviacion-nube-inteligencia-artificial-aws",
+    "tipo": "proveedor",
+    "nivel": "C",
+    "fecha": "2025-06-05"
+   },
+   {
+    "titulo": "Transformación en el aire: cómo la IA impulsó un salto de eficiencia en una aerolínea top",
+    "emisor": "El Cronista",
+    "url": "https://www.cronista.com/infotechnology/it-business/transformacion-en-el-aire-como-la-ia-impulso-un-salto-de-eficiencia-en-una-aerolinea-top/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-05-04"
+   }
+  ]
+ },
+ {
+  "id": "S16-ESP-B2",
+  "sector": "S16",
+  "titulo": "IA en el service desk tecnológico de los hoteles Meliá",
+  "organizacion": "Meliá Hotels International (con Telefónica)",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2026,
+  "problema": "Una cadena con cientos de hoteles en decenas de países recibe un gran volumen de incidencias tecnológicas de hoteles y oficinas que hay que resolver rápido.",
+  "solucion": "Telefónica amplía el uso de IA en el service desk que presta a Meliá para dar soporte más predictivo y proactivo, resolver incidencias antes y automatizar más procesos. El acuerdo cubre más de 250 hoteles en 40 países.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Soporte TI a hoteles y oficinas corporativas",
+  "autonomia": "parcial",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Solicitudes anuales gestionadas",
+    "valor": "Unas 240.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "Proporción de solicitudes ya automatizadas",
+    "valor": "Más del 70 %",
+    "fuente": 1
+   },
+   {
+    "metrica": "Conversaciones mensuales asistidas por IA",
+    "valor": "Más de 12.000",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La fuente es del proveedor y no nombra la tecnología de IA usada.",
+  "fuentes": [
+   {
+    "titulo": "Telefónica acelera la evolución del modelo tecnológico global de Meliá impulsado por IA y ciberseguridad",
+    "emisor": "Telefónica (sala de comunicación)",
+    "url": "https://www.telefonica.com/es/sala-comunicacion/prensa/telefonica-acelera-la-evolucion-del-modelo-tecnologico-global-de-melia-impulsado-por-ia-y-ciberseguridad/",
+    "tipo": "proveedor",
+    "nivel": "C",
+    "fecha": "2026-09-10"
+   }
+  ]
+ },
+ {
+  "id": "S17-PER-B1",
+  "sector": "S17",
+  "titulo": "Visión computacional con imágenes de dron para monitorear muros anclados en excavaciones",
+  "organizacion": "Cosapi S.A. (con UTEC)",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "El avance de la construcción de muros anclados en excavaciones profundas se registra a mano, lo que es lento y propenso a errores.",
+  "solucion": "Un sistema de deep learning y visión computacional, desarrollado como tesis en UTEC durante prácticas en Cosapi, verifica automáticamente el avance a partir de fotografías de dron. Se aplica en un proyecto real de la constructora y usa un conjunto de más de 13.000 imágenes de obra.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Control de avance de obra en excavaciones profundas",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Imágenes de dron en la base de datos de entrenamiento",
+    "valor": "Más de 13.000",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Prototipo académico sin métricas de precisión publicadas.",
+  "fuentes": [
+   {
+    "titulo": "Becario peruano presenta en Corea primer sistema de IA para automatizar monitoreo de obras de construcción",
+    "emisor": "Energiminas",
+    "url": "https://energiminas.com/2026/08/13/becario-peruano-presenta-en-corea-primer-sistema-de-ia-para-automatizar-monitoreo-de-obras-de-construccion/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-08-13"
+   }
+  ]
+ },
+ {
+  "id": "S17-ESP-B1",
+  "sector": "S17",
+  "titulo": "Miranda AI: asistente de IA para generar planes de obra",
+  "organizacion": "Sacyr (con la startup CrataAI)",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2026,
+  "problema": "Elaborar la planificación inicial de una obra a partir de la documentación técnica implica muchas tareas repetitivas y riesgo de omitir actividades.",
+  "solucion": "El departamento de Planificación de Sacyr pilota Miranda AI, que analiza la documentación técnica y genera planes de obra completos listos para validación. Identifica mediciones, materiales, rendimientos y dependencias, y señala vacíos, actividades faltantes y riesgos. Surgió del programa DesafIA del Ayuntamiento de Madrid.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Planificación de obras",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "Planes generados automáticamente requieren validación experta; aún en evaluación.",
+  "fuentes": [
+   {
+    "titulo": "Crata IA",
+    "emisor": "Sacyr",
+    "url": "https://sacyr.com/-/crata-ia",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026-01-19"
+   }
+  ]
+ },
+ {
+  "id": "S17-ESP-B2",
+  "sector": "S17",
+  "titulo": "Extracción automática de listas técnicas de planos P&ID con visión e IA",
+  "organizacion": "Sacyr Proyecta",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2026,
+  "problema": "Los especialistas dedicaban mucho tiempo a extraer a mano listas técnicas de diagramas de tuberías e instrumentación, planos muy complejos.",
+  "solucion": "La herramienta combina visión artificial, OCR y aprendizaje automático para procesar P&ID digitales y generar un archivo estructurado de elementos detectados, con posprocesado para eliminar falsos positivos. Una interfaz permite revisar, editar y validar antes de exportar, y está pensada para escalar a Agua, Ingeniería e Infraestructuras.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Ingeniería de detalle y documentación técnica",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "La fuente no cuantifica precisión ni ahorro de tiempo.",
+  "fuentes": [
+   {
+    "titulo": "From drawings to smart data: the AI revolution at Sacyr Proyecta",
+    "emisor": "Sacyr",
+    "url": "https://sacyr.com/en/-/ia-en-sacyr-proyecta",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026-07-15"
+   }
+  ]
+ },
+ {
+  "id": "S17-ESP-B3",
+  "sector": "S17",
+  "titulo": "Tren herbicida con visión artificial y análisis documental con IA generativa en Ferrovial",
+  "organizacion": "Ferrovial",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2024,
+  "problema": "El control de vegetación en vías férreas rociaba herbicida en todo el trazado, y los equipos manejan grandes volúmenes de documentos en formatos diversos.",
+  "solucion": "Cámaras montadas en trenes a 50 km/h o más detectan vegetación entre los rieles con visión artificial y activan el rociado solo donde hace falta. El centro de excelencia en IA también tiene en producción servicios con LLM de Azure OpenAI para extraer información de documentos, y trabaja visión artificial para inspección de líneas eléctricas.",
+  "tecnologia": [
+   "visión",
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Mantenimiento de infraestructuras y gestión documental",
+  "autonomia": "parcial",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Reducción del coste de glifosato con el tren herbicida",
+    "valor": "Más del 80 %",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Ferrovial apuesta por la IA como motor de transformación",
+    "emisor": "CIO España",
+    "url": "https://www.cio.com/article/2088726/ferrovial-apuesta-por-la-ia-como-motor-de-transformacion.html",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2024-01-24"
+   }
+  ]
+ },
+ {
+  "id": "S18-PER-B1",
+  "sector": "S18",
+  "titulo": "TUALI: app con IA generativa para bodegas de Arca Continental en Perú",
+  "organizacion": "Arca Continental (Perú)",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2025,
+  "problema": "Las bodegas y pequeños comercios gestionan pedidos y surtido de forma manual y con poca información para anticipar la demanda.",
+  "solucion": "Arca Continental presentó TUALI, evolución de su plataforma AC Digital, que incorpora IA generativa para anticipar pedidos, mejorar la experiencia y simplificar la gestión de cada punto de venta. Fue desarrollada por su hub de innovación Digital Nest.",
+  "tecnologia": [
+   "IA generativa",
+   "ML"
+  ],
+  "proceso": "Venta B2B a canal tradicional (bodegas)",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Bodegueros alcanzados por la plataforma predecesora AC Digital (2024)",
+    "valor": "Más de 300.000",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La fuente no reporta resultados propios de TUALI.",
+  "fuentes": [
+   {
+    "titulo": "Arca Continental impulsa la digitalización de las bodegas peruanas con TUALI, una app con IA generativa",
+    "emisor": "Corresponsables Perú",
+    "url": "https://www.corresponsables.com/per/actualidad/arca-continental-impulsa-la-digitalizacion-de-las-bodegas-peruanas-con-tuali-una-app-con-ia-generativa/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-12-06"
+   }
+  ]
+ },
+ {
+  "id": "S18-MEX-B1",
+  "sector": "S18",
+  "titulo": "Agentes de IA para auditoría interna en Grupo Bimbo",
+  "organizacion": "Grupo Bimbo",
+  "tipo_org": "privada",
+  "pais": "MEX",
+  "anio": 2026,
+  "problema": "Un centenar de auditores debe supervisar operaciones, procesos financieros y cumplimiento en cientos de panaderías y millones de puntos de venta.",
+  "solucion": "Bimbo desplegó agentes de IA construidos con Microsoft Copilot Studio sobre Azure para apoyar a sus equipos de auditoría interna, acelerando revisiones y reduciendo trabajo manual. Forma parte de un centro de excelencia de IA con cientos de agentes en la empresa.",
+  "tecnologia": [
+   "IA generativa",
+   "agente"
+  ],
+  "proceso": "Auditoría interna",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Reducción del tiempo de la fase de planeación de auditoría (según Microsoft)",
+    "valor": "Hasta 20 %",
+    "fuente": 1
+   },
+   {
+    "metrica": "Agentes de IA desplegados en toda la compañía",
+    "valor": "Más de 650",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Cifras provenientes del proveedor tecnológico.",
+  "fuentes": [
+   {
+    "titulo": "Microsoft convenció a Bimbo de usar IA en una de sus áreas más importantes: las auditorías globales",
+    "emisor": "Xataka México",
+    "url": "https://www.xataka.com.mx/robotica-e-ia/microsoft-convencio-a-bimbo-usar-ia-sus-areas-importantes-auditorias-globales",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-06-23"
+   }
+  ]
+ },
+ {
+  "id": "S18-CHE-B1",
+  "sector": "S18",
+  "titulo": "NesGPT: asistente interno de IA generativa para empleados de Nestlé",
+  "organizacion": "Nestlé",
+  "tipo_org": "privada",
+  "pais": "CHE",
+  "anio": 2024,
+  "problema": "Equipos de ventas, innovación, marketing y legal dedican mucho tiempo a redactar, investigar y buscar información.",
+  "solucion": "Nestlé creó NesGPT, un asistente interno basado en la misma tecnología que ChatGPT, para redactar, revisar textos, generar ideas y analizar datos. Tras un piloto global en mayo de 2023 se extendió a Norteamérica y luego a toda la compañía, con formación en prompts.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Productividad de empleados de oficina",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Ahorro de tiempo autodeclarado por usuario (encuesta interna)",
+    "valor": "45 minutos por semana",
+    "fuente": 1
+   },
+   {
+    "metrica": "Prompts generados por más de 7.000 empleados en EE. UU. en tres meses",
+    "valor": "Casi 230.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "Duración de la ideación de producto con otra herramienta propia de IA generativa",
+    "valor": "De seis meses a seis semanas",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Resultados basados en autodeclaración de usuarios.",
+  "fuentes": [
+   {
+    "titulo": "Artículo de WorkLife sobre NesGPT, la herramienta interna de IA generativa de Nestlé",
+    "emisor": "WorkLife (Digiday Media)",
+    "url": "https://www.worklife.news/technology/nesgpt-nestle-genai/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2024-07-23"
+   }
+  ]
+ },
+ {
+  "id": "S18-ESP-B1",
+  "sector": "S18",
+  "titulo": "Laboratorio de IA para controlar el proceso de fabricación de Estrella Galicia",
+  "organizacion": "Hijos de Rivera (Estrella Galicia)",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2019,
+  "problema": "La cervecera necesitaba mejorar el control de las distintas etapas de producción y basar sus decisiones en datos.",
+  "solucion": "Con BBVA Next Technologies montó un laboratorio de IA en la nube de AWS que recoge y analiza todos los parámetros de producción. Modelos de machine learning basados en casos reales del negocio se refinan para ganar precisión en la evaluación del proceso.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Control de proceso de elaboración de cerveza",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "Caso de 2019 sin resultados cuantificados publicados.",
+  "fuentes": [
+   {
+    "titulo": "Estrella Galicia integra IA en la fabricación de cerveza",
+    "emisor": "CIO España",
+    "url": "https://www.cio.com/article/2080404/estrella-galicia-integra-ia-en-la-fabricacion-de-cerveza.html",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2019-07-24"
+   }
+  ]
+ },
+ {
+  "id": "S10-PER-B1",
+  "sector": "S10",
+  "titulo": "Detección automática de anomalías hidráulicas con IA en la red de Sedapal",
+  "organizacion": "Sedapal (Servicio de Agua Potable y Alcantarillado de Lima)",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2024,
+  "problema": "El agua no facturada por fugas y fallas reduce la recaudación y la calidad del servicio en Lima.",
+  "solucion": "Sedapal ejecutó un piloto con la plataforma TaKaDu Central Event Management, que aplica big data e IA a los datos del SCADA metropolitano para detectar 24/7 fugas, cambios anómalos de presión, fallas de telemetría e incrementos del caudal mínimo nocturno. Abarcó 137 sectores hidráulicos que cubren a unos 2,5 millones de habitantes.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Gestión de pérdidas y operación de redes de agua potable",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Ahorro de agua potable en el primer año de prueba",
+    "valor": "2,4 millones de m³",
+    "fuente": 1
+   },
+   {
+    "metrica": "Mayor recaudación estimada",
+    "valor": "Unos US$4,5 millones anuales",
+    "fuente": 1
+   },
+   {
+    "metrica": "Sectores hidráulicos cubiertos",
+    "valor": "137",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Depende de la calidad de la sensorización y telemetría.",
+  "fuentes": [
+   {
+    "titulo": "Inteligencia artificial para detectar pérdidas en tuberías de agua",
+    "emisor": "Banco Interamericano de Desarrollo (blog, con autoría de Sedapal)",
+    "url": "https://www.iadb.org/es/blog/agua-saneamiento-y-residuos-solidos/inteligencia-artificial-para-detectar-perdidas-en-tuberias-de-agua",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2024-05-08"
+   }
+  ]
+ },
+ {
+  "id": "S10-PER-B2",
+  "sector": "S10",
+  "titulo": "AQUAVISION: IA que analiza fotos de medidores para detectar incidencias",
+  "organizacion": "Sedapal",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2025,
+  "problema": "Revisar manualmente millones de fotografías de medidores para hallar fugas, medidores dañados o conexiones sin medidor es lento e impreciso.",
+  "solucion": "AQUAVISION es una plataforma de análisis automatizado de imágenes con IA que procesa masivamente fotos de medidores y señala posibles incidencias. Mejora la precisión del registro y agiliza la verificación; fue premiada en la conferencia institucional CARAR 2025.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Gestión comercial y lectura de medidores",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "La fuente no publica métricas de precisión ni volumen procesado.",
+  "fuentes": [
+   {
+    "titulo": "Presidente de Sedapal impulsa la innovación para una gestión del agua más eficiente",
+    "emisor": "Sedapal (gob.pe)",
+    "url": "https://www.gob.pe/institucion/sedapal/noticias/1304725-presidente-de-sedapal-impulsa-la-innovacion-para-una-gestion-del-agua-mas-eficiente",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2025-12-05"
+   }
+  ]
+ },
+ {
+  "id": "S10-BRA-B1",
+  "sector": "S10",
+  "titulo": "Imágenes satelitales e IA para detectar fugas en São Paulo",
+  "organizacion": "Sabesp",
+  "tipo_org": "mixta",
+  "pais": "BRA",
+  "anio": 2025,
+  "problema": "En zonas urbanas densas, con muchas redes y tráfico, los métodos acústicos tradicionales detectan mal las fugas pequeñas.",
+  "solucion": "Sabesp probó en Consolação, sobre unos 50 km de red, una solución que combina imágenes satelitales que captan suelo húmedo hasta tres metros de profundidad con IA que analiza el terreno y señala puntos probables de pérdida. Los datos se integran en una app que dirige a las cuadrillas, y se contrata la extensión a otros municipios.",
+  "tecnologia": [
+   "ML",
+   "visión"
+  ],
+  "proceso": "Control de pérdidas en redes de distribución",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Fugas halladas en el piloto con la nueva tecnología",
+    "valor": "81 (frente a 14 con métodos tradicionales)",
+    "fuente": 1
+   },
+   {
+    "metrica": "Capacidad de detección frente a métodos convencionales (según Sabesp)",
+    "valor": "Hasta cinco veces más",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Complementa y no sustituye la detección en campo; resultados de un piloto.",
+  "fuentes": [
+   {
+    "titulo": "Sabesp aposta em uso de IA e satélites para detectar vazamentos em São Paulo",
+    "emisor": "Exame",
+    "url": "https://exame.com/esg/sabesp-aposta-em-uso-de-ia-e-satelites-para-detectar-vazamentos-em-sao-paulo",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-04-27"
+   }
+  ]
+ },
+ {
+  "id": "S10-ESP-B1",
+  "sector": "S10",
+  "titulo": "Predicción de demanda con IA para operar los depósitos de Canal de Isabel II",
+  "organizacion": "Canal de Isabel II (con Siemens)",
+  "tipo_org": "publica",
+  "pais": "ESP",
+  "anio": 2025,
+  "problema": "Un tiempo de almacenamiento excesivo en depósitos degrada el cloro y obliga a más reactivos y energía; anticipar la demanda permite operar mejor 328 depósitos.",
+  "solucion": "Canal de Isabel II y Siemens desarrollaron un modelo de IA que predice la demanda de agua potable con históricos de consumo, meteorología y datos sociales como festivos o calendario escolar. Se integró en la operación para ajustar dinámicamente caudales y anticipar picos.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Operación de la red de distribución y almacenamiento",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Error medio de predicción de demanda",
+    "valor": "5 %",
+    "fuente": 1
+   },
+   {
+    "metrica": "Datos de entrenamiento",
+    "valor": "13 años de caudales",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La fuente no cuantifica ahorros económicos.",
+  "fuentes": [
+   {
+    "titulo": "Siemens y Canal de Isabel II digitalizan la gestión del agua con inteligencia artificial",
+    "emisor": "iAgua",
+    "url": "https://www.iagua.es/noticias/siemens/siemens-y-canal-isabel-ii-digitalizan-gestion-agua-inteligencia-artificial",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-02-12"
+   }
+  ]
+ },
+ {
+  "id": "S15-CHL-B1",
+  "sector": "S15",
+  "titulo": "Riego inteligente y pronóstico de cosecha con IA en Concha y Toro",
+  "organizacion": "Viña Concha y Toro",
+  "tipo_org": "privada",
+  "pais": "CHL",
+  "anio": 2023,
+  "problema": "El riego representa el 97 % del agua usada en la producción de vino y los pronósticos de cosecha tenían errores altos.",
+  "solucion": "El Centro de Investigación e Innovación de la viña creó una plataforma que cruza datos geográficos de los campos con una red meteorológica para recomendar cuánto regar y enviar órdenes de riego. Además usa IA e imágenes satelitales para medir el vigor de las vides y pronosticar la producción; en 2024 lanzó con Inria Chile la iniciativa Vendimia 5.0 de IA explicable.",
+  "tecnologia": [
+   "ML",
+   "analítica",
+   "visión"
+  ],
+  "proceso": "Riego y pronóstico de rendimiento en viñedos",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Ahorro de agua de riego",
+    "valor": "18 % (casi 500 m³ por hectárea)",
+    "fuente": 1
+   },
+   {
+    "metrica": "Superficie con la plataforma de riego",
+    "valor": "1.116 hectáreas (desde 30 ha en 2018)",
+    "fuente": 1
+   },
+   {
+    "metrica": "Error del pronóstico de rendimiento",
+    "valor": "De 20 % a 15 %",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Artículo de Forbes Chile sobre inteligencia artificial y machine learning en la producción de vinos de Concha y Toro",
+    "emisor": "Forbes Chile",
+    "url": "https://forbes.cl/tecnologia/2023-06-06/inteligencia-artificial-machine-learning-produccion-vinos-conchaytoro",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2023-06-06"
+   },
+   {
+    "titulo": "Viña Concha y Toro and Inria Chile join forces to become leaders with Corfo in Industrial Revolution 5.0",
+    "emisor": "Viña Concha y Toro",
+    "url": "https://conchaytoro.com/en/blog/vina-concha-y-toro-and-inria-chile-join-forces-to-become-leaders-with-corfo-in-industrial-revolution-5-0/",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2024-05-14"
+   }
+  ]
+ },
+ {
+  "id": "S15-CHL-B2",
+  "sector": "S15",
+  "titulo": "Visión computacional para sanidad, biomasa y calidad en la salmonicultura de AquaChile",
+  "organizacion": "AquaChile",
+  "tipo_org": "privada",
+  "pais": "CHL",
+  "anio": 2025,
+  "problema": "Detectar tarde enfermedades y piojo de mar en los centros de cultivo, y manipular peces para pesarlos, generan pérdidas en la acuicultura.",
+  "solucion": "AquaChile usa sensores y visión computacional sobre imágenes de necropsias para detectar tempranamente enfermedades como la SRS y el cáligus, cámaras con IA para estimar parásitos, bienestar y peso de los peces sin manipularlos, y prueba IA para optimizar la alimentación. En planta pilota visión artificial para detectar errores en filetes y reducir mermas.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Sanidad animal, alimentación y control de calidad en acuicultura",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "Las fuentes no publican métricas de impacto.",
+  "fuentes": [
+   {
+    "titulo": "AquaChile apuesta por la IA para mejoras productivas y salud de los peces",
+    "emisor": "Diario Financiero",
+    "url": "https://www.df.cl/df-lab/innovacion-y-startups/aquachile-apuesta-por-la-ia-para-mejoras-productivas-y-salud-de-los",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-08-19"
+   },
+   {
+    "titulo": "Estas son las 4 innovaciones en IA que está aplicando la industria chilena del salmón",
+    "emisor": "Forbes Chile",
+    "url": "https://forbes.cl/ia/2025-05-20/estas-son-las-4-innovaciones-en-ia-que-esta-aplicando-la-industria-chilena-del-salmon",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-05-20"
+   }
+  ]
+ },
+ {
+  "id": "S15-ESP-B1",
+  "sector": "S15",
+  "titulo": "Visión artificial para medir la crianza de animales en Vall Companys",
+  "organizacion": "Grupo Vall Companys",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2023,
+  "problema": "Saber si los animales siguen la curva de crecimiento esperada según su genética requiere mediciones manuales y discontinuas.",
+  "solucion": "El grupo cárnico-ganadero lanzó un sistema de IA y visión artificial que mide de forma continua y automática variables de la crianza y genera informes de crecimiento frente a la curva esperada.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Gestión de granjas y crecimiento animal",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "Recién lanzado; sin métricas publicadas.",
+  "fuentes": [
+   {
+    "titulo": "Grupo Vall Companys impulsa la digitalización de su negocio cárnico-ganadero",
+    "emisor": "CIO España",
+    "url": "https://www.cio.com/article/2088237/grupo-vall-companys-impulsa-la-digitalizacion-de-su-negocio-carnico-ganadero.html",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2023-09-29"
+   }
+  ]
+ },
+ {
+  "id": "S15-PER-B1",
+  "sector": "S15",
+  "titulo": "Trazar: imágenes satelitales y machine learning para alertas tempranas en café",
+  "organizacion": "Trazar (startup, apoyada por ProInnóvate – PRODUCE)",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Los cafetaleros de Lambayeque sufren bajo rendimiento por la imprevisibilidad del clima y la aparición de plagas.",
+  "solucion": "La startup desarrolló una app y plataforma que integra análisis de datos, estimaciones meteorológicas, imágenes satelitales y de drones con machine learning. Los productores reciben alertas tempranas de riesgo y reportes de trazabilidad para acceder a mercados internacionales.",
+  "tecnologia": [
+   "ML",
+   "visión",
+   "analítica"
+  ],
+  "proceso": "Gestión de riesgos agroclimáticos y trazabilidad",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "Fuente institucional breve, sin métricas de adopción ni de precisión.",
+  "fuentes": [
+   {
+    "titulo": "Con drones, satélites e inteligencia artificial: las innovaciones peruanas que están transformando la agricultura con el impulso de PRODUCE",
+    "emisor": "ProInnóvate – Ministerio de la Producción (gob.pe)",
+    "url": "https://www.gob.pe/institucion/proinnovate/noticias/1410665-con-drones-satelites-e-inteligencia-artificial-las-innovaciones-peruanas-que-estan-transformando-la-agricultura-con-el-impulso-de-produce",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026-06-23"
+   }
+  ]
+ },
+ {
+  "id": "S15-PER-B2",
+  "sector": "S15",
+  "titulo": "Green ID: pasaportes digitales con satélite e IA para exportar libre de deforestación",
+  "organizacion": "Green ID (startup, apoyada por ProInnóvate – PRODUCE)",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Los pequeños agricultores de San Martín deben demostrar a compradores extranjeros que su producción cumple normas como la de no deforestación.",
+  "solucion": "Green ID genera pasaportes digitales de los productos mediante tecnología satelital e IA, que acreditan que la cadena de producción está libre de deforestación y cumple los estándares de cada destino.",
+  "tecnologia": [
+   "ML",
+   "visión"
+  ],
+  "proceso": "Trazabilidad y cumplimiento para exportación agrícola",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "Fuente institucional breve, sin métricas.",
+  "fuentes": [
+   {
+    "titulo": "Con drones, satélites e inteligencia artificial: las innovaciones peruanas que están transformando la agricultura con el impulso de PRODUCE",
+    "emisor": "ProInnóvate – Ministerio de la Producción (gob.pe)",
+    "url": "https://www.gob.pe/institucion/proinnovate/noticias/1410665-con-drones-satelites-e-inteligencia-artificial-las-innovaciones-peruanas-que-estan-transformando-la-agricultura-con-el-impulso-de-produce",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026-06-23"
+   }
+  ]
+ },
+ {
+  "id": "S13-PER-B1",
+  "sector": "S13",
+  "titulo": "Tutor de matemáticas y orientador vocacional con IA en escuelas públicas de Lima",
+  "organizacion": "Grupo Banco Mundial (con uDocz, Anthropic y Microsoft)",
+  "tipo_org": "mixta",
+  "pais": "PER",
+  "anio": 2025,
+  "problema": "Los estudiantes de último año de secundaria pública tienen brechas en matemáticas y poca orientación para elegir su camino profesional.",
+  "solucion": "El programa Eligiendo Mi Camino combina un tutor de matemáticas personalizado con IA y un orientador profesional con IA en escuelas públicas de Lima. El Banco Mundial destaca que la calidad dependió más de los marcos pedagógicos, instrucciones y rúbricas que de la sofisticación del modelo, y evalúa el diseño con un ensayo aleatorizado.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Tutoría académica y orientación vocacional",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Estudiantes de quinto de secundaria alcanzados (marzo 2026)",
+    "valor": "Unos 4.500",
+    "fuente": 1
+   },
+   {
+    "metrica": "Escuelas públicas participantes",
+    "valor": "85",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Aún no hay evidencia de mejora en aprendizajes; el efecto está en evaluación.",
+  "fuentes": [
+   {
+    "titulo": "Artificial intelligence in action in Latin America's schools: evidence from Peru",
+    "emisor": "Banco Mundial",
+    "url": "https://www.bancomundial.org/es/results/2026/07/02/artificial-intelligence-in-action-in-latin-america-s-schools-evidence-from-peru",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026-07-02"
+   }
+  ]
+ },
+ {
+  "id": "S13-URY-B1",
+  "sector": "S13",
+  "titulo": "Herramientas de IA generativa institucionales para docentes de Ceibal y ANEP",
+  "organizacion": "Ceibal y Administración Nacional de Educación Pública (ANEP)",
+  "tipo_org": "publica",
+  "pais": "URY",
+  "anio": 2026,
+  "problema": "Los docentes ya usan IA con cuentas personales sin garantías de protección de datos ni criterio pedagógico.",
+  "solucion": "Ceibal y ANEP sumaron a la IA integrada en CREA, Matific y Aleks el acceso a Gemini educativo PLUS y NotebookLM mediante cuentas institucionales para docentes de primaria y media, con protección de datos. El uso es voluntario, con formación y acompañamiento, y se anunció evaluación de efectos.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Planificación de clases y producción de materiales docentes",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Docentes que ya usan IA en su práctica (estudios de Ceibal)",
+    "valor": "Tres de cada cuatro",
+    "fuente": 1
+   },
+   {
+    "metrica": "Estudiantes que crearon proyectos con IA en 2025",
+    "valor": "Más de 100.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "Docentes que aprobaron cursos en 2025",
+    "valor": "Más de 900",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Dependencia de proveedores tecnológicos globales para datos educativos.",
+  "fuentes": [
+   {
+    "titulo": "Noticia de Presidencia sobre nuevas herramientas de inteligencia artificial de Ceibal y ANEP para docentes y estudiantes",
+    "emisor": "Presidencia de la República Oriental del Uruguay (gub.uy)",
+    "url": "https://www.gub.uy/presidencia/comunicacion/noticias/inteligencia-artificial-docentes-estudiantes-ceibal-anep-nuevas-2026",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026-06-16"
+   }
+  ]
+ },
+ {
+  "id": "S13-MEX-B1",
+  "sector": "S13",
+  "titulo": "TECgpt: plataforma propia de IA generativa del Tecnológico de Monterrey",
+  "organizacion": "Tecnológico de Monterrey",
+  "tipo_org": "privada",
+  "pais": "MEX",
+  "anio": 2023,
+  "problema": "La universidad quería usar IA generativa con privacidad y seguridad empresarial, sin exponer datos institucionales en herramientas públicas.",
+  "solucion": "El Tec lanzó TECgpt sobre Microsoft Azure, con modelos GPT-3.5 Turbo, Ada-002 y DALL-E, accesible por portal web o API integrada en herramientas como TECbot. Empezó en beta con personal y profesores y luego se pilotó con estudiantes y docentes en proyectos de medicina, ingeniería, educación y aprendizaje adaptativo.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Docencia, aprendizaje y trámites internos",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Usuarios iniciales de la beta (2023)",
+    "valor": "Unas 500 personas",
+    "fuente": 1
+   },
+   {
+    "metrica": "Participantes del piloto",
+    "valor": "Más de 1.100 (980 estudiantes y 123 profesores)",
+    "fuente": 2
+   }
+  ],
+  "riesgos": "No hay evaluación de impacto en aprendizaje publicada.",
+  "fuentes": [
+   {
+    "titulo": "Tec, first university in Latin America with its own artificial intelligence",
+    "emisor": "Conecta – Tecnológico de Monterrey",
+    "url": "https://conecta.tec.mx/en/news/national/institution/tec-first-university-latam-its-own-artificial-intelligence",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2023-09-29"
+   },
+   {
+    "titulo": "El Tec de Monterrey crea su propio ChatGPT",
+    "emisor": "Expansión",
+    "url": "https://expansion.mx/carrera/2026/07/03/tec-monterrey-crea-propio-chatgpt",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-07-03"
+   }
+  ]
+ },
+ {
+  "id": "S13-ESP-B1",
+  "sector": "S13",
+  "titulo": "Asistente jurídico virtual con IA para el profesorado de Extremadura",
+  "organizacion": "Consejería de Educación y Formación Profesional – Junta de Extremadura",
+  "tipo_org": "publica",
+  "pais": "ESP",
+  "anio": 2026,
+  "problema": "El profesorado necesita resolver dudas frecuentes sobre la normativa que regula su trabajo, dispersa en cientos de documentos.",
+  "solucion": "La Consejería integró en la plataforma Rayuela un asistente jurídico virtual con IA que responde en lenguaje natural sobre normativa educativa, organización de centros, evaluación, convivencia y procedimientos. Se apoya en más de 400 documentos normativos y es accesible por Rayuela, WhatsApp o Telegram.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Consultas normativas del personal docente",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Documentos normativos en la base de conocimiento",
+    "valor": "Más de 400",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Respuestas incorrectas sobre normativa; la norma oficial prevalece como referencia final.",
+  "fuentes": [
+   {
+    "titulo": "Educación crea una herramienta virtual para el profesorado de Extremadura",
+    "emisor": "Junta de Extremadura",
+    "url": "https://www.juntaex.es/w/educacion-crea-herramienta-virtual-para-profesorado-extremadura",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026-05-30"
+   }
+  ]
+ },
+ {
+  "id": "S13-ESP-B2",
+  "sector": "S13",
+  "titulo": "Piloto de IA en EducaMadrid para reducir carga administrativa docente",
+  "organizacion": "Comunidad de Madrid (EducaMadrid)",
+  "tipo_org": "publica",
+  "pais": "ESP",
+  "anio": 2026,
+  "problema": "El trabajo administrativo repetitivo resta tiempo de enseñanza al profesorado.",
+  "solucion": "La Comunidad de Madrid añade a EducaMadrid un asistente de IA para redactar y revisar correos y, en una segunda fase, un generador de contenidos personalizados (cuestionarios, exámenes, apuntes) a partir de fuentes educativas internas. Se prueba primero en cinco centros antes de extenderse.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Comunicación y preparación de materiales docentes",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Ahorro estimado (previsión, no resultado medido)",
+    "valor": "Unas 40 horas al año por profesor",
+    "fuente": 1
+   },
+   {
+    "metrica": "Centros del piloto",
+    "valor": "5",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "El ahorro es una estimación previa al piloto.",
+  "fuentes": [
+   {
+    "titulo": "Cinco centros escolares de Madrid probarán la Inteligencia Artificial educativa para ayudar a los docentes",
+    "emisor": "Madrid Informa",
+    "url": "https://madridinforma.es/?p=46646",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-01-11"
+   }
+  ]
+ }
+]
