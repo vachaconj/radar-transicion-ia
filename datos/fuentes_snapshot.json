@@ -1,23 +1,23 @@
 {
- "generado": "2026-11-28T22:57:18+00:00",
+ "generado": "2026-11-28T23:19:08+00:00",
  "estado": {
   "Hugging Face Hub": {
    "ok": true,
    "items": 70,
-   "seg": 6.4,
-   "fecha": "2026-11-28T22:57:18+00:00"
+   "seg": 4.8,
+   "fecha": "2026-11-28T23:19:08+00:00"
   },
   "arXiv": {
    "ok": true,
    "items": 50,
-   "seg": 0.1,
-   "fecha": "2026-11-28T22:57:18+00:00"
+   "seg": 0.7,
+   "fecha": "2026-11-28T23:19:08+00:00"
   },
   "Epoch AI": {
    "ok": true,
    "items": 127,
-   "seg": 0.1,
-   "fecha": "2026-11-28T22:57:18+00:00"
+   "seg": 0.2,
+   "fecha": "2026-11-28T23:19:08+00:00"
   }
  },
  "noticias": [
@@ -1267,7 +1267,7 @@
    {
     "id": "thinkingmachines/Inkling-2-Mini",
     "autor": "thinkingmachines",
-    "likes": 6599,
+    "likes": 6601,
     "descargas": 177012,
     "tarea": "image-text-to-text",
     "creado": "2026-11-17T00:26:57",
@@ -1276,7 +1276,7 @@
    {
     "id": "unsloth/Inkling-2-Mini-GGUF",
     "autor": "unsloth",
-    "likes": 1683,
+    "likes": 1686,
     "descargas": 3621301,
     "tarea": "image-text-to-text",
     "creado": "2026-11-20T13:09:48",
@@ -1294,7 +1294,7 @@
    {
     "id": "SulphurAI/Sulphur-3",
     "autor": "SulphurAI",
-    "likes": 1448,
+    "likes": 1449,
     "descargas": 759937,
     "tarea": "",
     "creado": "2026-10-31T20:31:01",
@@ -1321,7 +1321,7 @@
    {
     "id": "Lightricks/LTX-2.5",
     "autor": "Lightricks",
-    "likes": 13846,
+    "likes": 13848,
     "descargas": 3088512,
     "tarea": "image-to-video",
     "creado": "2026-07-23T07:55:24",
@@ -1330,7 +1330,7 @@
    {
     "id": "llamaindex/OCRia-nano-1",
     "autor": "llamaindex",
-    "likes": 405,
+    "likes": 406,
     "descargas": 9982,
     "tarea": "image-to-text",
     "creado": "2026-11-03T21:44:40",
@@ -1357,7 +1357,7 @@
    {
     "id": "kandinskylab/Kandinsky-ImageSR-2.0",
     "autor": "kandinskylab",
-    "likes": 273,
+    "likes": 277,
     "descargas": 974,
     "tarea": "image-to-image",
     "creado": "2026-11-24T08:51:19",
@@ -1366,7 +1366,7 @@
    {
     "id": "apple/DepthPro2",
     "autor": "apple",
-    "likes": 1391,
+    "likes": 1392,
     "descargas": 0,
     "tarea": "depth-estimation",
     "creado": "2026-11-03T16:55:03",
@@ -1393,7 +1393,7 @@
    {
     "id": "Qwen/Qwen3.8-27B",
     "autor": "Qwen",
-    "likes": 21995,
+    "likes": 21996,
     "descargas": 5595700,
     "tarea": "image-text-to-text",
     "creado": "2026-08-05T08:22:59",
@@ -1438,7 +1438,7 @@
    {
     "id": "sand-ai/MAGI-2-preview",
     "autor": "sand-ai",
-    "likes": 415,
+    "likes": 416,
     "descargas": 0,
     "tarea": "image-text-to-video",
     "creado": "2026-08-03T12:34:20",
@@ -1710,7 +1710,7 @@
    {
     "id": "thinkingmachines/Inkling-2-Mini",
     "autor": "thinkingmachines",
-    "likes": 6599,
+    "likes": 6601,
     "descargas": 177012,
     "tarea": "image-text-to-text",
     "creado": "2026-11-17T00:26:57",
@@ -1872,7 +1872,7 @@
    {
     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "autor": "deepseek-ai",
-    "likes": 6861,
+    "likes": 6862,
     "descargas": 552769,
     "tarea": "image-text-to-text",
     "creado": "2026-10-17T02:40:38",
@@ -3521,57 +3521,57 @@
   "OpenAI": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-11-28T22:57:18+00:00"
+   "fecha": "2026-11-28T23:19:08+00:00"
   },
   "Google DeepMind": {
-   "ok": true,
-   "items": 15,
-   "fecha": "2026-11-28T22:57:18+00:00"
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0",
+   "items": 15
   },
   "Google AI": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-11-28T22:57:18+00:00"
+   "fecha": "2026-11-28T23:19:08+00:00"
   },
   "Microsoft Research": {
    "ok": true,
    "items": 10,
-   "fecha": "2026-11-28T22:57:18+00:00"
+   "fecha": "2026-11-28T23:19:08+00:00"
   },
   "Hugging Face": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-11-28T22:57:18+00:00"
+   "fecha": "2026-11-28T23:19:08+00:00"
   },
   "Model Context Protocol": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-11-28T22:57:18+00:00"
+   "fecha": "2026-11-28T23:19:08+00:00"
   },
   "Linux Foundation": {
    "ok": true,
    "items": 10,
-   "fecha": "2026-11-28T22:57:18+00:00"
+   "fecha": "2026-11-28T23:19:08+00:00"
   },
   "NVIDIA Technical Blog": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-11-28T22:57:18+00:00"
+   "fecha": "2026-11-28T23:19:08+00:00"
   },
   "NVIDIA Blog": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-11-28T22:57:18+00:00"
+   "fecha": "2026-11-28T23:19:08+00:00"
   },
   "METR": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-11-28T22:57:18+00:00"
+   "fecha": "2026-11-28T23:19:08+00:00"
   },
   "Anthropic": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-11-28T22:57:18+00:00"
+   "fecha": "2026-11-28T23:19:08+00:00"
   }
  }
 }

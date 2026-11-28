@@ -1,12 +1,12 @@
 {
- "generado": "2026-11-28T23:06:17+00:00",
+ "generado": "2026-11-28T23:20:59+00:00",
  "fuente": "api.github.com",
  "orgs": [
   {
    "login": "anthropics",
    "nombre": "Anthropic",
    "repos_publicos": 118,
-   "seguidores": 101684,
+   "seguidores": 101686,
    "activos_7d": 26,
    "url": "https://github.com/anthropics"
   },
@@ -38,7 +38,7 @@
    "login": "modelcontextprotocol",
    "nombre": "Model Context Protocol",
    "repos_publicos": 49,
-   "seguidores": 52328,
+   "seguidores": 52329,
    "activos_7d": 24,
    "url": "https://github.com/modelcontextprotocol"
   },
@@ -57,8 +57,8 @@
    "org": "anthropics",
    "nombre": "skills",
    "descripcion": "Public repository for Agent Skills",
-   "estrellas": 201919,
-   "forks": 23629,
+   "estrellas": 201918,
+   "forks": 23630,
    "lenguaje": "Python",
    "temas": [
     "agent-skills"
@@ -80,7 +80,7 @@
    "creado": "2025-02-22",
    "push": "2026-11-28T17:29:01",
    "url": "https://github.com/anthropics/claude-code",
-   "issues": 16489
+   "issues": 16490
   },
   {
    "id": "anthropics/claude-cookbooks",
@@ -102,7 +102,7 @@
    "nombre": "claude-plugins-official",
    "descripcion": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
    "estrellas": 48562,
-   "forks": 5100,
+   "forks": 5101,
    "lenguaje": "Python",
    "temas": [
     "claude-code",
@@ -133,7 +133,7 @@
    "org": "anthropics",
    "nombre": "prompt-eng-interactive-tutorial",
    "descripcion": "Anthropic's Interactive Prompt Engineering Tutorial",
-   "estrellas": 39958,
+   "estrellas": 39959,
    "forks": 4467,
    "lenguaje": "Jupyter Notebook",
    "temas": [],
@@ -430,7 +430,7 @@
    "nombre": "launch-your-agent",
    "descripcion": "Claude Code skills that take a founder from idea to a live Claude Managed Agent: interview, scope a v0, launch in their own account, grade it, iterate, and schedule it",
    "estrellas": 1455,
-   "forks": 292,
+   "forks": 293,
    "lenguaje": "HTML",
    "temas": [],
    "creado": "2026-06-16",
@@ -514,7 +514,7 @@
    "nombre": "claude-code-playground",
    "descripcion": "",
    "estrellas": 1047,
-   "forks": 163,
+   "forks": 164,
    "lenguaje": "JavaScript",
    "temas": [],
    "creado": "2026-09-25",
@@ -631,7 +631,7 @@
    "nombre": "codex",
    "descripcion": "Lightweight coding agent that runs in your terminal",
    "estrellas": 136703,
-   "forks": 21657,
+   "forks": 21656,
    "lenguaje": "Rust",
    "temas": [],
    "creado": "2025-04-13",
@@ -725,7 +725,7 @@
    "org": "openai",
    "nombre": "openai-agents-python",
    "descripcion": "A lightweight, powerful framework for multi-agent workflows",
-   "estrellas": 30911,
+   "estrellas": 30912,
    "forks": 5124,
    "lenguaje": "Python",
    "temas": [
@@ -942,7 +942,7 @@
    "org": "openai",
    "nombre": "tart",
    "descripcion": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
-   "estrellas": 8070,
+   "estrellas": 8071,
    "forks": 447,
    "lenguaje": "Swift",
    "temas": [
@@ -1844,9 +1844,9 @@
     "lean4"
    ],
    "creado": "2025-05-12",
-   "push": "2026-11-28T23:04:00",
+   "push": "2026-11-28T23:16:20",
    "url": "https://github.com/google-deepmind/formal-conjectures",
-   "issues": 2074
+   "issues": 2072
   },
   {
    "id": "google-deepmind/android_env",
@@ -1912,7 +1912,7 @@
    "org": "NVIDIA",
    "nombre": "SkillSpector",
    "descripcion": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills befo",
-   "estrellas": 28067,
+   "estrellas": 28069,
    "forks": 2519,
    "lenguaje": "Python",
    "temas": [
@@ -1928,7 +1928,7 @@
    "creado": "2026-03-21",
    "push": "2026-11-28T13:38:43",
    "url": "https://github.com/NVIDIA/SkillSpector",
-   "issues": 190
+   "issues": 191
   },
   {
    "id": "NVIDIA/NemoClaw",
@@ -1990,8 +1990,8 @@
    "org": "NVIDIA",
    "nombre": "auto-ontology",
    "descripcion": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM ",
-   "estrellas": 16772,
-   "forks": 1496,
+   "estrellas": 16785,
+   "forks": 1497,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2026-04-27",
@@ -2015,7 +2015,7 @@
     "pytorch"
    ],
    "creado": "2023-08-16",
-   "push": "2026-11-28T22:52:28",
+   "push": "2026-11-28T23:14:16",
    "url": "https://github.com/NVIDIA/TensorRT-LLM",
    "issues": 2075
   },
@@ -2132,7 +2132,7 @@
    "nombre": "garak",
    "descripcion": "the LLM vulnerability scanner",
    "estrellas": 10220,
-   "forks": 1532,
+   "forks": 1533,
    "lenguaje": "Python",
    "temas": [
     "ai",
@@ -2451,7 +2451,7 @@
    "org": "NVIDIA",
    "nombre": "skills",
    "descripcion": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
-   "estrellas": 4196,
+   "estrellas": 4197,
    "forks": 568,
    "lenguaje": "Python",
    "temas": [
@@ -2655,8 +2655,8 @@
    "org": "modelcontextprotocol",
    "nombre": "servers",
    "descripcion": "Model Context Protocol Reference Servers",
-   "estrellas": 92317,
-   "forks": 11993,
+   "estrellas": 92318,
+   "forks": 11994,
    "lenguaje": "TypeScript",
    "temas": [],
    "creado": "2024-11-19",
@@ -2669,7 +2669,7 @@
    "org": "modelcontextprotocol",
    "nombre": "python-sdk",
    "descripcion": "The official Python SDK for Model Context Protocol servers and clients",
-   "estrellas": 24997,
+   "estrellas": 24998,
    "forks": 4181,
    "lenguaje": "Python",
    "temas": [
@@ -2698,7 +2698,7 @@
     "typescript"
    ],
    "creado": "2024-09-24",
-   "push": "2026-11-28T19:44:45",
+   "push": "2026-11-28T23:08:23",
    "url": "https://github.com/modelcontextprotocol/typescript-sdk",
    "issues": 722
   },
@@ -2821,7 +2821,7 @@
    "org": "modelcontextprotocol",
    "nombre": "java-sdk",
    "descripcion": "The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI",
-   "estrellas": 3778,
+   "estrellas": 3779,
    "forks": 1101,
    "lenguaje": "Java",
    "temas": [
