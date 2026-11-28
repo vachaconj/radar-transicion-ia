@@ -19,6 +19,13 @@ Se actualiza solo cada día con GitHub Actions y se publica en GitHub Pages.
   oficiales de algoritmos de EE. UU. y Reino Unido.
 - **Biblioteca documental**: todas las fuentes del framework, verificadas cada semana, con copia en archive.org.
 
+## Experiencia (iteración 11)
+- **Observatorio 3D** de portada: cada indicador es una columna luminosa sobre un radar de 8 frentes (three.js, WebGL);
+  el grafo ADN de 572 nodos también se puede explorar en 3D. Sin WebGL, el portal vuelve a la vista 2D.
+- **Navegación por capas**: 4 dominios (Pulso, Consultoría, Framework, Ecosistema), entrada explicativa en cada
+  pestaña, índice de paneles fijo, botón para ampliar cualquier panel, buscador global (Ctrl + K) y recorrido guiado.
+- Benchmark y criterios de diseño en [DISENO_VISUAL.md](DISENO_VISUAL.md).
+
 ## Fuentes
 FRED (St. Louis Fed), Epoch AI (METR, ECI, benchmarks, modelos, hardware, centros de datos), Our World in Data,
 Banco Mundial, Anthropic Economic Index, GitHub, Hugging Face, arXiv, Bluesky y fuentes oficiales de laboratorios.
