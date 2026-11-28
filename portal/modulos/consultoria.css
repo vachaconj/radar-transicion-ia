@@ -106,3 +106,17 @@
 .cs-chips{max-width:100%;min-width:0}.cs-src{min-width:0}.cs-src span{max-width:min(340px,58vw)}
 .cs-ficha>div,.cs-ev>div{min-width:0}.cs-tbl td,.cs-tbl th{overflow-wrap:anywhere}
 .cs-hept{overflow:hidden}
+
+.cs-k .l,.cs-k .v{display:block}
+.cs-ref{grid-column:1/-1}
+.cs-refs{display:flex;gap:18px;flex-wrap:wrap;margin:4px 0 8px}
+.cs-refs div{display:flex;align-items:baseline;gap:8px}
+.cs-refs span{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase}
+.cs-refs b{font-family:var(--f-disp);font-size:1.6rem}
+.cs-refs small{display:inline}
+.cs-gap{width:100%;border-collapse:collapse;font-size:.7rem;margin:4px 0 6px}
+.cs-gap th,.cs-gap td{padding:4px 8px;border-bottom:1px solid var(--line);text-align:center}
+.cs-gap th:first-child,.cs-gap td:first-child{text-align:left}
+.cs-gap th{color:var(--dim);font-weight:500;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase}
+.cs-reft{all:unset;cursor:pointer;font-size:.64rem;padding:2px 8px;border:1px solid var(--line2);border-radius:999px;color:var(--dim)}
+.cs-reft[aria-pressed="true"]{color:var(--txt);border-color:#7cc4ff}

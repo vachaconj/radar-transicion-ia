@@ -43,15 +43,16 @@ function consultoria(D){
 
   /* =============== SOBERANÍA =============== */
   const PAISES=C.paises||{};
-  const GRUPOS=[["América Latina",["PER","CHL","BRA","MEX","COL","ARG","URY"]],["Europa",["ESP","FRA","DEU","PRT","ITA","EU"]]];
+  const REF=["USA","CHN"],REFCOL={USA:"#7cc4ff",CHN:"#ff5a5a"};
+  const GRUPOS=[["Referentes globales",REF],["América Latina",["PER","CHL","BRA","MEX","COL","ARG","URY"]],["Europa",["ESP","FRA","DEU","PRT","ITA","EU"]]];
   const disp=GRUPOS.map(([g,l])=>[g,l.filter(c=>PAISES[c])]).filter(x=>x[1].length);
   const extra=Object.keys(PAISES).filter(c=>!disp.some(x=>x[1].includes(c)));if(extra.length)disp.push(["Otros",extra]);
-  const sv={pais:PAISES[LS.get("sob_pais","PER")]?LS.get("sob_pais","PER"):(Object.keys(PAISES)[0]||""),comp:LS.get("sob_comp","CHL"),pilar:"P4"};
+  const sv={pais:PAISES[LS.get("sob_pais","PER")]?LS.get("sob_pais","PER"):(Object.keys(PAISES)[0]||""),comp:LS.get("sob_comp","USA"),pilar:"P4",ref:LS.get("sob_ref",true)};
   if(!PAISES[sv.comp]||sv.comp===sv.pais)sv.comp="";
   const esiaDe=nv=>{let s=0,w=0;PIL.forEach(p=>{const v=nv&&nv[p.id];if(v){s+=v*p.peso;w+=p.peso;}});return w?((s/w)-1)/4*100:null;};
   const esiaCol=v=>v==null?css("--dim"):v>=75?css("--ok"):v>=50?css("--experiencia"):v>=30?css("--warn"):RED;
   function svPaises(){
-    const fila=(lab,key,cur,inc0)=>`<span class="g">${lab}</span>`+(inc0?`<button data-k="${key}" data-c="" aria-pressed="${!cur}" style="--c:var(--dim)">ninguno</button>`:"")+disp.map(([g,l])=>`<span class="g">${g}</span>`+l.map(c=>`<button data-k="${key}" data-c="${c}" aria-pressed="${cur===c}" style="--c:${key==="pais"?"var(--signal)":"var(--herramientas)"}">${esc(PAISES[c].nombre||pn(c))}</button>`).join("")).join("");
+    const fila=(lab,key,cur,inc0)=>`<span class="g">${lab}</span>`+(inc0?`<button data-k="${key}" data-c="" aria-pressed="${!cur}" style="--c:var(--dim)">ninguno</button>`:"")+disp.map(([g,l])=>`<span class="g">${g}</span>`+l.map(c=>`<button data-k="${key}" data-c="${c}" aria-pressed="${cur===c}" style="--c:${REFCOL[c]||(key==="pais"?"var(--signal)":"var(--herramientas)")}">${esc(PAISES[c].nombre||pn(c))}</button>`).join("")).join("");
     $("#svpais").innerHTML=`<div class="cs-paises">${fila("País","pais",sv.pais)}</div><div class="cs-paises">${fila("Comparar con","comp",sv.comp,1)}</div>`;
     $("#svpais").querySelectorAll("button[data-k]").forEach(b=>b.onclick=()=>{sv[b.dataset.k]=b.dataset.c;if(sv.comp===sv.pais)sv.comp="";LS.set("sob_pais",sv.pais);LS.set("sob_comp",sv.comp);svTodo();});}
   function svHero(){
@@ -63,7 +64,14 @@ function consultoria(D){
       ${Q?`<div class="cs-k" style="--c:var(--herramientas)"><span class="l">${esc(Q.nombre)}</span><span class="v">${nf(q,0)}</span><small>${v!=null&&q!=null?(v>=q?`${esc(P.nombre)} va ${nf(v-q,0)} puntos por delante`:`brecha de ${nf(q-v,0)} puntos`):""}</small></div>`:""}
       <div class="cs-k" style="--c:${pcol(ord[0][0].id)}"><span class="l">Pilar más fuerte</span><span class="v" style="font-size:1.1rem">${esc(ord[0][0].nombre)}</span><small>nivel ${ord[0][1]} · ${esc(M.escala[ord[0][1]-1]?.nombre||"")}</small></div>
       <div class="cs-k" style="--c:${pcol(ord[ord.length-1][0].id)}"><span class="l">Pilar más débil</span><span class="v" style="font-size:1.1rem">${esc(ord[ord.length-1][0].nombre)}</span><small>nivel ${ord[ord.length-1][1]} · prioridad para una hoja de ruta</small></div>
+      ${svRefCard(P,v)}
       <div class="cs-k wide" style="--c:var(--gobierno)"><span class="l">Índices externos</span><small style="color:var(--txt);font-size:.72rem">${ind}</small><small>${(P.hechos||[]).length} hechos documentados con fuente</small></div>`;}
+  function svRefCard(P,v){const R=REF.filter(c=>PAISES[c]&&c!==sv.pais);if(!R.length)return"";
+    const fila=p=>{const a=(P.niveles||{})[p.id]||0,rs=R.map(c=>(PAISES[c].niveles||{})[p.id]||0),gap=Math.max(...rs)-a;
+      return `<tr><td>${esc(p.nombre)}</td><td><b style="color:var(--signal)">${a||"—"}</b></td>${rs.map((x,i)=>`<td style="color:${REFCOL[R[i]]}">${x||"—"}</td>`).join("")}<td>${gap>0?`<span style="color:${gap>=3?RED:gap>=2?css("--warn"):css("--dim")}">−${gap}</span>`:'<span style="color:var(--ok)">✓</span>'}</td></tr>`;};
+    return `<div class="cs-k cs-ref" style="--c:${REFCOL[R[0]]}"><span class="l">Frente a los referentes globales</span><div class="cs-refs">${R.map(c=>{const q=esiaDe(PAISES[c].niveles);return `<div><span style="color:${REFCOL[c]}">${esc(PAISES[c].nombre)}</span><b style="color:${REFCOL[c]}">${nf(q,0)}</b><small>${v!=null&&q!=null?(v>=q?"a la par o por delante":`brecha de ${nf(q-v,0)} pts`):""}</small></div>`;}).join("")}</div>
+      <table class="cs-gap"><thead><tr><th>Pilar</th><th>${esc(P.nombre)}</th>${R.map(c=>`<th style="color:${REFCOL[c]}">${esc(PAISES[c].nombre)}</th>`).join("")}<th>Brecha</th></tr></thead><tbody>${PIL.map(fila).join("")}</tbody></table>
+      <small>Niveles 1–5 estimados con evidencia pública. Brecha = distancia al referente más alto en cada pilar.</small></div>`;}
   function svHept(){
     const P=PAISES[sv.pais];if(!P)return;const Q=sv.comp?PAISES[sv.comp]:null;const E=evActual();const mine=E&&E.modo==="pais"&&E.pais===sv.pais?evNiveles(E):null;
     const W=440,cx=220,cy=210,R=150,n=PIL.length,ang=i=>-Math.PI/2+i*2*Math.PI/n,pt=(i,l)=>[cx+Math.cos(ang(i))*R*l/5,cy+Math.sin(ang(i))*R*l/5];
@@ -72,8 +80,9 @@ function consultoria(D){
     const ax=PIL.map((p,i)=>{const [x,y]=pt(i,5.9),[x2,y2]=pt(i,5);const an=Math.abs(x-cx)<8?"middle":x>cx?"start":"end";
       return `<g class="ax ${sv.pilar===p.id?"on":""}" data-p="${p.id}" tabindex="0" role="button" aria-label="${esc(p.nombre)}"><line x1="${cx}" y1="${cy}" x2="${x2}" y2="${y2}" stroke="${css("--line2")}"/><text x="${x}" y="${y}" text-anchor="${an}" dominant-baseline="middle" font-size="12" fill="${sv.pilar===p.id?css("--txt"):css("--dim")}" font-family="${css("--f-disp")}">${esc(p.icono||"")} ${esc(p.nombre)}</text><circle cx="${x2}" cy="${y2}" r="9" fill="${pcol(p.id)}" fill-opacity=".25"/></g>`;}).join("");
     const lv=[1,2,3,4,5].map(l=>{const [x,y]=pt(0,l);return `<text x="${x+4}" y="${y}" font-size="8" fill="${css("--faint")}">${l}</text>`;}).join("");
-    $("#svhept").innerHTML=`<svg viewBox="-115 0 ${W+230} 420" role="img" aria-label="Perfil de soberanía de ${esc(P.nombre)} por pilar">${g}${ax}${lv}${poly(Q&&Q.niveles,css("--herramientas"),1,.06)}${poly(P.niveles,css("--signal"),0,.16)}${poly(mine,css("--ok"),0,.10)}</svg>`;
-    $("#svleg").innerHTML=`<span><i style="--c:var(--signal)"></i>${esc(P.nombre)} (estimado)</span>${Q?`<span><i style="--c:var(--herramientas)"></i>${esc(Q.nombre)}</span>`:""}${mine?`<span><i style="--c:var(--ok)"></i>tu evaluación «${esc(E.nombre||"sin nombre")}»</span>`:""}`;
+    $("#svhept").innerHTML=`<svg viewBox="-115 0 ${W+230} 420" role="img" aria-label="Perfil de soberanía de ${esc(P.nombre)} por pilar">${g}${ax}${lv}${sv.ref?REF.filter(c=>PAISES[c]&&c!==sv.pais&&c!==sv.comp).map(c=>poly(PAISES[c].niveles,REFCOL[c],1,.03)).join(""):""}${poly(Q&&Q.niveles,REFCOL[sv.comp]||css("--herramientas"),1,.06)}${poly(P.niveles,css("--signal"),0,.16)}${poly(mine,css("--ok"),0,.10)}</svg>`;
+    $("#svleg").innerHTML=`<span><i style="--c:var(--signal)"></i>${esc(P.nombre)} (estimado)</span>${Q?`<span><i style="--c:${REFCOL[sv.comp]||"var(--herramientas)"}"></i>${esc(Q.nombre)}</span>`:""}${REF.some(c=>PAISES[c])?`<button class="cs-reft" aria-pressed="${!!sv.ref}">${sv.ref?"Ocultar":"Mostrar"} referentes EE. UU. y China</button>`+(sv.ref?REF.filter(c=>PAISES[c]&&c!==sv.pais&&c!==sv.comp).map(c=>`<span><i style="--c:${REFCOL[c]}"></i>${esc(PAISES[c].nombre)} (referente)</span>`).join(""):""):""}${mine?`<span><i style="--c:var(--ok)"></i>tu evaluación «${esc(E.nombre||"sin nombre")}»</span>`:""}`;
+    const rb=$("#svleg").querySelector(".cs-reft");if(rb)rb.onclick=()=>{sv.ref=!sv.ref;LS.set("sob_ref",sv.ref);svHept();};
     $("#svhept").querySelectorAll(".ax").forEach(a=>{const f=()=>{sv.pilar=a.dataset.p;svHept();svHechos();};a.onclick=f;a.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();f();}};});}
   function svHechos(){
     const P=PAISES[sv.pais];if(!P){$("#svhechos").innerHTML="";return;}const p=PID[sv.pilar];
@@ -88,9 +97,9 @@ function consultoria(D){
     const W=(D.radar||{}).pais;if(!W){$("#svwb").innerHTML='<p class="cs-empty">Sin datos del Banco Mundial.</p>';return;}
     const map={EU:"EUU"},iso=c=>map[c]||c;const G=[["P1",["EG.ELC.ACCS.ZS","IT.NET.USER.ZS","IT.NET.BBND.P2"]],["P3",["GB.XPD.RSDV.GD.ZS","SP.POP.SCIE.RD.P6","SE.TER.ENRR","SL.TLF.ADVN.ZS"]],["P6",["TX.VAL.TECH.MF.ZS","BX.GSR.CCIS.ZS","NY.GDP.PCAP.PP.KD"]]];
     const ult=(k,c)=>{const s=((W.datos||{})[k]||{})[c];return s&&s.length?s[s.length-1]:null;};
-    const quien=[[iso(sv.pais),PAISES[sv.pais]?.nombre||sv.pais,"--signal"]];if(sv.comp)quien.push([iso(sv.comp),PAISES[sv.comp]?.nombre||sv.comp,"--herramientas"]);quien.push(["LCN","América Latina y el Caribe","--experiencia"],["EUU","Unión Europea","--gobierno"],["XD","Países de ingreso alto","--dim"]);
+    const quien=[[iso(sv.pais),PAISES[sv.pais]?.nombre||sv.pais,"--signal"]];if(sv.comp)quien.push([iso(sv.comp),PAISES[sv.comp]?.nombre||sv.comp,"--herramientas"]);REF.filter(c=>c!==sv.pais&&c!==sv.comp).forEach(c=>quien.push([c,PAISES[c]?.nombre||pn(c),REFCOL[c]]));quien.push(["LCN","América Latina y el Caribe","--experiencia"],["EUU","Unión Europea","--gobierno"],["XD","Países de ingreso alto","--dim"]);
     $("#svwb").innerHTML=G.map(([pid,ks])=>`<h4 class="cs-note" style="margin:6px 0;color:${pcol(pid)};letter-spacing:.1em;text-transform:uppercase">${esc(PID[pid]?.nombre||pid)}</h4><div class="cs-wb">`+ks.filter(k=>W.indicadores[k]).map(k=>{const I=W.indicadores[k];const vals=quien.map(([c,n,col])=>[n,ult(k,c),col]).filter(x=>x[1]);const mx=Math.max(...vals.map(x=>x[1][1]),1e-9);
-      return `<div class="cs-wbi"><b>${esc(I.nombre)}</b><small>${esc(I.unidad)}</small>${vals.map(([n,[y,v],col])=>`<div class="cs-bar" style="--c:var(${col})"><span title="${esc(n)}">${esc(n.length>14?n.slice(0,13)+"…":n)}</span><span class="t"><i style="width:${(v/mx*100).toFixed(1)}%"></i></span><span class="n">${nf(v,v<100?1:0)} <small>${y}</small></span></div>`).join("")||'<small>sin dato</small>'}</div>`;}).join("")+`</div>`).join("")+`<p class="cs-note">Fuente: ${src("WB-WDI")}</p>`;}
+      return `<div class="cs-wbi"><b>${esc(I.nombre)}</b><small>${esc(I.unidad)}</small>${vals.map(([n,[y,v],col])=>`<div class="cs-bar" style="--c:${col.startsWith("#")?col:`var(${col})`}"><span title="${esc(n)}">${esc(n.length>14?n.slice(0,13)+"…":n)}</span><span class="t"><i style="width:${(v/mx*100).toFixed(1)}%"></i></span><span class="n">${nf(v,v<100?1:0)} <small>${y}</small></span></div>`).join("")||'<small>sin dato</small>'}</div>`;}).join("")+`</div>`).join("")+`<p class="cs-note">Fuente: ${src("WB-WDI")}</p>`;}
 
   /* ---------- evaluador ESIA (local) ---------- */
   let EV=LS.get("esia_evals",{}),evId=LS.get("esia_actual",null);
