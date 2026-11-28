@@ -90,23 +90,44 @@ function radar(D){
       <p class="rd-note">Qué hacer si este sector acelera: ${esc(s.accion)}</p>`;}
 
   /* ---- historia del índice ---- */
-  function historia(){const H=R.historia.filter(h=>h[1]!=null),w=640,h=260,L=30,B=20,T=8;if(H.length<2)return;
+  function historia(){const H=R.historia.filter(h=>h[1]!=null);if(H.length<2)return;const w=760,h=300,L=34,B=24,T=26,Rr=10;
     const x0=Date.parse(H[0][0]),x1=Date.parse(H.at(-1)[0]),vals=H.flatMap(x=>[x[1],x[2],x[3],x[4]]).filter(v=>v!=null);const y0=Math.max(0,Math.floor(Math.min(20,...vals)/10)*10),y1=Math.min(100,Math.ceil(Math.max(80,...vals)/10)*10);
-    const X=t=>L+(Date.parse(t)-x0)/(x1-x0)*(w-L-8),Y=v=>h-B-(v-y0)/(y1-y0)*(h-B-T);
-    const line=(k,col,wd)=>{const p=H.filter(x=>x[k]!=null).map((x,j)=>`${j?"L":"M"}${X(x[0]).toFixed(1)},${Y(x[k]).toFixed(1)}`).join("");return `<path d="${p}" fill="none" stroke="${col}" stroke-width="${wd}" vector-effect="non-scaling-stroke"/>`;};
-    let g=`<rect x="${L}" y="${Y(55)}" width="${w-L-8}" height="${Y(45)-Y(55)}" fill="rgba(138,151,168,.08)"/><line x1="${L}" x2="${w-8}" y1="${Y(50)}" y2="${Y(50)}" stroke="${css("--faint")}" stroke-dasharray="3 3"/>`;
-    for(let v=y0;v<=y1;v+=10)g+=`<text x="2" y="${Y(v)+3}" fill="${css("--faint")}" font-size="9">${v}</text>`;
-    const anios=[...new Set(H.map(x=>x[0].slice(0,4)))];anios.forEach(a=>{const t=a+"-01-01";if(Date.parse(t)>=x0)g+=`<line x1="${X(t)}" x2="${X(t)}" y1="${T}" y2="${h-B}" stroke="${css("--line")}"/><text x="${X(t)+2}" y="${h-6}" fill="${css("--faint")}" font-size="9">${a}</text>`;});
-    g+=line(2,CAPCOL.IA,1.2)+line(3,CAPCOL["Economía"],1.2)+line(4,CAPCOL["Civilización"],1.2)+line(1,css("--signal"),2.6);
-    $("#rhist").innerHTML=`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Historia del ITA">${g}<line id="rhl" x1="0" x2="0" y1="${T}" y2="${h-B}" stroke="${css("--txt")}" opacity="0"/></svg>
-      <div class="lg"><span><i style="background:var(--signal)"></i>ITA</span>${CAPS.map(k=>`<span><i style="background:${CAPCOL[k]}"></i>${k}</span>`).join("")}<span>franja gris: ritmo normal (45–55)</span><span id="rhv"></span></div>`;
-    const sv=$("#rhist svg");sv.addEventListener("mousemove",e=>{const b=sv.getBoundingClientRect(),px=(e.clientX-b.left)/b.width*w;let m=H[0];for(const x of H)if(Math.abs(X(x[0])-px)<Math.abs(X(m[0])-px))m=x;
-      const l=$("#rhl");l.setAttribute("x1",X(m[0]));l.setAttribute("x2",X(m[0]));l.setAttribute("opacity",.4);$("#rhv").innerHTML=`<b style="color:var(--txt)">${m[0]}</b> · ITA ${nf(m[1],1)} · IA ${nf(m[2],1)} · Economía ${nf(m[3],1)} · Civilización ${nf(m[4],1)}`;});}
+    const X=t=>L+(Date.parse(t)-x0)/(x1-x0)*(w-L-Rr),Y=v=>h-B-(v-y0)/(y1-y0)*(h-B-T),trim=f=>`T${Math.ceil(+f.slice(5,7)/3)} ${f.slice(0,4)}`;
+    const SER=[[1,"ITA",css("--signal"),2.8],[2,"IA",CAPCOL.IA,1.4],[3,"Economía",CAPCOL["Economía"],1.4],[4,"Civilización",CAPCOL["Civilización"],1.4]];
+    st.hser=st.hser||{1:true,2:true,3:true,4:true};
+    const path=k=>H.filter(x=>x[k]!=null).map((x,j)=>`${j?"L":"M"}${X(x[0]).toFixed(1)},${Y(x[k]).toFixed(1)}`).join("");
+    let g=`<defs><linearGradient id="rhg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${css("--signal")}" stop-opacity=".28"/><stop offset="1" stop-color="${css("--signal")}" stop-opacity="0"/></linearGradient></defs>`;
+    g+=`<rect x="${L}" y="${Y(55)}" width="${w-L-Rr}" height="${Y(45)-Y(55)}" fill="rgba(138,151,168,.09)"/><text x="${w-Rr-4}" y="${Y(55)-4}" text-anchor="end" fill="${css("--faint")}" font-size="9">ritmo normal 45–55</text><line x1="${L}" x2="${w-Rr}" y1="${Y(50)}" y2="${Y(50)}" stroke="${css("--faint")}" stroke-dasharray="3 3"/>`;
+    for(let v=y0;v<=y1;v+=10)g+=`<text x="${L-6}" y="${Y(v)+3}" text-anchor="end" fill="${css("--faint")}" font-size="9">${v}</text>`;
+    [...new Set(H.map(x=>x[0].slice(0,4)))].forEach(a=>{const t=a+"-01-01";if(Date.parse(t)>=x0)g+=`<line x1="${X(t)}" x2="${X(t)}" y1="${T}" y2="${h-B}" stroke="${css("--line")}"/><text x="${X(t)+3}" y="${h-8}" fill="${css("--faint")}" font-size="9">${a}</text>`;});
+    const HT=(typeof XHITOS!=="undefined"?XHITOS:[]).filter(x=>{const d=Date.parse(x[0]);return d>=x0&&d<=x1;});
+    let px=-99,fila=0;g+=HT.map((x,k)=>{const xx=X(x[0]);fila=xx-px<17?fila+1:0;px=xx;const yy=T-18-fila*0;const dx=fila?17*fila:0;return `<g class="rh-hito" data-k="${k}"><line x1="${xx}" x2="${xx}" y1="${T-6}" y2="${h-B}" stroke="${css("--signal")}" stroke-opacity=".35" stroke-dasharray="2 3"/>${dx?`<line x1="${xx}" y1="${T-6}" x2="${xx+dx}" y2="${T-6}" stroke="${css("--signal")}" stroke-opacity=".5"/>`:""}<rect x="${xx-7+dx}" y="${yy}" width="14" height="14" rx="3" fill="${css("--panel2")}" stroke="${css("--signal")}"/><text x="${xx+dx}" y="${T-8}" text-anchor="middle" fill="${css("--signal")}" font-size="9" font-weight="700">${k+1}</text></g>`;}).join("");
+    g+=`<path d="${path(1)}L${X(H.at(-1)[0])},${h-B}L${X(H[0][0])},${h-B}Z" fill="url(#rhg)" class="rh-area"/>`;
+    g+=SER.slice().reverse().map(([k,n,c,wd])=>st.hser[k]?`<path class="rh-line" pathLength="1" d="${path(k)}" fill="none" stroke="${c}" stroke-width="${wd}" stroke-linejoin="round"/>`:"").join("");
+    const mxI=H.reduce((a,b)=>b[1]>a[1]?b:a),mnI=H.reduce((a,b)=>b[1]<a[1]?b:a),last=H.at(-1);
+    const nota=(x,txt,dy)=>`<g class="rh-nota"><circle cx="${X(x[0])}" cy="${Y(x[1])}" r="4" fill="${css("--signal")}"/><text x="${Math.min(w-Rr-4,Math.max(L+4,X(x[0])))}" y="${Y(x[1])+dy}" text-anchor="${X(x[0])>w-120?"end":X(x[0])<L+60?"start":"middle"}" fill="${css("--txt")}" font-size="10">${esc(txt)}</text></g>`;
+    g+=nota(mxI,`máximo ${nf(mxI[1],1)} · ${trim(mxI[0])}`,-9)+nota(mnI,`mínimo ${nf(mnI[1],1)} · ${trim(mnI[0])}`,15)+nota(last,`hoy ${nf(last[1],1)}`,-9);
+    $("#rhist").innerHTML=`<div class="rh-box"><svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Historia trimestral del ITA y sus tres capas desde ${H[0][0].slice(0,4)}">${g}<line id="rhl" x1="0" x2="0" y1="${T}" y2="${h-B}" stroke="${css("--txt")}" stroke-opacity=".5" opacity="0"/><g id="rhd"></g></svg><div class="rh-tip" hidden></div></div>
+      <div class="lg rh-lg">${SER.map(([k,n,c])=>`<button data-k="${k}" aria-pressed="${!!st.hser[k]}"><i style="background:${c}"></i>${n}</button>`).join("")}<span class="sp"></span><button class="rh-tb" aria-pressed="${!!st.htab}">${st.htab?"Ocultar tabla":"Ver tabla de datos"}</button></div>
+      ${HT.length?`<ol class="rh-hl">${HT.map((x,k)=>`<li><b>${k+1}</b> ${esc(x[0].slice(0,7))} · ${esc(x[1])}</li>`).join("")}</ol>`:""}
+      ${st.htab?`<div class="tbl2 rh-t"><table><thead><tr><th>Trimestre</th>${SER.map(s=>`<th>${s[1]}</th>`).join("")}</tr></thead><tbody>${H.slice().reverse().map(x=>`<tr><td>${trim(x[0])}</td>${SER.map(([k])=>`<td>${nf(x[k],1)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`:""}`;
+    $("#rhist").querySelectorAll(".rh-lg button[data-k]").forEach(b=>b.onclick=()=>{st.hser[b.dataset.k]=!st.hser[b.dataset.k];historia();});
+    $("#rhist").querySelector(".rh-tb").onclick=()=>{st.htab=!st.htab;historia();};
+    const sv=$("#rhist svg"),tip=$("#rhist .rh-tip"),box=$("#rhist .rh-box");
+    const mover=e=>{const b=sv.getBoundingClientRect(),px=(e.clientX-b.left)/b.width*w;let m=H[0];for(const x of H)if(Math.abs(X(x[0])-px)<Math.abs(X(m[0])-px))m=x;
+      const l=$("#rhl");l.setAttribute("x1",X(m[0]));l.setAttribute("x2",X(m[0]));l.setAttribute("opacity",1);
+      $("#rhd").innerHTML=SER.filter(([k])=>st.hser[k]&&m[k]!=null).map(([k,n,c])=>`<circle cx="${X(m[0])}" cy="${Y(m[k])}" r="${k===1?5:3.5}" fill="${c}" stroke="#07090d" stroke-width="1.5"/>`).join("");
+      const a=H.indexOf(m)>0?Date.parse(H[H.indexOf(m)-1][0]):-1e15,hs=HT.filter(x=>{const d=Date.parse(x[0]);return d>a&&d<=Date.parse(m[0]);});
+      tip.hidden=false;tip.innerHTML=`<b>${trim(m[0])}</b>${SER.map(([k,n,c])=>`<span><i style="background:${c}"></i>${n}<em>${nf(m[k],1)}</em></span>`).join("")}<small>${esc(anillo(m[1]))}</small>${hs.map(x=>`<small class="h">◆ ${esc(x[1])}</small>`).join("")}`;
+      const bb=box.getBoundingClientRect(),xx=e.clientX-bb.left;tip.style.left=(xx>bb.width-220?xx-210:xx+14)+"px";tip.style.top=Math.max(0,e.clientY-bb.top-40)+"px";};
+    sv.addEventListener("mousemove",mover);sv.addEventListener("mouseleave",()=>{tip.hidden=true;$("#rhl").setAttribute("opacity",0);$("#rhd").innerHTML="";});}
 
   /* ---- sectores ---- */
-  function sectores(){const xs=SEC.map(k=>[k,R.sectores[k]]).sort((a,b)=>(b[1].score??-1)-(a[1].score??-1));
-    $("#rsec").innerHTML=xs.map(([k,s])=>`<button class="rd-srow" data-s="${k}" aria-pressed="${st.sector===k}"><span>${esc(s.nombre)}<small>${esc(s.capa)} · ${I.filter(i=>i.sector===k&&i.sentido&&i.score!=null).length} indicadores en el índice</small></span>
-      <span class="rd-bar"><s></s><i style="width:${s.score??0}%;background:${scol(s.score)}"></i>${s.antes!=null?`<u style="left:${s.antes}%"></u>`:""}</span><span class="n" style="color:${scol(s.score)}">${nf(s.score,0)}</span></button>`).join("");
+  function sectores(){const xs=SEC.map(k=>[k,R.sectores[k]]).sort((a,b)=>(b[1].score??-1)-(a[1].score??-1));const P=v=>Math.max(0,Math.min(100,v??0));
+    $("#rsec").innerHTML=`<div class="rd-dbh"><span></span><span class="sc"><em style="left:30%">30</em><em style="left:45%">45</em><em style="left:55%">55</em><em style="left:70%">70</em></span><span></span></div>`+xs.map(([k,s])=>{const d=s.score!=null&&s.antes!=null?s.score-s.antes:null,c=scol(s.score),a=P(s.antes),n=P(s.score),lo=Math.min(a,n),hi=Math.max(a,n);
+      return `<button class="rd-srow rd-db" data-s="${k}" aria-pressed="${st.sector===k}" aria-label="${esc(s.nombre)}: ${nf(s.score,0)}, hace 3 meses ${nf(s.antes,0)}"><span>${esc(s.nombre)}<small>${esc(s.capa)} · ${I.filter(i=>i.sector===k&&i.sentido&&i.score!=null).length} indicadores en el índice</small></span>
+      <span class="rd-dbt"><s></s>${s.antes!=null?`<b class="ln" style="left:${lo}%;width:${hi-lo}%;background:linear-gradient(90deg,${d>=0?"rgba(255,255,255,.15),"+c:c+",rgba(255,255,255,.15)"})"></b><i class="an" style="left:${a}%"></i>`:""}<i class="no" style="left:${n}%;background:${c};box-shadow:0 0 10px ${c}"></i></span>
+      <span class="n" style="color:${c}">${nf(s.score,0)}<small style="color:${d==null?"var(--faint)":d>=0?"#4ee0a0":"#ff7a45"}">${d==null?"":(d>=0?"▲ +":"▼ ")+nf(d,1)}</small></span></button>`;}).join("")+`<p class="rd-dbn"><i class="an"></i> hace 3 meses <i class="no" style="background:var(--signal)"></i> hoy · franja: ritmo normal (45–55) · toca un frente para filtrar el radar</p>`;
     $("#rsec").querySelectorAll("button").forEach(b=>b.onclick=()=>{st.sector=st.sector===b.dataset.s?null:b.dataset.s;chips();dibujar();sectores();});
     const s=st.sector&&R.sectores[st.sector];const c=R.contexto||{},dc=c.centros;
     $("#racc").innerHTML=s?`<b>${esc(s.nombre)} · ${anillo(s.score)}.</b> ${esc(s.accion)}`:(dc?`Centros de datos de frontera seguidos por Epoch: <b>${dc.n}</b>, <b>${nf(dc.mw)} MW</b>, <b>${nf(dc.capex*1e9)} USD</b> de inversión y <b>${nf(dc.h100e)}</b> H100 equivalentes. El mayor: ${esc(dc.top?.[0]?.nombre||"")} (${nf(dc.top?.[0]?.mw)} MW).`:"Toca un sector para ver qué hacer en el framework.");}

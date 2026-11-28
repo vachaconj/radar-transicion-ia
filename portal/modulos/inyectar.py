@@ -26,5 +26,8 @@ G='if(!(W>20)){requestAnimationFrame(draw);return;}'  # lienzos de pestañas ocu
 rep('function draw(t){t=Math.max(t,t0);ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,W);','function draw(t){'+G+'t=Math.max(t,t0);ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,W);')
 rep('function draw(t){\n    t=Math.max(t,t0);tick();if(anim)anim(t);','function draw(t){'+G+'\n    t=Math.max(t,t0);tick();if(anim)anim(t);')
 rep('function draw(t){t=Math.max(t,t0);tick();ctx.setTransform','function draw(t){'+G+'t=Math.max(t,t0);tick();ctx.setTransform')
+# ARCS zonas: celdas vacías teñidas según el riesgo y ejes rotulados
+rep('style="background:${n?hcol(s*p):"transparent"};opacity:${n?.35+Math.min(.65,n/6):1};color:${n?"#07090d":"var(--faint)"}"','style="background:${n?hcol(s*p):hcol(s*p)+"18"};opacity:${n?.45+Math.min(.55,n/6):1};color:${n?"#07090d":"var(--faint)"}"')
+rep("S = severidad (daño potencial) · P = probabilidad · clic en una celda para filtrar","↑ S = severidad (daño potencial) · → P = probabilidad · el color marca la zona de riesgo (verde bajo, rojo crítico) · clic en una celda para filtrar")
 if not s.lstrip().lower().startswith("<meta charset"): s='<meta charset="utf-8">'+chr(10)+'<meta name="viewport" content="width=device-width,initial-scale=1">'+chr(10)+s
 p.write_text(s,encoding="utf-8"); print("ok",len(s))

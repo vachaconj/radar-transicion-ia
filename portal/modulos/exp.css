@@ -248,3 +248,4 @@ body.xz-open{overflow:hidden}
 .xt-call.pop{animation:xpop .45s cubic-bezier(.2,.8,.2,1)}
 @keyframes xpop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (max-width:860px){.xtime{position:static;order:2;margin:10px 12px 0}.xt-call{position:static;order:2;width:auto;margin:8px 12px 0}}
+.amx{gap:3px}.amx button{border-radius:6px;transition:transform .15s,opacity .2s}.amx button:hover{transform:scale(1.06)}
