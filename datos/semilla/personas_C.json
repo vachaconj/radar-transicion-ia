@@ -1,0 +1,6717 @@
+[
+ {
+  "id": "P-jurgen-schmidhuber",
+  "nombre": "Jürgen Schmidhuber",
+  "org": "KAUST / IDSIA",
+  "grupo": "Pioneros y academia",
+  "rol": "Director de la Iniciativa de IA de KAUST; codirector científico de IDSIA",
+  "tipo": "pionero",
+  "postura": "aceleracion",
+  "pais": "Alemania / Suiza",
+  "trayectoria": [
+   {
+    "org": "IDSIA",
+    "rol": "Codirector científico",
+    "desde": "1995",
+    "hasta": null
+   },
+   {
+    "org": "KAUST",
+    "rol": "Director de la Iniciativa de IA",
+    "desde": "2021",
+    "hasta": null
+   },
+   {
+    "org": "NNAISENSE",
+    "rol": "Cofundador y científico jefe",
+    "desde": "2014",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 1991,
+    "titulo": "Compresor de historia neuronal y preentrenamiento no supervisado de redes recurrentes",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 1991,
+    "titulo": "Curiosidad artificial y redes adversariales de predictibilidad",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 1997,
+    "titulo": "Long Short-Term Memory (LSTM), con Sepp Hochreiter",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2015,
+    "titulo": "Highway Networks (con Srivastava y Greff)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2015,
+    "titulo": "Deep Learning in Neural Networks: An Overview",
+    "tipo": "paper",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": "SchmidhuberAI",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://people.idsia.ch/~juergen/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-sepp-hochreiter",
+    "rel": "alumno"
+   },
+   {
+    "id": "P-alex-graves",
+    "rel": "alumno"
+   },
+   {
+    "id": "P-geoffrey-hinton",
+    "rel": "colega"
+   },
+   {
+    "id": "P-yann-lecun",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "LSTM",
+   "redes recurrentes",
+   "meta-aprendizaje",
+   "curiosidad artificial",
+   "prioridad histórica"
+  ],
+  "arcs": [],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://es.wikipedia.org/wiki/J%C3%BCrgen_Schmidhuber"
+ },
+ {
+  "id": "P-geoffrey-hinton",
+  "nombre": "Geoffrey Hinton",
+  "org": "Universidad de Toronto",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor emérito; Nobel de Física 2024; Turing 2018",
+  "tipo": "pionero",
+  "postura": "seguridad",
+  "pais": "Reino Unido / Canadá",
+  "trayectoria": [
+   {
+    "org": "Universidad de Toronto",
+    "rol": "Profesor",
+    "desde": "1987",
+    "hasta": null
+   },
+   {
+    "org": "Google Brain",
+    "rol": "VP & Engineering Fellow",
+    "desde": "2013",
+    "hasta": "2023"
+   },
+   {
+    "org": "Vector Institute",
+    "rol": "Asesor científico jefe",
+    "desde": "2017",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 1985,
+    "titulo": "Máquinas de Boltzmann (con Sejnowski y Ackley)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 1986,
+    "titulo": "Learning representations by back-propagating errors",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2006,
+    "titulo": "Deep Belief Nets y preentrenamiento capa a capa",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2012,
+    "titulo": "AlexNet / ImageNet Classification with Deep CNNs",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2014,
+    "titulo": "Dropout",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2015,
+    "titulo": "Destilación del conocimiento (Distilling the Knowledge in a Neural Network)",
+    "tipo": "paper",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": "geoffreyhinton",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://www.cs.toronto.edu/~hinton/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-ilya-sutskever",
+    "rel": "alumno"
+   },
+   {
+    "id": "P-alex-krizhevsky",
+    "rel": "alumno"
+   },
+   {
+    "id": "P-yann-lecun",
+    "rel": "colega"
+   },
+   {
+    "id": "P-yoshua-bengio",
+    "rel": "colega"
+   },
+   {
+    "id": "P-terry-sejnowski",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-ruslan-salakhutdinov",
+    "rel": "alumno"
+   }
+  ],
+  "temas": [
+   "backpropagation",
+   "redes profundas",
+   "riesgo existencial",
+   "Nobel"
+  ],
+  "arcs": [
+   "ALI",
+   "RIE"
+  ],
+  "relevancia": 5,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://es.wikipedia.org/wiki/Geoffrey_Hinton"
+ },
+ {
+  "id": "P-yann-lecun",
+  "nombre": "Yann LeCun",
+  "org": "AMI Labs (Advanced Machine Intelligence) / NYU",
+  "grupo": "Pioneros y academia",
+  "rol": "Cofundador y presidente ejecutivo de AMI Labs; profesor en NYU; Turing 2018",
+  "tipo": "pionero",
+  "postura": "abierto",
+  "pais": "Francia / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Meta (FAIR)",
+    "rol": "Científico jefe de IA",
+    "desde": "2013",
+    "hasta": "2025"
+   },
+   {
+    "org": "NYU",
+    "rol": "Profesor Silver",
+    "desde": "2003",
+    "hasta": null
+   },
+   {
+    "org": "AT&T Bell Labs",
+    "rol": "Investigador",
+    "desde": "1988",
+    "hasta": "2002"
+   },
+   {
+    "org": "AMI Labs",
+    "rol": "Cofundador y presidente ejecutivo",
+    "desde": "2025",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 1989,
+    "titulo": "Redes convolucionales entrenadas con backprop (LeNet)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 1998,
+    "titulo": "Gradient-Based Learning Applied to Document Recognition (LeNet-5)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2022,
+    "titulo": "A Path Towards Autonomous Machine Intelligence (JEPA)",
+    "tipo": "ensayo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2023,
+    "titulo": "I-JEPA / V-JEPA (modelos del mundo autosupervisados)",
+    "tipo": "modelo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2026,
+    "titulo": "AMI Labs levanta ~1.030 M$ para modelos del mundo JEPA",
+    "tipo": "producto",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": "ylecun",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "http://yann.lecun.com/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-geoffrey-hinton",
+    "rel": "colega"
+   },
+   {
+    "id": "P-yoshua-bengio",
+    "rel": "colega"
+   },
+   {
+    "id": "P-leon-bottou",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-alex-lebrun",
+    "rel": "cofundador"
+   }
+  ],
+  "temas": [
+   "CNN",
+   "aprendizaje autosupervisado",
+   "modelos del mundo",
+   "JEPA",
+   "código abierto"
+  ],
+  "arcs": [
+   "SOB"
+  ],
+  "relevancia": 5,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://techcrunch.com/2026/01/23/whos-behind-ami-labs-yann-lecuns-world-model-startup/"
+ },
+ {
+  "id": "P-yoshua-bengio",
+  "nombre": "Yoshua Bengio",
+  "org": "LawZero / Mila – Université de Montréal",
+  "grupo": "Pioneros y academia",
+  "rol": "Fundador y presidente de LawZero; fundador de Mila; Turing 2018; preside el International AI Safety Report",
+  "tipo": "pionero",
+  "postura": "seguridad",
+  "pais": "Canadá / Francia",
+  "trayectoria": [
+   {
+    "org": "Université de Montréal",
+    "rol": "Profesor titular",
+    "desde": "1993",
+    "hasta": null
+   },
+   {
+    "org": "Mila",
+    "rol": "Fundador y asesor científico",
+    "desde": "1993",
+    "hasta": null
+   },
+   {
+    "org": "LawZero",
+    "rol": "Fundador y presidente",
+    "desde": "2025",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2003,
+    "titulo": "A Neural Probabilistic Language Model",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2014,
+    "titulo": "Atención neuronal para traducción (Bahdanau, Cho, Bengio)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2014,
+    "titulo": "Generative Adversarial Nets (coautor)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2016,
+    "titulo": "Deep Learning (libro, con Goodfellow y Courville)",
+    "tipo": "libro",
+    "capa": "A4"
+   },
+   {
+    "anio": 2025,
+    "titulo": "International AI Safety Report (presidente)",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Scientist AI: IA no agéntica como salvaguarda (LawZero)",
+    "tipo": "paper",
+    "capa": "T1"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://yoshuabengio.org/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-ian-goodfellow",
+    "rel": "alumno"
+   },
+   {
+    "id": "P-kyunghyun-cho",
+    "rel": "colega"
+   },
+   {
+    "id": "P-geoffrey-hinton",
+    "rel": "colega"
+   },
+   {
+    "id": "P-yann-lecun",
+    "rel": "colega"
+   },
+   {
+    "id": "P-aaron-courville",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "modelos de lenguaje neuronales",
+   "atención",
+   "Scientist AI",
+   "riesgo catastrófico"
+  ],
+  "arcs": [
+   "ALI",
+   "RIE",
+   "CON"
+  ],
+  "relevancia": 5,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://es.wikipedia.org/wiki/Yoshua_Bengio"
+ },
+ {
+  "id": "P-richard-sutton",
+  "nombre": "Richard Sutton",
+  "org": "Oak Lab / Universidad de Alberta (Amii)",
+  "grupo": "Pioneros y academia",
+  "rol": "Fundador de Oak Lab; profesor en la U. de Alberta; Turing 2024",
+  "tipo": "pionero",
+  "postura": "aceleracion",
+  "pais": "EE. UU. / Canadá",
+  "trayectoria": [
+   {
+    "org": "Universidad de Alberta",
+    "rol": "Profesor",
+    "desde": "2003",
+    "hasta": null
+   },
+   {
+    "org": "DeepMind Alberta",
+    "rol": "Científico distinguido",
+    "desde": "2017",
+    "hasta": "2023"
+   },
+   {
+    "org": "Keen Technologies",
+    "rol": "Investigador",
+    "desde": "2023",
+    "hasta": "2026"
+   },
+   {
+    "org": "Oak Lab",
+    "rol": "Fundador",
+    "desde": "2026",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 1988,
+    "titulo": "Learning to Predict by the Methods of Temporal Differences (TD)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 1998,
+    "titulo": "Reinforcement Learning: An Introduction (con Barto)",
+    "tipo": "libro",
+    "capa": "A4"
+   },
+   {
+    "anio": 1999,
+    "titulo": "Gradiente de política y opciones (options framework)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2019,
+    "titulo": "The Bitter Lesson",
+    "tipo": "ensayo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Welcome to the Era of Experience (con David Silver)",
+    "tipo": "ensayo",
+    "capa": "A9"
+   }
+  ],
+  "canales": {
+   "x": "RichardSSutton",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "http://incompleteideas.net/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-andrew-barto",
+    "rel": "director"
+   },
+   {
+    "id": "P-david-silver",
+    "rel": "alumno"
+   },
+   {
+    "id": "P-john-carmack",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "aprendizaje por refuerzo",
+   "TD-learning",
+   "Bitter Lesson",
+   "aprendizaje continuo"
+  ],
+  "arcs": [],
+  "relevancia": 5,
+  "confianza": "alta",
+  "verificar": true,
+  "fuente": "https://thenextweb.com/news/richard-sutton-oak-lab-reinforcement-learning"
+ },
+ {
+  "id": "P-andrew-barto",
+  "nombre": "Andrew Barto",
+  "org": "Universidad de Massachusetts Amherst",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor emérito; Turing 2024",
+  "tipo": "pionero",
+  "postura": "equilibrio",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "UMass Amherst",
+    "rol": "Profesor / codirector Autonomous Learning Lab",
+    "desde": "1977",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 1983,
+    "titulo": "Neuronlike adaptive elements (actor-crítico)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 1998,
+    "titulo": "Reinforcement Learning: An Introduction (con Sutton)",
+    "tipo": "libro",
+    "capa": "A4"
+   },
+   {
+    "anio": 2004,
+    "titulo": "Motivación intrínseca en aprendizaje por refuerzo",
+    "tipo": "paper",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-richard-sutton",
+    "rel": "alumno"
+   }
+  ],
+  "temas": [
+   "aprendizaje por refuerzo",
+   "actor-crítico",
+   "motivación intrínseca"
+  ],
+  "arcs": [],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Andrew_Barto"
+ },
+ {
+  "id": "P-fei-fei-li",
+  "nombre": "Fei-Fei Li",
+  "org": "World Labs / Universidad de Stanford",
+  "grupo": "Pioneros y academia",
+  "rol": "Cofundadora y CEO de World Labs; codirectora de Stanford HAI",
+  "tipo": "pionero",
+  "postura": "equilibrio",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Stanford",
+    "rol": "Profesora; codirectora de HAI",
+    "desde": "2009",
+    "hasta": null
+   },
+   {
+    "org": "Google Cloud",
+    "rol": "Científica jefe de IA/ML",
+    "desde": "2017",
+    "hasta": "2018"
+   },
+   {
+    "org": "World Labs",
+    "rol": "Cofundadora y CEO",
+    "desde": "2024",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2009,
+    "titulo": "ImageNet: A Large-Scale Hierarchical Image Database",
+    "tipo": "paper",
+    "capa": "A3"
+   },
+   {
+    "anio": 2010,
+    "titulo": "ImageNet Large Scale Visual Recognition Challenge (ILSVRC)",
+    "tipo": "metodo",
+    "capa": "T2"
+   },
+   {
+    "anio": 2023,
+    "titulo": "The Worlds I See (libro)",
+    "tipo": "libro",
+    "capa": "A11"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Marble: generación de mundos 3D (inteligencia espacial)",
+    "tipo": "producto",
+    "capa": "A4"
+   },
+   {
+    "anio": 2026,
+    "titulo": "World Labs levanta ~1.000 M$ para inteligencia espacial",
+    "tipo": "producto",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": "drfeifei",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://www.worldlabs.ai/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-andrej-karpathy",
+    "rel": "alumno"
+   },
+   {
+    "id": "P-justin-johnson",
+    "rel": "alumno"
+   },
+   {
+    "id": "P-jia-deng",
+    "rel": "alumno"
+   }
+  ],
+  "temas": [
+   "ImageNet",
+   "visión por computador",
+   "inteligencia espacial",
+   "IA centrada en el humano"
+  ],
+  "arcs": [
+   "SOB"
+  ],
+  "relevancia": 5,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://es.wikipedia.org/wiki/Fei-Fei_Li"
+ },
+ {
+  "id": "P-andrew-ng",
+  "nombre": "Andrew Ng",
+  "org": "DeepLearning.AI / AI Fund / Landing AI",
+  "grupo": "Pioneros y academia",
+  "rol": "Fundador de DeepLearning.AI; socio gerente de AI Fund; profesor adjunto en Stanford",
+  "tipo": "pionero",
+  "postura": "aceleracion",
+  "pais": "Reino Unido / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Google Brain",
+    "rol": "Cofundador",
+    "desde": "2011",
+    "hasta": "2012"
+   },
+   {
+    "org": "Coursera",
+    "rol": "Cofundador",
+    "desde": "2012",
+    "hasta": null
+   },
+   {
+    "org": "Baidu",
+    "rol": "Científico jefe",
+    "desde": "2014",
+    "hasta": "2017"
+   },
+   {
+    "org": "DeepLearning.AI",
+    "rol": "Fundador",
+    "desde": "2017",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2009,
+    "titulo": "Aprendizaje profundo a gran escala con GPU (Raina, Madhavan, Ng)",
+    "tipo": "paper",
+    "capa": "A2"
+   },
+   {
+    "anio": 2011,
+    "titulo": "Curso abierto de Machine Learning (Stanford/Coursera)",
+    "tipo": "producto",
+    "capa": "A11"
+   },
+   {
+    "anio": 2012,
+    "titulo": "Building high-level features using large scale unsupervised learning (\"cat paper\")",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Patrones de diseño de flujos agénticos",
+    "tipo": "ensayo",
+    "capa": "A10"
+   }
+  ],
+  "canales": {
+   "x": "AndrewYNg",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://www.andrewng.org/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-pieter-abbeel",
+    "rel": "alumno"
+   },
+   {
+    "id": "P-jeff-dean",
+    "rel": "colega"
+   },
+   {
+    "id": "P-quoc-le",
+    "rel": "alumno"
+   }
+  ],
+  "temas": [
+   "educación en IA",
+   "deep learning a escala",
+   "agentes",
+   "oposición a regulación estricta"
+  ],
+  "arcs": [],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://es.wikipedia.org/wiki/Andrew_Ng"
+ },
+ {
+  "id": "P-sepp-hochreiter",
+  "nombre": "Sepp Hochreiter",
+  "org": "Universidad Johannes Kepler de Linz / NXAI",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor y director del Instituto de Machine Learning (JKU); científico jefe de NXAI",
+  "tipo": "pionero",
+  "postura": "aceleracion",
+  "pais": "Alemania / Austria",
+  "trayectoria": [
+   {
+    "org": "JKU Linz",
+    "rol": "Profesor",
+    "desde": "2006",
+    "hasta": null
+   },
+   {
+    "org": "NXAI",
+    "rol": "Cofundador y científico jefe",
+    "desde": "2023",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 1991,
+    "titulo": "Análisis del problema del gradiente que se desvanece (tesis)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 1997,
+    "titulo": "Long Short-Term Memory (LSTM), con Schmidhuber",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2017,
+    "titulo": "Self-Normalizing Neural Networks (SELU)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2024,
+    "titulo": "xLSTM: Extended Long Short-Term Memory",
+    "tipo": "modelo",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://www.jku.at/en/institute-for-machine-learning/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-jurgen-schmidhuber",
+    "rel": "director"
+   }
+  ],
+  "temas": [
+   "LSTM",
+   "xLSTM",
+   "gradiente que se desvanece",
+   "IA europea"
+  ],
+  "arcs": [
+   "SOB"
+  ],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Sepp_Hochreiter"
+ },
+ {
+  "id": "P-ian-goodfellow",
+  "nombre": "Ian Goodfellow",
+  "org": "Google DeepMind",
+  "grupo": "Pioneros y academia",
+  "rol": "Investigador (inventor de las GAN)",
+  "tipo": "pionero",
+  "postura": "seguridad",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Google Brain",
+    "rol": "Investigador",
+    "desde": "2013",
+    "hasta": "2016"
+   },
+   {
+    "org": "OpenAI",
+    "rol": "Investigador",
+    "desde": "2016",
+    "hasta": "2017"
+   },
+   {
+    "org": "Apple",
+    "rol": "Director de ML",
+    "desde": "2019",
+    "hasta": "2022"
+   },
+   {
+    "org": "Google DeepMind",
+    "rol": "Investigador",
+    "desde": "2022",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2014,
+    "titulo": "Generative Adversarial Nets (GAN)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2014,
+    "titulo": "Explaining and Harnessing Adversarial Examples (FGSM)",
+    "tipo": "paper",
+    "capa": "T1"
+   },
+   {
+    "anio": 2016,
+    "titulo": "Deep Learning (libro, con Bengio y Courville)",
+    "tipo": "libro",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": "goodfellow_ian",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-yoshua-bengio",
+    "rel": "director"
+   },
+   {
+    "id": "P-andrew-ng",
+    "rel": "director"
+   },
+   {
+    "id": "P-aaron-courville",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "GAN",
+   "ejemplos adversariales",
+   "robustez"
+  ],
+  "arcs": [
+   "ALI"
+  ],
+  "relevancia": 4,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://es.wikipedia.org/wiki/Ian_Goodfellow"
+ },
+ {
+  "id": "P-ashish-vaswani",
+  "nombre": "Ashish Vaswani",
+  "org": "Essential AI",
+  "grupo": "Pioneros y academia",
+  "rol": "Cofundador y CEO de Essential AI; primer autor de \"Attention Is All You Need\"",
+  "tipo": "pionero",
+  "postura": "abierto",
+  "pais": "India / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Google Brain",
+    "rol": "Investigador",
+    "desde": "2016",
+    "hasta": "2021"
+   },
+   {
+    "org": "Adept",
+    "rol": "Cofundador",
+    "desde": "2022",
+    "hasta": "2022"
+   },
+   {
+    "org": "Essential AI",
+    "rol": "Cofundador y CEO",
+    "desde": "2023",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2017,
+    "titulo": "Attention Is All You Need (Transformer)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2018,
+    "titulo": "Self-Attention with Relative Position Representations",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Rnj / modelos abiertos de Essential AI",
+    "tipo": "modelo",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-noam-shazeer",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-niki-parmar",
+    "rel": "cofundador"
+   },
+   {
+    "id": "P-jakob-uszkoreit",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-llion-jones",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-aidan-gomez",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-lukasz-kaiser",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-illia-polosukhin",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "Transformer",
+   "atención",
+   "modelos abiertos"
+  ],
+  "arcs": [],
+  "relevancia": 4,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Ashish_Vaswani"
+ },
+ {
+  "id": "P-jakob-uszkoreit",
+  "nombre": "Jakob Uszkoreit",
+  "org": "Inceptive",
+  "grupo": "Pioneros y academia",
+  "rol": "Cofundador y CEO de Inceptive; coautor del Transformer",
+  "tipo": "cientifico",
+  "postura": "aceleracion",
+  "pais": "Alemania / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Google",
+    "rol": "Investigador / Google Brain",
+    "desde": "2008",
+    "hasta": "2021"
+   },
+   {
+    "org": "Inceptive",
+    "rol": "Cofundador y CEO",
+    "desde": "2021",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2017,
+    "titulo": "Attention Is All You Need (propuso sustituir RNN por autoatención)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2020,
+    "titulo": "An Image is Worth 16x16 Words (ViT, coautor)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Diseño de ARNm con IA (Inceptive)",
+    "tipo": "producto",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-ashish-vaswani",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-noam-shazeer",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-illia-polosukhin",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "Transformer",
+   "biología computacional",
+   "ARN"
+  ],
+  "arcs": [],
+  "relevancia": 3,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Jakob_Uszkoreit"
+ },
+ {
+  "id": "P-illia-polosukhin",
+  "nombre": "Illia Polosukhin",
+  "org": "NEAR Foundation",
+  "grupo": "Pioneros y academia",
+  "rol": "Cofundador de NEAR Protocol; coautor del Transformer",
+  "tipo": "ingeniero",
+  "postura": "abierto",
+  "pais": "Ucrania / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Google Research",
+    "rol": "Ingeniero",
+    "desde": "2014",
+    "hasta": "2017"
+   },
+   {
+    "org": "NEAR",
+    "rol": "Cofundador",
+    "desde": "2017",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2017,
+    "titulo": "Attention Is All You Need (coautor)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2017,
+    "titulo": "NEAR Protocol (cadena de bloques escalable con sharding)",
+    "tipo": "producto",
+    "capa": "A2"
+   },
+   {
+    "anio": 2024,
+    "titulo": "\"User-owned AI\": IA descentralizada en NEAR",
+    "tipo": "ensayo",
+    "capa": "A2"
+   }
+  ],
+  "canales": {
+   "x": "ilblackdragon",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-ashish-vaswani",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-jakob-uszkoreit",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "Transformer",
+   "IA descentralizada",
+   "blockchain"
+  ],
+  "arcs": [
+   "SOB"
+  ],
+  "relevancia": 2,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Illia_Polosukhin"
+ },
+ {
+  "id": "P-christopher-manning",
+  "nombre": "Christopher Manning",
+  "org": "Universidad de Stanford",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor de Lingüística e Informática; ex director de Stanford AI Lab",
+  "tipo": "pionero",
+  "postura": "equilibrio",
+  "pais": "Australia / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Stanford",
+    "rol": "Profesor",
+    "desde": "1999",
+    "hasta": null
+   },
+   {
+    "org": "Stanford AI Lab (SAIL)",
+    "rol": "Director",
+    "desde": "2018",
+    "hasta": "2024"
+   },
+   {
+    "org": "AIX Ventures",
+    "rol": "Socio",
+    "desde": "2021",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 1999,
+    "titulo": "Foundations of Statistical Natural Language Processing (libro)",
+    "tipo": "libro",
+    "capa": "A4"
+   },
+   {
+    "anio": 2014,
+    "titulo": "GloVe: Global Vectors for Word Representation",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2015,
+    "titulo": "Atención global/local para NMT (Luong, Pham, Manning)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2020,
+    "titulo": "ELECTRA (coautor)",
+    "tipo": "modelo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Direct Preference Optimization (DPO, coautor)",
+    "tipo": "metodo",
+    "capa": "T1"
+   }
+  ],
+  "canales": {
+   "x": "chrmanning",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://nlp.stanford.edu/~manning/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-percy-liang",
+    "rel": "colega"
+   },
+   {
+    "id": "P-chelsea-finn",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "PLN",
+   "embeddings",
+   "DPO",
+   "lingüística computacional"
+  ],
+  "arcs": [],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Christopher_D._Manning"
+ },
+ {
+  "id": "P-percy-liang",
+  "nombre": "Percy Liang",
+  "org": "Universidad de Stanford (CRFM)",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor; director del Center for Research on Foundation Models; cofundador de Together AI",
+  "tipo": "cientifico",
+  "postura": "abierto",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Stanford",
+    "rol": "Profesor",
+    "desde": "2012",
+    "hasta": null
+   },
+   {
+    "org": "Together AI",
+    "rol": "Cofundador",
+    "desde": "2022",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2016,
+    "titulo": "SQuAD: 100,000+ Questions for Machine Comprehension",
+    "tipo": "paper",
+    "capa": "T2"
+   },
+   {
+    "anio": 2021,
+    "titulo": "On the Opportunities and Risks of Foundation Models",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2022,
+    "titulo": "HELM: Holistic Evaluation of Language Models",
+    "tipo": "metodo",
+    "capa": "T2"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Foundation Model Transparency Index",
+    "tipo": "metodo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Marin: laboratorio de modelos totalmente abiertos",
+    "tipo": "modelo",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": "percyliang",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://cs.stanford.edu/~pliang/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-michael-i-jordan",
+    "rel": "director"
+   },
+   {
+    "id": "P-christopher-manning",
+    "rel": "colega"
+   },
+   {
+    "id": "P-chris-re",
+    "rel": "cofundador"
+   },
+   {
+    "id": "P-tri-dao",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "modelos fundacionales",
+   "evaluación",
+   "transparencia",
+   "ciencia abierta"
+  ],
+  "arcs": [
+   "ALI"
+  ],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Percy_Liang"
+ },
+ {
+  "id": "P-stuart-russell",
+  "nombre": "Stuart Russell",
+  "org": "Universidad de California, Berkeley",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor; director de CHAI; presidente de IASEAI",
+  "tipo": "pionero",
+  "postura": "seguridad",
+  "pais": "Reino Unido / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "UC Berkeley",
+    "rol": "Profesor",
+    "desde": "1986",
+    "hasta": null
+   },
+   {
+    "org": "Center for Human-Compatible AI (CHAI)",
+    "rol": "Fundador y director",
+    "desde": "2016",
+    "hasta": null
+   },
+   {
+    "org": "IASEAI",
+    "rol": "Presidente",
+    "desde": "2025",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 1995,
+    "titulo": "Artificial Intelligence: A Modern Approach (con Norvig)",
+    "tipo": "libro",
+    "capa": "A4"
+   },
+   {
+    "anio": 1998,
+    "titulo": "Aprendizaje por refuerzo inverso (IRL)",
+    "tipo": "metodo",
+    "capa": "T1"
+   },
+   {
+    "anio": 2016,
+    "titulo": "Cooperative Inverse Reinforcement Learning (CIRL)",
+    "tipo": "paper",
+    "capa": "T1"
+   },
+   {
+    "anio": 2019,
+    "titulo": "Human Compatible (libro)",
+    "tipo": "libro",
+    "capa": "T1"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Carta \"Pause Giant AI Experiments\" (firmante)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://people.eecs.berkeley.edu/~russell/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-michael-i-jordan",
+    "rel": "colega"
+   },
+   {
+    "id": "P-pieter-abbeel",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-max-tegmark",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "IA compatible con humanos",
+   "IRL",
+   "armas autónomas",
+   "regulación"
+  ],
+  "arcs": [
+   "ALI",
+   "RIE",
+   "CON"
+  ],
+  "relevancia": 5,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://es.wikipedia.org/wiki/Stuart_Russell"
+ },
+ {
+  "id": "P-pieter-abbeel",
+  "nombre": "Pieter Abbeel",
+  "org": "UC Berkeley / Amazon",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor en Berkeley; Amazon Scholar (robótica, tras la incorporación de Covariant)",
+  "tipo": "cientifico",
+  "postura": "aceleracion",
+  "pais": "Bélgica / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "UC Berkeley",
+    "rol": "Profesor; director del Robot Learning Lab",
+    "desde": "2008",
+    "hasta": null
+   },
+   {
+    "org": "OpenAI",
+    "rol": "Investigador",
+    "desde": "2016",
+    "hasta": "2017"
+   },
+   {
+    "org": "Covariant",
+    "rol": "Cofundador y científico jefe",
+    "desde": "2017",
+    "hasta": "2024"
+   },
+   {
+    "org": "Amazon",
+    "rol": "Amazon Scholar",
+    "desde": "2024",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2004,
+    "titulo": "Apprenticeship learning via inverse reinforcement learning",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2015,
+    "titulo": "Trust Region Policy Optimization (TRPO, coautor)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2016,
+    "titulo": "End-to-end visuomotor policies (coautor)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2020,
+    "titulo": "Denoising Diffusion Probabilistic Models (DDPM, coautor)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2024,
+    "titulo": "RFM-1: modelo fundacional robótico (Covariant)",
+    "tipo": "modelo",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": "pabbeel",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-andrew-ng",
+    "rel": "director"
+   },
+   {
+    "id": "P-sergey-levine",
+    "rel": "colega"
+   },
+   {
+    "id": "P-chelsea-finn",
+    "rel": "alumno"
+   },
+   {
+    "id": "P-john-schulman",
+    "rel": "alumno"
+   },
+   {
+    "id": "P-stuart-russell",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "robótica",
+   "RL profundo",
+   "difusión",
+   "modelos fundacionales robóticos"
+  ],
+  "arcs": [],
+  "relevancia": 4,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Pieter_Abbeel"
+ },
+ {
+  "id": "P-sergey-levine",
+  "nombre": "Sergey Levine",
+  "org": "UC Berkeley / Physical Intelligence",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor asociado en Berkeley; cofundador de Physical Intelligence",
+  "tipo": "cientifico",
+  "postura": "aceleracion",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "UC Berkeley",
+    "rol": "Profesor",
+    "desde": "2016",
+    "hasta": null
+   },
+   {
+    "org": "Google Brain",
+    "rol": "Investigador",
+    "desde": "2015",
+    "hasta": "2023"
+   },
+   {
+    "org": "Physical Intelligence",
+    "rol": "Cofundador",
+    "desde": "2024",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2016,
+    "titulo": "End-to-End Training of Deep Visuomotor Policies",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2018,
+    "titulo": "Soft Actor-Critic (SAC, coautor)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2020,
+    "titulo": "Offline RL: Tutorial, Review and Perspectives",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2024,
+    "titulo": "π0: modelo visión-lenguaje-acción generalista",
+    "tipo": "modelo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2025,
+    "titulo": "π0.5 / π*0.6 (generalización en hogares reales)",
+    "tipo": "modelo",
+    "capa": "A9"
+   }
+  ],
+  "canales": {
+   "x": "svlevine",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-pieter-abbeel",
+    "rel": "colega"
+   },
+   {
+    "id": "P-chelsea-finn",
+    "rel": "cofundador"
+   }
+  ],
+  "temas": [
+   "robótica",
+   "RL offline",
+   "VLA",
+   "IA física"
+  ],
+  "arcs": [],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Sergey_Levine"
+ },
+ {
+  "id": "P-chelsea-finn",
+  "nombre": "Chelsea Finn",
+  "org": "Universidad de Stanford / Physical Intelligence",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesora en Stanford (IRIS Lab); cofundadora de Physical Intelligence",
+  "tipo": "cientifico",
+  "postura": "aceleracion",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Stanford",
+    "rol": "Profesora",
+    "desde": "2019",
+    "hasta": null
+   },
+   {
+    "org": "Google Brain",
+    "rol": "Investigadora",
+    "desde": "2018",
+    "hasta": "2023"
+   },
+   {
+    "org": "Physical Intelligence",
+    "rol": "Cofundadora",
+    "desde": "2024",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2017,
+    "titulo": "Model-Agnostic Meta-Learning (MAML)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Direct Preference Optimization (DPO, coautora)",
+    "tipo": "metodo",
+    "capa": "T1"
+   },
+   {
+    "anio": 2023,
+    "titulo": "ALOHA / Mobile ALOHA (coautora)",
+    "tipo": "producto",
+    "capa": "A9"
+   },
+   {
+    "anio": 2024,
+    "titulo": "π0 (Physical Intelligence)",
+    "tipo": "modelo",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": "chelseabfinn",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-sergey-levine",
+    "rel": "director"
+   },
+   {
+    "id": "P-pieter-abbeel",
+    "rel": "director"
+   },
+   {
+    "id": "P-christopher-manning",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "meta-aprendizaje",
+   "robótica",
+   "DPO",
+   "IA física"
+  ],
+  "arcs": [],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Chelsea_Finn"
+ },
+ {
+  "id": "P-michael-i-jordan",
+  "nombre": "Michael I. Jordan",
+  "org": "UC Berkeley / Inria",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor emérito en Berkeley; investigador en Inria París",
+  "tipo": "pionero",
+  "postura": "escepticismo",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "MIT",
+    "rol": "Profesor",
+    "desde": "1988",
+    "hasta": "1998"
+   },
+   {
+    "org": "UC Berkeley",
+    "rol": "Profesor",
+    "desde": "1998",
+    "hasta": null
+   },
+   {
+    "org": "Inria",
+    "rol": "Investigador",
+    "desde": "2023",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2003,
+    "titulo": "Latent Dirichlet Allocation (con Blei y Ng)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2008,
+    "titulo": "Inferencia variacional (Graphical Models, Exponential Families, and Variational Inference)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2019,
+    "titulo": "Artificial Intelligence—The Revolution Hasn't Happened Yet",
+    "tipo": "ensayo",
+    "capa": "A11"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Predicción conformal y estadística para ML",
+    "tipo": "metodo",
+    "capa": "T2"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://people.eecs.berkeley.edu/~jordan/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-andrew-ng",
+    "rel": "alumno"
+   },
+   {
+    "id": "P-percy-liang",
+    "rel": "alumno"
+   },
+   {
+    "id": "P-yoshua-bengio",
+    "rel": "alumno"
+   },
+   {
+    "id": "P-stuart-russell",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "aprendizaje estadístico",
+   "modelos gráficos",
+   "inferencia",
+   "economía e IA"
+  ],
+  "arcs": [],
+  "relevancia": 4,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Michael_I._Jordan"
+ },
+ {
+  "id": "P-judea-pearl",
+  "nombre": "Judea Pearl",
+  "org": "UCLA",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor emérito; Turing 2011",
+  "tipo": "pionero",
+  "postura": "escepticismo",
+  "pais": "Israel / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "UCLA",
+    "rol": "Profesor",
+    "desde": "1970",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 1988,
+    "titulo": "Probabilistic Reasoning in Intelligent Systems (redes bayesianas)",
+    "tipo": "libro",
+    "capa": "A4"
+   },
+   {
+    "anio": 2000,
+    "titulo": "Causality (cálculo do)",
+    "tipo": "libro",
+    "capa": "A4"
+   },
+   {
+    "anio": 2018,
+    "titulo": "The Book of Why",
+    "tipo": "libro",
+    "capa": "A11"
+   }
+  ],
+  "canales": {
+   "x": "yudapearl",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "http://bayes.cs.ucla.edu/jp_home.html",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [],
+  "temas": [
+   "causalidad",
+   "redes bayesianas",
+   "crítica al deep learning puro"
+  ],
+  "arcs": [],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://es.wikipedia.org/wiki/Judea_Pearl"
+ },
+ {
+  "id": "P-kaiming-he",
+  "nombre": "Kaiming He",
+  "org": "MIT",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor asociado en MIT (EECS); colabora con Google DeepMind",
+  "tipo": "cientifico",
+  "postura": "equilibrio",
+  "pais": "China / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Microsoft Research Asia",
+    "rol": "Investigador",
+    "desde": "2011",
+    "hasta": "2016"
+   },
+   {
+    "org": "Meta (FAIR)",
+    "rol": "Investigador",
+    "desde": "2016",
+    "hasta": "2024"
+   },
+   {
+    "org": "MIT",
+    "rol": "Profesor",
+    "desde": "2024",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2015,
+    "titulo": "Deep Residual Learning (ResNet)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2017,
+    "titulo": "Mask R-CNN",
+    "tipo": "modelo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2020,
+    "titulo": "Momentum Contrast (MoCo)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2021,
+    "titulo": "Masked Autoencoders (MAE)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2025,
+    "titulo": "MeanFlow / modelos generativos de un paso",
+    "tipo": "paper",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://people.csail.mit.edu/kaiming/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-ross-girshick",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "ResNet",
+   "visión",
+   "autosupervisión",
+   "modelos generativos"
+  ],
+  "arcs": [],
+  "relevancia": 4,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Kaiming_He"
+ },
+ {
+  "id": "P-alex-krizhevsky",
+  "nombre": "Alex Krizhevsky",
+  "org": "Independiente",
+  "grupo": "Pioneros y academia",
+  "rol": "Investigador; autor principal de AlexNet (retirado de la primera línea)",
+  "tipo": "pionero",
+  "postura": "equilibrio",
+  "pais": "Ucrania / Canadá",
+  "trayectoria": [
+   {
+    "org": "Universidad de Toronto",
+    "rol": "Doctorando",
+    "desde": "2009",
+    "hasta": "2013"
+   },
+   {
+    "org": "Google",
+    "rol": "Investigador",
+    "desde": "2013",
+    "hasta": "2017"
+   },
+   {
+    "org": "Dessa",
+    "rol": "Investigador",
+    "desde": "2017",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2009,
+    "titulo": "CIFAR-10 / CIFAR-100",
+    "tipo": "paper",
+    "capa": "A3"
+   },
+   {
+    "anio": 2010,
+    "titulo": "Convolutional Deep Belief Networks on CIFAR-10",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2012,
+    "titulo": "ImageNet Classification with Deep CNNs (AlexNet), cuda-convnet",
+    "tipo": "modelo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2014,
+    "titulo": "One weird trick for parallelizing CNNs",
+    "tipo": "paper",
+    "capa": "A2"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-geoffrey-hinton",
+    "rel": "director"
+   },
+   {
+    "id": "P-ilya-sutskever",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "AlexNet",
+   "GPU",
+   "visión"
+  ],
+  "arcs": [],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Alex_Krizhevsky"
+ },
+ {
+  "id": "P-terry-sejnowski",
+  "nombre": "Terry Sejnowski",
+  "org": "Salk Institute / UC San Diego",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor; jefe del Computational Neurobiology Lab; presidente de la Fundación NeurIPS",
+  "tipo": "pionero",
+  "postura": "equilibrio",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Salk Institute",
+    "rol": "Profesor",
+    "desde": "1988",
+    "hasta": null
+   },
+   {
+    "org": "NeurIPS Foundation",
+    "rol": "Presidente",
+    "desde": "1993",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 1985,
+    "titulo": "Máquinas de Boltzmann (con Hinton y Ackley)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 1987,
+    "titulo": "NETtalk",
+    "tipo": "modelo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2018,
+    "titulo": "The Deep Learning Revolution (libro)",
+    "tipo": "libro",
+    "capa": "A11"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-geoffrey-hinton",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "neurociencia computacional",
+   "Boltzmann",
+   "NeurIPS"
+  ],
+  "arcs": [],
+  "relevancia": 3,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Terry_Sejnowski"
+ },
+ {
+  "id": "P-kyunghyun-cho",
+  "nombre": "Kyunghyun Cho",
+  "org": "NYU / Genentech",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor en NYU; director ejecutivo de Frontier Research en Prescient Design (Genentech)",
+  "tipo": "cientifico",
+  "postura": "equilibrio",
+  "pais": "Corea del Sur / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "NYU",
+    "rol": "Profesor",
+    "desde": "2015",
+    "hasta": null
+   },
+   {
+    "org": "Genentech",
+    "rol": "Director ejecutivo de investigación",
+    "desde": "2021",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2014,
+    "titulo": "GRU y encoder-decoder RNN",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2014,
+    "titulo": "Neural Machine Translation by Jointly Learning to Align and Translate (atención)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2015,
+    "titulo": "On Using Very Large Target Vocabulary for NMT (coautor)",
+    "tipo": "paper",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": "kchonyc",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-yoshua-bengio",
+    "rel": "director"
+   },
+   {
+    "id": "P-yann-lecun",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "GRU",
+   "atención",
+   "traducción neuronal",
+   "IA para biología"
+  ],
+  "arcs": [],
+  "relevancia": 3,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Kyunghyun_Cho"
+ },
+ {
+  "id": "P-gary-marcus",
+  "nombre": "Gary Marcus",
+  "org": "NYU (emérito) / independiente",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor emérito de NYU; crítico de los LLM; autor",
+  "tipo": "pionero",
+  "postura": "escepticismo",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "NYU",
+    "rol": "Profesor de Psicología",
+    "desde": "1997",
+    "hasta": null
+   },
+   {
+    "org": "Geometric Intelligence",
+    "rol": "Fundador (adquirida por Uber)",
+    "desde": "2014",
+    "hasta": "2016"
+   },
+   {
+    "org": "Robust.AI",
+    "rol": "Cofundador",
+    "desde": "2019",
+    "hasta": "2022"
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2001,
+    "titulo": "The Algebraic Mind",
+    "tipo": "libro",
+    "capa": "A4"
+   },
+   {
+    "anio": 2018,
+    "titulo": "Deep Learning: A Critical Appraisal",
+    "tipo": "ensayo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2019,
+    "titulo": "Rebooting AI (con Ernest Davis)",
+    "tipo": "libro",
+    "capa": "A4"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Testimonio ante el Senado de EE. UU. sobre IA",
+    "tipo": "charla",
+    "capa": "T3"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Taming Silicon Valley",
+    "tipo": "libro",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": "GaryMarcus",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://garymarcus.substack.com/",
+   "blog_rss": "https://garymarcus.substack.com/feed",
+   "github": null,
+   "youtube": null,
+   "substack": "garymarcus"
+  },
+  "vinculos": [
+   {
+    "id": "P-yann-lecun",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "neurosimbólico",
+   "crítica a los LLM",
+   "regulación",
+   "límites del escalado"
+  ],
+  "arcs": [
+   "RIE"
+  ],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://es.wikipedia.org/wiki/Gary_Marcus"
+ },
+ {
+  "id": "P-melanie-mitchell",
+  "nombre": "Melanie Mitchell",
+  "org": "Santa Fe Institute",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesora del Santa Fe Institute",
+  "tipo": "cientifico",
+  "postura": "escepticismo",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Santa Fe Institute",
+    "rol": "Profesora",
+    "desde": "2018",
+    "hasta": null
+   },
+   {
+    "org": "Portland State University",
+    "rol": "Profesora",
+    "desde": "2004",
+    "hasta": "2018"
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 1993,
+    "titulo": "Copycat: analogía (con Hofstadter)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2019,
+    "titulo": "Artificial Intelligence: A Guide for Thinking Humans",
+    "tipo": "libro",
+    "capa": "A11"
+   },
+   {
+    "anio": 2023,
+    "titulo": "ConceptARC y la abstracción en LLM",
+    "tipo": "paper",
+    "capa": "T2"
+   }
+  ],
+  "canales": {
+   "x": "MelMitchell1",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": "aiguide"
+  },
+  "vinculos": [
+   {
+    "id": "P-gary-marcus",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "analogía",
+   "abstracción",
+   "evaluación de capacidades",
+   "escepticismo razonado"
+  ],
+  "arcs": [],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Melanie_Mitchell"
+ },
+ {
+  "id": "P-max-tegmark",
+  "nombre": "Max Tegmark",
+  "org": "MIT / Future of Life Institute",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor de Física en MIT; presidente del Future of Life Institute",
+  "tipo": "cientifico",
+  "postura": "seguridad",
+  "pais": "Suecia / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "MIT",
+    "rol": "Profesor",
+    "desde": "2004",
+    "hasta": null
+   },
+   {
+    "org": "Future of Life Institute",
+    "rol": "Cofundador y presidente",
+    "desde": "2014",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2017,
+    "titulo": "Life 3.0",
+    "tipo": "libro",
+    "capa": "T1"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Carta \"Pause Giant AI Experiments\"",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2024,
+    "titulo": "AI Safety Index (FLI)",
+    "tipo": "metodo",
+    "capa": "T2"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Declaración sobre superinteligencia (FLI)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": "tegmark",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://space.mit.edu/home/tegmark/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-anthony-aguirre",
+    "rel": "cofundador"
+   },
+   {
+    "id": "P-jaan-tallinn",
+    "rel": "cofundador"
+   },
+   {
+    "id": "P-stuart-russell",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "riesgo existencial",
+   "interpretabilidad mecanicista",
+   "moratoria",
+   "superinteligencia"
+  ],
+  "arcs": [
+   "RIE",
+   "CON"
+  ],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://es.wikipedia.org/wiki/Max_Tegmark"
+ },
+ {
+  "id": "P-daphne-koller",
+  "nombre": "Daphne Koller",
+  "org": "insitro",
+  "grupo": "Pioneros y academia",
+  "rol": "Fundadora y CEO de insitro; cofundadora de Coursera",
+  "tipo": "pionero",
+  "postura": "equilibrio",
+  "pais": "Israel / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Stanford",
+    "rol": "Profesora",
+    "desde": "1995",
+    "hasta": "2016"
+   },
+   {
+    "org": "Coursera",
+    "rol": "Cofundadora",
+    "desde": "2012",
+    "hasta": "2016"
+   },
+   {
+    "org": "Calico",
+    "rol": "Directora de computación",
+    "desde": "2016",
+    "hasta": "2018"
+   },
+   {
+    "org": "insitro",
+    "rol": "Fundadora y CEO",
+    "desde": "2018",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2009,
+    "titulo": "Probabilistic Graphical Models (con Friedman)",
+    "tipo": "libro",
+    "capa": "A4"
+   },
+   {
+    "anio": 2012,
+    "titulo": "Coursera (MOOC)",
+    "tipo": "producto",
+    "capa": "A11"
+   },
+   {
+    "anio": 2018,
+    "titulo": "insitro: ML para descubrimiento de fármacos",
+    "tipo": "producto",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": "DaphneKoller",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-andrew-ng",
+    "rel": "cofundador"
+   }
+  ],
+  "temas": [
+   "modelos gráficos",
+   "IA para biomedicina",
+   "educación"
+  ],
+  "arcs": [],
+  "relevancia": 3,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://es.wikipedia.org/wiki/Daphne_Koller"
+ },
+ {
+  "id": "P-jeff-hawkins",
+  "nombre": "Jeff Hawkins",
+  "org": "Numenta",
+  "grupo": "Pioneros y academia",
+  "rol": "Cofundador de Numenta; teoría de los mil cerebros",
+  "tipo": "cientifico",
+  "postura": "escepticismo",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Palm Computing",
+    "rol": "Fundador",
+    "desde": "1992",
+    "hasta": "1998"
+   },
+   {
+    "org": "Numenta",
+    "rol": "Cofundador",
+    "desde": "2005",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2004,
+    "titulo": "On Intelligence",
+    "tipo": "libro",
+    "capa": "A4"
+   },
+   {
+    "anio": 2021,
+    "titulo": "A Thousand Brains",
+    "tipo": "libro",
+    "capa": "A4"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Thousand Brains Project (código abierto)",
+    "tipo": "producto",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [],
+  "temas": [
+   "neurociencia",
+   "columnas corticales",
+   "alternativas al deep learning"
+  ],
+  "arcs": [],
+  "relevancia": 2,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Jeff_Hawkins"
+ },
+ {
+  "id": "P-song-chun-zhu",
+  "nombre": "Song-Chun Zhu",
+  "org": "BIGAI / Universidad de Pekín / Tsinghua",
+  "grupo": "Pioneros y academia",
+  "rol": "Director del Beijing Institute for General Artificial Intelligence (BIGAI)",
+  "tipo": "pionero",
+  "postura": "equilibrio",
+  "pais": "China",
+  "trayectoria": [
+   {
+    "org": "UCLA",
+    "rol": "Profesor",
+    "desde": "2002",
+    "hasta": "2020"
+   },
+   {
+    "org": "BIGAI",
+    "rol": "Director fundador",
+    "desde": "2020",
+    "hasta": null
+   },
+   {
+    "org": "Universidad de Pekín",
+    "rol": "Decano del Instituto de IA",
+    "desde": "2020",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2006,
+    "titulo": "A Stochastic Grammar of Images",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2020,
+    "titulo": "Paradigma \"small data, big task\" frente al \"big data, small task\"",
+    "tipo": "ensayo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2023,
+    "titulo": "TongTong: agente infantil virtual de AGI (BIGAI)",
+    "tipo": "producto",
+    "capa": "A9"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-alan-yuille",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "visión cognitiva",
+   "AGI",
+   "IA soberana china"
+  ],
+  "arcs": [
+   "SOB"
+  ],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Song-Chun_Zhu"
+ },
+ {
+  "id": "P-andrew-yao",
+  "nombre": "Andrew Yao",
+  "org": "Universidad Tsinghua",
+  "grupo": "Pioneros y academia",
+  "rol": "Decano del IIIS y del Colegio de IA de Tsinghua; Turing 2000",
+  "tipo": "pionero",
+  "postura": "seguridad",
+  "pais": "China",
+  "trayectoria": [
+   {
+    "org": "Princeton",
+    "rol": "Profesor",
+    "desde": "1986",
+    "hasta": "2004"
+   },
+   {
+    "org": "Universidad Tsinghua",
+    "rol": "Profesor; decano del IIIS (Clase Yao)",
+    "desde": "2004",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 1982,
+    "titulo": "Protocolos de computación segura multiparte (problema de los millonarios)",
+    "tipo": "paper",
+    "capa": "A1"
+   },
+   {
+    "anio": 2004,
+    "titulo": "\"Clase Yao\" de informática en Tsinghua",
+    "tipo": "producto",
+    "capa": "A11"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Consenso de Beijing sobre líneas rojas de IA (IDAIS, firmante)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-zhang-ya-qin",
+    "rel": "colega"
+   },
+   {
+    "id": "P-yoshua-bengio",
+    "rel": "colega"
+   },
+   {
+    "id": "P-stuart-russell",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "teoría de la computación",
+   "criptografía",
+   "líneas rojas",
+   "educación"
+  ],
+  "arcs": [
+   "RIE",
+   "CON"
+  ],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://es.wikipedia.org/wiki/Andrew_Chi-Chih_Yao"
+ },
+ {
+  "id": "P-zhang-bo",
+  "nombre": "Zhang Bo",
+  "org": "Universidad Tsinghua",
+  "grupo": "Pioneros y academia",
+  "rol": "Académico de la CAS; director honorario del Instituto de IA de Tsinghua",
+  "tipo": "pionero",
+  "postura": "equilibrio",
+  "pais": "China",
+  "trayectoria": [
+   {
+    "org": "Universidad Tsinghua",
+    "rol": "Profesor",
+    "desde": "1958",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 1981,
+    "titulo": "Algoritmos de búsqueda heurística y teoría de resolución de problemas",
+    "tipo": "libro",
+    "capa": "A4"
+   },
+   {
+    "anio": 1992,
+    "titulo": "Teoría de resolución de problemas por espacio cociente",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2020,
+    "titulo": "Hacia la tercera generación de IA (conocimiento + datos)",
+    "tipo": "ensayo",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-jun-zhu",
+    "rel": "alumno"
+   }
+  ],
+  "temas": [
+   "IA de tercera generación",
+   "IA segura y explicable"
+  ],
+  "arcs": [],
+  "relevancia": 2,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Zhang_Bo_(computer_scientist)"
+ },
+ {
+  "id": "P-daniela-rus",
+  "nombre": "Daniela Rus",
+  "org": "MIT CSAIL",
+  "grupo": "Pioneros y academia",
+  "rol": "Directora de MIT CSAIL; cofundadora de Liquid AI",
+  "tipo": "cientifico",
+  "postura": "equilibrio",
+  "pais": "Rumanía / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "MIT CSAIL",
+    "rol": "Directora",
+    "desde": "2012",
+    "hasta": null
+   },
+   {
+    "org": "Liquid AI",
+    "rol": "Cofundadora",
+    "desde": "2023",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2021,
+    "titulo": "Liquid Time-Constant Networks (coautora)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2023,
+    "titulo": "The Heart and the Chip (libro)",
+    "tipo": "libro",
+    "capa": "A11"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Liquid Foundation Models (LFM)",
+    "tipo": "modelo",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-ramin-hasani",
+    "rel": "cofundador"
+   }
+  ],
+  "temas": [
+   "robótica",
+   "redes líquidas",
+   "IA eficiente"
+  ],
+  "arcs": [],
+  "relevancia": 3,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Daniela_L._Rus"
+ },
+ {
+  "id": "P-yejin-choi",
+  "nombre": "Yejin Choi",
+  "org": "Universidad de Stanford / NVIDIA",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesora en Stanford (HAI); investigadora distinguida en NVIDIA",
+  "tipo": "cientifico",
+  "postura": "equilibrio",
+  "pais": "Corea del Sur / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Universidad de Washington",
+    "rol": "Profesora",
+    "desde": "2014",
+    "hasta": "2024"
+   },
+   {
+    "org": "AI2",
+    "rol": "Directora sénior de investigación",
+    "desde": "2019",
+    "hasta": "2024"
+   },
+   {
+    "org": "Stanford",
+    "rol": "Profesora",
+    "desde": "2025",
+    "hasta": null
+   },
+   {
+    "org": "NVIDIA",
+    "rol": "Investigadora distinguida",
+    "desde": "2025",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2019,
+    "titulo": "COMET / ATOMIC: sentido común",
+    "tipo": "modelo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2020,
+    "titulo": "RealToxicityPrompts",
+    "tipo": "paper",
+    "capa": "T2"
+   },
+   {
+    "anio": 2021,
+    "titulo": "Delphi: razonamiento moral",
+    "tipo": "modelo",
+    "capa": "T1"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Charla TED \"Why AI is incredibly smart and shockingly stupid\"",
+    "tipo": "charla",
+    "capa": "A11"
+   }
+  ],
+  "canales": {
+   "x": "YejinChoinka",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [],
+  "temas": [
+   "sentido común",
+   "razonamiento",
+   "ética",
+   "modelos pequeños"
+  ],
+  "arcs": [
+   "ALI"
+  ],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Yejin_Choi"
+ },
+ {
+  "id": "P-chris-re",
+  "nombre": "Chris Ré",
+  "org": "Universidad de Stanford",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor (Hazy Research); cofundador de Together AI y SambaNova",
+  "tipo": "cientifico",
+  "postura": "abierto",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Stanford",
+    "rol": "Profesor",
+    "desde": "2011",
+    "hasta": null
+   },
+   {
+    "org": "SambaNova",
+    "rol": "Cofundador",
+    "desde": "2017",
+    "hasta": null
+   },
+   {
+    "org": "Together AI",
+    "rol": "Cofundador",
+    "desde": "2022",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2017,
+    "titulo": "Snorkel: supervisión débil",
+    "tipo": "metodo",
+    "capa": "A3"
+   },
+   {
+    "anio": 2021,
+    "titulo": "S4: Structured State Spaces (coautor)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Hyena / alternativas a la atención",
+    "tipo": "paper",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-tri-dao",
+    "rel": "alumno"
+   },
+   {
+    "id": "P-albert-gu",
+    "rel": "alumno"
+   },
+   {
+    "id": "P-percy-liang",
+    "rel": "cofundador"
+   }
+  ],
+  "temas": [
+   "supervisión débil",
+   "state space models",
+   "sistemas de ML"
+  ],
+  "arcs": [],
+  "relevancia": 3,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Christopher_R%C3%A9"
+ },
+ {
+  "id": "P-tri-dao",
+  "nombre": "Tri Dao",
+  "org": "Universidad de Princeton / Together AI",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor adjunto en Princeton; científico jefe de Together AI",
+  "tipo": "cientifico",
+  "postura": "abierto",
+  "pais": "Vietnam / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Princeton",
+    "rol": "Profesor adjunto",
+    "desde": "2024",
+    "hasta": null
+   },
+   {
+    "org": "Together AI",
+    "rol": "Científico jefe",
+    "desde": "2023",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2022,
+    "titulo": "FlashAttention",
+    "tipo": "metodo",
+    "capa": "A5"
+   },
+   {
+    "anio": 2023,
+    "titulo": "FlashAttention-2",
+    "tipo": "metodo",
+    "capa": "A5"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Mamba: Linear-Time Sequence Modeling (con Albert Gu)",
+    "tipo": "modelo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Mamba-2 / FlashAttention-3",
+    "tipo": "metodo",
+    "capa": "A5"
+   }
+  ],
+  "canales": {
+   "x": "tri_dao",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": "tridao",
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-chris-re",
+    "rel": "director"
+   },
+   {
+    "id": "P-albert-gu",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "FlashAttention",
+   "Mamba",
+   "eficiencia de inferencia",
+   "kernels GPU"
+  ],
+  "arcs": [],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://tridao.me/"
+ },
+ {
+  "id": "P-rodney-brooks",
+  "nombre": "Rodney Brooks",
+  "org": "Robust.AI / MIT (emérito)",
+  "grupo": "Pioneros y academia",
+  "rol": "Cofundador y CTO de Robust.AI; cofundador de iRobot",
+  "tipo": "pionero",
+  "postura": "escepticismo",
+  "pais": "Australia / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "MIT",
+    "rol": "Profesor; director de CSAIL",
+    "desde": "1984",
+    "hasta": "2010"
+   },
+   {
+    "org": "iRobot",
+    "rol": "Cofundador",
+    "desde": "1990",
+    "hasta": "2011"
+   },
+   {
+    "org": "Rethink Robotics",
+    "rol": "Fundador",
+    "desde": "2008",
+    "hasta": "2018"
+   },
+   {
+    "org": "Robust.AI",
+    "rol": "Cofundador y CTO",
+    "desde": "2019",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 1986,
+    "titulo": "Arquitectura de subsunción",
+    "tipo": "metodo",
+    "capa": "A9"
+   },
+   {
+    "anio": 1991,
+    "titulo": "Intelligence without representation",
+    "tipo": "paper",
+    "capa": "A9"
+   },
+   {
+    "anio": 2018,
+    "titulo": "Predicciones anuales fechadas sobre IA y robótica",
+    "tipo": "ensayo",
+    "capa": "A11"
+   }
+  ],
+  "canales": {
+   "x": "rodneyabrooks",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://rodneybrooks.com/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [],
+  "temas": [
+   "robótica",
+   "IA encarnada",
+   "escepticismo sobre plazos"
+  ],
+  "arcs": [],
+  "relevancia": 3,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Rodney_Brooks"
+ },
+ {
+  "id": "P-oren-etzioni",
+  "nombre": "Oren Etzioni",
+  "org": "Universidad de Washington (emérito) / TrueMedia.org",
+  "grupo": "Pioneros y academia",
+  "rol": "CEO fundador de AI2 (emérito); fundador de TrueMedia.org",
+  "tipo": "lider",
+  "postura": "equilibrio",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Universidad de Washington",
+    "rol": "Profesor",
+    "desde": "1991",
+    "hasta": null
+   },
+   {
+    "org": "Allen Institute for AI (AI2)",
+    "rol": "CEO fundador",
+    "desde": "2013",
+    "hasta": "2022"
+   },
+   {
+    "org": "TrueMedia.org",
+    "rol": "Fundador",
+    "desde": "2024",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2007,
+    "titulo": "Open Information Extraction (TextRunner)",
+    "tipo": "metodo",
+    "capa": "A8"
+   },
+   {
+    "anio": 2019,
+    "titulo": "Semantic Scholar (AI2)",
+    "tipo": "producto",
+    "capa": "A8"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Detección de deepfakes electorales (TrueMedia)",
+    "tipo": "producto",
+    "capa": "T1"
+   }
+  ],
+  "canales": {
+   "x": "etzioni",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-yejin-choi",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "extracción de información",
+   "ciencia abierta",
+   "deepfakes"
+  ],
+  "arcs": [
+   "RIE"
+  ],
+  "relevancia": 2,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Oren_Etzioni"
+ },
+ {
+  "id": "P-jitendra-malik",
+  "nombre": "Jitendra Malik",
+  "org": "UC Berkeley",
+  "grupo": "Pioneros y academia",
+  "rol": "Profesor de EECS en Berkeley; investigador en robótica",
+  "tipo": "pionero",
+  "postura": "equilibrio",
+  "pais": "India / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "UC Berkeley",
+    "rol": "Profesor",
+    "desde": "1986",
+    "hasta": null
+   },
+   {
+    "org": "Meta (FAIR)",
+    "rol": "Investigador (tiempo parcial)",
+    "desde": "2018",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2000,
+    "titulo": "Normalized Cuts and Image Segmentation (con Jianbo Shi)",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2014,
+    "titulo": "R-CNN (coautor)",
+    "tipo": "modelo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Locomoción humanoide aprendida por RL en el mundo real",
+    "tipo": "paper",
+    "capa": "A9"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-ross-girshick",
+    "rel": "director"
+   },
+   {
+    "id": "P-alexei-efros",
+    "rel": "director"
+   }
+  ],
+  "temas": [
+   "visión por computador",
+   "robótica",
+   "detección de objetos"
+  ],
+  "arcs": [],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Jitendra_Malik"
+ },
+ {
+  "id": "P-beth-barnes",
+  "nombre": "Beth Barnes",
+  "org": "METR",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Fundadora y CEO de METR",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "Reino Unido / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "OpenAI",
+    "rol": "Investigadora de alineamiento",
+    "desde": "2019",
+    "hasta": "2022"
+   },
+   {
+    "org": "ARC Evals",
+    "rol": "Directora",
+    "desde": "2022",
+    "hasta": "2023"
+   },
+   {
+    "org": "METR",
+    "rol": "Fundadora y CEO",
+    "desde": "2023",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2023,
+    "titulo": "Evaluación de replicación autónoma de GPT-4 y Claude (ARC Evals)",
+    "tipo": "paper",
+    "capa": "T2"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Measuring AI Ability to Complete Long Tasks (horizonte temporal ~7 meses de duplicación)",
+    "tipo": "paper",
+    "capa": "T2"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Estudio RCT de productividad de desarrolladores open source con IA",
+    "tipo": "paper",
+    "capa": "T2"
+   },
+   {
+    "anio": 2026,
+    "titulo": "Estimaciones de aceleración de I+D atribuible a IA en laboratorios",
+    "tipo": "paper",
+    "capa": "T2"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://metr.org/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-paul-christiano",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "evaluaciones de capacidades peligrosas",
+   "horizonte temporal de tareas",
+   "autonomía"
+  ],
+  "arcs": [
+   "RIE",
+   "CON"
+  ],
+  "relevancia": 4,
+  "confianza": "media",
+  "verificar": true,
+  "fuente": "https://metr.org/about"
+ },
+ {
+  "id": "P-marius-hobbhahn",
+  "nombre": "Marius Hobbhahn",
+  "org": "Apollo Research",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Cofundador y CEO de Apollo Research",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "Alemania / Reino Unido",
+  "trayectoria": [
+   {
+    "org": "Epoch AI",
+    "rol": "Investigador",
+    "desde": "2022",
+    "hasta": "2023"
+   },
+   {
+    "org": "Apollo Research",
+    "rol": "Cofundador y CEO",
+    "desde": "2023",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2023,
+    "titulo": "Large Language Models can Strategically Deceive their Users when Put Under Pressure",
+    "tipo": "paper",
+    "capa": "T1"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Frontier Models are Capable of In-context Scheming",
+    "tipo": "paper",
+    "capa": "T2"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Stress-testing deliberative alignment for anti-scheming training (con OpenAI)",
+    "tipo": "paper",
+    "capa": "T1"
+   }
+  ],
+  "canales": {
+   "x": "MariusHobbhahn",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://www.apolloresearch.ai/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-jaime-sevilla",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "scheming",
+   "engaño",
+   "evaluaciones",
+   "conciencia de evaluación"
+  ],
+  "arcs": [
+   "ALI",
+   "CON"
+  ],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://www.apolloresearch.ai/team"
+ },
+ {
+  "id": "P-buck-shlegeris",
+  "nombre": "Buck Shlegeris",
+  "org": "Redwood Research",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "CEO de Redwood Research",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "Australia / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "MIRI",
+    "rol": "Investigador",
+    "desde": "2018",
+    "hasta": "2021"
+   },
+   {
+    "org": "Redwood Research",
+    "rol": "CEO",
+    "desde": "2021",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2023,
+    "titulo": "AI Control: Improving Safety Despite Intentional Subversion",
+    "tipo": "paper",
+    "capa": "T1"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Agenda de \"control de IA\" como complemento al alineamiento",
+    "tipo": "ensayo",
+    "capa": "T1"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Ctrl-Z: Controlling AI Agents via Resampling",
+    "tipo": "paper",
+    "capa": "T1"
+   }
+  ],
+  "canales": {
+   "x": "bshlgrs",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://www.redwoodresearch.org/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-ryan-greenblatt",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "control de IA",
+   "subversión intencional",
+   "monitoreo"
+  ],
+  "arcs": [
+   "CON",
+   "ALI"
+  ],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://www.redwoodresearch.org/team"
+ },
+ {
+  "id": "P-ryan-greenblatt",
+  "nombre": "Ryan Greenblatt",
+  "org": "Redwood Research",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Científico jefe de Redwood Research",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Redwood Research",
+    "rol": "Científico jefe",
+    "desde": "2021",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2023,
+    "titulo": "AI Control: Improving Safety Despite Intentional Subversion (primer autor)",
+    "tipo": "paper",
+    "capa": "T1"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Alignment Faking in Large Language Models (con Anthropic)",
+    "tipo": "paper",
+    "capa": "T1"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Análisis de plazos y automatización de I+D en IA",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": "RyanPGreenblatt",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-buck-shlegeris",
+    "rel": "colega"
+   },
+   {
+    "id": "P-evan-hubinger",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "control de IA",
+   "alignment faking",
+   "plazos"
+  ],
+  "arcs": [
+   "ALI",
+   "CON"
+  ],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://www.redwoodresearch.org/team"
+ },
+ {
+  "id": "P-eliezer-yudkowsky",
+  "nombre": "Eliezer Yudkowsky",
+  "org": "MIRI",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Cofundador e investigador sénior de MIRI",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "MIRI (antes SIAI)",
+    "rol": "Cofundador e investigador",
+    "desde": "2000",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2008,
+    "titulo": "Artificial Intelligence as a Positive and Negative Factor in Global Risk",
+    "tipo": "paper",
+    "capa": "T1"
+   },
+   {
+    "anio": 2009,
+    "titulo": "The Sequences (LessWrong)",
+    "tipo": "ensayo",
+    "capa": "T1"
+   },
+   {
+    "anio": 2023,
+    "titulo": "\"Pausing AI Developments Isn't Enough. We Need to Shut it All Down\" (TIME)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2025,
+    "titulo": "If Anyone Builds It, Everyone Dies (con Nate Soares)",
+    "tipo": "libro",
+    "capa": "T1"
+   }
+  ],
+  "canales": {
+   "x": "ESYudkowsky",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://www.yudkowsky.net/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-nate-soares",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-nick-bostrom",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "riesgo existencial",
+   "alineamiento",
+   "moratoria global",
+   "racionalismo"
+  ],
+  "arcs": [
+   "ALI",
+   "RIE",
+   "CON"
+  ],
+  "relevancia": 5,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://es.wikipedia.org/wiki/Eliezer_Yudkowsky"
+ },
+ {
+  "id": "P-nate-soares",
+  "nombre": "Nate Soares",
+  "org": "MIRI",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Presidente de MIRI",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Google",
+    "rol": "Ingeniero",
+    "desde": "2012",
+    "hasta": "2014"
+   },
+   {
+    "org": "MIRI",
+    "rol": "Director ejecutivo / presidente",
+    "desde": "2015",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2015,
+    "titulo": "Corrigibility (coautor)",
+    "tipo": "paper",
+    "capa": "T1"
+   },
+   {
+    "anio": 2016,
+    "titulo": "Agent Foundations for Aligning Machine Intelligence",
+    "tipo": "paper",
+    "capa": "T1"
+   },
+   {
+    "anio": 2025,
+    "titulo": "If Anyone Builds It, Everyone Dies (con Yudkowsky)",
+    "tipo": "libro",
+    "capa": "T1"
+   }
+  ],
+  "canales": {
+   "x": "So8res",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://intelligence.org/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-eliezer-yudkowsky",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "corrigibilidad",
+   "fundamentos de agentes",
+   "tratado internacional"
+  ],
+  "arcs": [
+   "ALI",
+   "RIE",
+   "CON"
+  ],
+  "relevancia": 3,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Nate_Soares"
+ },
+ {
+  "id": "P-dan-hendrycks",
+  "nombre": "Dan Hendrycks",
+  "org": "Center for AI Safety (CAIS)",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Director de CAIS; asesor de seguridad de xAI y Scale AI",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Center for AI Safety",
+    "rol": "Cofundador y director",
+    "desde": "2022",
+    "hasta": null
+   },
+   {
+    "org": "xAI",
+    "rol": "Asesor de seguridad",
+    "desde": "2023",
+    "hasta": null
+   },
+   {
+    "org": "Scale AI",
+    "rol": "Asesor",
+    "desde": "2024",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2016,
+    "titulo": "GELU (Gaussian Error Linear Units)",
+    "tipo": "metodo",
+    "capa": "A4"
+   },
+   {
+    "anio": 2020,
+    "titulo": "MMLU: Measuring Massive Multitask Language Understanding",
+    "tipo": "metodo",
+    "capa": "T2"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Statement on AI Risk (CAIS)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Humanity's Last Exam (con Scale AI)",
+    "tipo": "metodo",
+    "capa": "T2"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Superintelligence Strategy / MAIM (con Schmidt y Wang)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": "DanHendrycks",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://www.safe.ai/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-alexandr-wang",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-eric-schmidt",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-elon-musk",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "benchmarks",
+   "riesgo catastrófico",
+   "disuasión (MAIM)",
+   "SB 1047"
+  ],
+  "arcs": [
+   "RIE",
+   "CON",
+   "SOB"
+  ],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Dan_Hendrycks"
+ },
+ {
+  "id": "P-geoffrey-irving",
+  "nombre": "Geoffrey Irving",
+  "org": "UK AI Security Institute",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Científico jefe del AI Security Institute del Reino Unido",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "EE. UU. / Reino Unido",
+  "trayectoria": [
+   {
+    "org": "Google Brain",
+    "rol": "Investigador",
+    "desde": "2014",
+    "hasta": "2017"
+   },
+   {
+    "org": "OpenAI",
+    "rol": "Investigador de seguridad",
+    "desde": "2017",
+    "hasta": "2019"
+   },
+   {
+    "org": "DeepMind",
+    "rol": "Jefe de alineamiento escalable",
+    "desde": "2019",
+    "hasta": "2023"
+   },
+   {
+    "org": "UK AISI",
+    "rol": "Científico jefe",
+    "desde": "2023",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2018,
+    "titulo": "AI Safety via Debate",
+    "tipo": "paper",
+    "capa": "T1"
+   },
+   {
+    "anio": 2022,
+    "titulo": "Sparrow / reglas y debate en agentes de diálogo (DeepMind)",
+    "tipo": "paper",
+    "capa": "T1"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Agenda de investigación de alineamiento del AISI",
+    "tipo": "paper",
+    "capa": "T1"
+   }
+  ],
+  "canales": {
+   "x": "geoffreyirving",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-paul-christiano",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-dario-amodei",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "debate",
+   "supervisión escalable",
+   "evaluaciones estatales"
+  ],
+  "arcs": [
+   "ALI",
+   "CON"
+  ],
+  "relevancia": 4,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://www.aisi.gov.uk/"
+ },
+ {
+  "id": "P-ian-hogarth",
+  "nombre": "Ian Hogarth",
+  "org": "UK AI Security Institute",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Presidente (chair) del AI Security Institute del Reino Unido",
+  "tipo": "politica",
+  "postura": "seguridad",
+  "pais": "Reino Unido",
+  "trayectoria": [
+   {
+    "org": "Songkick",
+    "rol": "Cofundador",
+    "desde": "2007",
+    "hasta": "2017"
+   },
+   {
+    "org": "Plural",
+    "rol": "Cofundador (fondo)",
+    "desde": "2021",
+    "hasta": null
+   },
+   {
+    "org": "UK AISI / Frontier AI Taskforce",
+    "rol": "Presidente",
+    "desde": "2023",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2018,
+    "titulo": "State of AI Report (con Nathan Benaich)",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2023,
+    "titulo": "\"We must slow down the race to God-like AI\" (FT)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Creación de la Frontier AI Taskforce y AISI",
+    "tipo": "producto",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": "soundboy",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-jade-leung",
+    "rel": "colega"
+   },
+   {
+    "id": "P-geoffrey-irving",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "institutos de seguridad",
+   "carrera hacia la AGI",
+   "inversión"
+  ],
+  "arcs": [
+   "CON",
+   "SOB"
+  ],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": true,
+  "fuente": "https://www.thestar.com.my/tech/tech-news/2026/05/26/inside-the-british-lab-hunting-for-dangers-lurking-in-ai"
+ },
+ {
+  "id": "P-jade-leung",
+  "nombre": "Jade Leung",
+  "org": "UK AI Security Institute / Gobierno del Reino Unido",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "CTO del AISI y asesora de IA del Primer Ministro (anunció su salida en sept. 2026)",
+  "tipo": "politica",
+  "postura": "seguridad",
+  "pais": "Nueva Zelanda / Reino Unido",
+  "trayectoria": [
+   {
+    "org": "Centre for the Governance of AI",
+    "rol": "Cofundadora",
+    "desde": "2018",
+    "hasta": "2021"
+   },
+   {
+    "org": "OpenAI",
+    "rol": "Investigadora de gobernanza",
+    "desde": "2021",
+    "hasta": "2023"
+   },
+   {
+    "org": "UK AISI",
+    "rol": "CTO",
+    "desde": "2023",
+    "hasta": "2026"
+   },
+   {
+    "org": "Downing Street",
+    "rol": "Asesora de IA del Primer Ministro",
+    "desde": "2025",
+    "hasta": "2026"
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2019,
+    "titulo": "Who will govern artificial intelligence? (tesis, Oxford)",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Programa de evaluaciones previas al despliegue del AISI",
+    "tipo": "metodo",
+    "capa": "T2"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Nombramiento como asesora de IA del Primer Ministro británico",
+    "tipo": "producto",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-ian-hogarth",
+    "rel": "colega"
+   },
+   {
+    "id": "P-allan-dafoe",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "evaluaciones estatales",
+   "gobernanza internacional"
+  ],
+  "arcs": [
+   "CON",
+   "SOB"
+  ],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": true,
+  "fuente": "https://en.wikipedia.org/wiki/Jade_Leung_(engineer)"
+ },
+ {
+  "id": "P-arvind-raman",
+  "nombre": "Arvind Raman",
+  "org": "NIST / US CAISI",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Director del NIST y director interino del Center for AI Standards and Innovation (CAISI)",
+  "tipo": "politica",
+  "postura": "equilibrio",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Purdue University",
+    "rol": "Decano de Ingeniería",
+    "desde": "2020",
+    "hasta": "2026"
+   },
+   {
+    "org": "NIST",
+    "rol": "Director",
+    "desde": "2026",
+    "hasta": null
+   },
+   {
+    "org": "CAISI",
+    "rol": "Director interino",
+    "desde": "2026",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2026,
+    "titulo": "Dirección interina de CAISI tras la salida de Chris Fall",
+    "tipo": "producto",
+    "capa": "T3"
+   },
+   {
+    "anio": 2026,
+    "titulo": "Juramento como director del NIST (30 de junio de 2026)",
+    "tipo": "producto",
+    "capa": "T3"
+   },
+   {
+    "anio": 2026,
+    "titulo": "Supervisión de evaluaciones de ciberseguridad de modelos frontera en CAISI",
+    "tipo": "metodo",
+    "capa": "T2"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [],
+  "temas": [
+   "estándares",
+   "evaluación estatal de modelos",
+   "ciberseguridad"
+  ],
+  "arcs": [
+   "CON",
+   "SOB"
+  ],
+  "relevancia": 2,
+  "confianza": "baja",
+  "verificar": true,
+  "fuente": "https://www.executivegov.com/articles/caisi-director-chris-fall-resignation-arvind-raman"
+ },
+ {
+  "id": "P-daniel-kokotajlo",
+  "nombre": "Daniel Kokotajlo",
+  "org": "AI Futures Project",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Director ejecutivo del AI Futures Project; autor principal de AI 2027",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "AI Impacts",
+    "rol": "Investigador",
+    "desde": "2019",
+    "hasta": "2022"
+   },
+   {
+    "org": "OpenAI",
+    "rol": "Investigador de gobernanza",
+    "desde": "2022",
+    "hasta": "2024"
+   },
+   {
+    "org": "AI Futures Project",
+    "rol": "Fundador y director ejecutivo",
+    "desde": "2024",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2021,
+    "titulo": "What 2026 Looks Like",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Carta \"Right to Warn\" y renuncia a su equity de OpenAI",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2025,
+    "titulo": "AI 2027 (escenario)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2026,
+    "titulo": "Actualizaciones trimestrales de plazos (Q3.5 2026: SAR en 2027)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": "DKokotajlo",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://ai-2027.com/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-eli-lifland",
+    "rel": "colega"
+   },
+   {
+    "id": "P-thomas-larsen",
+    "rel": "colega"
+   },
+   {
+    "id": "P-romeo-dean",
+    "rel": "colega"
+   },
+   {
+    "id": "P-scott-alexander",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-sam-altman",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "pronóstico",
+   "AI 2027",
+   "denunciantes",
+   "explosión de inteligencia"
+  ],
+  "arcs": [
+   "RIE",
+   "ALI",
+   "SOB"
+  ],
+  "relevancia": 5,
+  "confianza": "alta",
+  "verificar": true,
+  "fuente": "https://lesswrong.com/posts/XLLjqMxETva3ABtsK/q1-2026-timelines-update"
+ },
+ {
+  "id": "P-eli-lifland",
+  "nombre": "Eli Lifland",
+  "org": "AI Futures Project",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Investigador y cofundador del AI Futures Project; pronosticador",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Ought",
+    "rol": "Investigador",
+    "desde": "2020",
+    "hasta": "2022"
+   },
+   {
+    "org": "Samotsvety Forecasting",
+    "rol": "Pronosticador",
+    "desde": "2021",
+    "hasta": null
+   },
+   {
+    "org": "AI Futures Project",
+    "rol": "Cofundador e investigador",
+    "desde": "2024",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2022,
+    "titulo": "Pronósticos colectivos de riesgo de IA (Samotsvety)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2025,
+    "titulo": "AI 2027: modelo de plazos y de despegue",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2025,
+    "titulo": "AI Futures Model (modelo cuantitativo de plazos)",
+    "tipo": "metodo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": "eli_lifland",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-daniel-kokotajlo",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "pronóstico",
+   "modelos de plazos"
+  ],
+  "arcs": [
+   "RIE"
+  ],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://ai-2027.com/about"
+ },
+ {
+  "id": "P-thomas-larsen",
+  "nombre": "Thomas Larsen",
+  "org": "AI Futures Project",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Investigador del AI Futures Project (política y seguridad)",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Center for AI Policy",
+    "rol": "Fundador/director",
+    "desde": "2023",
+    "hasta": "2024"
+   },
+   {
+    "org": "AI Futures Project",
+    "rol": "Investigador",
+    "desde": "2024",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2023,
+    "titulo": "Propuestas legislativas de licencias para IA frontera (Center for AI Policy)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2025,
+    "titulo": "AI 2027 (coautor; objetivos y alineamiento)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Recomendaciones de política posteriores a AI 2027",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-daniel-kokotajlo",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "política de IA",
+   "metas de la IA"
+  ],
+  "arcs": [
+   "ALI"
+  ],
+  "relevancia": 2,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://ai-2027.com/about"
+ },
+ {
+  "id": "P-romeo-dean",
+  "nombre": "Romeo Dean",
+  "org": "AI Futures Project",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Investigador del AI Futures Project (cómputo y seguridad de la información)",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "AI Futures Project",
+    "rol": "Investigador",
+    "desde": "2024",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2025,
+    "titulo": "AI 2027: suplemento de cómputo y de seguridad",
+    "tipo": "ensayo",
+    "capa": "A2"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Pronóstico de cómputo global y de los principales laboratorios hasta 2027",
+    "tipo": "metodo",
+    "capa": "A2"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Pronóstico de seguridad de pesos y robo de modelos",
+    "tipo": "metodo",
+    "capa": "T1"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-daniel-kokotajlo",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "cómputo",
+   "seguridad de pesos"
+  ],
+  "arcs": [
+   "SOB"
+  ],
+  "relevancia": 2,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://ai-2027.com/about"
+ },
+ {
+  "id": "P-scott-alexander",
+  "nombre": "Scott Alexander",
+  "org": "Astral Codex Ten",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Ensayista (Astral Codex Ten); coautor narrativo de AI 2027",
+  "tipo": "seguridad",
+  "postura": "equilibrio",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Slate Star Codex",
+    "rol": "Autor",
+    "desde": "2013",
+    "hasta": "2020"
+   },
+   {
+    "org": "Astral Codex Ten",
+    "rol": "Autor",
+    "desde": "2021",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2014,
+    "titulo": "Meditations on Moloch",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2015,
+    "titulo": "Superintelligence FAQ y divulgación del riesgo de IA",
+    "tipo": "ensayo",
+    "capa": "T1"
+   },
+   {
+    "anio": 2025,
+    "titulo": "AI 2027 (redacción del escenario)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://www.astralcodexten.com/",
+   "blog_rss": "https://www.astralcodexten.com/feed",
+   "github": null,
+   "youtube": null,
+   "substack": "astralcodexten"
+  },
+  "vinculos": [
+   {
+    "id": "P-daniel-kokotajlo",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "racionalismo",
+   "dinámicas de carrera",
+   "divulgación"
+  ],
+  "arcs": [
+   "RIE"
+  ],
+  "relevancia": 3,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Slate_Star_Codex"
+ },
+ {
+  "id": "P-jaime-sevilla",
+  "nombre": "Jaime Sevilla",
+  "org": "Epoch AI",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Director de Epoch AI",
+  "tipo": "seguridad",
+  "postura": "equilibrio",
+  "pais": "España",
+  "trayectoria": [
+   {
+    "org": "Epoch AI",
+    "rol": "Fundador y director",
+    "desde": "2022",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2022,
+    "titulo": "Compute Trends Across Three Eras of Machine Learning",
+    "tipo": "paper",
+    "capa": "A2"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Can AI Scaling Continue Through 2030?",
+    "tipo": "paper",
+    "capa": "A2"
+   },
+   {
+    "anio": 2024,
+    "titulo": "FrontierMath (Epoch AI)",
+    "tipo": "metodo",
+    "capa": "T2"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Epoch Capabilities Index / bases de datos de modelos y centros de datos",
+    "tipo": "metodo",
+    "capa": "T2"
+   }
+  ],
+  "canales": {
+   "x": "Jsevillamol",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://epoch.ai/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-tamay-besiroglu",
+    "rel": "cofundador"
+   },
+   {
+    "id": "P-ege-erdil",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "tendencias de cómputo",
+   "datos sobre IA",
+   "pronóstico"
+  ],
+  "arcs": [
+   "SOB"
+  ],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://epoch.ai/team"
+ },
+ {
+  "id": "P-tamay-besiroglu",
+  "nombre": "Tamay Besiroglu",
+  "org": "Mechanize",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Cofundador de Mechanize (automatización del trabajo); cofundador de Epoch AI",
+  "tipo": "lider",
+  "postura": "aceleracion",
+  "pais": "Países Bajos / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Epoch AI",
+    "rol": "Cofundador y director asociado",
+    "desde": "2022",
+    "hasta": "2025"
+   },
+   {
+    "org": "Mechanize",
+    "rol": "Cofundador",
+    "desde": "2025",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2022,
+    "titulo": "Compute Trends Across Three Eras of ML (coautor)",
+    "tipo": "paper",
+    "capa": "A2"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Algorithmic progress in language models",
+    "tipo": "paper",
+    "capa": "A4"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Mechanize: entornos de RL para automatizar todo el trabajo",
+    "tipo": "producto",
+    "capa": "A9"
+   }
+  ],
+  "canales": {
+   "x": "tamaybes",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-jaime-sevilla",
+    "rel": "cofundador"
+   },
+   {
+    "id": "P-ege-erdil",
+    "rel": "cofundador"
+   }
+  ],
+  "temas": [
+   "progreso algorítmico",
+   "automatización del trabajo",
+   "economía de la IA"
+  ],
+  "arcs": [
+   "RIE"
+  ],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://www.mechanize.work/"
+ },
+ {
+  "id": "P-ege-erdil",
+  "nombre": "Ege Erdil",
+  "org": "Mechanize",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Cofundador de Mechanize; ex investigador de Epoch AI",
+  "tipo": "cientifico",
+  "postura": "aceleracion",
+  "pais": "Turquía",
+  "trayectoria": [
+   {
+    "org": "Epoch AI",
+    "rol": "Investigador",
+    "desde": "2022",
+    "hasta": "2025"
+   },
+   {
+    "org": "Mechanize",
+    "rol": "Cofundador",
+    "desde": "2025",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2023,
+    "titulo": "Explosive growth from AI automation: a review",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Data movement limits to frontier model training (Epoch)",
+    "tipo": "paper",
+    "capa": "A2"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Plazos largos frente a AI 2027 (debates públicos)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-tamay-besiroglu",
+    "rel": "cofundador"
+   }
+  ],
+  "temas": [
+   "crecimiento económico",
+   "plazos"
+  ],
+  "arcs": [],
+  "relevancia": 2,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://www.mechanize.work/"
+ },
+ {
+  "id": "P-paul-christiano",
+  "nombre": "Paul Christiano",
+  "org": "US CAISI (NIST)",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Jefe de seguridad de IA en el instituto de EE. UU. (CAISI, antes US AISI); fundador de ARC",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "OpenAI",
+    "rol": "Jefe del equipo de alineamiento de modelos de lenguaje",
+    "desde": "2017",
+    "hasta": "2021"
+   },
+   {
+    "org": "Alignment Research Center (ARC)",
+    "rol": "Fundador",
+    "desde": "2021",
+    "hasta": "2024"
+   },
+   {
+    "org": "US AISI / CAISI",
+    "rol": "Jefe de seguridad de IA",
+    "desde": "2024",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2017,
+    "titulo": "Deep Reinforcement Learning from Human Preferences (RLHF)",
+    "tipo": "metodo",
+    "capa": "T1"
+   },
+   {
+    "anio": 2018,
+    "titulo": "Supervisión escalable / amplificación iterada (IDA)",
+    "tipo": "metodo",
+    "capa": "T1"
+   },
+   {
+    "anio": 2021,
+    "titulo": "Eliciting Latent Knowledge (ELK)",
+    "tipo": "paper",
+    "capa": "T1"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Responsible Scaling Policies (concepto, vía ARC Evals/METR)",
+    "tipo": "metodo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-dario-amodei",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-jan-leike",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-beth-barnes",
+    "rel": "colega"
+   },
+   {
+    "id": "P-geoffrey-irving",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "RLHF",
+   "ELK",
+   "supervisión escalable",
+   "RSP"
+  ],
+  "arcs": [
+   "ALI",
+   "CON"
+  ],
+  "relevancia": 5,
+  "confianza": "media",
+  "verificar": true,
+  "fuente": "https://en.wikipedia.org/wiki/Paul_Christiano"
+ },
+ {
+  "id": "P-ajeya-cotra",
+  "nombre": "Ajeya Cotra",
+  "org": "METR",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Investigadora (pronóstico y riesgos de IA); ex Open Philanthropy",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Open Philanthropy (Coefficient Giving)",
+    "rol": "Investigadora sénior / responsable de IA técnica",
+    "desde": "2016",
+    "hasta": "2025"
+   },
+   {
+    "org": "METR",
+    "rol": "Investigadora",
+    "desde": "2026",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2020,
+    "titulo": "Forecasting TAI with Biological Anchors",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2022,
+    "titulo": "Without specific countermeasures, the easiest path to transformative AI likely leads to AI takeover",
+    "tipo": "ensayo",
+    "capa": "T1"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Planned Obsolescence (blog con Kelsey Piper)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": "ajeya_cotra",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-holden-karnofsky",
+    "rel": "colega"
+   },
+   {
+    "id": "P-beth-barnes",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "anclas biológicas",
+   "plazos",
+   "takeover"
+  ],
+  "arcs": [
+   "ALI",
+   "RIE"
+  ],
+  "relevancia": 3,
+  "confianza": "baja",
+  "verificar": true,
+  "fuente": "https://www.planned-obsolescence.org/"
+ },
+ {
+  "id": "P-toby-ord",
+  "nombre": "Toby Ord",
+  "org": "Universidad de Oxford (AI Governance Initiative)",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Investigador sénior en Oxford",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "Australia / Reino Unido",
+  "trayectoria": [
+   {
+    "org": "Future of Humanity Institute",
+    "rol": "Investigador",
+    "desde": "2009",
+    "hasta": "2024"
+   },
+   {
+    "org": "Oxford AI Governance Initiative",
+    "rol": "Investigador sénior",
+    "desde": "2024",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2020,
+    "titulo": "The Precipice: Existential Risk and the Future of Humanity",
+    "tipo": "libro",
+    "capa": "T1"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Análisis del escalado del cómputo en inferencia",
+    "tipo": "ensayo",
+    "capa": "A5"
+   },
+   {
+    "anio": 2025,
+    "titulo": "The Scaling Paradox / análisis del escalado en inferencia y RL",
+    "tipo": "ensayo",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": "tobyordoxford",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://www.tobyord.com/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-nick-bostrom",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "riesgo existencial",
+   "escalado",
+   "altruismo eficaz"
+  ],
+  "arcs": [
+   "RIE"
+  ],
+  "relevancia": 3,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Toby_Ord"
+ },
+ {
+  "id": "P-nick-bostrom",
+  "nombre": "Nick Bostrom",
+  "org": "Macrostrategy Research Initiative",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Fundador de la Macrostrategy Research Initiative; ex director del FHI",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "Suecia / Reino Unido",
+  "trayectoria": [
+   {
+    "org": "Future of Humanity Institute (Oxford)",
+    "rol": "Director fundador",
+    "desde": "2005",
+    "hasta": "2024"
+   },
+   {
+    "org": "Macrostrategy Research Initiative",
+    "rol": "Fundador",
+    "desde": "2024",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2002,
+    "titulo": "Existential Risks",
+    "tipo": "paper",
+    "capa": "T1"
+   },
+   {
+    "anio": 2003,
+    "titulo": "Are You Living in a Computer Simulation?",
+    "tipo": "paper",
+    "capa": "A11"
+   },
+   {
+    "anio": 2014,
+    "titulo": "Superintelligence: Paths, Dangers, Strategies",
+    "tipo": "libro",
+    "capa": "T1"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Deep Utopia",
+    "tipo": "libro",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://nickbostrom.com/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-toby-ord",
+    "rel": "colega"
+   },
+   {
+    "id": "P-eliezer-yudkowsky",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "superinteligencia",
+   "riesgo existencial",
+   "tesis de ortogonalidad"
+  ],
+  "arcs": [
+   "ALI",
+   "RIE",
+   "CON"
+  ],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://es.wikipedia.org/wiki/Nick_Bostrom"
+ },
+ {
+  "id": "P-helen-toner",
+  "nombre": "Helen Toner",
+  "org": "CSET (Georgetown)",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Directora ejecutiva interina de CSET",
+  "tipo": "politica",
+  "postura": "seguridad",
+  "pais": "Australia / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Open Philanthropy",
+    "rol": "Analista",
+    "desde": "2016",
+    "hasta": "2018"
+   },
+   {
+    "org": "CSET",
+    "rol": "Directora de estrategia; directora ejecutiva interina",
+    "desde": "2019",
+    "hasta": null
+   },
+   {
+    "org": "Junta de OpenAI",
+    "rol": "Consejera",
+    "desde": "2021",
+    "hasta": "2023"
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2023,
+    "titulo": "Decoding Intentions: AI and Costly Signals",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Testimonio en el Senado de EE. UU. sobre supervisión de IA",
+    "tipo": "charla",
+    "capa": "T3"
+   },
+   {
+    "anio": 2026,
+    "titulo": "Testimonio ante el Comité Judicial del Senado (CSET)",
+    "tipo": "charla",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": "hlntnr",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://cset.georgetown.edu/staff/helen-toner/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-sam-altman",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "gobernanza",
+   "China",
+   "seguridad nacional",
+   "consejo de OpenAI"
+  ],
+  "arcs": [
+   "SOB",
+   "CON"
+  ],
+  "relevancia": 4,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://cset.georgetown.edu/staff/helen-toner/"
+ },
+ {
+  "id": "P-leopold-aschenbrenner",
+  "nombre": "Leopold Aschenbrenner",
+  "org": "Situational Awareness LP",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Fundador del fondo Situational Awareness LP; autor de \"Situational Awareness\"",
+  "tipo": "lider",
+  "postura": "aceleracion",
+  "pais": "Alemania / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "OpenAI",
+    "rol": "Investigador (Superalignment)",
+    "desde": "2023",
+    "hasta": "2024"
+   },
+   {
+    "org": "Situational Awareness LP",
+    "rol": "Fundador",
+    "desde": "2024",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2023,
+    "titulo": "Weak-to-Strong Generalization (coautor)",
+    "tipo": "paper",
+    "capa": "T1"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Situational Awareness: The Decade Ahead",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2026,
+    "titulo": "Situational Awareness LP: fuerte subida y caída (julio 2026) de activos",
+    "tipo": "producto",
+    "capa": "A2"
+   }
+  ],
+  "canales": {
+   "x": "leopoldasch",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://situational-awareness.ai/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-ilya-sutskever",
+    "rel": "colega"
+   },
+   {
+    "id": "P-jan-leike",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "proyecto AGI nacional",
+   "EE. UU. vs China",
+   "cómputo y energía"
+  ],
+  "arcs": [
+   "SOB",
+   "RIE"
+  ],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": true,
+  "fuente": "https://fortune.com/2026/03/05/leopold-aschenbrenner-ai-hedge-fund-superintelligence-agi-power-companies-crypto-miners/"
+ },
+ {
+  "id": "P-dwarkesh-patel",
+  "nombre": "Dwarkesh Patel",
+  "org": "Dwarkesh Podcast",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Podcaster y entrevistador de referencia en IA",
+  "tipo": "lider",
+  "postura": "equilibrio",
+  "pais": "India / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Dwarkesh Podcast",
+    "rol": "Presentador",
+    "desde": "2020",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2024,
+    "titulo": "Entrevistas largas a líderes de laboratorios (Sutskever, Amodei, Hassabis, Zuckerberg…)",
+    "tipo": "charla",
+    "capa": "A11"
+   },
+   {
+    "anio": 2025,
+    "titulo": "The Scaling Era: An Oral History of AI 2019–2025",
+    "tipo": "libro",
+    "capa": "A11"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Tesis del aprendizaje continuo como cuello de botella para la AGI",
+    "tipo": "ensayo",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": "dwarkesh_sp",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://www.dwarkesh.com/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": "@DwarkeshPatel",
+   "substack": "dwarkesh"
+  },
+  "vinculos": [
+   {
+    "id": "P-leopold-aschenbrenner",
+    "rel": "colega"
+   },
+   {
+    "id": "P-daniel-kokotajlo",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "divulgación",
+   "plazos",
+   "aprendizaje continuo"
+  ],
+  "arcs": [
+   "RIE"
+  ],
+  "relevancia": 4,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://www.dwarkesh.com/about"
+ },
+ {
+  "id": "P-zvi-mowshowitz",
+  "nombre": "Zvi Mowshowitz",
+  "org": "Don't Worry About the Vase",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Analista y bloguero sobre IA",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Balsa Research",
+    "rol": "Fundador",
+    "desde": "2022",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2023,
+    "titulo": "Boletín semanal \"AI #N\" de seguimiento de la IA",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Análisis detallados de tarjetas de modelo y políticas de seguridad",
+    "tipo": "ensayo",
+    "capa": "T2"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Reseñas críticas de AI 2027 y de políticas de laboratorios",
+    "tipo": "ensayo",
+    "capa": "T1"
+   }
+  ],
+  "canales": {
+   "x": "TheZvi",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://thezvi.substack.com/",
+   "blog_rss": "https://thezvi.substack.com/feed",
+   "github": null,
+   "youtube": null,
+   "substack": "thezvi"
+  },
+  "vinculos": [],
+  "temas": [
+   "análisis semanal",
+   "tarjetas de modelo",
+   "política"
+  ],
+  "arcs": [
+   "ALI",
+   "RIE"
+  ],
+  "relevancia": 3,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://thezvi.substack.com/about"
+ },
+ {
+  "id": "P-gwern-branwen",
+  "nombre": "Gwern Branwen",
+  "org": "gwern.net (independiente)",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Investigador y escritor independiente",
+  "tipo": "seguridad",
+  "postura": "aceleracion",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "gwern.net",
+    "rol": "Autor",
+    "desde": "2010",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2016,
+    "titulo": "Why Tool AIs Want to Be Agent AIs",
+    "tipo": "ensayo",
+    "capa": "A9"
+   },
+   {
+    "anio": 2019,
+    "titulo": "Danbooru2019 / datasets abiertos",
+    "tipo": "producto",
+    "capa": "A3"
+   },
+   {
+    "anio": 2020,
+    "titulo": "The Scaling Hypothesis",
+    "tipo": "ensayo",
+    "capa": "A4"
+   }
+  ],
+  "canales": {
+   "x": "gwern",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://gwern.net/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [],
+  "temas": [
+   "hipótesis del escalado",
+   "agentes",
+   "ensayos largos"
+  ],
+  "arcs": [
+   "RIE"
+  ],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://gwern.net/about"
+ },
+ {
+  "id": "P-miles-brundage",
+  "nombre": "Miles Brundage",
+  "org": "AVERI",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Director ejecutivo del AI Verification and Evaluation Research Institute (AVERI)",
+  "tipo": "politica",
+  "postura": "seguridad",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Future of Humanity Institute",
+    "rol": "Investigador",
+    "desde": "2015",
+    "hasta": "2018"
+   },
+   {
+    "org": "OpenAI",
+    "rol": "Jefe de investigación de políticas; asesor sénior de AGI Readiness",
+    "desde": "2018",
+    "hasta": "2024"
+   },
+   {
+    "org": "AVERI",
+    "rol": "Fundador y director ejecutivo",
+    "desde": "2026",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2018,
+    "titulo": "The Malicious Use of Artificial Intelligence (autor principal)",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2020,
+    "titulo": "Toward Trustworthy AI Development: Mechanisms for Supporting Verifiable Claims",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2026,
+    "titulo": "AVERI: auditorías independientes de modelos frontera",
+    "tipo": "producto",
+    "capa": "T2"
+   }
+  ],
+  "canales": {
+   "x": "Miles_Brundage",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": "https://milesbrundage.substack.com/feed",
+   "github": null,
+   "youtube": null,
+   "substack": "milesbrundage"
+  },
+  "vinculos": [
+   {
+    "id": "P-sam-altman",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "auditorías externas",
+   "verificación",
+   "política de IA"
+  ],
+  "arcs": [
+   "CON",
+   "SOB"
+  ],
+  "relevancia": 3,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://fortune.com/2026/01/15/former-openai-policy-chief-creates-nonprofit-institute-calls-for-independent-safety-audits-of-frontier-ai-models/"
+ },
+ {
+  "id": "P-jack-shanahan",
+  "nombre": "Jack Shanahan",
+  "org": "Independiente (ex Departamento de Defensa de EE. UU.)",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Teniente general retirado; director fundador del JAIC",
+  "tipo": "politica",
+  "postura": "equilibrio",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "US Air Force",
+    "rol": "Teniente general",
+    "desde": "1984",
+    "hasta": "2020"
+   },
+   {
+    "org": "Project Maven",
+    "rol": "Director",
+    "desde": "2017",
+    "hasta": "2018"
+   },
+   {
+    "org": "Joint AI Center (JAIC)",
+    "rol": "Director fundador",
+    "desde": "2018",
+    "hasta": "2020"
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2017,
+    "titulo": "Project Maven: visión por computador en defensa",
+    "tipo": "producto",
+    "capa": "T3"
+   },
+   {
+    "anio": 2020,
+    "titulo": "Principios éticos de IA del Departamento de Defensa",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Defensa pública de regulación y salvaguardas de IA en defensa",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [],
+  "temas": [
+   "IA militar",
+   "seguridad nacional"
+  ],
+  "arcs": [
+   "SOB",
+   "RIE"
+  ],
+  "relevancia": 2,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/John_N._T._Shanahan"
+ },
+ {
+  "id": "P-rumman-chowdhury",
+  "nombre": "Rumman Chowdhury",
+  "org": "Humane Intelligence",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "CEO y cofundadora de Humane Intelligence",
+  "tipo": "seguridad",
+  "postura": "equilibrio",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Accenture",
+    "rol": "Responsable global de IA responsable",
+    "desde": "2017",
+    "hasta": "2020"
+   },
+   {
+    "org": "Twitter",
+    "rol": "Directora de META (ética de ML)",
+    "desde": "2021",
+    "hasta": "2022"
+   },
+   {
+    "org": "Humane Intelligence",
+    "rol": "CEO y cofundadora",
+    "desde": "2022",
+    "hasta": null
+   },
+   {
+    "org": "Departamento de Estado de EE. UU.",
+    "rol": "Enviada científica para IA",
+    "desde": "2024",
+    "hasta": "2025"
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2021,
+    "titulo": "Auditoría de sesgo algorítmico del recorte de imágenes de Twitter",
+    "tipo": "paper",
+    "capa": "T2"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Generative AI Red Teaming Challenge (DEF CON 31)",
+    "tipo": "metodo",
+    "capa": "T2"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Bias bounties y evaluaciones sociotécnicas (Humane Intelligence)",
+    "tipo": "metodo",
+    "capa": "T2"
+   }
+  ],
+  "canales": {
+   "x": "ruchowdh",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [],
+  "temas": [
+   "red teaming",
+   "auditoría algorítmica",
+   "IA responsable"
+  ],
+  "arcs": [
+   "RIE"
+  ],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Rumman_Chowdhury"
+ },
+ {
+  "id": "P-timnit-gebru",
+  "nombre": "Timnit Gebru",
+  "org": "DAIR Institute",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Fundadora y directora ejecutiva de DAIR",
+  "tipo": "seguridad",
+  "postura": "escepticismo",
+  "pais": "Etiopía / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Google",
+    "rol": "Codirectora del equipo de IA ética",
+    "desde": "2018",
+    "hasta": "2020"
+   },
+   {
+    "org": "DAIR",
+    "rol": "Fundadora",
+    "desde": "2021",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2018,
+    "titulo": "Gender Shades (con Joy Buolamwini)",
+    "tipo": "paper",
+    "capa": "T2"
+   },
+   {
+    "anio": 2018,
+    "titulo": "Datasheets for Datasets",
+    "tipo": "metodo",
+    "capa": "A3"
+   },
+   {
+    "anio": 2021,
+    "titulo": "On the Dangers of Stochastic Parrots",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2024,
+    "titulo": "The TESCREAL bundle (con Émile Torres)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": "timnitGebru",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://www.dair-institute.org/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-fei-fei-li",
+    "rel": "director"
+   }
+  ],
+  "temas": [
+   "sesgo",
+   "daños actuales",
+   "crítica a la AGI",
+   "trabajadores de datos"
+  ],
+  "arcs": [
+   "RIE"
+  ],
+  "relevancia": 3,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://es.wikipedia.org/wiki/Timnit_Gebru"
+ },
+ {
+  "id": "P-yi-zeng",
+  "nombre": "Yi Zeng",
+  "org": "Academia China de Ciencias (CASIA) / Beijing-AISI",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Profesor en el Instituto de Automatización de la CAS; director del Beijing Institute of AI Safety and Governance",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "China",
+  "trayectoria": [
+   {
+    "org": "CASIA",
+    "rol": "Profesor; director del Brain-inspired Cognitive Intelligence Lab",
+    "desde": "2010",
+    "hasta": null
+   },
+   {
+    "org": "Órgano Asesor de Alto Nivel de la ONU sobre IA",
+    "rol": "Miembro",
+    "desde": "2023",
+    "hasta": "2024"
+   },
+   {
+    "org": "Beijing-AISI",
+    "rol": "Director fundador",
+    "desde": "2024",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2019,
+    "titulo": "Principios de IA de Beijing",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Intervención ante el Consejo de Seguridad de la ONU sobre IA",
+    "tipo": "charla",
+    "capa": "T3"
+   },
+   {
+    "anio": 2025,
+    "titulo": "AI Safety Index de China / evaluaciones de seguridad",
+    "tipo": "metodo",
+    "capa": "T2"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-zhang-ya-qin",
+    "rel": "colega"
+   },
+   {
+    "id": "P-brian-tse",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "ética de la IA",
+   "gobernanza global",
+   "IA inspirada en el cerebro"
+  ],
+  "arcs": [
+   "RIE",
+   "SOB"
+  ],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Zeng_Yi"
+ },
+ {
+  "id": "P-zhang-ya-qin",
+  "nombre": "Zhang Ya-Qin",
+  "org": "Universidad Tsinghua (AIR)",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Decano del Institute for AI Industry Research (AIR) de Tsinghua; ex presidente de Baidu",
+  "tipo": "politica",
+  "postura": "seguridad",
+  "pais": "China",
+  "trayectoria": [
+   {
+    "org": "Microsoft",
+    "rol": "Vicepresidente corporativo; fundador de MSRA Asia",
+    "desde": "1999",
+    "hasta": "2014"
+   },
+   {
+    "org": "Baidu",
+    "rol": "Presidente",
+    "desde": "2014",
+    "hasta": "2019"
+   },
+   {
+    "org": "Tsinghua AIR",
+    "rol": "Decano fundador",
+    "desde": "2020",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2001,
+    "titulo": "Microsoft Research Asia: formación de una generación de investigadores chinos",
+    "tipo": "producto",
+    "capa": "A11"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Diálogos Internacionales sobre Seguridad de la IA (IDAIS), cofirmante",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Consenso de Beijing sobre líneas rojas de la IA",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-andrew-yao",
+    "rel": "colega"
+   },
+   {
+    "id": "P-yoshua-bengio",
+    "rel": "colega"
+   },
+   {
+    "id": "P-stuart-russell",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "líneas rojas",
+   "diálogo EE. UU.–China",
+   "IA industrial"
+  ],
+  "arcs": [
+   "CON",
+   "SOB"
+  ],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Zhang_Yaqin"
+ },
+ {
+  "id": "P-xue-lan",
+  "nombre": "Xue Lan",
+  "org": "Universidad Tsinghua (I-AIIG)",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Decano del Institute for AI International Governance (I-AIIG) de Tsinghua",
+  "tipo": "politica",
+  "postura": "equilibrio",
+  "pais": "China",
+  "trayectoria": [
+   {
+    "org": "Universidad Tsinghua",
+    "rol": "Profesor; decano de Schwarzman College",
+    "desde": "1996",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2019,
+    "titulo": "Comité Nacional de Expertos en Gobernanza de IA de Nueva Generación (principios)",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Foro de gobernanza internacional de IA de Tsinghua",
+    "tipo": "charla",
+    "capa": "T3"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Participación en IDAIS y diálogo de líneas rojas",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-zhang-ya-qin",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "gobernanza de IA en China",
+   "política pública"
+  ],
+  "arcs": [
+   "SOB"
+  ],
+  "relevancia": 2,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Xue_Lan"
+ },
+ {
+  "id": "P-brian-tse",
+  "nombre": "Brian Tse",
+  "org": "Concordia AI",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Fundador y CEO de Concordia AI (安远AI)",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "China (Hong Kong)",
+  "trayectoria": [
+   {
+    "org": "Concordia AI",
+    "rol": "Fundador y CEO",
+    "desde": "2020",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2023,
+    "titulo": "State of AI Safety in China (informe)",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Diálogo Track II EE. UU.–China sobre seguridad de IA",
+    "tipo": "charla",
+    "capa": "T3"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Frontier AI Risk Management Framework (Concordia / Shanghai AI Lab)",
+    "tipo": "metodo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://concordia-ai.com/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-yi-zeng",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "seguridad de IA en China",
+   "cooperación internacional"
+  ],
+  "arcs": [
+   "RIE",
+   "SOB"
+  ],
+  "relevancia": 2,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://concordia-ai.com/"
+ },
+ {
+  "id": "P-lennart-heim",
+  "nombre": "Lennart Heim",
+  "org": "RAND",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Investigador de gobernanza del cómputo",
+  "tipo": "politica",
+  "postura": "seguridad",
+  "pais": "Alemania / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "Centre for the Governance of AI",
+    "rol": "Investigador",
+    "desde": "2021",
+    "hasta": "2023"
+   },
+   {
+    "org": "RAND",
+    "rol": "Investigador asociado",
+    "desde": "2023",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2023,
+    "titulo": "Mecanismos de verificación basados en hardware (on-chip governance)",
+    "tipo": "metodo",
+    "capa": "A1"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Computing Power and the Governance of Artificial Intelligence (coautor)",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Análisis de controles de exportación de chips e infraestructura",
+    "tipo": "ensayo",
+    "capa": "A1"
+   }
+  ],
+  "canales": {
+   "x": "ohlennart",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://heim.xyz/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-miles-brundage",
+    "rel": "coautor"
+   }
+  ],
+  "temas": [
+   "gobernanza del cómputo",
+   "controles de exportación",
+   "chips"
+  ],
+  "arcs": [
+   "SOB",
+   "CON"
+  ],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": true,
+  "fuente": "https://heim.xyz/"
+ },
+ {
+  "id": "P-connor-leahy",
+  "nombre": "Connor Leahy",
+  "org": "Conjecture / ControlAI",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Cofundador y CEO de Conjecture; asesor de ControlAI",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "Alemania / Reino Unido",
+  "trayectoria": [
+   {
+    "org": "EleutherAI",
+    "rol": "Cofundador",
+    "desde": "2020",
+    "hasta": "2022"
+   },
+   {
+    "org": "Conjecture",
+    "rol": "Cofundador y CEO",
+    "desde": "2022",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2020,
+    "titulo": "GPT-Neo / The Pile (EleutherAI)",
+    "tipo": "modelo",
+    "capa": "A3"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Cognitive Emulation (CoEm)",
+    "tipo": "metodo",
+    "capa": "T1"
+   },
+   {
+    "anio": 2024,
+    "titulo": "The Compendium (riesgo de la AGI)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": "NPCollapse",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-max-tegmark",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "riesgo existencial",
+   "campañas de prohibición",
+   "código abierto (crítico)"
+  ],
+  "arcs": [
+   "RIE",
+   "CON"
+  ],
+  "relevancia": 2,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Connor_Leahy"
+ },
+ {
+  "id": "P-anthony-aguirre",
+  "nombre": "Anthony Aguirre",
+  "org": "Future of Life Institute",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Director ejecutivo del FLI; profesor de Física en UC Santa Cruz; cofundador de Metaculus",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "EE. UU.",
+  "trayectoria": [
+   {
+    "org": "UC Santa Cruz",
+    "rol": "Profesor",
+    "desde": "2002",
+    "hasta": null
+   },
+   {
+    "org": "Metaculus",
+    "rol": "Cofundador",
+    "desde": "2015",
+    "hasta": null
+   },
+   {
+    "org": "Future of Life Institute",
+    "rol": "Cofundador y director ejecutivo",
+    "desde": "2014",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2015,
+    "titulo": "Metaculus: plataforma de pronóstico",
+    "tipo": "producto",
+    "capa": "T3"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Carta \"Pause Giant AI Experiments\" (FLI)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2025,
+    "titulo": "Keep the Future Human (ensayo)",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": "AnthonyNAguirre",
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://keepthefuturehuman.ai/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-max-tegmark",
+    "rel": "cofundador"
+   },
+   {
+    "id": "P-jaan-tallinn",
+    "rel": "cofundador"
+   }
+  ],
+  "temas": [
+   "herramientas frente a AGI",
+   "pronóstico",
+   "gobernanza del cómputo"
+  ],
+  "arcs": [
+   "CON",
+   "RIE"
+  ],
+  "relevancia": 3,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Anthony_Aguirre"
+ },
+ {
+  "id": "P-jaan-tallinn",
+  "nombre": "Jaan Tallinn",
+  "org": "Future of Life Institute / CSER / filantropía",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Cofundador de Skype, FLI y CSER; financiador de seguridad de IA",
+  "tipo": "lider",
+  "postura": "seguridad",
+  "pais": "Estonia",
+  "trayectoria": [
+   {
+    "org": "Skype",
+    "rol": "Cofundador",
+    "desde": "2003",
+    "hasta": "2005"
+   },
+   {
+    "org": "CSER (Cambridge)",
+    "rol": "Cofundador",
+    "desde": "2012",
+    "hasta": null
+   },
+   {
+    "org": "Future of Life Institute",
+    "rol": "Cofundador",
+    "desde": "2014",
+    "hasta": null
+   },
+   {
+    "org": "Survival and Flourishing Fund",
+    "rol": "Financiador principal",
+    "desde": "2019",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2019,
+    "titulo": "Survival and Flourishing Fund: financiación de seguridad de IA",
+    "tipo": "producto",
+    "capa": "T1"
+   },
+   {
+    "anio": 2021,
+    "titulo": "Inversor temprano en DeepMind y Anthropic",
+    "tipo": "producto",
+    "capa": "T3"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Firmante y promotor de la carta de pausa y la declaración sobre superinteligencia",
+    "tipo": "ensayo",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": "jaaninn",
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-max-tegmark",
+    "rel": "cofundador"
+   },
+   {
+    "id": "P-anthony-aguirre",
+    "rel": "cofundador"
+   }
+  ],
+  "temas": [
+   "filantropía",
+   "riesgo existencial",
+   "moratoria"
+  ],
+  "arcs": [
+   "RIE"
+  ],
+  "relevancia": 3,
+  "confianza": "alta",
+  "verificar": false,
+  "fuente": "https://en.wikipedia.org/wiki/Jaan_Tallinn"
+ },
+ {
+  "id": "P-katja-grace",
+  "nombre": "Katja Grace",
+  "org": "AI Impacts",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Investigadora principal y fundadora de AI Impacts",
+  "tipo": "seguridad",
+  "postura": "seguridad",
+  "pais": "Australia / EE. UU.",
+  "trayectoria": [
+   {
+    "org": "AI Impacts",
+    "rol": "Fundadora",
+    "desde": "2014",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2016,
+    "titulo": "Expert Survey on Progress in AI (2016, 2022, 2023)",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2022,
+    "titulo": "Let's think about slowing down AI",
+    "tipo": "ensayo",
+    "capa": "T3"
+   },
+   {
+    "anio": 2024,
+    "titulo": "Thousands of AI Authors on the Future of AI",
+    "tipo": "paper",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": "https://aiimpacts.org/",
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-daniel-kokotajlo",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "encuestas a expertos",
+   "plazos",
+   "ralentizar la IA"
+  ],
+  "arcs": [
+   "RIE"
+  ],
+  "relevancia": 2,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://aiimpacts.org/about/"
+ },
+ {
+  "id": "P-sean-o-heigeartaigh",
+  "nombre": "Seán Ó hÉigeartaigh",
+  "org": "Universidad de Cambridge (CFI / CSER)",
+  "grupo": "Seguridad y gobernanza",
+  "rol": "Director del programa AI: Futures and Responsibility (Cambridge)",
+  "tipo": "politica",
+  "postura": "seguridad",
+  "pais": "Irlanda / Reino Unido",
+  "trayectoria": [
+   {
+    "org": "CSER",
+    "rol": "Director ejecutivo fundador",
+    "desde": "2014",
+    "hasta": "2021"
+   },
+   {
+    "org": "Leverhulme CFI (Cambridge)",
+    "rol": "Director de programa",
+    "desde": "2021",
+    "hasta": null
+   }
+  ],
+  "aportes": [
+   {
+    "anio": 2018,
+    "titulo": "The Malicious Use of Artificial Intelligence (coautor)",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2020,
+    "titulo": "Overcoming Barriers to Cross-cultural Cooperation in AI Ethics and Governance",
+    "tipo": "paper",
+    "capa": "T3"
+   },
+   {
+    "anio": 2023,
+    "titulo": "Asesoría en la cumbre de Bletchley sobre seguridad de IA",
+    "tipo": "charla",
+    "capa": "T3"
+   }
+  ],
+  "canales": {
+   "x": null,
+   "linkedin": null,
+   "bluesky": null,
+   "web": null,
+   "blog_rss": null,
+   "github": null,
+   "youtube": null,
+   "substack": null
+  },
+  "vinculos": [
+   {
+    "id": "P-miles-brundage",
+    "rel": "coautor"
+   },
+   {
+    "id": "P-jaan-tallinn",
+    "rel": "colega"
+   }
+  ],
+  "temas": [
+   "cooperación internacional",
+   "riesgo global",
+   "China–Occidente"
+  ],
+  "arcs": [
+   "RIE",
+   "SOB"
+  ],
+  "relevancia": 2,
+  "confianza": "media",
+  "verificar": false,
+  "fuente": "https://www.cser.ac.uk/team/sean-o-heigeartaigh/"
+ }
+]

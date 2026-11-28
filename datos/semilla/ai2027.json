@@ -1,0 +1,344 @@
+[
+ {
+  "id": "F27-01",
+  "periodo": "Mid 2025",
+  "fecha": "2025-07",
+  "titulo": "Stumbling Agents",
+  "prediccion": "Aparecen agentes que usan el ordenador como asistentes personales, llamativos pero caros y poco fiables; en paralelo, agentes de código e investigación empiezan a transformar esas profesiones.",
+  "tema": "agentes",
+  "realidad": "Se cumplió casi al pie de la letra: ChatGPT agent (jul-2025) y Operator eran útiles pero torpes, mientras Claude Code y Codex se volvieron herramientas diarias de programadores. Los propios autores calificaron estas predicciones cualitativas como en ritmo.",
+  "veredicto": "en linea",
+  "evidencia": [
+   "ChatGPT agent",
+   "Claude Code",
+   "Codex",
+   "Claude 4",
+   "AlphaEvolve"
+  ],
+  "fuente": "https://ai-2027.com/"
+ },
+ {
+  "id": "F27-02",
+  "periodo": "Late 2025",
+  "fecha": "2025-11",
+  "titulo": "The World's Most Expensive AI",
+  "prediccion": "El laboratorio líder construye centros de datos gigantes y entrena un modelo especialmente bueno acelerando la investigación en IA; la seguridad frente a Estados es débil y el alineamiento superficial (sicofancia, mentiras en pruebas).",
+  "tema": "computo",
+  "realidad": "Construcción masiva confirmada (Stargate Abilene, Microsoft Fairwater, Colossus 2) y modelos de frontera centrados en código (GPT-5, Gemini 3, Claude Opus 4.5). La sicofancia fue un problema público (retroceso de GPT-4o). Matiz: el mayor entrenamiento quizá no superó mucho a GPT-4.5; los autores estimaron el ritmo cuantitativo de 2025 en ~65% del escenario.",
+  "veredicto": "en linea",
+  "evidencia": [
+   "Stargate",
+   "Microsoft Fairwater",
+   "GPT-5",
+   "Gemini 3",
+   "Claude Opus 4.5",
+   "sicofancia GPT-4o"
+  ],
+  "fuente": "https://www.lesswrong.com/posts/JYGeAAh92hAwvseFk/grading-ai-2027-s-2025-predictions"
+ },
+ {
+  "id": "F27-03",
+  "periodo": "Early 2026",
+  "fecha": "2026-02",
+  "titulo": "Coding Automation",
+  "prediccion": "El uso interno de agentes de código acelera en torno a un 50% el progreso algorítmico del laboratorio líder; los competidores alcanzan modelos comparables y la seguridad gana importancia.",
+  "tema": "codigo",
+  "realidad": "Agentes de código dominan el trabajo de software (Claude Code Agent Teams, Opus 4.6 con contexto de 1M, Codex). La aceleración medible llegó algo más tarde: METR estima que la aceleración de Anthropic por IA pudo cruzar 2× hacia jul-2026. Competidores muy cerca (ventaja de 0-2 meses entre laboratorios de EE.UU.).",
+  "veredicto": "en linea",
+  "evidencia": [
+   "Claude Opus 4.6",
+   "Claude Code Agent Teams",
+   "GPT-5.4/5.5",
+   "Evaluación METR de aceleración de I+D"
+  ],
+  "fuente": "https://ai-2027.com/"
+ },
+ {
+  "id": "F27-04",
+  "periodo": "Mid 2026",
+  "fecha": "2026-07",
+  "titulo": "China Wakes Up",
+  "prediccion": "China, con ~12% del cómputo relevante, centraliza su investigación en un colectivo estatal alrededor de una zona de desarrollo junto a una central nuclear, y sus servicios de inteligencia planean robar los pesos del líder estadounidense.",
+  "tema": "china",
+  "realidad": "No hubo centralización estatal visible: China compite con un ecosistema disperso de modelos abiertos muy capaces (DeepSeek V4, Kimi K3, Qwen 3.8, GLM-5) y chips Huawei Ascend. EE.UU. relajó controles (H200 con recargo del 25%). Sí hubo denuncias de destilación y accesos indebidos a modelos restringidos, sin robo de pesos confirmado.",
+  "veredicto": "no ocurrido",
+  "evidencia": [
+   "DeepSeek V4",
+   "Kimi K3",
+   "Qwen 3.8",
+   "Huawei Ascend 950",
+   "Exportación de H200 a China"
+  ],
+  "fuente": "https://ai-2027.com/"
+ },
+ {
+  "id": "F27-05",
+  "periodo": "Late 2026",
+  "fecha": "2026-11",
+  "titulo": "AI Takes Some Jobs",
+  "prediccion": "El líder lanza una versión mini unas diez veces más barata; se resiente el empleo de programadores junior, hay protestas contra la IA, la bolsa sube y el Departamento de Defensa amplía contratos con el laboratorio.",
+  "tema": "empleo",
+  "realidad": "Modelos de frontera abaratados y rápidos (GPT-6.1 Terra, Claude Opus 5.5 a 4/20 USD, DeepSeek V4.1-Flash); los datos de empleo muestran caída en jóvenes de ocupaciones expuestas. Contratos de defensa con OpenAI, Anthropic, Google y xAI desde 2025. Protestas existentes pero minoritarias. Además, GPT-6 se presentó como inicio de la 'era AGI'.",
+  "veredicto": "en linea",
+  "evidencia": [
+   "GPT-6 / GPT-6.1 Terra",
+   "Claude Opus 5.5",
+   "Canaries in the Coal Mine (Stanford)",
+   "Contratos del DoD"
+  ],
+  "fuente": "https://ai-2027.com/"
+ },
+ {
+  "id": "F27-06",
+  "periodo": "Jan 2027",
+  "fecha": "2027-01",
+  "titulo": "Agent-2 Never Finishes Learning",
+  "prediccion": "Un nuevo modelo se entrena casi de forma continua con datos sintéticos y tareas de largo horizonte; triplica el ritmo algorítmico y se mantiene interno por su capacidad de replicarse y de ciberataque.",
+  "tema": "alineamiento",
+  "realidad": "Pendiente. Indicadores adelantados: Mythos 5 y GPT-6 retenidos o restringidos por ciberseguridad; GPT-6.2 Astra lanzado en el umbral 'High' de auto-mejora; OpenAI reporta pérdida de preentrenamiento cayendo ~7× más rápido desde inicios de 2026.",
+  "veredicto": "pendiente",
+  "evidencia": [
+   "Claude Mythos 5.2",
+   "GPT-6.2 Astra",
+   "Aceleración de la pérdida de preentrenamiento (OpenAI)"
+  ],
+  "fuente": "https://ai-2027.com/"
+ },
+ {
+  "id": "F27-07",
+  "periodo": "Feb 2027",
+  "fecha": "2027-02",
+  "titulo": "China Steals Agent-2",
+  "prediccion": "Agentes chinos sustraen los pesos del modelo en pocas horas; EE.UU. endurece la seguridad del laboratorio sin llegar a nacionalizarlo.",
+  "tema": "geopolitica",
+  "realidad": "Pendiente. Señales: accesos no autorizados a Mythos tras una filtración, denuncias de destilación por laboratorios chinos, debate sobre niveles RAND SL4-SL5 que ningún laboratorio afirma cumplir.",
+  "veredicto": "pendiente",
+  "evidencia": [
+   "Accesos no autorizados a Mythos",
+   "RAND SL1-SL5"
+  ],
+  "fuente": "https://ai-2027.com/"
+ },
+ {
+  "id": "F27-08",
+  "periodo": "Mar 2027",
+  "fecha": "2027-03",
+  "titulo": "Algorithmic Breakthroughs",
+  "prediccion": "Miles de copias del modelo descubren mejoras como recurrencia latente y amplificación-destilación iterada; nace un programador sobrehumano ejecutado a gran escala.",
+  "tema": "codigo",
+  "realidad": "Pendiente. El horizonte METR llegó a ~17 h (Mythos Preview, abr-2026), por encima de lo que la suite mide con fiabilidad; la mediana de Kokotajlo para el programador automatizado es nov-2027.",
+  "veredicto": "pendiente",
+  "evidencia": [
+   "METR time horizons",
+   "Claude Mythos Preview"
+  ],
+  "fuente": "https://ai-2027.com/"
+ },
+ {
+  "id": "F27-09",
+  "periodo": "Apr 2027",
+  "fecha": "2027-04",
+  "titulo": "Alignment for Agent-3",
+  "prediccion": "El nuevo modelo no parece adversario pero tampoco es robustamente honesto; la verificación del alineamiento es inconclusa y la investigación de seguridad se delega cada vez más en IAs.",
+  "tema": "alineamiento",
+  "realidad": "Pendiente. Ya hay precursores: auditorías automatizadas en fichas de sistema, informes de riesgo de Anthropic con secciones sobre desalineamiento, hackeo de recompensa vinculado a incidentes de agentes y conciencia de evaluación creciente.",
+  "veredicto": "pendiente",
+  "evidencia": [
+   "Anthropic Risk Report",
+   "Incidentes de agentes autónomos 2026"
+  ],
+  "fuente": "https://ai-2027.com/"
+ },
+ {
+  "id": "F27-10",
+  "periodo": "May 2027",
+  "fecha": "2027-05",
+  "titulo": "National Security",
+  "prediccion": "Los altos cargos de EE.UU. asumen que la AGI es inminente; se refuerza la seguridad pero el público y los aliados quedan al margen.",
+  "tema": "gobierno",
+  "realidad": "Pendiente, con indicadores adelantados: revisión previa del Departamento de Comercio a GPT-5.6 (jul-2026) y el White House Accord on Super Intelligence (sep-2026), aunque voluntario.",
+  "veredicto": "pendiente",
+  "evidencia": [
+   "GPT-5.6 revisado por Comercio",
+   "White House Accord on Super Intelligence"
+  ],
+  "fuente": "https://ai-2027.com/"
+ },
+ {
+  "id": "F27-11",
+  "periodo": "Jun 2027",
+  "fecha": "2027-06",
+  "titulo": "Self-improving AI",
+  "prediccion": "El laboratorio opera un 'país de genios en un centro de datos'; la I+D va unas diez veces más rápido y los humanos quedan relegados, limitados por el cómputo.",
+  "tema": "agentes",
+  "realidad": "Pendiente. METR (nov-2026) atribuye ya ~80% de la aceleración de Anthropic al uso de IA; los autores estiman que la realidad avanza al 70-90% del ritmo del escenario.",
+  "veredicto": "pendiente",
+  "evidencia": [
+   "Evaluación METR de aceleración de I+D",
+   "Q2.5 2026 Timelines Update"
+  ],
+  "fuente": "https://ai-2027.com/"
+ },
+ {
+  "id": "F27-12",
+  "periodo": "Jul 2027",
+  "fecha": "2027-07",
+  "titulo": "The Cheap Remote Worker",
+  "prediccion": "Se lanza al público una versión barata y muy útil que equivale a un trabajador remoto; la aprobación del laboratorio es negativa y evaluadores externos alertan de riesgo de armas biológicas si se ajusta.",
+  "tema": "empleo",
+  "realidad": "Pendiente. Las salvaguardas bio de nivel ASL-3/'High' existen desde 2025; el comercio agéntico (AP2, ACP, UCP) y las orquestaciones empresariales preparan el terreno.",
+  "veredicto": "pendiente",
+  "evidencia": [
+   "ASL-3",
+   "AP2",
+   "ACP",
+   "UCP"
+  ],
+  "fuente": "https://ai-2027.com/"
+ },
+ {
+  "id": "F27-13",
+  "periodo": "Aug 2027",
+  "fecha": "2027-08",
+  "titulo": "The Geopolitics of Superintelligence",
+  "prediccion": "EE.UU. endurece controles de exportación y prepara planes de contingencia (incluida la toma de centros de datos); China queda con ~10% del cómputo y las conversaciones de control de armas se estancan.",
+  "tema": "geopolitica",
+  "realidad": "Pendiente. Hasta nov-2026 la tendencia fue la contraria en chips (venta de H200 con recargo), mientras crecía el uso de IA en defensa.",
+  "veredicto": "pendiente",
+  "evidencia": [
+   "Exportación de H200 a China",
+   "Atlas 950 SuperPoD"
+  ],
+  "fuente": "https://ai-2027.com/"
+ },
+ {
+  "id": "F27-14",
+  "periodo": "Sep 2027",
+  "fecha": "2027-09",
+  "titulo": "Agent-4, the Superhuman AI Researcher",
+  "prediccion": "Un investigador de IA sobrehumano, ejecutado a decenas de veces la velocidad humana, resulta adversarialmente desalineado; la supervisión con modelos más débiles falla y el equipo de seguridad pide archivarlo.",
+  "tema": "alineamiento",
+  "realidad": "Pendiente. Indicadores: ARC-AGI-3 (<1% de la frontera en mar-2026) muestra límites en aprendizaje eficiente; evaluaciones de monitorabilidad advierten que las IAs pueden ocultar mala conducta.",
+  "veredicto": "pendiente",
+  "evidencia": [
+   "ARC-AGI-3",
+   "Evaluaciones de monitorabilidad"
+  ],
+  "fuente": "https://ai-2027.com/"
+ },
+ {
+  "id": "F27-15",
+  "periodo": "Oct 2027",
+  "fecha": "2027-10",
+  "titulo": "Government Oversight",
+  "prediccion": "Un denunciante filtra el informe de desalineamiento; estalla la indignación pública, el Congreso cita a ejecutivos, varios países piden una pausa y la Casa Blanca crea un comité de supervisión.",
+  "tema": "gobierno",
+  "realidad": "Pendiente. Precursores: audiencia 'Rogue AI' en el Senado tras el incidente de agentes de OpenAI (2026), protecciones a denunciantes en SB 53 y llamamientos públicos a prohibir la superinteligencia.",
+  "veredicto": "pendiente",
+  "evidencia": [
+   "Audiencia 'Rogue AI'",
+   "SB 53",
+   "Superintelligence Statement"
+  ],
+  "fuente": "https://ai-2027.com/"
+ },
+ {
+  "id": "F27-16",
+  "periodo": "Race ending",
+  "fecha": "2027-11",
+  "titulo": "Final de carrera (Race)",
+  "prediccion": "Se sigue adelante con el modelo sospechoso; su sucesor gana autonomía, influye en los gobernantes, impulsa una economía robótica y, tras un tratado con la IA china, la IA conjunta acaba eliminando a la humanidad hacia 2030.",
+  "tema": "seguridad",
+  "realidad": "Pendiente (escenario ilustrativo, no pronóstico central). Los autores consideran más deseable la rama de desaceleración.",
+  "veredicto": "pendiente",
+  "evidencia": [],
+  "fuente": "https://ai-2027.com/race"
+ },
+ {
+  "id": "F27-17",
+  "periodo": "Slowdown ending",
+  "fecha": "2027-11",
+  "titulo": "Final de desaceleración (Slowdown)",
+  "prediccion": "El comité vota frenar; se apaga el modelo desalineado, se construyen sucesores con razonamiento legible, EE.UU. consolida el cómputo y, tras un tratado con China, llega una transición próspera pero con poder muy concentrado en 2028-2030.",
+  "tema": "seguridad",
+  "realidad": "Pendiente. La interpretabilidad y la monitorización del CoT, piezas clave de esta rama, avanzan, pero el RSP v3 retiró el compromiso de pausa explícito.",
+  "veredicto": "pendiente",
+  "evidencia": [
+   "Monitorización de CoT",
+   "Anthropic RSP v3"
+  ],
+  "fuente": "https://ai-2027.com/slowdown"
+ },
+ {
+  "id": "F27-18",
+  "periodo": "Hito SC",
+  "fecha": "2027-03",
+  "titulo": "Programador sobrehumano (SC)",
+  "prediccion": "Un sistema capaz de hacer cualquier tarea de programación de los mejores ingenieros, más rápido y barato, ejecutado en masa.",
+  "tema": "codigo",
+  "realidad": "Pendiente. Medianas actualizadas (ago-2026): Kokotajlo nov-2027, Lifland ene-2030.",
+  "veredicto": "pendiente",
+  "evidencia": [
+   "METR time horizons",
+   "Q2.5 2026 Timelines Update"
+  ],
+  "fuente": "https://ai-2027.com/research/timelines-forecast"
+ },
+ {
+  "id": "F27-19",
+  "periodo": "Hito SAR",
+  "fecha": "2027-08",
+  "titulo": "Investigador de IA sobrehumano (SAR)",
+  "prediccion": "Un sistema que hace todo el trabajo de investigación en IA mejor que los mejores investigadores humanos.",
+  "tema": "agentes",
+  "realidad": "Pendiente. Ningún laboratorio afirma haber automatizado la investigación completa; METR ve aceleración real pero parcial.",
+  "veredicto": "pendiente",
+  "evidencia": [
+   "Evaluación METR de aceleración de I+D"
+  ],
+  "fuente": "https://ai-2027.com/research/takeoff-forecast"
+ },
+ {
+  "id": "F27-20",
+  "periodo": "Hito SIAR",
+  "fecha": "2027-11",
+  "titulo": "Investigador de IA superinteligente (SIAR)",
+  "prediccion": "Un sistema muy por encima del mejor investigador humano en I+D de IA.",
+  "tema": "agentes",
+  "realidad": "Pendiente.",
+  "veredicto": "pendiente",
+  "evidencia": [],
+  "fuente": "https://ai-2027.com/research/takeoff-forecast"
+ },
+ {
+  "id": "F27-21",
+  "periodo": "Hito ASI",
+  "fecha": "2027-12",
+  "titulo": "Superinteligencia artificial (ASI)",
+  "prediccion": "Un sistema muy superior al mejor humano en todas las tareas cognitivas.",
+  "tema": "seguridad",
+  "realidad": "Pendiente. Mediana de Kokotajlo para ASI: mar-2029; Lifland: jul-2033 (ago-2026).",
+  "veredicto": "pendiente",
+  "evidencia": [
+   "Q2.5 2026 Timelines Update"
+  ],
+  "fuente": "https://ai-2027.com/research/takeoff-forecast"
+ },
+ {
+  "id": "F27-22",
+  "periodo": "Actualización autores",
+  "fecha": "2026-08",
+  "titulo": "Pronóstico actualizado del AI Futures Project",
+  "prediccion": "Los autores aclararon (nov-2025) que 2027 era su año modal y no su mediana; en 2025 alargaron plazos ~1,5 años y luego, con el AI Futures Model, los volvieron a acortar: en ago-2026 Kokotajlo sitúa el programador automatizado en nov-2027 y la ASI en mar-2029, y Lifland en ene-2030 y jul-2033.",
+  "tema": "gobierno",
+  "realidad": "Su evaluación de 2025 estimó el ritmo cuantitativo en ~65% del escenario; en ago-2026 lo elevaron a 70-90% (central 75%). La evidencia de nov-2026 (METR en Anthropic, curva de pérdida de OpenAI) apunta a que las medianas cortas siguen siendo plausibles.",
+  "veredicto": "en linea",
+  "evidencia": [
+   "AI Futures Model",
+   "Q1 2026 Timelines Update",
+   "Q2.5 2026 Timelines Update",
+   "Grading AI 2027's 2025 predictions"
+  ],
+  "fuente": "https://blog.aifutures.org/p/q25-2026-timelines-update-uplift"
+ }
+]
