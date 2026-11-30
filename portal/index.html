@@ -2176,6 +2176,11 @@ function x3dOK(){try{const c=document.createElement("canvas");return !!(window.W
 function x3dLoad(){if(window.THREE)return Promise.resolve(window.THREE);if(x3dLoad.p)return x3dLoad.p;
   x3dLoad.p=new Promise((ok,ko)=>{if(!x3dOK())return ko(new Error("sin WebGL"));const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js";s.crossOrigin="anonymous";s.onload=()=>window.THREE?ok(window.THREE):ko(new Error("three"));s.onerror=()=>ko(new Error("no se pudo descargar three.js"));document.head.appendChild(s);});
   return x3dLoad.p;}
+function xBloomLoad(){if(xBloomLoad.p)return xBloomLoad.p;const base="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/";
+  const js=u=>new Promise((ok,ko)=>{const s=document.createElement("script");s.src=base+u;s.crossOrigin="anonymous";s.onload=ok;s.onerror=()=>ko(new Error(u));document.head.appendChild(s);});
+  xBloomLoad.p=(async()=>{for(const f of["shaders/CopyShader.js","shaders/LuminosityHighPassShader.js","postprocessing/EffectComposer.js","postprocessing/RenderPass.js","postprocessing/ShaderPass.js","postprocessing/UnrealBloomPass.js"])await js(f);return THREE.UnrealBloomPass;})();
+  xBloomLoad.p.catch(()=>{xBloomLoad.p=null;});return xBloomLoad.p;}
+const xBloomOK=()=>!RM&&innerWidth>=900&&!matchMedia("(pointer:coarse)").matches;
 function xHalo(T){if(xHalo.t)return xHalo.t;const c=document.createElement("canvas");c.width=c.height=64;const g=c.getContext("2d"),r=g.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,"rgba(255,255,255,1)");r.addColorStop(.25,"rgba(255,255,255,.55)");r.addColorStop(1,"rgba(255,255,255,0)");g.fillStyle=r;g.fillRect(0,0,64,64);return xHalo.t=new T.CanvasTexture(c);}
 function xTxt(T,l1,l2,{h=.9,c1="#e6edf3",c2="#8a97a8",size=40,fijo=false}={}){const c=document.createElement("canvas"),g=c.getContext("2d");
   const f1=`700 ${size}px "Chakra Petch",Bahnschrift,sans-serif`,f2=`600 ${Math.round(size*.78)}px "JetBrains Mono",Consolas,monospace`;
@@ -2244,16 +2249,16 @@ function xRadar3D(host,R,opt={}){const T=THREE,SEC=Object.keys(R.sectores),n=SEC
   {const N=900,p=new Float32Array(N*3);for(let k=0;k<N;k++){const r=30+Math.random()*90,t=Math.random()*2*Math.PI,f=Math.acos(2*Math.random()-1);p.set([r*Math.sin(f)*Math.cos(t),r*Math.cos(f)*.6,r*Math.sin(f)*Math.sin(t)],k*3);}
     const g=new T.BufferGeometry();g.setAttribute("position",new T.BufferAttribute(p,3));sc.add(new T.Points(g,new T.PointsMaterial({color:0x5b6b80,size:.18,transparent:true,opacity:.6,depthWrite:false})));}
   // columnas = indicadores
-  const pillars=[],hit=[],geoC=new T.CylinderGeometry(.17,.2,1,14,1).translate(0,.5,0),geoS=new T.SphereGeometry(.2,16,12);
+  const pillars=[],hit=[],geoC=new T.CylinderGeometry(.17,.2,1,14,1).translate(0,.5,0),geoS=new T.SphereGeometry(.2,16,12),geoK=new T.ConeGeometry(.3,.55,18);let ALT=XLS.get("x_alt","impulso");const UP=new T.Color(0x4ee0a0),DN=new T.Color(0xff7a45);
   SEC.forEach((sk,j)=>{const xs=R.indicadores.filter(i=>i.sector===sk);xs.forEach((i,q)=>{if(i.score==null)return;
     const a=a0+j*span+span*(q+1)/(xs.length+1),col=new T.Color(CAPCOL[i.capa]||"#ffffff"),r=rad(i.score),h=.35+i.score/100*6.2,base=P(r,a);
     const m=new T.Mesh(geoC,new T.MeshPhongMaterial({color:col,emissive:col,emissiveIntensity:.35,transparent:true,opacity:i.sentido?.92:.55,wireframe:!i.sentido,shininess:80}));m.position.copy(base);m.scale.y=.001;G.add(m);
-    const cap=new T.Mesh(geoS,new T.MeshBasicMaterial({color:col,transparent:true}));cap.position.copy(base);G.add(cap);
+    const cap=new T.Mesh(geoK,new T.MeshBasicMaterial({color:col,transparent:true}));cap.position.copy(base);G.add(cap);
     const hs=new T.Sprite(new T.SpriteMaterial({map:halo,color:col,transparent:true,blending:T.AdditiveBlending,depthWrite:false,opacity:.55}));hs.scale.set(1.3,1.3,1);G.add(hs);
     const foot=new T.Mesh(new T.CircleGeometry(.42,24).rotateX(-Math.PI/2),new T.MeshBasicMaterial({color:col,transparent:true,opacity:.18,depthWrite:false}));foot.position.copy(base).setY(.025);G.add(foot);
     let trail=null;if(i.antes!=null&&Math.abs(i.antes-i.score)>.5){const g=new T.BufferGeometry().setFromPoints([P(rad(i.antes),a,.04),P(r,a,.04)]);trail=new T.Line(g,new T.LineBasicMaterial({color:0xffffff,transparent:true,opacity:.35}));G.add(trail);
       const gh=new T.Mesh(new T.RingGeometry(.1,.16,16).rotateX(-Math.PI/2),new T.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.45,side:T.DoubleSide}));gh.position.copy(P(rad(i.antes),a,.045));G.add(gh);trail.userData.gh=gh;}
-    const o={i,a,h,m,cap,hs,foot,trail,base,k:pillars.length,vis:true,glow:0,s:i.score,ts:i.score,pv:1};m.userData.o=cap.userData.o=o;pillars.push(o);hit.push(m,cap);});});
+    const d0=i.antes!=null?i.score-i.antes:0;const o={i,a,h,m,cap,hs,foot,trail,base,col,k:pillars.length,vis:true,glow:0,s:i.score,ts:i.score,pv:1,d:d0,td:d0};m.userData.o=cap.userData.o=o;pillars.push(o);hit.push(m,cap);});});
   const selRing=new T.Mesh(new T.RingGeometry(.55,.7,40).rotateX(-Math.PI/2),new T.MeshBasicMaterial({color:0xffd34d,transparent:true,opacity:.9,side:T.DoubleSide,depthWrite:false}));selRing.visible=false;selRing.position.y=.05;G.add(selRing);
   // cámara, tamaño, interacción
   const V={iso:[opt.r||29,Math.PI/2,.95],top:[opt.r?opt.r*.95:26,Math.PI/2,.09],side:[opt.r?opt.r*.9:25,Math.PI/2,1.36]};
@@ -2264,7 +2269,7 @@ function xRadar3D(host,R,opt={}){const T=THREE,SEC=Object.keys(R.sectores),n=SEC
   const rc=new T.Raycaster(),mv=new T.Vector2();let hov=null,sel=null;
   const pick=e=>{const b=ren.domElement.getBoundingClientRect();mv.set((e.clientX-b.left)/b.width*2-1,-(e.clientY-b.top)/b.height*2+1);rc.setFromCamera(mv,cam);const x=rc.intersectObjects(hit.filter(m=>m.userData.o.vis&&m.userData.o.pv>.3))[0];return x?x.object.userData.o:null;};
   ren.domElement.addEventListener("pointermove",e=>{if(orb.ptr.size&&orb.moved){tip.hidden=true;return;}const o=pick(e);hov=o;host.classList.toggle("hot",!!o);if(!o){tip.hidden=true;return;}const b=host.getBoundingClientRect(),i=o.i;
-    const sv=modoT?o.ts:i.score;tip.hidden=false;tip.innerHTML=`<b>${esc(i.nombre)}</b>${esc(i.capa)} · ritmo <b style="display:inline;color:${xscol(sv)}">${xnf(sv,0)}</b> · ${esc(xanillo(sv))}${modoT?` <span style="color:var(--signal)">(${esc(modoT)})</span>`:""}<br><span style="color:var(--dim)">${esc(i.fuente||"")}</span>`;
+    const sv=modoT?o.ts:i.score,dd=o.td;tip.hidden=false;tip.innerHTML=`<b>${esc(i.nombre)}</b>${esc(i.capa)} · ritmo <b style="display:inline;color:${xscol(sv)}">${xnf(sv,0)}</b> · ${esc(xanillo(sv))} · <span style="color:${dd>=0?"#4ee0a0":"#ff7a45"}">${dd>=0?"▲ +":"▼ "}${xnf(dd,1)} en 3 meses</span>${modoT?` <span style="color:var(--signal)">(${esc(modoT)})</span>`:""}<br><span style="color:var(--dim)">${esc(i.fuente||"")}</span>`;
     tip.style.left=Math.min(e.clientX-b.left+14,b.width-270)+"px";tip.style.top=Math.min(e.clientY-b.top+14,b.height-80)+"px";});
   ren.domElement.addEventListener("pointerleave",()=>{tip.hidden=true;hov=null;});
   orb.onTap=e=>{const o=pick(e);select(o?o.i.id:null,true);};
@@ -2277,22 +2282,29 @@ function xRadar3D(host,R,opt={}){const T=THREE,SEC=Object.keys(R.sectores),n=SEC
   // máquina del tiempo: puntuaciones de otra fecha (null = hoy)
   let modoT=null;
   function setSectores(m){labels.forEach(L=>{const s=R.sectores[L.k],v=m?m[L.k]:s.score;const nl=xTxt(T,s.nombre,v==null?"—":xnf(v,0)+" · "+xanillo(v).toLowerCase(),{h:opt.compact?.034:.03,c2:xscol(v),fijo:true});nl.position.copy(L.lb.position);G.remove(L.lb);L.lb.material.map.dispose();L.lb.material.dispose();G.add(nl);L.lb=nl;});}
-  function setScores(map,etiqueta,secs){setSectores(map?secs||{}:null);modoT=map?etiqueta||"histórico":null;pillars.forEach(o=>{o.ts=map?(map[o.i.id]??null):o.i.score;if(o.trail){o.trail.visible=!map;o.trail.userData.gh.visible=!map;}});}
+  function setScores(map,etiqueta,secs,prev){setSectores(map?secs||{}:null);modoT=map?etiqueta||"histórico":null;pillars.forEach(o=>{o.ts=map?(map[o.i.id]??null):o.i.score;o.td=map?(o.ts!=null&&prev&&prev[o.i.id]!=null?o.ts-prev[o.i.id]:0):(o.i.antes!=null?o.i.score-o.i.antes:0);if(o.trail){o.trail.visible=!map;o.trail.userData.gh.visible=!map;}});}
   // animación
   let t0=null,sw=0;
   const L=xLoop(host,(dt,t)=>{if(t0==null)t0=t;const e=t-t0;
     if(!RM){sw=(sw+dt*.00075)%(2*Math.PI);swU.uA.value=sw;}
     const kk=RM?1:1-Math.exp(-dt/160);
     pillars.forEach(o=>{if(o.ts!=null){o.s+=(o.ts-o.s)*kk;o.pv+=(1-o.pv)*kk;}else o.pv+=(0-o.pv)*kk;
-      o.h=.35+o.s/100*6.2;o.base.copy(P(rad(o.s),o.a));o.m.position.copy(o.base);o.foot.position.set(o.base.x,.025,o.base.z);
+      o.d+=(o.td-o.d)*kk;o.h=ALT==="impulso"?.35+Math.min(7.2,Math.abs(o.d)*.3):.35+o.s/100*6.2;o.base.copy(P(rad(o.s),o.a));o.m.position.copy(o.base);o.foot.position.set(o.base.x,.025,o.base.z);
       const k=RM?1:Math.min(1,Math.max(0,(e-250-o.k*28)/900)),ease=1-Math.pow(1-k,3),hh=Math.max(.001,o.h*ease*o.pv);
-      o.m.scale.y=hh;o.cap.position.set(o.base.x,hh+.05,o.base.z);o.cap.scale.setScalar(Math.max(.01,o.pv));o.hs.position.set(o.base.x,hh+.05,o.base.z);o.foot.visible=o.pv>.1;
+      o.m.scale.y=hh;const dn=ALT==="impulso"&&o.d<-.05;o.cap.position.set(o.base.x,hh+(dn?.3:.25),o.base.z);o.cap.rotation.x=dn?Math.PI:0;o.cap.material.color.copy(ALT==="impulso"?(dn?DN:UP):o.col);o.cap.scale.setScalar(Math.max(.01,o.pv));o.hs.position.set(o.base.x,hh+.05,o.base.z);o.foot.visible=o.pv>.1;
       let d=((sw-o.a)%(2*Math.PI)+4*Math.PI)%(2*Math.PI);const g=RM?0:Math.exp(-d*5);o.glow=Math.max(g,o.glow*.94);
       const hl=(o===hov||o===sel)?1:0;o.m.material.emissiveIntensity=.3+o.glow*1.1+hl*.6;const s=(1.2+o.glow*1.6+hl*1.2)*Math.max(.01,o.pv);o.hs.scale.set(s,s,1);});
     if(selRing.visible&&sel){const s=1+.15*Math.sin(t/250);selRing.scale.set(s,1,s);selRing.position.set(sel.base.x,.05,sel.base.z);}
     coreH.material.opacity=.7+.25*Math.sin(t/600);
-    orb.update(dt);ren.render(sc,cam);});
-  const api={select,filter,view,orb,setScores,setSectores,kick:L.kick,toggleAuto(v){orb.auto=v&&!RM;},zoom:f=>orb.zoom(f)};
+    orb.update(dt);if(comp)comp.render();else ren.render(sc,cam);});
+  // brillo real (bloom): fondo opaco con degradado para que el postprocesado no ennegrezca
+  let comp=null,bloomP=null;
+  function setBloom(on){if(!on){comp=null;sc.background=null;return Promise.resolve(false);}
+    return xBloomLoad().then(()=>{const c=document.createElement("canvas");c.width=4;c.height=256;const g=c.getContext("2d"),gr=g.createLinearGradient(0,0,0,256);gr.addColorStop(0,"#0a1220");gr.addColorStop(1,"#06080c");g.fillStyle=gr;g.fillRect(0,0,4,256);sc.background=new T.CanvasTexture(c);
+      const w=host.clientWidth,h=host.clientHeight;comp=new T.EffectComposer(ren);comp.addPass(new T.RenderPass(sc,cam));bloomP=new T.UnrealBloomPass(new T.Vector2(w,h),.85,.55,.18);comp.addPass(bloomP);comp.setSize(w,h);return true;}).catch(()=>false);}
+  new ResizeObserver(()=>{if(comp){comp.setSize(host.clientWidth,host.clientHeight);}}).observe(host);
+  function setAlt(m){ALT=m;XLS.set("x_alt",m);}
+  const api={select,filter,view,orb,setScores,setSectores,setBloom,setAlt,alt:()=>ALT,kick:L.kick,toggleAuto(v){orb.auto=v&&!RM;},zoom:f=>orb.zoom(f)};
   return api;}
 
 /* ================= GRAFO ADN 3D (fuerzas en 3D) ================= */
@@ -2313,6 +2325,16 @@ function xGraph3D(host,D,opt={}){const T=THREE,GC=g=>css("--"+g)||"#ffffff";
   {const p=new Float32Array(1200*3);for(let k=0;k<1200;k++){const r=120+Math.random()*160,t=Math.random()*2*Math.PI,f=Math.acos(2*Math.random()-1);p.set([r*Math.sin(f)*Math.cos(t),r*Math.cos(f),r*Math.sin(f)*Math.sin(t)],k*3);}const g=new T.BufferGeometry();g.setAttribute("position",new T.BufferAttribute(p,3));sc.add(new T.Points(g,new T.PointsMaterial({color:0x4a5768,size:.5,transparent:true,opacity:.7})));}
   const halo=xHalo(T),tops=N.filter(n=>n.tipo==="capa"||n.tipo==="org").concat(N.filter(n=>n.tipo!=="capa"&&n.tipo!=="org").sort((a,b)=>b.peso-a.peso).slice(0,14));
   const lab=tops.map(n=>{const s=xTxt(T,n.nombre.length>28?n.nombre.slice(0,27)+"…":n.nombre,"",{h:n.tipo==="capa"?2.2:1.6,c1:n.tipo==="capa"?"#ffffff":"#c5d0dc",size:34});sc.add(s);const h=new T.Sprite(new T.SpriteMaterial({map:halo,color:base[n.k],transparent:true,blending:T.AdditiveBlending,depthWrite:false,opacity:.5}));h.scale.set(n.s*6,n.s*6,1);sc.add(h);return {n,s,h};});
+  // zoom semántico: de lejos se ven los grupos, de cerca los nodos
+  const GR=Object.keys(D.grupos||{}).map(g=>{const ms=N.filter(n=>n.grupo===g);if(!ms.length)return null;const c=new T.Color(GC(g));
+    const sp=new T.Mesh(new T.SphereGeometry(1,24,16),new T.MeshBasicMaterial({color:c,transparent:true,opacity:.18,depthWrite:false}));const hl=new T.Sprite(new T.SpriteMaterial({map:halo,color:c,transparent:true,blending:T.AdditiveBlending,depthWrite:false,opacity:.5}));
+    const lb=xTxt(T,`${(D.grupos||{})[g]||g}`,`${ms.length} nodos`,{h:.032,c2:"#c5d0dc",fijo:true});sc.add(sp);sc.add(hl);sc.add(lb);sp.userData.g=g;return {g,ms,sp,hl,lb,c:new T.Vector3(),r:8};}).filter(Boolean);
+  function grupoPos(){GR.forEach(G=>{G.c.set(0,0,0);G.ms.forEach(n=>{const k=n.k*3;G.c.x+=X[k];G.c.y+=X[k+1];G.c.z+=X[k+2];});G.c.multiplyScalar(1/G.ms.length);
+      let rr=0;G.ms.forEach(n=>{const k=n.k*3;rr+=Math.hypot(X[k]-G.c.x,X[k+1]-G.c.y,X[k+2]-G.c.z);});G.r=Math.max(4,rr/G.ms.length*1.1);
+      G.sp.position.copy(G.c);G.sp.scale.setScalar(G.r);G.hl.position.copy(G.c);G.hl.scale.setScalar(G.r*3.2);const dv=G.c.clone();if(dv.length()<1)dv.set(0,1,0);dv.normalize();G.lb.position.copy(G.c).addScaledVector(dv,G.r*1.15+6);});}
+  let semF=-1;function semantico(){const f=sel?0:Math.max(0,Math.min(1,(orb.r-95)/70));if(Math.abs(f-semF)<.01)return;semF=f;
+    GR.forEach(G=>{G.sp.material.opacity=.2*f;G.hl.material.opacity=.55*f;G.lb.material.opacity=f;G.sp.visible=G.hl.visible=G.lb.visible=f>.02;});
+    im.material.opacity=1-.75*f;im.material.transparent=true;lines.material.opacity=.32*(1-.7*f);lab.forEach(({s,h})=>{s.material.opacity=1-f;h.material.opacity=.5*(1-f);});}
   let alpha=RM?.004:1;function tick(){if(alpha<.004)return false;const C2=625;
     for(let i=0;i<nN;i++){const i3=i*3,ax=X[i3],ay=X[i3+1],az=X[i3+2];let fx=0,fy=0,fz=0;for(let j=i+1;j<nN;j++){const j3=j*3;let dx=ax-X[j3],dy=ay-X[j3+1],dz=az-X[j3+2],d2=dx*dx+dy*dy+dz*dz;if(d2>C2)continue;if(d2<4)d2=4;const f=80*alpha/(d2*Math.sqrt(d2));dx*=f;dy*=f;dz*=f;fx+=dx;fy+=dy;fz+=dz;VV[j3]-=dx;VV[j3+1]-=dy;VV[j3+2]-=dz;}VV[i3]+=fx;VV[i3+1]+=fy;VV[i3+2]+=fz;}
     for(const [a3,b3] of LK){const dx=X[b3]-X[a3],dy=X[b3+1]-X[a3+1],dz=X[b3+2]-X[a3+2],d=Math.sqrt(dx*dx+dy*dy+dz*dz)+.01,f=(d-5)*.06*alpha/d;VV[a3]+=dx*f;VV[a3+1]+=dy*f;VV[a3+2]+=dz*f;VV[b3]-=dx*f;VV[b3+1]-=dy*f;VV[b3+2]-=dz*f;}
@@ -2331,19 +2353,20 @@ function xGraph3D(host,D,opt={}){const T=THREE,GC=g=>css("--"+g)||"#ffffff";
   ctl.onclick=e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.z)orb.zoom(+b.dataset.z);else if(b.hasAttribute("data-r")){orb.auto=!orb.auto&&!RM;b.setAttribute("aria-pressed",orb.auto);}else select(null);};
   const rc=new T.Raycaster(),mv=new T.Vector2();let hov=null,sel=null;
   const pick=e=>{const b=ren.domElement.getBoundingClientRect();mv.set((e.clientX-b.left)/b.width*2-1,-(e.clientY-b.top)/b.height*2+1);rc.setFromCamera(mv,cam);const x=rc.intersectObject(im)[0];return x!=null&&x.instanceId!=null?N[x.instanceId]:null;};
+  const pickG=e=>{if(semF<.45)return null;const b=ren.domElement.getBoundingClientRect();mv.set((e.clientX-b.left)/b.width*2-1,-(e.clientY-b.top)/b.height*2+1);rc.setFromCamera(mv,cam);const x=rc.intersectObjects(GR.map(G=>G.sp))[0];return x?GR.find(G=>G.sp===x.object):null;};
   ren.domElement.addEventListener("pointermove",e=>{if(orb.ptr.size&&orb.moved){tip.hidden=true;return;}const n=pick(e);hov=n;host.classList.toggle("hot",!!n);if(!n){tip.hidden=true;return;}const b=host.getBoundingClientRect();tip.hidden=false;
     tip.innerHTML=`<b>${esc(n.nombre)}</b>${esc(n.tipo)} · ${esc((D.grupos||{})[n.grupo]||n.grupo)} · ${(adj[n.id]||new Set()).size} vínculos`;tip.style.left=Math.min(e.clientX-b.left+14,b.width-270)+"px";tip.style.top=Math.min(e.clientY-b.top+14,b.height-60)+"px";if(alpha<.004)place();});
   ren.domElement.addEventListener("pointerleave",()=>{tip.hidden=true;hov=null;});
-  orb.onTap=e=>select(pick(e)?.id||null);
-  function resumen(){info.innerHTML=`<div class="k" style="color:var(--signal)">Grafo ADN · 3D</div><h3>${N.length} nodos · ${L.length} enlaces</h3><p>Capas, procesos, estándares, tecnologías, organizaciones, repositorios y modelos organizados por fuerzas: lo que está muy conectado se agrupa. El color es la capa tecnológica; el tamaño, el peso.</p><p style="color:var(--dim)">Arrastra para girar · pellizca o Ctrl + rueda para acercar · toca un nodo para aislar sus vínculos.</p>`;}
+  orb.onTap=e=>{const G=pickG(e);if(G&&!pick(e)){orb.fly(G.c.clone(),Math.max(45,G.r*4));return;}select(pick(e)?.id||null);};
+  function resumen(){info.innerHTML=`<div class="k" style="color:var(--signal)">Grafo ADN · 3D</div><h3>${N.length} nodos · ${L.length} enlaces</h3><p>Capas, procesos, estándares, tecnologías, organizaciones, repositorios y modelos organizados por fuerzas: lo que está muy conectado se agrupa. El color es la capa tecnológica; el tamaño, el peso.</p><p style="color:var(--dim)">Arrastra para girar · pellizca o Ctrl + rueda para acercar. De lejos ves los 8 grupos (toca uno para entrar); de cerca, cada nodo: tócalo para aislar sus vínculos.</p>`;}
   function select(id){const n=by[id]||null;sel=n;N.forEach(m=>im.setColorAt(m.k,!n||m===n||(adj[n.id]||new Set()).has(m.id)?base[m.k]:dim));im.instanceColor.needsUpdate=true;colorLines(n?n.id:null);
     lab.forEach(({n:m,s,h})=>{const on=!n||m===n||(adj[n.id]||new Set()).has(m.id);s.material.opacity=on?1:.12;h.material.opacity=on?.5:.05;});place();
-    if(!n){resumen();orb.fly(new T.Vector3(),135,null,1.15);return;}
+    semF=-1;if(!n){resumen();orb.fly(new T.Vector3(),135,null,1.15);return;}
     orb.fly(pos(n),46);const vec=[...(adj[n.id]||[])].map(i=>by[i]).filter(Boolean).sort((a,b)=>b.peso-a.peso);
     info.innerHTML=`<div class="k" style="color:${GC(n.grupo)}">${esc(n.tipo)} · ${esc((D.grupos||{})[n.grupo]||n.grupo)}</div><h3>${esc(n.nombre)}</h3>${n.desc?`<p>${esc(String(n.desc).slice(0,320))}</p>`:""}<p style="color:var(--dim)">${vec.length} vínculos directos</p><div class="ch">${vec.slice(0,18).map(v=>`<button data-id="${esc(v.id)}">${esc(v.nombre.slice(0,34))}</button>`).join("")}</div><div class="ch" style="margin-top:10px"><button data-2d="${esc(n.id)}">Ver en 2D con pulsos y filtros →</button><button data-id="">✕ Cerrar</button></div>`;
     info.querySelectorAll("button[data-id]").forEach(b=>b.onclick=()=>select(b.dataset.id||null));info.querySelector("button[data-2d]").onclick=()=>opt.on2d&&opt.on2d(n.id);}
   resumen();
-  xLoop(host,dt=>{const moving=tick()|tick();if(moving||hov||sel)place();orb.update(dt);ren.render(sc,cam);});place();
+  xLoop(host,dt=>{const moving=tick()|tick();if(moving||hov||sel)place();if(moving||!grupoPos.ok){grupoPos();grupoPos.ok=!moving;}semantico();orb.update(dt);ren.render(sc,cam);});place();grupoPos();
   return {select};}
 
 /* ================= EXPERIENCIA: barra, capas, buscador, recorrido, zoom ================= */
@@ -2429,16 +2452,19 @@ function experiencia(D){
     window.__xhud=k=>{if(k==null){hudHoy();capsHoy();return;}
       const h=H[k],iv=h[1];$("#xita").innerHTML=`<span class="v" style="color:${xscol(iv)}">${xnf(iv,1)}</span><span class="e" style="color:${xscol(iv)}">${esc(xanillo(iv))}</span><span class="d">Índice de Transición Agéntica en <b style="color:var(--signal)">${trim(h[0])}</b> · hoy ${xnf(R.ita.valor,1)}</span>`;
       const ks=Object.keys(R.capas),idx={"IA":2,"Economía":3,"Civilización":4};$("#xcaps").querySelectorAll(".xh-cap").forEach((c,j)=>{const val=h[idx[ks[j]]];c.querySelector(".bar i").style.width=(val||0)+"%";c.querySelector(":scope>b").textContent=xnf(val,1);});};
-    $("#xhp").textContent=`Cada columna es uno de los ${R.indicadores.length} indicadores oficiales del radar. Cuanto más cerca del centro y más alta, más acelera; la estela en el suelo marca dónde estaba hace 3 meses. Arrastra para girar y toca una columna para ver su fuente.`;
-    $("#xleg").innerHTML=Object.entries(CC).map(([k,c])=>`<span><i style="background:var(${c})"></i>${k}</span>`).join("")+`<span><i style="border:1px solid var(--dim)"></i>hueca = contexto, no entra al índice</span><span>— estela: hace 3 meses</span>`;
+    $("#xhp").textContent=`Cada columna es uno de los ${R.indicadores.length} indicadores oficiales del radar. Su distancia al centro marca el ritmo (centro = acelera fuerte); su altura, el impulso: cuánto cambió en 3 meses, con punta verde si sube y naranja si baja. Arrastra para girar y toca una columna para ver su fuente.`;
+    $("#xleg").innerHTML=Object.entries(CC).map(([k,c])=>`<span><i style="background:var(${c})"></i>${k}</span>`).join("")+`<span><i style="border:1px solid var(--dim)"></i>hueca = contexto</span><span><b style="color:#4ee0a0">▲</b> sube <b style="color:#ff7a45">▼</b> baja</span><span>— estela: hace 3 meses</span>`;
     const mov=R.indicadores.filter(i=>i.score!=null&&i.antes!=null).sort((a,b)=>Math.abs(b.score-b.antes)-Math.abs(a.score-a.antes)).slice(0,8);
     $("#xmovl").innerHTML=mov.map(i=>{const dlt=i.score-i.antes,c=dlt>=0?"#4ee0a0":"#ff7a45";return `<button class="xmv" data-rs="${esc(i.id)}" style="--c:${c}"><small>${esc(i.capa)} · ${esc(R.sectores[i.sector]?.nombre||"")}</small><b>${esc(i.nombre)}</b><span class="d"><strong style="color:${xscol(i.score)}">${xnf(i.score,0)}</strong><span style="color:${c}">${dlt>=0?"▲":"▼"} ${xnf(Math.abs(dlt),1)} pts</span></span>${xspark(i.serie,{h:34,col:c,log:i.transf==="log"})}</button>`;}).join("");
     $("#xmovl").querySelectorAll("[data-rs]").forEach(b=>b.onclick=()=>window.RADARsel(b.dataset.rs));
     const cnt={inicio:"",radar:`${R.indicadores.length} indicadores`,soberania:`${paises} países`,casos:`${casos.length} casos`,biblioteca:`${bib.length} fuentes`,aof:`${(aof.procesos||[]).length} procesos`,mando:`${D.kpis?.nodos||0} nodos`,personas:`${(D.personas||[]).length} personas`,arcs:`${(D.arcs||[]).length} riesgos`,futuro:`${h27.length||""} hitos`};
     $("#xcapasl").innerHTML=XDOM.map(d=>`<div class="xcapa" data-n="${d.n}" style="--c:var(${d.c})"><div class="k">Capa ${d.n}</div><h3>${esc(d.t)}</h3><p><b style="color:#e6edf3">${esc(d.q)}</b></p><p>${esc(d.d)}</p><ul>${d.tabs.map(t=>`<li><button data-go="${t}">${esc(XTAB[t])}<span>${esc(cnt[t]||"")} →</span></button></li>`).join("")}</ul></div>`).join("");
     const host=$("#x3d");x3dLoad().then(()=>{r3=xRadar3D(host,R,{onSelect:card,shift:.13});
-      $("#xctl").innerHTML=`<button data-v="iso" aria-pressed="true">Perspectiva</button><button data-v="top">Cenital</button><button data-v="side">Perfil</button><button data-z="0.8" aria-label="Acercar">＋</button><button data-z="1.25" aria-label="Alejar">－</button><button data-a aria-pressed="${!RM}">Giro</button>`;
-      $("#xctl").onclick=e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.v){r3.view(b.dataset.v);$("#xctl").querySelectorAll("[data-v]").forEach(x=>x.setAttribute("aria-pressed",x===b));}else if(b.dataset.z)r3.zoom(+b.dataset.z);else{const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);r3.toggleAuto(on);}};
+      $("#xctl").innerHTML=`<button data-v="iso" aria-pressed="true">Perspectiva</button><button data-v="top">Cenital</button><button data-v="side">Perfil</button><button data-z="0.8" aria-label="Acercar">＋</button><button data-z="1.25" aria-label="Alejar">－</button><button data-a aria-pressed="${!RM}">Giro</button><button data-alt title="Qué mide la altura de las columnas">Altura: ${r3.alt()==="impulso"?"impulso":"ritmo"}</button>${xBloomOK()?`<button data-b aria-pressed="false">Brillo</button>`:""}`;
+      $("#xctl").onclick=e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.v){r3.view(b.dataset.v);$("#xctl").querySelectorAll("[data-v]").forEach(x=>x.setAttribute("aria-pressed",x===b));}else if(b.dataset.z)r3.zoom(+b.dataset.z);else if(b.hasAttribute("data-alt")){const m=r3.alt()==="impulso"?"ritmo":"impulso";r3.setAlt(m);b.textContent="Altura: "+m;}
+        else if(b.hasAttribute("data-b")){const on=b.getAttribute("aria-pressed")!=="true";b.textContent="…";r3.setBloom(on).then(ok=>{b.textContent="Brillo";b.setAttribute("aria-pressed",!!(on&&ok));XLS.set("x_bloom",!!(on&&ok));});}
+        else{const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);r3.toggleAuto(on);}};
+      if(xBloomOK()&&XLS.get("x_bloom",true)){const bb=$("#xctl").querySelector("[data-b]");r3.setBloom(true).then(ok=>{if(bb)bb.setAttribute("aria-pressed",!!ok);});}
       if(H.length>2&&HI&&HI.s&&HI.s.length===H.length)maquina();
       const h=document.createElement("div");h.className="x3hint";h.textContent=matchMedia("(pointer:coarse)").matches?"Desliza en horizontal para girar · pellizca para acercar":"Arrastra para girar · Ctrl + rueda para acercar · clic en una columna";host.appendChild(h);setTimeout(()=>h.style.opacity=0,6000);
     }).catch(()=>{host.classList.add("x3off");host.innerHTML=`<div class="x3off" style="height:100%">La vista 3D necesita WebGL y la biblioteca three.js (cdnjs). <br>Abre el <a href="#radar" data-go="radar">radar 2D</a>.</div>`;});}
@@ -2454,7 +2480,7 @@ function experiencia(D){
       if(!hs.length)return;const h=hs[hs.length-1];if(ultH===h)return;ultH=h;const u=xsafe(h[3]);
       call.hidden=false;call.innerHTML=`<small>${esc(h[0])} · hito</small><b>${esc(h[1])}</b><span>${esc(h[2])}</span>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">fuente ↗</a>`:""}`;call.classList.remove("pop");void call.offsetWidth;call.classList.add("pop");}
     function ir(nk,user){k=Math.max(0,Math.min(n-1,nk));rg.value=k;const hoy=k===n-1;
-      r3.setScores(hoy?null:Object.fromEntries(HI.ids.map((id,j)=>[id,HI.s[k][j]])),trim(H[k][0]),H[k][5]);hud(hoy?null:k);
+      r3.setScores(hoy?null:Object.fromEntries(HI.ids.map((id,j)=>[id,HI.s[k][j]])),trim(H[k][0]),H[k][5],k>0?Object.fromEntries(HI.ids.map((id,j)=>[id,HI.s[k-1][j]])):null);hud(hoy?null:k);
       lbl.innerHTML=hoy?`<b>Hoy</b><span>ITA ${xnf(R.ita.valor,1)}</span>`:`<b>${trim(H[k][0])}</b><span>ITA ${xnf(H[k][1],1)}</span>`;el.classList.toggle("past",!hoy);hito(k);
       el.querySelectorAll(".xt-hitos button").forEach(b=>b.classList.toggle("on",Date.parse(XHITOS[+b.dataset.h][0])<=Date.parse(H[k][0])));
       if(user)parar();}
