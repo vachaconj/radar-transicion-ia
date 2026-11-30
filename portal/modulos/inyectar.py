@@ -14,6 +14,7 @@ rep("</style>", (aqui/"radar.css").read_text(encoding="utf-8")+(aqui/"consultori
 rep('  <div class="grid pane" data-pane="aof">', (aqui/"exp.html").read_text(encoding="utf-8")+(aqui/"radar.html").read_text(encoding="utf-8")+(aqui/"consultoria.html").read_text(encoding="utf-8")+'  <div class="grid pane" data-pane="aof">')
 rep("/* ================= NAVEGACIÓN UNIFICADA", (aqui/"radar.js").read_text(encoding="utf-8")+(aqui/"consultoria.js").read_text(encoding="utf-8")+(aqui/"exp.js").read_text(encoding="utf-8")+(aqui/"mapas.js").read_text(encoding="utf-8")+(aqui/"pres.js").read_text(encoding="utf-8")+"/* ================= NAVEGACIÓN UNIFICADA")
 rep('const TABS=[["aof","Framework AOF"]','const TABS=[["inicio","Observatorio"],["radar","Radar"],["soberania","Soberanía IA"],["casos","Casos por sector"],["biblioteca","Biblioteca"],["aof","Framework AOF"]')
+rep('["futuro","Pronóstico 2027"]];','["futuro","Pronóstico 2027"],["atlas","Atlas agéntico"]];')
 rep('if(!TABS.some(x=>x[0]===t))t="aof";','if(!TABS.some(x=>x[0]===t))t="inicio";')
 rep('(location.hash.slice(1)||"aof")','(location.hash.slice(1)||"inicio")')
 rep('ai2027(D); aof(D); nav(D);','ai2027(D); radar(D); consultoria(D); aof(D); nav(D); mapas(D); experiencia(D); presentacion(D);')
@@ -30,6 +31,12 @@ rep('function draw(t){t=Math.max(t,t0);tick();ctx.setTransform','function draw(t
 rep('style="background:${n?hcol(s*p):"transparent"};opacity:${n?.35+Math.min(.65,n/6):1};color:${n?"#07090d":"var(--faint)"}"','style="background:${n?hcol(s*p):hcol(s*p)+"18"};opacity:${n?.45+Math.min(.55,n/6):1};color:${n?"#07090d":"var(--faint)"}"')
 rep("S = severidad (daño potencial) · P = probabilidad · clic en una celda para filtrar","↑ S = severidad (daño potencial) · → P = probabilidad · el color marca la zona de riesgo (verde bajo, rojo crítico) · clic en una celda para filtrar")
 if not s.lstrip().lower().startswith("<meta charset"): s='<meta charset="utf-8">'+chr(10)+'<meta name="viewport" content="width=device-width,initial-scale=1">'+chr(10)+s
+# índice del atlas (capas) para el buscador, sin esperar a que cargue su iframe
+import json as _json, re as _re0
+_at=(aqui.parent/"atlas.html")
+if _at.exists():
+    _caps=[{"n":int(n),"name":nm,"short":sh} for n,nm,sh in _re0.findall(r'\{n:(\d+),hue:"[^"]*",name:"([^"]+)",short:"([^"]+)"',_at.read_text(encoding="utf-8"))]
+    s=s.replace("const XATLAS={capas:[]};","const XATLAS={capas:"+_json.dumps(_caps,ensure_ascii=False)+"};",1)
 # tema metálico: los colores saturados escritos en el código pasan a su equivalente sobrio
 import re as _re
 METAL={"ffd34d":"d4b483","4ee0a0":"7cc2a0","ff7a45":"c8835f","7cc4ff":"8fb5d6","ff5a5a":"c97070","9be7c4":"a6cdb8","ffb98a":"d6a98a",

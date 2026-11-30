@@ -1,0 +1,835 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Atlas de Arquitectura Agéntica</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: corte transversal de un chip — la pila de capas L0 (silicio) a L13 (auto-mejora) es la columna vertebral; cada vista es una "lente" sobre la pila */
+:root{
+  --bg:#f3f5f4; --surface:#ffffff; --sunk:#e7ecea; --fg:#14201c; --muted:#56655f; --line:#cfd8d4;
+  --accent:#0d7a6a; --accent-ink:#ffffff; --copper:#b5652a; --warn:#a15c00; --ok:#1f7a3a; --bad:#a32f2f;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  --r:10px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0e1513; --surface:#151f1c; --sunk:#1b2723; --fg:#e4ece9; --muted:#97a8a2; --line:#2a3a35;
+  --accent:#3cc4ad; --accent-ink:#06201b; --copper:#e0924f; --warn:#e0a84a; --ok:#5cc87a; --bad:#ec7a7a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1513; --surface:#151f1c; --sunk:#1b2723; --fg:#e4ece9; --muted:#97a8a2; --line:#2a3a35;
+  --accent:#3cc4ad; --accent-ink:#06201b; --copper:#e0924f; --warn:#e0a84a; --ok:#5cc87a; --bad:#ec7a7a; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--copper);outline-offset:2px}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.2;text-wrap:balance;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.top{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+.brand{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding-block:14px 8px}
+.brand h1{font-size:1.35rem;letter-spacing:-.01em}
+.brand .tag{font-family:var(--mono);font-size:.72rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;padding-bottom:8px;scrollbar-width:thin}
+nav.tabs a{flex:none;text-decoration:none;color:var(--muted);font-weight:500;font-size:.88rem;padding:6px 11px;border-radius:999px;border:1px solid transparent}
+nav.tabs a:hover{color:var(--fg);border-color:var(--line)}
+nav.tabs a[aria-current="page"]{background:var(--fg);color:var(--bg)}
+main{padding-block:24px 64px}
+.intro{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;margin-bottom:24px}
+.intro p{margin:.4em 0;max-width:68ch;color:var(--muted)}
+.intro h2{font-size:clamp(1.5rem,3.2vw,2.3rem);letter-spacing:-.02em}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-content:start}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px 12px}
+.kpi b{display:block;font-family:var(--display);font-size:1.5rem;font-variant-numeric:tabular-nums}
+.kpi span{font-size:.75rem;color:var(--muted)}
+.view[hidden]{display:none}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin:8px 0 16px}
+.sec-h h2{font-size:1.6rem}
+.sec-h p{margin:0;color:var(--muted);max-width:70ch}
+/* stack */
+.stack-grid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:20px;align-items:start}
+.stack{display:flex;flex-direction:column-reverse;gap:4px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 112px)}
+.band{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:6px;padding:7px 10px 7px 0;cursor:pointer;font:inherit;position:relative;overflow:hidden}
+.band::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--hue)}
+.band .n{font-family:var(--mono);font-size:.78rem;color:var(--muted);text-align:center}
+.band .t{font-family:var(--display);font-weight:600;font-size:.92rem;line-height:1.2}
+.band .s{display:block;font-family:var(--body);font-weight:400;font-size:.72rem;color:var(--muted)}
+.band:hover{border-color:var(--hue)}
+.band[aria-pressed="true"]{border-color:var(--hue);box-shadow:inset 0 0 0 1px var(--hue);background:var(--sunk)}
+.stack-legend{font-family:var(--mono);font-size:.7rem;color:var(--muted);display:flex;justify-content:space-between;padding:2px 4px}
+.detail{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px;min-width:0}
+.detail .eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--copper)}
+.detail h3{font-size:1.7rem;margin:.15em 0 .3em}
+.detail .lead{color:var(--muted);max-width:75ch;margin:0 0 14px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.block h4{font-size:.8rem;font-family:var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px;font-weight:600}
+.block ul{margin:0;padding-left:1.1em}
+.block li{margin:.18em 0}
+.mech{font-family:var(--mono);font-size:.82rem;background:var(--sunk);border-radius:8px;padding:10px 12px;overflow-x:auto;white-space:pre;line-height:1.6}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:.78rem;border:1px solid var(--line);border-radius:999px;padding:2px 9px;background:var(--bg);white-space:nowrap}
+a.chip{text-decoration:none;color:var(--fg)}
+a.chip:hover{border-color:var(--accent);color:var(--accent)}
+.paper{display:flex;gap:8px;align-items:baseline}
+.paper .y{font-family:var(--mono);font-size:.75rem;color:var(--muted);flex:none;width:3.2em;font-variant-numeric:tabular-nums}
+.qa{border-left:3px solid var(--copper);padding:4px 0 4px 12px;margin:6px 0;color:var(--fg)}
+.pill{display:inline-block;font-family:var(--mono);font-size:.68rem;padding:1px 7px;border-radius:999px;border:1px solid currentColor;vertical-align:middle}
+.pill.ok{color:var(--ok)}.pill.warn{color:var(--warn)}.pill.bad{color:var(--bad)}.pill.mut{color:var(--muted)}
+/* tables */
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.86rem}
+th,td{padding:9px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--sunk);position:sticky;top:0;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.c{text-align:center;font-family:var(--mono)}
+.y{color:var(--ok);font-weight:600}.n{color:var(--muted)}.p{color:var(--warn);font-weight:600}.u{color:var(--bad)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.filters input,.filters select{font:inherit;font-size:.88rem;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);min-width:0}
+.filters input{flex:1 1 220px}
+/* timeline */
+.era{margin-bottom:22px}
+.era h3{font-size:1.1rem;margin-bottom:8px;display:flex;gap:10px;align-items:baseline}
+.era h3 small{font-family:var(--mono);font-size:.72rem;color:var(--muted);font-weight:400}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px;padding:6px 0 6px 14px;position:relative}
+.tl li::before{content:"";position:absolute;left:-6px;top:13px;width:10px;height:10px;border-radius:50%;background:var(--surface);border:2px solid var(--hue,var(--accent))}
+.tl .yr{font-family:var(--mono);font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.tl .ev b{font-weight:600}
+.tl .ev span{color:var(--muted);font-size:.88rem}
+/* cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card h3{font-size:1.08rem}
+.card .role{font-size:.8rem;color:var(--muted)}
+.card p{margin:0;font-size:.88rem}
+.card .links{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+/* curriculum */
+.phase{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);margin-bottom:10px}
+.phase summary{cursor:pointer;padding:14px 16px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;list-style:none}
+.phase summary::-webkit-details-marker{display:none}
+.phase .ph-n{font-family:var(--mono);font-size:.78rem;background:var(--fg);color:var(--bg);border-radius:6px;padding:2px 7px}
+.phase .ph-t{font-family:var(--display);font-weight:600;font-size:1.02rem}
+.phase .ph-t small{display:block;font-family:var(--body);font-weight:400;font-size:.8rem;color:var(--muted)}
+.bar{width:110px;height:6px;background:var(--sunk);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0}
+.ph-body{padding:0 16px 16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.task{display:flex;gap:8px;align-items:flex-start;padding:3px 0;font-size:.9rem}
+.task input{margin-top:4px;accent-color:var(--accent)}
+.overall{display:flex;align-items:center;gap:12px;margin-bottom:14px;font-family:var(--mono);font-size:.85rem}
+.overall .bar{width:min(320px,50vw);height:8px}
+/* sources */
+.src-group{margin-bottom:22px}
+.src-group h3{font-size:1.05rem;margin-bottom:8px}
+.src-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}
+.src{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px;text-decoration:none;color:var(--fg);display:block}
+.src:hover{border-color:var(--accent)}
+.src b{display:block;font-size:.9rem}
+.src span{font-size:.78rem;color:var(--muted)}
+.src code{font-family:var(--mono);font-size:.72rem;color:var(--copper)}
+/* tutor */
+.tutor{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:16px}
+.tutor .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.tutor label{font-size:.78rem;font-family:var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.tutor select,.tutor textarea{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);width:100%}
+.tutor textarea{min-height:130px;resize:vertical}
+.btn{font:inherit;font-weight:600;font-size:.9rem;padding:9px 14px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.out{white-space:pre-wrap;font-size:.92rem;line-height:1.6;min-height:240px}
+.note{font-size:.8rem;color:var(--muted)}
+.mono{font-family:var(--mono)}
+footer{border-top:1px solid var(--line);padding-block:18px;color:var(--muted);font-size:.8rem}
+@media (max-width:900px){
+  .intro,.stack-grid,.tutor{grid-template-columns:minmax(0,1fr)}
+  .stack{position:static}
+  .cols,.ph-body{grid-template-columns:minmax(0,1fr)}
+  .kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:480px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{width:60px}}
+@media (prefers-reduced-motion:no-preference){.band,.src,a.chip{transition:border-color .15s,background .15s}}
+</style>
+<style>
+/* Tema del portal ADN: grafito, acero, champán y cobre (siempre oscuro, como el portal) */
+:root,:root[data-theme="dark"],:root[data-theme="light"]{
+  --bg:#0c0e11;--surface:#12161a;--sunk:#181d22;--fg:#e3e6ea;--muted:#8c939b;--line:#262d34;
+  --accent:#c9a46a;--accent-ink:#15110b;--copper:#c8835f;--warn:#d0a25e;--ok:#7cc2a0;--bad:#c97070;
+  --display:"Chakra Petch",system-ui,sans-serif;color-scheme:dark}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0c0e11;--surface:#12161a;--sunk:#181d22;--fg:#e3e6ea;--muted:#8c939b;--line:#262d34;--accent:#c9a46a;--accent-ink:#15110b;--copper:#c8835f}}
+html,body{background:#0c0e11!important;color:#e3e6ea}
+header.top{background:linear-gradient(180deg,rgba(24,28,33,.96),rgba(14,17,20,.96))!important;backdrop-filter:blur(10px)}
+.brand h1{letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+nav.tabs a[aria-current="page"]{background:linear-gradient(180deg,#e9d7b4,#c9a46a 55%,#a98a5c);color:#15110b}
+.detail,.card,.kpi,.phase,.src,.tbl-wrap,.tutor .panel{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0) 120px),var(--surface)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.03)}
+.btn{background:linear-gradient(180deg,#e9d7b4,#c9a46a 55%,#a98a5c);border-color:#c9a46a;color:#15110b}
+.btn.ghost{background:transparent;color:#c9a46a}
+.band{background:var(--surface)}
+th{background:#181d22}
+footer{border-top-color:var(--line)}
+</style>
+<script>
+/* Puente con el portal: el tutor usa la capacidad «sample» de la página principal */
+(function(){
+  if(window.claude||window.parent===window)return;
+  const pend={};let seq=0;
+  addEventListener("message",e=>{if(e.source!==window.parent)return;const d=e.data||{};const p=pend[d.id];if(!p)return;
+    if(d.t==="has"){delete pend[d.id];p.ok(d.ok?proxy:null);}
+    else if(d.t==="text"){p.onText&&p.onText({text:d.text});}
+    else if(d.t==="done"){delete pend[d.id];p.ok({text:d.text,truncated:!!d.truncated});}
+    else if(d.t==="err"){delete pend[d.id];p.ko({code:d.code,message:d.message,text:d.text});}});
+  function proxy(input,opts){opts=opts||{};return new Promise((ok,ko)=>{const id="s"+(++seq);pend[id]={ok,ko,onText:opts.onText};
+    if(opts.signal)opts.signal.addEventListener("abort",()=>window.parent.postMessage({atlas:"abort",id},"*"));
+    window.parent.postMessage({atlas:"sample",id,input,modelTier:opts.modelTier||"default"},"*");});}
+  window.claude={use:n=>n!=="sample"?Promise.resolve(null):new Promise(ok=>{const id="h"+(++seq);pend[id]={ok,ko:()=>ok(null)};
+    window.parent.postMessage({atlas:"has",id},"*");setTimeout(()=>{if(pend[id]){delete pend[id];ok(null);}},12000);})};
+})();
+</script>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><h1>Atlas de Arquitectura Agéntica</h1><span class="tag">del transistor al enjambre · L0 → L13 · corte 30-nov-2026</span></div>
+    <nav class="tabs" id="tabs" aria-label="Secciones">
+      <a href="#pila">Pila L0–L13</a>
+      <a href="#cronologia">Cronología</a>
+      <a href="#curriculo">Currículo doctoral</a>
+      <a href="#algoritmos">Inventario de algoritmos</a>
+      <a href="#modelos">Matriz de modelos</a>
+      <a href="#labs">Laboratorios</a>
+      <a href="#personas">Científicos</a>
+      <a href="#herramientas">Herramientas</a>
+      <a href="#casos">Casos de éxito</a>
+      <a href="#skills">Mapa de skills</a>
+      <a href="#fuentes">Radar de fuentes</a>
+      <a href="#tutor">Tutor IA</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- PILA -->
+<section class="view" id="v-pila">
+  <div class="intro">
+    <div>
+      <h2>Un sistema agéntico es una pila de 14 capas. Domínalas de abajo arriba.</h2>
+      <p>Cada capa depende de la de abajo: un enjambre de agentes es un bucle de control sobre un modelo; el modelo es un transformer entrenado con datos, post-entrenado con refuerzo y servido por un motor de inferencia; todo eso son kernels sobre GPUs, y las GPUs son transistores. Pulsa una capa para ver conceptos, mecanismo, papers verificados en arXiv, repositorios, skills, preguntas de examen doctoral y un proyecto.</p>
+      <p class="note">Todos los enlaces <span class="mono">arxiv.org/abs/…</span> de esta página se comprobaron contra la API de arXiv el 30-nov-2026. Los marcados <span class="pill mut">buscar</span> abren una búsqueda en lugar de un enlace directo.</p>
+    </div>
+    <div class="kpis" id="kpis"></div>
+  </div>
+  <div class="stack-grid">
+    <div>
+      <div class="stack" id="stack" role="group" aria-label="Capas de la pila"></div>
+      <div class="stack-legend"><span>↓ física</span><span>abstracción ↑</span></div>
+    </div>
+    <article class="detail" id="detail" aria-live="polite"></article>
+  </div>
+</section>
+
+<!-- CRONOLOGIA -->
+<section class="view" id="v-cronologia" hidden>
+  <div class="sec-h"><h2>Cronología 1943 → 2026</h2><p>De la neurona de McCulloch-Pitts a los agentes que mejoran su propio código. El color indica la capa de la pila a la que pertenece cada hito.</p></div>
+  <div id="timeline"></div>
+</section>
+
+<!-- CURRICULO -->
+<section class="view" id="v-curriculo" hidden>
+  <div class="sec-h"><h2>Currículo doctoral · 52 semanas</h2><p>Diez fases, cada una con lecturas, implementaciones desde cero y un entregable. Marca tareas: el progreso se guarda en este navegador.</p></div>
+  <div class="overall"><span>Progreso total</span><div class="bar"><i id="overall-bar"></i></div><span id="overall-txt">0%</span></div>
+  <div id="curriculum"></div>
+</section>
+
+<!-- ALGORITMOS -->
+<section class="view" id="v-algoritmos" hidden>
+  <div class="sec-h"><h2>Inventario de algoritmos</h2><p>Las técnicas que mueven la frontera, qué problema resuelven, la idea en una línea, el paper de origen y quién lo ha adoptado de forma documentada.</p></div>
+  <div class="filters"><input id="alg-q" type="search" placeholder="Filtrar: MoE, atención, RL, inferencia…" aria-label="Filtrar algoritmos"><select id="alg-cat" aria-label="Categoría"><option value="">Todas las categorías</option></select></div>
+  <div class="tbl-wrap"><table id="alg-table"><thead><tr><th>Algoritmo</th><th>Categoría</th><th>Problema</th><th>Idea</th><th>Origen</th><th>Adopción documentada</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<!-- MODELOS -->
+<section class="view" id="v-modelos" hidden>
+  <div class="sec-h"><h2>Matriz de arquitectura por familia de modelos</h2><p>Qué bloques usa cada familia según sus informes técnicos o model cards. Los modelos cerrados no publican su arquitectura: se marcan como desconocidos en lugar de repetir rumores.</p></div>
+  <div class="tbl-wrap"><table id="model-table"></table></div>
+  <p class="note"><span class="y">●</span> documentado · <span class="p">◐</span> parcial o en variantes · <span class="n">○</span> no usa · <span class="u">?</span> no publicado. Fuentes: informes técnicos y model cards oficiales de cada laboratorio.</p>
+</section>
+
+<!-- LABS -->
+<section class="view" id="v-labs" hidden>
+  <div class="sec-h"><h2>Laboratorios de frontera</h2><p>Dónde publica cada uno su código, investigación y anuncios, y qué aportó a la arquitectura.</p></div>
+  <div class="filters"><input id="lab-q" type="search" placeholder="Filtrar por laboratorio, modelo o técnica" aria-label="Filtrar laboratorios"><select id="lab-open" aria-label="Apertura"><option value="">Pesos abiertos y cerrados</option><option value="abierto">Publica pesos abiertos</option><option value="cerrado">Principalmente cerrado</option></select></div>
+  <div class="grid-cards" id="labs"></div>
+</section>
+
+<!-- PERSONAS -->
+<section class="view" id="v-personas" hidden>
+  <div class="sec-h"><h2>Científicos, ingenieros y arquitectos</h2><p>Fuentes primarias: sus papers, repos, blogs y canales oficiales. Empieza por los marcados como lectura obligatoria.</p></div>
+  <div class="grid-cards" id="people"></div>
+</section>
+
+<!-- HERRAMIENTAS -->
+<section class="view" id="v-herramientas" hidden>
+  <div class="sec-h"><h2>Herramientas y comparativas</h2><p>Cada tabla compara herramientas de una misma capa con los criterios que importan en producción.</p></div>
+  <div id="tools"></div>
+</section>
+
+<!-- CASOS -->
+<section class="view" id="v-casos" hidden>
+  <div class="sec-h"><h2>Casos de éxito verificables</h2><p>Resultados con fuente pública. Qué capa de la pila hizo posible cada uno.</p></div>
+  <div class="grid-cards" id="cases"></div>
+</section>
+
+<!-- SKILLS -->
+<section class="view" id="v-skills" hidden>
+  <div class="sec-h"><h2>Mapa de skills</h2><p>Lo que tiene que saber hacer un arquitecto de IA de nivel doctoral, por dominio, con el nivel exigido y cómo demostrarlo.</p></div>
+  <div class="tbl-wrap"><table id="skills-table"><thead><tr><th>Dominio</th><th>Skill</th><th>Nivel</th><th>Cómo se demuestra</th><th>Capa</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<!-- FUENTES -->
+<section class="view" id="v-fuentes" hidden>
+  <div class="sec-h"><h2>Radar de fuentes en vivo</h2><p>Los flujos que se actualizan solos: listados diarios de arXiv, papers del día, repos en tendencia, leaderboards, blogs de laboratorio y canales de vídeo. Revísalos con la cadencia indicada.</p></div>
+  <div id="sources"></div>
+</section>
+
+<!-- TUTOR -->
+<section class="view" id="v-tutor" hidden>
+  <div class="sec-h"><h2>Tutor IA</h2><p>Pregunta a Claude sobre cualquier capa, pide un examen, compara herramientas o pega el abstract de un paper nuevo para ubicarlo en la pila.</p></div>
+  <div class="tutor">
+    <form class="panel" id="tutor-form">
+      <label for="t-mode">Modo</label>
+      <select id="t-mode">
+        <option value="explicar">Explicar a fondo una capa o concepto</option>
+        <option value="examen">Generar examen doctoral con soluciones</option>
+        <option value="comparar">Comparar herramientas o técnicas</option>
+        <option value="paper">Analizar un paper (pega título y abstract)</option>
+        <option value="codigo">Ejercicio de código PyTorch desde cero</option>
+        <option value="plan">Plan de estudio personalizado</option>
+      </select>
+      <label for="t-layer">Capa de contexto</label>
+      <select id="t-layer"></select>
+      <label for="t-q">Tu pregunta o texto</label>
+      <textarea id="t-q">Explícame Multi-head Latent Attention de DeepSeek-V2: qué comprime, cómo interactúa con RoPE y cuánto reduce la KV cache frente a GQA.</textarea>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="t-go" type="submit">Preguntar</button><button class="btn ghost" id="t-stop" type="button" disabled>Detener</button></div>
+      <p class="note" id="t-status">El tutor usa Claude desde esta página. La primera vez se pide permiso. Su conocimiento tiene fecha de corte: contrasta lo reciente con las fuentes del radar.</p>
+    </form>
+    <div class="panel"><label>Respuesta</label><div class="out" id="t-out">La respuesta aparecerá aquí.</div></div>
+  </div>
+</section>
+
+</main>
+<footer><div class="wrap">Atlas de Arquitectura Agéntica · construido el 30-nov-2026 · Papers verificados contra arXiv · Integrado en el portal ADN: 90 identificadores de arXiv y 219 enlaces comprobados el 30-nov-2026 (2 enlaces corregidos) · Las fichas de laboratorios y herramientas reflejan información pública hasta esa fecha; las cifras de casos de éxito citan su fuente original.</div></footer>
+
+<script>
+const AX = id => "https://arxiv.org/abs/" + id;
+const SRCH = q => "https://arxiv.org/search/?query=" + encodeURIComponent(q) + "&searchtype=all";
+const GH = r => "https://github.com/" + r;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* ======================= CAPAS ======================= */
+const LAYERS = [
+{n:0,hue:"#9a5b2c",name:"Silicio y aceleradores",short:"transistores, HBM, tensor cores",
+ lead:"Todo modelo es, al final, multiplicaciones de matrices sobre transistores. La capa física fija el techo de lo posible: FLOPs por vatio, ancho de banda de memoria y formatos numéricos. Entenderla explica por qué la arquitectura de los LLM evolucionó como lo hizo (atención eficiente en memoria, MoE, cuantización a FP8/FP4).",
+ concepts:["Transistor MOSFET; FinFET → Gate-All-Around (nanosheet) en nodos de 3 nm y 2 nm","Ley de Moore vs. ley de Dennard: por qué la frecuencia se estancó en ~2005 y llegó el paralelismo masivo","Arrays sistólicos (TPU) y Tensor Cores (GPU NVIDIA): unidades especializadas en GEMM","Jerarquía de memoria: registros → SRAM/shared memory → L2 → HBM (HBM3e, HBM4) → DRAM host → NVMe","El muro de la memoria: el cómputo crece más rápido que el ancho de banda","Modelo roofline: intensidad aritmética (FLOPs/byte) decide si un kernel está limitado por cómputo o por memoria","Formatos numéricos: FP32, TF32, BF16, FP16, FP8 (E4M3/E5M2), MXFP4/NVFP4, INT8/INT4 y microscaling","Empaquetado avanzado: CoWoS, chiplets, interposers; el cuello de botella real de suministro","Arquitecturas alternativas: TPU (Google), Trainium/Inferentia (AWS), MTIA (Meta), Cerebras WSE (wafer-scale), Groq LPU, Tenstorrent, AMD Instinct MI300/MI350","Energía y refrigeración: TDP por chip, refrigeración líquida, PUE del centro de datos"],
+ mech:"Roofline:  rendimiento = min( pico_FLOPs ,  ancho_banda × intensidad )\nintensidad (GEMM m×k·k×n) ≈ 2mnk / (bytes(A)+bytes(B)+bytes(C))\nDecodificación LLM (batch 1): ~2 FLOPs por byte de peso → limitada por memoria\n→ por eso importan KV cache, batching, cuantización y MoE",
+ papers:[["1704.04760","In-Datacenter Performance Analysis of a Tensor Processing Unit",2017,true]],
+ repos:[["NVIDIA/cutlass","CUTLASS"],["openxla/xla","XLA"],["tenstorrent/tt-metal","tt-metal"],["ROCm/ROCm","AMD ROCm"]],
+ reading:[["NVIDIA Hopper / Blackwell architecture whitepapers","https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture/"],["How to Scale Your Model (Google DeepMind) — capítulos de TPU y roofline","https://jax-ml.github.io/scaling-book/"],["Making Deep Learning Go Brrrr From First Principles (Horace He)","https://horace.io/brrr_intro.html"]],
+ skills:["Calcular intensidad aritmética","Leer specs de GPU","Estimar coste y energía de un entrenamiento"],
+ exam:["¿Por qué la decodificación autoregresiva con batch 1 está limitada por memoria y no por cómputo? Calcula la intensidad aritmética para un modelo de 70B en BF16.","Compara un array sistólico con un Tensor Core: dataflow, reutilización de operandos y flexibilidad.","¿Qué pierdes y qué ganas al pasar de BF16 a FP8 y de FP8 a FP4 con microscaling?"],
+ project:"Mide FLOPs reales vs. pico de tu GPU para GEMMs de distintos tamaños con torch.matmul y dibuja tu propio roofline."},
+{n:1,hue:"#a87531",name:"Sistemas e interconexión",short:"clusters, NVLink, NCCL",
+ lead:"Un modelo de frontera se entrena en decenas o cientos de miles de aceleradores. La red, la topología y la tolerancia a fallos determinan qué paralelismos son viables y cuánto del pico teórico se convierte en trabajo útil (MFU).",
+ concepts:["Intra-nodo: NVLink/NVSwitch; dominios de escala vertical como GB200 NVL72","Inter-nodo: InfiniBand, RoCE/Ethernet (Ultra Ethernet), topologías fat-tree y rail-optimized","Colectivas: all-reduce, all-gather, reduce-scatter, all-to-all (MoE); algoritmos ring y tree","NCCL / RCCL; solapar comunicación con cómputo","MFU (Model FLOPs Utilization) y HFU como métricas de eficiencia","Fallos a escala: checkpointing asíncrono, detección de nodos lentos, reinicio elástico","Almacenamiento y carga de datos: pipelines de streaming, sistemas de ficheros paralelos","Orquestación: Slurm, Kubernetes, Ray","Centros de datos de escala gigavatio: energía, refrigeración, ubicación"],
+ mech:"Coste de all-reduce en anillo (N nodos, mensaje M bytes, ancho de banda B):\n  t ≈ 2·(N−1)/N · M / B   → casi independiente de N\nMFU = (6 · params · tokens/s) / pico_FLOPs_cluster   (6 ≈ fwd+bwd por parámetro y token)",
+ papers:[["2407.21783","The Llama 3 Herd of Models (secciones de infraestructura y fiabilidad)",2024],["2412.19437","DeepSeek-V3 Technical Report (DualPipe, comunicación all-to-all)",2024],["1909.08053","Megatron-LM",2019]],
+ repos:[["NVIDIA/nccl","NCCL"],["deepseek-ai/DeepEP","DeepEP"],["deepseek-ai/3FS","3FS"],["ray-project/ray","Ray"]],
+ reading:[["The Ultra-Scale Playbook (Hugging Face)","https://huggingface.co/spaces/nanotron/ultrascale-playbook"],["SemiAnalysis (análisis de clusters y supply chain)","https://semianalysis.com/"]],
+ skills:["Diagnosticar cuellos de comunicación","Calcular MFU","Diseñar topología para un tipo de paralelismo"],
+ exam:["¿Por qué el paralelismo de tensor se mantiene dentro del dominio NVLink y el de datos cruza la red?","El paralelismo de expertos genera all-to-all. ¿Cómo lo mitiga DeepSeek-V3?","Diseña una estrategia de checkpointing para un trabajo de 16.000 GPUs con un fallo cada pocas horas."],
+ project:"Entrena un modelo pequeño con DDP en 2+ GPUs (o simuladas con gloo en CPU) y mide el tiempo de all-reduce vs. cómputo con el profiler de PyTorch."},
+{n:2,hue:"#a88a2e",name:"Kernels y compiladores",short:"CUDA, Triton, FlashAttention",
+ lead:"Los kernels convierten matemáticas en instrucciones eficientes. FlashAttention demostró que reescribir un solo operador consciente de la jerarquía de memoria puede cambiar la longitud de contexto viable de toda la industria.",
+ concepts:["Modelo de programación CUDA: grid, bloques, warps, threads; memoria compartida; coalescing","PTX y SASS; tensor core instructions (WMMA, wgmma, TMA en Hopper)","Tiling y fusión de operadores para reducir lecturas de HBM","Triton: kernels por bloques en Python","CUTLASS / CuTe; ThunderKittens","Compiladores de grafos: XLA, torch.compile (TorchDynamo + Inductor), MLIR","FlashAttention 1/2/3: softmax online por bloques, nunca materializa la matriz N×N","Kernels de MoE (grouped GEMM), cuantización y atención paginada","Profiling: Nsight Systems/Compute, torch.profiler"],
+ mech:"Softmax online (FlashAttention), por bloque j:\n  m_new = max(m, max_j(s));  l = e^(m−m_new)·l + Σ e^(s−m_new)\n  O = e^(m−m_new)·O + e^(s−m_new)·V_j\nMemoria HBM: O(N) en lugar de O(N²); exacto, no aproximado",
+ papers:[["2205.14135","FlashAttention",2022],["2307.08691","FlashAttention-2",2023],["2407.08608","FlashAttention-3",2024]],
+ repos:[["Dao-AILab/flash-attention","flash-attention"],["triton-lang/triton","Triton"],["HazyResearch/ThunderKittens","ThunderKittens"],["pytorch/pytorch","torch.compile"],["gpu-mode/lectures","GPU MODE lectures"]],
+ reading:[["Triton tutorials","https://triton-lang.org/main/getting-started/tutorials/index.html"],["CUDA C++ Programming Guide","https://docs.nvidia.com/cuda/cuda-programming-guide/"],["GPU MODE (YouTube)","https://www.youtube.com/@GPUMODE"]],
+ skills:["Escribir un kernel Triton fusionado","Leer un trace de Nsight","Razonar sobre tiling"],
+ exam:["Deriva por qué FlashAttention es exacto y no una aproximación.","¿Qué cambió en FlashAttention-3 para aprovechar Hopper (asincronía, FP8)?","¿Cuándo torch.compile no puede fusionar y por qué?"],
+ project:"Implementa softmax fusionado y luego una atención por bloques en Triton; compara con la implementación ingenua y con F.scaled_dot_product_attention."},
+{n:3,hue:"#7d8f35",name:"Frameworks y ecosistema Python",short:"Python, NumPy, pandas, PyTorch, JAX",
+ lead:"La capa donde trabajas cada día. Debes dominar PyTorch por dentro (autograd, módulos, distribución) y manejar datos a escala con pandas, Polars y Datasets.",
+ concepts:["Python avanzado: generadores, decoradores, typing, multiprocessing, asyncio (agentes)","NumPy: broadcasting, vectorización, strides, einsum","pandas / Polars: limpieza, joins, groupby, datos tabulares para evaluación y análisis","PyTorch: tensores, autograd dinámico, nn.Module, hooks, DataLoader, AMP (autocast/GradScaler)","Distribución en PyTorch: DDP, FSDP2, DTensor, DeviceMesh, torchtitan","JAX: jit, grad, vmap, pmap/shard_map; Flax/Equinox; pjit y sharding","Hugging Face: Transformers, Datasets, Tokenizers, Accelerate, PEFT, TRL","Experiment tracking: Weights & Biases, TensorBoard, MLflow","Reproducibilidad: seeds, determinismo, versionado de datos"],
+ mech:"loss.backward() recorre el grafo dinámico en orden topológico inverso:\n  para cada nodo y = f(x):  x.grad += (∂y/∂x)ᵀ · y.grad   (producto vector-Jacobiano)\nFSDP: shard(params) → all-gather antes de fwd/bwd → reduce-scatter de gradientes",
+ papers:[["1912.01703","PyTorch: An Imperative Style, High-Performance Deep Learning Library",2019,true]],
+ repos:[["pytorch/pytorch","PyTorch"],["pytorch/torchtitan","torchtitan"],["jax-ml/jax","JAX"],["huggingface/transformers","Transformers"],["pola-rs/polars","Polars"],["pandas-dev/pandas","pandas"]],
+ reading:[["PyTorch internals (Edward Yang)","http://blog.ezyang.com/2019/05/pytorch-internals/"],["Dive into Deep Learning","https://d2l.ai/"]],
+ skills:["Implementar autograd desde cero","Depurar NaNs y fugas de memoria","Escribir pipelines de datos eficientes"],
+ exam:["Explica la diferencia entre el grafo dinámico de PyTorch y la traza de JAX y sus consecuencias para la compilación.","¿Qué guarda FSDP en cada GPU durante el forward y qué libera?","¿Cuándo usarías Polars en lugar de pandas?"],
+ project:"Construye micrograd (autograd escalar) y luego reescríbelo vectorizado sobre NumPy; verifica contra torch.autograd."},
+{n:4,hue:"#4f9446",name:"La neurona y el aprendizaje",short:"perceptrón, backprop, optimización",
+ lead:"Los cimientos matemáticos y los primeros modelos. Del perceptrón de Rosenblatt a la retropropagación: todo LLM moderno sigue siendo descenso por gradiente sobre una función diferenciable.",
+ concepts:["Neurona de McCulloch-Pitts (1943) y perceptrón de Rosenblatt (1958); regla de aprendizaje","Límites del perceptrón (XOR, Minsky y Papert 1969) y el primer invierno de la IA","MLP y teorema de aproximación universal","Retropropagación (Rumelhart, Hinton, Williams 1986) = regla de la cadena + programación dinámica","Funciones de activación: sigmoid, tanh, ReLU, GELU, SiLU/Swish","Inicialización: Xavier/Glorot, He/Kaiming; desvanecimiento y explosión del gradiente","Pérdidas: entropía cruzada, MSE; máxima verosimilitud; teoría de la información (entropía, KL)","Optimizadores: SGD, momentum, Adam, AdamW, schedules (warmup, cosine, WSD), Muon","Normalización: BatchNorm, LayerNorm, RMSNorm","Regularización: dropout, weight decay, data augmentation; sesgo-varianza, double descent, grokking","Matemáticas: álgebra lineal (SVD, autovalores), cálculo matricial, probabilidad, optimización convexa"],
+ mech:"Perceptrón:  ŷ = sign(w·x + b);   si ŷ ≠ y:  w ← w + η·y·x\nBackprop (capa l):  δˡ = (Wˡ⁺¹)ᵀ δˡ⁺¹ ⊙ σ'(zˡ);   ∂L/∂Wˡ = δˡ (aˡ⁻¹)ᵀ\nAdam:  m←β₁m+(1−β₁)g;  v←β₂v+(1−β₂)g²;  θ←θ−η·m̂/(√v̂+ε)",
+ papers:[["1412.6980","Adam: A Method for Stochastic Optimization",2014],["1607.06450","Layer Normalization",2016],["1910.07467","Root Mean Square Layer Normalization",2019],["1502.03167","Batch Normalization",2015],["2201.02177","Grokking",2022],["1803.03635","The Lottery Ticket Hypothesis",2018],["2502.16982","Muon is Scalable for LLM Training",2025]],
+ repos:[["karpathy/micrograd","micrograd"],["karpathy/makemore","makemore"],["KellerJordan/Muon","Muon"]],
+ reading:[["Neural Networks: Zero to Hero (Karpathy)","https://karpathy.ai/zero-to-hero.html"],["Understanding Deep Learning (Simon Prince)","https://udlbook.github.io/udlbook/"],["Deep Learning (Goodfellow, Bengio, Courville)","https://www.deeplearningbook.org/"],["3Blue1Brown — Neural networks","https://www.youtube.com/@3blue1brown"]],
+ skills:["Derivar backprop a mano","Implementar optimizadores","Diagnosticar curvas de entrenamiento"],
+ exam:["Demuestra la convergencia del perceptrón para datos linealmente separables.","¿Por qué AdamW desacopla el weight decay y por qué importa con Adam?","Explica grokking y qué sugiere sobre generalización tardía."],
+ project:"Implementa perceptrón, MLP y backprop en NumPy puro; resuelve XOR; luego reproduce makemore (bigramas → MLP) siguiendo a Karpathy."},
+{n:5,hue:"#2f9468",name:"Redes profundas pre-transformer",short:"CNN, RNN, LSTM, seq2seq, atención",
+ lead:"La era 2012-2017: AlexNet demuestra el poder de GPUs + datos; LSTM y seq2seq (Sutskever) llevan las redes a secuencias; la atención de Bahdanau prepara el terreno del transformer.",
+ concepts:["CNN: convolución, pooling, campos receptivos; LeNet → AlexNet (2012) → VGG → ResNet (conexiones residuales)","Embeddings de palabras: word2vec, GloVe","RNN y retropropagación en el tiempo; problema del gradiente","LSTM (Hochreiter y Schmidhuber 1997), GRU","Seq2seq encoder-decoder (Sutskever, Vinyals, Le 2014)","Atención aditiva de Bahdanau (2014): alinear en lugar de comprimir en un vector","Destilación de conocimiento (Hinton 2015)","RL profundo: DQN, AlphaGo (2016), AlphaZero, MuZero","Modelos generativos: VAE, GAN, difusión (DDPM)"],
+ mech:"LSTM:  c_t = f_t ⊙ c_{t−1} + i_t ⊙ tanh(W_c[h_{t−1},x_t])\n       h_t = o_t ⊙ tanh(c_t)\nAtención Bahdanau:  α_ij = softmax_j( vᵀ tanh(W s_{i−1} + U h_j) );  c_i = Σ_j α_ij h_j\nResNet:  y = F(x) + x   (el residual es la autopista del gradiente)",
+ papers:[["1301.3781","Efficient Estimation of Word Representations (word2vec)",2013],["1409.3215","Sequence to Sequence Learning with Neural Networks",2014],["1409.0473","Neural Machine Translation by Jointly Learning to Align and Translate",2014],["1512.03385","Deep Residual Learning (ResNet)",2015],["1503.02531","Distilling the Knowledge in a Neural Network",2015],["1712.01815","AlphaZero",2017],["1911.08265","MuZero",2019],["2006.11239","Denoising Diffusion Probabilistic Models",2020]],
+ repos:[["karpathy/char-rnn","char-rnn"],["pytorch/examples","pytorch/examples"]],
+ reading:[["The Unreasonable Effectiveness of RNNs (Karpathy)","https://karpathy.github.io/2015/05/21/rnn-effectiveness/"],["Understanding LSTM Networks (Chris Olah)","https://colah.github.io/posts/2015-08-Understanding-LSTMs/"],["Stanford CS231n","https://cs231n.stanford.edu/"]],
+ skills:["Implementar LSTM desde cero","Entrenar una CNN","Explicar por qué la atención sustituyó a la recurrencia"],
+ exam:["¿Qué cuello de botella del seq2seq original resuelve la atención?","¿Por qué las conexiones residuales permiten redes de 100+ capas?","Compara AlphaZero y MuZero: ¿qué aprende MuZero que AlphaZero recibe dado?"],
+ project:"Entrena un char-RNN y un LSTM sobre un corpus en español; añade atención de Bahdanau a un seq2seq de traducción pequeño."},
+{n:6,hue:"#1f8f86",name:"Transformer y variantes",short:"atención, MoE, RoPE, SSM",
+ lead:"El bloque de construcción de todos los LLM actuales. Desde 2017 el esqueleto apenas cambió; lo que evolucionó son las piezas: atención con menos KV (MQA, GQA, MLA), posiciones rotatorias, RMSNorm, SwiGLU y, sobre todo, mezcla de expertos para escalar parámetros sin escalar FLOPs.",
+ concepts:["Self-attention escalada por producto punto; multi-head; máscara causal","Decoder-only (GPT) vs. encoder-only (BERT) vs. encoder-decoder (T5)","Bloque moderno: Pre-Norm + RMSNorm, SwiGLU, sin bias, embeddings atados o no","Posiciones: sinusoidal → aprendidas → RoPE → ALiBi; extensión de contexto (PI, NTK, YaRN); iRoPE/NoPE","Atención eficiente en KV: MQA → GQA → MLA (latente comprimido, DeepSeek)","Atención local/ventana deslizante intercalada con global; attention sinks; atención dispersa","Mezcla de Expertos (MoE): router top-k, balanceo de carga, expertos compartidos, balanceo sin pérdida auxiliar","QK-Norm, soft-capping de logits: estabilidad a escala","Alternativas: SSM (Mamba, Mamba-2), RWKV, atención lineal; híbridos (Jamba)","Profundidad adaptativa: Mixture-of-Depths, Universal Transformers","Multimodalidad: ViT, CLIP, fusión temprana vs. tardía","Memoria en tiempo de test: Titans"],
+ mech:"Attention(Q,K,V) = softmax(QKᵀ/√d_k + M)·V\nGQA: h cabezas de Q comparten g grupos de K,V   → KV cache ÷ (h/g)\nMLA: K,V se reconstruyen desde c_KV = W_DKV·h  (dim ≪ h·d) → cache ∝ dim(c_KV)\nMoE: y = Σ_{i∈TopK(g(x))} g_i(x)·E_i(x)   (k de N expertos activos por token)\nSwiGLU: FFN(x) = W₂( SiLU(W₁x) ⊙ W₃x )",
+ papers:[["1706.03762","Attention Is All You Need",2017],["1810.04805","BERT",2018],["1910.10683","T5: Exploring the Limits of Transfer Learning",2019],["1901.02860","Transformer-XL",2019],["2104.09864","RoFormer (RoPE)",2021],["1911.02150","Multi-Query Attention",2019],["2305.13245","GQA",2023],["2002.05202","GLU Variants Improve Transformer (SwiGLU)",2020],["1701.06538","Sparsely-Gated Mixture-of-Experts",2017],["2006.16668","GShard",2020],["2101.03961","Switch Transformers",2021],["2401.04088","Mixtral of Experts",2024],["2401.06066","DeepSeekMoE",2024],["2405.04434","DeepSeek-V2 (MLA)",2024],["2312.00752","Mamba",2023],["2405.21060","Mamba-2 (Transformers are SSMs)",2024],["2404.02258","Mixture-of-Depths",2024],["2010.11929","Vision Transformer",2020],["2103.00020","CLIP",2021],["2501.00663","Titans",2025]],
+ repos:[["karpathy/nanoGPT","nanoGPT"],["karpathy/nanochat","nanochat"],["rasbt/LLMs-from-scratch","LLMs-from-scratch"],["state-spaces/mamba","mamba"],["deepseek-ai/DeepSeek-V3","DeepSeek-V3"],["meta-llama/llama-models","llama-models"],["openai/gpt-oss","gpt-oss"]],
+ reading:[["The Illustrated Transformer (Jay Alammar)","https://jalammar.github.io/illustrated-transformer/"],["Let's build GPT from scratch (Karpathy, vídeo)","https://www.youtube.com/@AndrejKarpathy"],["The Annotated Transformer (Harvard NLP)","https://nlp.seas.harvard.edu/annotated-transformer/"],["Lil'Log — The Transformer Family v2","https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/"],["Stanford CS336 — Language Modeling from Scratch","https://stanford-cs336.github.io/"]],
+ skills:["Escribir un transformer decoder-only desde cero","Implementar RoPE, GQA y un MoE top-k","Calcular parámetros, FLOPs y KV cache"],
+ exam:["Calcula el tamaño de KV cache por token para MHA, GQA (8 grupos) y MLA en un modelo de 64 capas y d=8192.","¿Por qué MLA necesita RoPE desacoplado?","Explica el colapso de expertos en MoE y tres formas de evitarlo, incluida la de DeepSeek-V3 sin pérdida auxiliar.","¿Qué ventaja asintótica tienen los SSM y por qué los híbridos siguen usando algo de atención?"],
+ project:"Reproduce GPT-2 (124M) con nanoGPT o nanochat; después sustituye MHA por GQA, añade RoPE y convierte el MLP en un MoE de 8 expertos top-2. Compara pérdida, memoria y throughput."},
+{n:7,hue:"#26809e",name:"Datos y pre-entrenamiento",short:"tokenización, scaling laws, paralelismo",
+ lead:"El pre-entrenamiento comprime internet en pesos. Aquí viven las leyes de escala, la ingeniería de datos (la ventaja competitiva menos publicada) y el paralelismo 4D/5D que permite entrenar con billones de tokens.",
+ concepts:["Tokenización: BPE, byte-level BPE, SentencePiece/Unigram; tamaño de vocabulario","Datos: Common Crawl, filtrado de calidad con clasificadores, deduplicación (MinHash), FineWeb, mezclas de dominio, datos sintéticos, código y matemáticas","Leyes de escala: Kaplan (2020) y Chinchilla (2022): ~20 tokens por parámetro como óptimo de cómputo; sobre-entrenamiento deliberado para inferencia barata","Objetivo: predicción del siguiente token; multi-token prediction (MTP)","Paralelismo: datos (DDP), ZeRO/FSDP, tensor (Megatron), pipeline (1F1B, DualPipe), secuencia/contexto (Ring Attention), expertos (EP)","Precisión mixta BF16/FP8; escalado por bloques","Estabilidad: z-loss, QK-norm, picos de pérdida, warmup; µP para transferir hiperparámetros","Schedules: cosine, WSD (warmup-stable-decay), annealing con datos de alta calidad al final","Contexto largo: entrenamiento por fases, ajuste de la base de RoPE","Evaluación del modelo base: perplejidad, benchmarks de pocos ejemplos, contaminación"],
+ mech:"Coste de entrenamiento:  C ≈ 6·N·D  FLOPs   (N parámetros, D tokens)\nChinchilla:  L(N,D) = E + A/N^α + B/D^β ;  óptimo de cómputo  D* ≈ 20·N\nMemoria por parámetro con Adam en precisión mixta ≈ 16 bytes  → ZeRO-3/FSDP la reparte entre GPUs",
+ papers:[["2001.08361","Scaling Laws for Neural Language Models",2020],["2203.15556","Training Compute-Optimal LLMs (Chinchilla)",2022],["2005.14165","GPT-3: Language Models are Few-Shot Learners",2020],["1909.08053","Megatron-LM",2019],["1910.02054","ZeRO",2019],["2310.01889","Ring Attention",2023],["2302.13971","LLaMA",2023],["2407.21783","The Llama 3 Herd of Models",2024],["2412.19437","DeepSeek-V3 (FP8, MTP, DualPipe)",2024],["2412.15115","Qwen2.5 Technical Report",2024],["2507.20534","Kimi K2 (MuonClip)",2025]],
+ repos:[["karpathy/minbpe","minbpe"],["karpathy/llm.c","llm.c"],["openai/tiktoken","tiktoken"],["huggingface/datatrove","datatrove"],["NVIDIA/Megatron-LM","Megatron-LM"],["deepspeedai/DeepSpeed","DeepSpeed"],["allenai/OLMo","OLMo (totalmente abierto)"],["AI-Hypercomputer/maxtext","MaxText"]],
+ reading:[["Let's build the GPT Tokenizer (Karpathy)","https://www.youtube.com/@AndrejKarpathy"],["FineWeb: decanting the web (Hugging Face)","https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1"],["The Ultra-Scale Playbook","https://huggingface.co/spaces/nanotron/ultrascale-playbook"],["How to Scale Your Model","https://jax-ml.github.io/scaling-book/"]],
+ skills:["Entrenar un tokenizador BPE","Construir un pipeline de filtrado y dedup","Elegir N y D dado un presupuesto","Configurar FSDP + TP + PP"],
+ exam:["Tienes 10²⁴ FLOPs. ¿Qué N y D eliges según Chinchilla y por qué Llama 3 se desvió de ello?","Diseña el paralelismo 4D para un MoE de 600B en 2.048 GPUs H100.","¿Por qué importan tanto los datos de las últimas fases (annealing)?"],
+ project:"Entrena tu tokenizador con minbpe, filtra y deduplica 1-10 GB de texto con datatrove y pre-entrena un modelo de ~100-500M con llm.c o nanochat. Ajusta una mini ley de escala con 4 tamaños."},
+{n:8,hue:"#3a6fb0",name:"Post-entrenamiento y alineamiento",short:"SFT, RLHF, DPO, GRPO, RLVR",
+ lead:"Convierte un predictor de texto en un asistente útil, seguro y capaz de razonar. Desde 2024 el centro de gravedad se movió hacia el refuerzo con recompensas verificables (RLVR), que es lo que produjo los modelos de razonamiento.",
+ concepts:["SFT / instruction tuning; datos sintéticos (Self-Instruct, Evol-Instruct)","RLHF: modelo de recompensa por preferencias (Bradley-Terry) + PPO con penalización KL","DPO y variantes (IPO, KTO, SimPO, ORPO): optimizar preferencias sin RL explícito","IA Constitucional / RLAIF: feedback de un modelo guiado por principios","RLVR: recompensas verificables (tests, respuestas matemáticas) en lugar de un RM aprendido","GRPO: PPO sin crítico, ventaja relativa al grupo de muestras","Process reward models vs. outcome reward models","Rejection sampling, best-of-N, destilación de razonamiento en modelos pequeños","PEFT: LoRA, QLoRA, adapters; model merging","Reward hacking, sycophancy, sobre-optimización (Goodhart)","Seguridad: red-teaming, rechazos calibrados, character training","RL agéntico: entornos con herramientas, recompensas de tareas de varios pasos"],
+ mech:"RM (Bradley-Terry):  P(y_w ≻ y_l) = σ(r(x,y_w) − r(x,y_l))\nPPO-RLHF:  max E[r(x,y)] − β·KL(π ‖ π_ref)\nDPO:  L = −log σ( β·log(π(y_w)/π_ref(y_w)) − β·log(π(y_l)/π_ref(y_l)) )\nGRPO:  A_i = (r_i − mean(r_1..G)) / std(r_1..G)   → sin red de valor",
+ papers:[["1706.03741","Deep RL from Human Preferences",2017],["1707.06347","Proximal Policy Optimization",2017],["2203.02155","InstructGPT",2022],["2212.08073","Constitutional AI",2022],["2305.18290","Direct Preference Optimization",2023],["2212.10560","Self-Instruct",2022],["2304.12244","WizardLM (Evol-Instruct)",2023],["2106.09685","LoRA",2021],["2305.14314","QLoRA",2023],["2305.20050","Let's Verify Step by Step (PRM)",2023],["2402.03300","DeepSeekMath (GRPO)",2024],["2501.12948","DeepSeek-R1",2025],["2306.05685","LLM-as-a-Judge / Chatbot Arena",2023]],
+ repos:[["huggingface/trl","TRL"],["volcengine/verl","verl"],["OpenRLHF/OpenRLHF","OpenRLHF"],["allenai/open-instruct","open-instruct (Tülu 3)"],["unslothai/unsloth","Unsloth"],["axolotl-ai-cloud/axolotl","Axolotl"],["huggingface/peft","PEFT"]],
+ reading:[["RLHF Book (Nathan Lambert)","https://rlhfbook.com/"],["Lil'Log — Reward hacking","https://lilianweng.github.io/posts/2024-11-28-reward-hacking/"],["Anthropic — Constitution de Claude","https://www.anthropic.com/constitution"]],
+ skills:["Hacer SFT + LoRA de un modelo abierto","Entrenar un RM","Implementar DPO y GRPO","Detectar reward hacking"],
+ exam:["Deriva la pérdida de DPO a partir del objetivo de RLHF con KL.","¿Por qué GRPO elimina el crítico y qué coste tiene en varianza?","DeepSeek-R1-Zero aprendió a razonar sin SFT. ¿Qué problemas tuvo y cómo los resolvió R1?"],
+ project:"Toma un modelo abierto de 0,5-1,5B; haz SFT con TRL, luego DPO, y finalmente GRPO con recompensa verificable en GSM8K. Mide la mejora y documenta casos de reward hacking."},
+{n:9,hue:"#5361b5",name:"Razonamiento y cómputo en test",short:"CoT, test-time scaling, recursión",
+ lead:"La segunda ley de escala: además de entrenar más, pensar más tiempo al responder. Incluye cadenas de pensamiento largas entrenadas con RL, búsqueda, verificación y la línea emergente de modelos recursivos o en bucle que razonan en el espacio latente.",
+ concepts:["Chain-of-Thought y self-consistency (votación por mayoría)","Tree of Thoughts, búsqueda en árbol, MCTS sobre pasos","Escalado de cómputo en test: best-of-N con verificador vs. revisión secuencial","Modelos de razonamiento (serie o de OpenAI, R1, modos de pensamiento extendido): CoT larga aprendida con RL","STaR: auto-mejora generando y filtrando razonamientos","Razonamiento latente: Coconut (pensamiento continuo)","Recursión y bucles: Universal Transformers, Hierarchical Reasoning Model (HRM), Tiny Recursive Model (TRM) en ARC-AGI y Sudoku","Verificadores, jueces y PRMs en tiempo de inferencia","Presupuestos de pensamiento, sobre-pensar, fidelidad de la CoT","Benchmarks: AIME, GPQA, FrontierMath, ARC-AGI, Humanity's Last Exam"],
+ mech:"Self-consistency:  ŷ = argmax_a Σ_i 𝟙[respuesta(cot_i) = a],  cot_i ~ π(·|x)\nTRM (recursión): z ← f(x, y, z) repetido n veces;  y ← g(y, z);  ciclo T veces con supervisión profunda\nPresupuesto: precisión ≈ función creciente de tokens de pensamiento (rendimientos decrecientes)",
+ papers:[["2201.11903","Chain-of-Thought Prompting",2022],["2305.10601","Tree of Thoughts",2023],["2203.14465","STaR",2022],["2408.03314","Scaling LLM Test-Time Compute Optimally",2024],["2501.12948","DeepSeek-R1",2025],["2412.06769","Coconut: Reasoning in a Continuous Latent Space",2024],["1807.03819","Universal Transformers",2018],["2506.21734","Hierarchical Reasoning Model",2025],["2510.04871","Less is More: Recursive Reasoning with Tiny Networks (TRM)",2025]],
+ repos:[["SamsungSAILMontreal/TinyRecursiveModels","TinyRecursiveModels"],["sapientinc/HRM","HRM"],["deepseek-ai/DeepSeek-R1","DeepSeek-R1"],["huggingface/open-r1","open-r1"]],
+ reading:[["Lil'Log — Why We Think","https://lilianweng.github.io/posts/2025-05-01-thinking/"],["ARC Prize","https://arcprize.org/"],["OpenAI — Learning to reason with LLMs","https://openai.com/index/learning-to-reason-with-llms/"]],
+ skills:["Implementar self-consistency y best-of-N con verificador","Entrenar un modelo recursivo pequeño","Medir curvas precisión-vs-tokens"],
+ exam:["¿Cuándo conviene más gastar cómputo en test que en pre-entrenamiento según Snell et al.?","Compara HRM y TRM: qué simplifica TRM y por qué funciona con 7M de parámetros.","¿Es fiel la cadena de pensamiento? Diseña un experimento para medirlo."],
+ project:"Reproduce TRM en Sudoku-Extreme o un subconjunto de ARC; después compara con un LLM pequeño + self-consistency al mismo presupuesto de FLOPs."},
+{n:10,hue:"#6a55ad",name:"Inferencia y serving",short:"KV cache, vLLM, cuantización",
+ lead:"Donde se paga la factura. La economía de los LLM la deciden el throughput, la latencia del primer token y el coste por millón de tokens. Cada técnica de esta capa ataca el cuello de memoria del decoding.",
+ concepts:["Prefill (limitado por cómputo) vs. decode (limitado por memoria)","KV cache; PagedAttention; prefix caching / prompt caching; RadixAttention","Continuous batching; chunked prefill; desagregación prefill/decode","Decodificación especulativa, Medusa, EAGLE; MTP reutilizado como borrador","Cuantización: GPTQ, AWQ, SmoothQuant, FP8, INT4, MXFP4; KV cache cuantizada","Paralelismo de inferencia: TP, EP para MoE, pipeline","Salidas estructuradas y decodificación restringida (gramáticas, JSON)","Métricas: TTFT, ITL, tokens/s, coste por token, SLOs","Inferencia local: llama.cpp/GGUF, Ollama, MLX en Apple Silicon"],
+ mech:"KV cache por token = 2 · capas · n_kv_heads · d_head · bytes\nEspeculativa: borrador propone k tokens; el modelo grande verifica en 1 pasada;\n  acepta con prob min(1, p(x)/q(x))  → distribución exacta del modelo grande",
+ papers:[["2309.06180","PagedAttention (vLLM)",2023],["2211.17192","Fast Inference via Speculative Decoding",2022],["2305.14314","QLoRA (NF4)",2023]],
+ repos:[["vllm-project/vllm","vLLM"],["sgl-project/sglang","SGLang"],["NVIDIA/TensorRT-LLM","TensorRT-LLM"],["ggml-org/llama.cpp","llama.cpp"],["ollama/ollama","Ollama"],["ml-explore/mlx","MLX"],["ai-dynamo/dynamo","NVIDIA Dynamo"]],
+ reading:[["vLLM blog","https://blog.vllm.ai/"],["Artificial Analysis — precios y velocidad","https://artificialanalysis.ai/"]],
+ skills:["Desplegar un modelo con vLLM y medir TTFT/throughput","Cuantizar sin perder calidad","Dimensionar GPUs para un SLO"],
+ exam:["¿Por qué el prompt caching reduce el coste de los agentes de forma tan drástica?","Demuestra que el muestreo especulativo preserva exactamente la distribución.","Dimensiona el hardware para servir un MoE de 1T parámetros con 32B activos a 1.000 usuarios concurrentes."],
+ project:"Sirve el mismo modelo con vLLM, SGLang y llama.cpp; mide TTFT, ITL y throughput a distintas concurrencias y escribe un informe comparativo."},
+{n:11,hue:"#8a4fa8",name:"El agente",short:"bucle, herramientas, memoria, MCP",
+ lead:"Un agente es un LLM en un bucle: observa, decide, actúa con herramientas, recibe el resultado y repite hasta terminar. La arquitectura real está en el harness: qué contexto ve el modelo, qué herramientas tiene, cómo recuerda y cómo se evalúa.",
+ concepts:["Bucle agéntico: percepción → razonamiento → acción → observación (ReAct)","Tool use / function calling; esquemas JSON; herramientas de código como acción universal","Patrones de Anthropic: workflows (prompt chaining, routing, paralelización, orquestador-trabajadores, evaluador-optimizador) vs. agentes autónomos","Context engineering: qué entra en la ventana, compactación, subagentes para aislar contexto, notas persistentes","Memoria: de trabajo (contexto), episódica, semántica (RAG con embeddings y vector DB), procedimental (skills)","RAG: chunking, embeddings, búsqueda híbrida, reranking, GraphRAG, RAG agéntico","Planificación y reflexión: plan-and-execute, Reflexion, Self-Refine","Computer use y browser use; agentes de código (SWE-agent, Claude Code, Codex)","Protocolos: MCP (Model Context Protocol) para herramientas y datos; Agent Skills","Seguridad: prompt injection, sandboxing, permisos, human-in-the-loop","Evaluación: SWE-bench Verified, Terminal-Bench, τ-bench, OSWorld, GAIA, horizonte temporal de METR"],
+ mech:"while not done:\n    acción = LLM(sistema + herramientas + historial + memoria)\n    if acción.es_herramienta:  obs = ejecutar(acción);  historial += [acción, obs]\n    else: done = True\n    if tokens(historial) > umbral: historial = compactar(historial)",
+ papers:[["2210.03629","ReAct",2022],["2302.04761","Toolformer",2023],["2005.11401","Retrieval-Augmented Generation",2020],["2303.11366","Reflexion",2023],["2303.17651","Self-Refine",2023],["2305.16291","Voyager",2023],["2304.03442","Generative Agents",2023],["2310.06770","SWE-bench",2023],["2405.15793","SWE-agent",2024]],
+ repos:[["modelcontextprotocol/modelcontextprotocol","MCP spec"],["anthropics/claude-agent-sdk-python","Claude Agent SDK"],["anthropics/skills","Agent Skills"],["openai/openai-agents-python","OpenAI Agents SDK"],["langchain-ai/langgraph","LangGraph"],["huggingface/smolagents","smolagents"],["SWE-agent/SWE-agent","SWE-agent"],["stanfordnlp/dspy","DSPy"]],
+ reading:[["Building effective agents (Anthropic)","https://www.anthropic.com/engineering/building-effective-agents"],["Effective context engineering for AI agents (Anthropic)","https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"],["LLM Powered Autonomous Agents (Lilian Weng)","https://lilianweng.github.io/posts/2023-06-23-agent/"],["A practical guide to building agents (OpenAI)","https://openai.com/business/guides-and-resources/"],["Model Context Protocol","https://modelcontextprotocol.io/"]],
+ skills:["Construir un agente desde cero sin framework","Escribir un servidor MCP","Diseñar evals de agentes","Defender contra prompt injection"],
+ exam:["¿Cuándo usar un workflow determinista y cuándo un agente autónomo?","Diseña la memoria de un agente que trabaja durante 8 horas en un repositorio grande.","¿Por qué las herramientas de código generalizan mejor que muchas herramientas específicas?"],
+ project:"Escribe un agente de código mínimo (~300 líneas) con bucle ReAct, herramientas de lectura/edición/shell, compactación de contexto y un servidor MCP propio; evalúalo en 20 tareas de SWE-bench Lite."},
+{n:12,hue:"#a04b8e",name:"Multiagente y enjambres",short:"orquestación, A2A, roles",
+ lead:"Varios agentes coordinados para tareas que exceden una sola ventana de contexto o que se benefician de paralelismo y especialización. Ganan en amplitud (investigación, exploración) y cuestan más tokens; fallan por coordinación, no por inteligencia.",
+ concepts:["Topologías: orquestador-trabajadores, jerárquica, peer-to-peer, pizarra (blackboard), debate, pipeline","Handoffs (traspaso de control) vs. agentes-como-herramientas","Roles y SOPs: MetaGPT, CrewAI; conversación multiagente: AutoGen/AG2","Protocolo A2A (Agent2Agent) para interoperabilidad entre agentes de distintos proveedores","Estado compartido, memoria común, sincronización y control de concurrencia","Economía: los sistemas multiagente consumen varias veces más tokens; cuándo compensa","Modos de fallo: deriva de objetivos, eco/acuerdo prematuro, bucles, trabajo duplicado, errores en cascada","Simulación social y sociedades de agentes (Generative Agents)","Observabilidad: trazas distribuidas de agentes, OpenTelemetry GenAI","Evaluación de sistemas multiagente"],
+ mech:"Orquestador:  plan = LLM_lead(tarea)\n  resultados = parallel( LLM_sub_i(subtarea_i, contexto_aislado_i) )\n  respuesta = LLM_lead(sintetizar(resultados))\nCoste ≈ Σ tokens de todos los agentes  → justificar con valor de la tarea",
+ papers:[["2308.08155","AutoGen",2023],["2308.00352","MetaGPT",2023],["2304.03442","Generative Agents",2023],["2503.13657","Why Do Multi-Agent LLM Systems Fail?",2025,true]],
+ repos:[["microsoft/autogen","AutoGen"],["microsoft/Agent-Framework-Samples","Microsoft Agent Framework (ejemplos oficiales)"],["crewAIInc/crewAI","CrewAI"],["langchain-ai/langgraph","LangGraph"],["a2aproject/A2A","A2A"],["openai/swarm","Swarm (educativo)"],["FoundationAgents/MetaGPT","MetaGPT"],["google/adk-python","Google ADK"]],
+ reading:[["How we built our multi-agent research system (Anthropic)","https://www.anthropic.com/engineering/multi-agent-research-system"],["Don't build multi-agents (Cognition)","https://cognition.ai/blog/dont-build-multi-agents"],["A2A protocol","https://a2a-protocol.org/"]],
+ skills:["Diseñar topologías según la tarea","Medir coste vs. calidad","Depurar fallos de coordinación con trazas"],
+ exam:["Anthropic y Cognition publicaron posturas opuestas sobre multiagente. Reconcílialas: ¿en qué tareas tiene razón cada uno?","Diseña un enjambre de investigación con presupuesto fijo de tokens y criterio de parada.","¿Qué resuelve A2A que MCP no resuelve?"],
+ project:"Construye el mismo sistema de investigación como agente único y como orquestador con 4 subagentes; compara calidad, coste y latencia en 30 preguntas."},
+{n:13,hue:"#b0455e",name:"Auto-mejora recursiva y frontera",short:"self-play, AlphaEvolve, seguridad",
+ lead:"La capa superior cierra el bucle: sistemas que generan sus propios datos, tareas, código o arquitecturas y se mejoran a sí mismos. Es la frontera científica y el foco central de la seguridad: cuanto más autónomo el bucle, más importan la interpretabilidad, la supervisión escalable y la gobernanza.",
+ concepts:["Self-play: AlphaGo Zero, AlphaZero; Absolute Zero (el modelo propone y resuelve sus tareas)","Bootstrapping de razonamiento: STaR, expert iteration","Búsqueda evolutiva con LLM: FunSearch, AlphaEvolve (algoritmos, multiplicación de matrices, optimización de centros de datos)","Agentes que modifican su propio código: Darwin Gödel Machine","Automatización de la investigación en IA y escenarios de explosión de inteligencia","Interpretabilidad mecanicista: superposición, sparse autoencoders, circuitos, trazado de atribución","Supervisión escalable: debate, weak-to-strong, IA constitucional","Evaluaciones de capacidades peligrosas; METR time horizons","Marcos de seguridad de laboratorios: Responsible Scaling Policy (Anthropic), Frontier Safety Framework (Google DeepMind), Preparedness Framework (OpenAI)","Gobernanza: EU AI Act, institutos de seguridad de IA"],
+ mech:"Bucle recursivo genérico:\n  for t in 1..T:\n    candidatos = M_t.proponer(tareas, código, datos)\n    puntuados  = evaluar(candidatos)        # verificador externo: tests, simulador, benchmark\n    M_{t+1}    = actualizar(M_t, mejores(puntuados))\nLa calidad del evaluador es el límite: sin verificación fiable el bucle optimiza el error",
+ papers:[["1712.01815","AlphaZero",2017],["2203.14465","STaR",2022],["2505.03335","Absolute Zero",2025],["2505.22954","Darwin Gödel Machine",2025],["2209.10652","Toy Models of Superposition",2022],["2406.04093","Scaling and Evaluating Sparse Autoencoders",2024],["2212.08073","Constitutional AI",2022]],
+ repos:[["google-deepmind/alphaevolve_results","AlphaEvolve results"],["jennyzzt/dgm","Darwin Gödel Machine"],["openai/sparse_autoencoder","sparse_autoencoder"],["safety-research","Anthropic safety research"],["UKGovernmentBEIS/inspect_ai","Inspect (evals)"]],
+ reading:[["AlphaEvolve (Google DeepMind)","https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"],["Transformer Circuits Thread (Anthropic)","https://transformer-circuits.pub/"],["Machines of Loving Grace (Dario Amodei)","https://www.darioamodei.com/essay/machines-of-loving-grace"],["The Bitter Lesson (Rich Sutton)","http://www.incompleteideas.net/IncIdeas/BitterLesson.html"],["METR — measuring long tasks","https://metr.org/"]],
+ skills:["Diseñar bucles de auto-mejora con verificador robusto","Entrenar un SAE e interpretar features","Diseñar evaluaciones de capacidades"],
+ exam:["¿Qué hace que AlphaEvolve funcione en dominios con evaluador automático y por qué no se generaliza trivialmente?","Formaliza el riesgo de reward hacking en un bucle de auto-modificación como el de DGM.","¿Qué aportan los SAE a la supervisión de sistemas que se auto-mejoran?"],
+ project:"Construye un mini-AlphaEvolve: un LLM propone mutaciones de una función Python, un evaluador puntúa y una población evoluciona. Aplica a un problema con verificador exacto (empaquetado, ordenación, heurística de un juego)."}
+];
+
+/* ======================= CRONOLOGIA ======================= */
+const ERAS = [
+["Fundamentos","1943–1985",[[1943,"Neurona de McCulloch y Pitts","Modelo lógico de una neurona binaria",4],[1948,"Teoría de la información (Shannon)","Entropía: la base de la pérdida de entropía cruzada",4],[1956,"Conferencia de Dartmouth","Nace el término inteligencia artificial",4],[1958,"Perceptrón de Rosenblatt","Primera red que aprende pesos de datos; Mark I en hardware",4],[1969,"Perceptrons (Minsky y Papert)","Límites del perceptrón de una capa; primer invierno",4],[1982,"Redes de Hopfield","Memoria asociativa; Nobel de Física 2024 con Hinton",4]]],
+["Conexionismo","1986–2011",[[1986,"Retropropagación (Rumelhart, Hinton, Williams)","Entrenar redes multicapa con la regla de la cadena",4],[1989,"LeNet (LeCun)","CNN entrenada con backprop para dígitos",5],[1997,"LSTM (Hochreiter y Schmidhuber)","Memoria a largo plazo en RNN",5],[1997,"Deep Blue vence a Kasparov","Búsqueda + hardware especializado",0],[2003,"Modelo de lenguaje neuronal (Bengio)","Embeddings + red para predecir la siguiente palabra",5],[2006,"Deep belief nets (Hinton)","Pre-entrenamiento por capas; resurge el deep learning",4],[2007,"CUDA","Las GPUs se vuelven programables para cómputo general",2],[2009,"ImageNet (Fei-Fei Li)","El dataset que hizo posible AlexNet",7]]],
+["Deep learning","2012–2016",[[2012,"AlexNet (Krizhevsky, Sutskever, Hinton)","CNN en 2 GPUs gana ImageNet por amplio margen",5],[2013,"word2vec","Embeddings con aritmética semántica",5],[2014,"Seq2seq (Sutskever, Vinyals, Le)","Traducción end-to-end con LSTM",5],[2014,"Atención de Bahdanau","Alineamiento suave entre entrada y salida",5],[2014,"Adam; GANs","Optimizador por defecto; modelos generativos adversarios",4],[2015,"ResNet","Conexiones residuales, redes de 152 capas",5],[2015,"Fundación de OpenAI","Sutskever como científico jefe",13],[2016,"AlphaGo vence a Lee Sedol","RL profundo + MCTS",13],[2016,"TPU v1 en producción","Primer ASIC de Google para inferencia de redes",0]]],
+["Transformer y escala","2017–2021",[[2017,"Attention Is All You Need","El transformer reemplaza la recurrencia",6],[2017,"MoE dispersa (Shazeer)","Router top-k sobre miles de expertos",6],[2017,"RLHF (Christiano et al.); PPO","Aprender recompensas de preferencias humanas",8],[2018,"GPT-1 y BERT","Pre-entrenamiento generativo y bidireccional",6],[2019,"GPT-2; Megatron-LM; ZeRO","Escala y paralelismo de modelos",7],[2020,"Leyes de escala (Kaplan); GPT-3","Few-shot in-context learning con 175B",7],[2020,"RAG; AlphaFold 2","Recuperación + generación; plegamiento de proteínas",11],[2021,"Switch Transformer; RoPE; LoRA; CLIP","Piezas clave de la arquitectura moderna",6]]],
+["Asistentes","2022–2023",[[2022,"Chinchilla","Óptimo de cómputo: más datos por parámetro",7],[2022,"InstructGPT; Constitutional AI","Alineamiento con RLHF y RLAIF",8],[2022,"Chain-of-Thought; ReAct","Razonar paso a paso y actuar con herramientas",9],[2022,"FlashAttention","Atención exacta consciente de IO",2],[2022,"ChatGPT (30 nov)","El LLM se vuelve producto masivo",11],[2023,"GPT-4; LLaMA; Claude","Modelos de frontera y pesos abiertos",6],[2023,"DPO; Mixtral; Mamba; vLLM","Preferencias sin RL, MoE abierto, SSM, serving eficiente",8],[2023,"AutoGen; MetaGPT; Generative Agents; SWE-bench","Nacen los marcos multiagente y los benchmarks de agentes",12]]],
+["Razonamiento y agentes","2024–2026",[[2024,"DeepSeek-V2 (MLA) y V3 (FP8, MTP)","Eficiencia arquitectónica extrema",6],[2024,"Llama 3; Gemini 1.5 (contexto largo)","Modelos abiertos de 405B; millones de tokens de contexto",7],[2024,"OpenAI o1","Primer modelo de razonamiento con CoT larga entrenada con RL",9],[2024,"Computer use; MCP (nov)","Agentes que usan el escritorio; protocolo abierto de herramientas",11],[2024,"Nobel de Física (Hopfield, Hinton) y de Química (Hassabis, Jumper, Baker)","Reconocimiento científico de la IA",13],[2025,"DeepSeek-R1","Razonamiento con GRPO y pesos abiertos",8],[2025,"Agentes de código: Claude Code, Codex, Jules","Agentes autónomos en repositorios reales",11],[2025,"A2A; Agent Skills","Interoperabilidad entre agentes y conocimiento procedimental empaquetado",12],[2025,"AlphaEvolve; Darwin Gödel Machine; Absolute Zero","Bucles de auto-mejora con verificadores",13],[2025,"Nivel de oro en la IMO (Gemini Deep Think, OpenAI)","Razonamiento matemático de competición en lenguaje natural",9],[2025,"gpt-oss; Kimi K2; Qwen3; Llama 4","MoE abiertos a gran escala",6],[2025,"HRM y TRM","Redes recursivas pequeñas que razonan en bucle latente",9],[2026,"Agentes de horizonte largo y multiagente en producción","Tareas de horas; orquestación de subagentes; RL agéntico",12]]]
+];
+
+/* ======================= CURRICULO ======================= */
+const PHASES = [
+{t:"Herramientas del oficio",w:"Semanas 1–3",layer:3,read:["Python Data Science Handbook (VanderPlas)","Documentación de NumPy, pandas y Polars","Missing Semester (MIT) — shell, git, Vim"],tasks:["Python avanzado: generadores, typing, asyncio, multiprocessing","NumPy: broadcasting, einsum, vectorizar 10 bucles","pandas y Polars: limpiar y analizar un dataset de 5 GB","Linux, git, ssh, tmux, entornos (uv/conda), Docker","Entorno GPU: CUDA, drivers, nvidia-smi, profiling básico"],deliv:"Notebook de análisis exploratorio reproducible y un paquete Python con tests"},
+{t:"Matemáticas para ML",w:"Semanas 4–8",layer:4,read:["Mathematics for Machine Learning (Deisenroth et al.)","Matrix Calculus for Deep Learning (Parr y Howard)","3Blue1Brown — álgebra lineal y cálculo"],tasks:["Álgebra lineal: SVD, autovalores, normas, rango bajo (base de LoRA)","Cálculo matricial: Jacobianos, regla de la cadena vectorial","Probabilidad: máxima verosimilitud, Bayes, distribuciones","Teoría de la información: entropía, cross-entropy, KL","Optimización: convexidad, gradiente, Lagrange, convergencia de SGD"],deliv:"Derivaciones a mano de softmax+CE, LayerNorm y atención (gradientes completos)"},
+{t:"De la neurona al MLP",w:"Semanas 9–12",layer:4,read:["Rosenblatt 1958; Rumelhart et al. 1986","Understanding Deep Learning, caps. 1–7","Karpathy — micrograd y makemore (partes 1–3)"],tasks:["Perceptrón y su prueba de convergencia en NumPy","MLP + backprop manual; resolver XOR","Construir micrograd desde cero","Optimizadores: SGD, momentum, Adam, AdamW, Muon","Inicialización, BatchNorm y diagnóstico de activaciones"],deliv:"Librería autograd propia con tests de gradiente contra PyTorch"},
+{t:"Deep learning y PyTorch profundo",w:"Semanas 13–17",layer:5,read:["Dive into Deep Learning","Papers: AlexNet, ResNet, LSTM, seq2seq, Bahdanau","Olah — Understanding LSTMs"],tasks:["PyTorch por dentro: autograd, nn.Module, hooks, AMP","CNN y ResNet en CIFAR-10","LSTM y seq2seq con atención de Bahdanau","Lectura de la lista de ~30 papers atribuida a Sutskever","Experiment tracking con W&B; barridos de hiperparámetros"],deliv:"Traductor seq2seq con atención entrenado y analizado"},
+{t:"Transformers desde cero",w:"Semanas 18–23",layer:6,read:["Attention Is All You Need; GPT-2; GPT-3","Karpathy — Let's build GPT y Let's reproduce GPT-2","Stanford CS336 (tareas 1–2)"],tasks:["Tokenizador BPE con minbpe","Transformer decoder-only en PyTorch puro","Reproducir GPT-2 124M con nanoGPT o nanochat","Añadir RoPE, GQA, RMSNorm, SwiGLU, QK-norm","Implementar MoE top-k con balanceo de carga y MLA simplificada"],deliv:"Modelo propio pre-entrenado + informe de ablaciones arquitectónicas"},
+{t:"Escala: GPUs, kernels y paralelismo",w:"Semanas 24–30",layer:2,read:["FlashAttention 1–3","Megatron-LM, ZeRO, Ring Attention","Ultra-Scale Playbook; How to Scale Your Model"],tasks:["Kernels en Triton: softmax fusionado, matmul, atención por bloques","Leer llm.c y entender cada kernel CUDA","DDP → FSDP2 → TP → PP en torchtitan","Precisión mixta BF16 y FP8; medir MFU","Ajustar una mini ley de escala con 4–5 tamaños"],deliv:"Entrenamiento distribuido documentado con MFU y una ley de escala propia"},
+{t:"Post-entrenamiento y razonamiento",w:"Semanas 31–36",layer:8,read:["InstructGPT, Constitutional AI, DPO","DeepSeekMath (GRPO), DeepSeek-R1","RLHF Book (Lambert)"],tasks:["SFT con LoRA/QLoRA usando TRL","Entrenar un reward model y aplicar DPO","GRPO con recompensas verificables (GSM8K, código)","Self-consistency, best-of-N y PRM","Reproducir un modelo recursivo tipo TRM"],deliv:"Modelo pequeño con razonamiento mejorado por RL y análisis de reward hacking"},
+{t:"Inferencia y serving",w:"Semanas 37–40",layer:10,read:["PagedAttention; Speculative Decoding","Blog de vLLM y SGLang"],tasks:["Implementar KV cache y generación en tu modelo propio","Servir con vLLM, SGLang y llama.cpp; comparar","Cuantización GPTQ/AWQ/FP8; medir calidad","Decodificación especulativa con un modelo borrador","Dimensionar coste por millón de tokens"],deliv:"Benchmark de serving publicado con metodología reproducible"},
+{t:"Agentes y multiagente",w:"Semanas 41–46",layer:11,read:["ReAct, Toolformer, Reflexion, SWE-agent","Anthropic: Building effective agents; multi-agent research system","Especificaciones de MCP y A2A"],tasks:["Agente desde cero sin framework (bucle, herramientas, compactación)","Servidor MCP propio y Agent Skills","RAG agéntico con búsqueda híbrida y reranking","El mismo sistema en LangGraph, OpenAI Agents SDK y Claude Agent SDK","Sistema multiagente orquestador-trabajadores con evals y trazas"],deliv:"Agente de código evaluado en SWE-bench Lite + informe de coste/calidad"},
+{t:"Frontera, seguridad y tesis",w:"Semanas 47–52",layer:13,read:["Toy Models of Superposition; Scaling SAEs","AlphaEvolve; Darwin Gödel Machine; Absolute Zero","RSP, Frontier Safety Framework, Preparedness Framework"],tasks:["Entrenar un sparse autoencoder sobre tu modelo e interpretar features","Mini-AlphaEvolve con evaluador exacto","Evaluación de capacidades con Inspect","Escribir un paper de 8 páginas con un resultado original","Defensa oral: responder las preguntas de examen de las 14 capas"],deliv:"Paper estilo workshop de NeurIPS/ICLR con código abierto"}
+];
+
+/* ======================= ALGORITMOS ======================= */
+const ALGS = [
+["Mixture of Experts (top-k)","Arquitectura","Escalar parámetros sin escalar FLOPs por token","Un router activa k de N FFN por token","1701.06538","Mixtral, DeepSeek-V2/V3, Qwen3-MoE, Llama 4, Kimi K2, gpt-oss; Gemini 1.5 (informe: MoE dispersa)"],
+["Expertos compartidos + finos","Arquitectura","Redundancia y poca especialización de expertos","Muchos expertos pequeños + 1–2 siempre activos","2401.06066","DeepSeekMoE, DeepSeek-V2/V3, Kimi K2"],
+["Balanceo sin pérdida auxiliar","Arquitectura","La pérdida auxiliar de balanceo degrada la calidad","Sesgo por experto ajustado dinámicamente en el router","2412.19437","DeepSeek-V3"],
+["Multi-Query / Grouped-Query Attention","Atención","KV cache enorme en inferencia","Compartir K,V entre cabezas o grupos","2305.13245","Llama 2 70B / 3 / 4, Mistral, Qwen, Gemma, gpt-oss"],
+["Multi-head Latent Attention (MLA)","Atención","KV cache incluso con GQA","Comprimir K,V en un latente de baja dimensión; RoPE desacoplado","2405.04434","DeepSeek-V2/V3/R1, Kimi K2"],
+["RoPE","Posición","Codificar posición relativa y extrapolar","Rotar Q y K por ángulos dependientes de la posición","2104.09864","Prácticamente todos los LLM abiertos desde LLaMA"],
+["Atención local + global intercalada","Atención","Coste cuadrático en contexto largo","Capas con ventana deslizante alternadas con capas globales","—","Gemma 2/3, gpt-oss (bandas), Llama 4 (chunked), Mistral 7B (SWA)"],
+["FlashAttention","Kernel","Atención limitada por memoria HBM","Tiling + softmax online, exacto","2205.14135","Estándar en PyTorch SDPA, vLLM, todos los stacks de entrenamiento"],
+["RMSNorm + Pre-Norm","Estabilidad","Entrenamiento inestable en redes profundas","Normalizar solo por la escala, antes de cada subcapa","1910.07467","LLaMA y sucesores, Qwen, Mistral, DeepSeek"],
+["QK-Norm","Estabilidad","Explosión de logits de atención","Normalizar Q y K antes del producto","—","Gemma 3, Qwen3, OLMo 2; Kimi K2 usa QK-Clip"],
+["SwiGLU","FFN","Mejor calidad por parámetro en el FFN","Puerta multiplicativa con SiLU","2002.05202","LLaMA, PaLM, Qwen, Mistral, DeepSeek"],
+["Multi-Token Prediction","Objetivo","Señal de entrenamiento escasa; decodificación lenta","Predecir varios tokens futuros con módulos extra","2412.19437","DeepSeek-V3 (y como borrador especulativo)"],
+["Entrenamiento en FP8","Precisión","Coste de cómputo y memoria","Escalado fino por bloques, acumulación en mayor precisión","2412.19437","DeepSeek-V3; Llama 4 (según Meta)"],
+["Muon / MuonClip","Optimizador","Eficiencia de tokens del optimizador","Ortogonalizar la actualización (Newton-Schulz); clip de QK","2502.16982","Moonlight, Kimi K2"],
+["ZeRO / FSDP","Paralelismo","Memoria de estados del optimizador","Repartir parámetros, gradientes y estados entre GPUs","1910.02054","DeepSpeed, PyTorch FSDP, casi todo entrenamiento grande"],
+["Ring / Context Parallelism","Paralelismo","Contextos que no caben en una GPU","Repartir la secuencia y pasar bloques KV en anillo","2310.01889","Entrenamiento de contexto largo (Llama 3 usa CP)"],
+["RLHF con PPO","Post-entrenamiento","Alinear con preferencias humanas","Reward model + PPO con penalización KL","2203.02155","InstructGPT, ChatGPT original, Llama 2"],
+["IA Constitucional / RLAIF","Post-entrenamiento","Escalar el feedback humano","Un modelo critica y revisa según principios escritos","2212.08073","Claude (Anthropic)"],
+["DPO","Post-entrenamiento","Complejidad e inestabilidad de RL","Pérdida de clasificación directa sobre pares de preferencia","2305.18290","Llama 3, Tülu 3, Zephyr, muchos modelos abiertos"],
+["GRPO","RL","Coste del crítico en PPO","Ventaja normalizada dentro de un grupo de muestras","2402.03300","DeepSeekMath, DeepSeek-R1, Qwen3, open-r1"],
+["RLVR","RL","Reward models hackeables","Recompensas por verificación: tests, respuestas exactas","2501.12948","DeepSeek-R1, Tülu 3, modelos de razonamiento en general"],
+["Process Reward Models","Razonamiento","Recompensas solo al final son escasas","Puntuar cada paso del razonamiento","2305.20050","OpenAI (PRM800K), investigación de búsqueda en test"],
+["Self-consistency / best-of-N","Test-time","Varianza de una sola muestra","Muestrear muchas soluciones y votar o verificar","2408.03314","Evaluaciones de razonamiento, modos de pensamiento paralelo"],
+["Razonamiento recursivo latente","Test-time","Profundidad fija del transformer","Aplicar una red pequeña en bucle sobre un estado latente","2510.04871","HRM, TRM; investigación (ARC-AGI)"],
+["LoRA / QLoRA","Fine-tuning","Coste de ajustar todos los pesos","Actualizaciones de rango bajo, base cuantizada a 4 bits","2106.09685","Estándar en fine-tuning abierto (PEFT, Unsloth, Axolotl)"],
+["PagedAttention","Inferencia","Fragmentación de la KV cache","Gestión de KV por páginas como la memoria virtual","2309.06180","vLLM, SGLang, TensorRT-LLM"],
+["Decodificación especulativa","Inferencia","Decode secuencial lento","Borrador barato + verificación en paralelo","2211.17192","vLLM, SGLang, TensorRT-LLM, APIs comerciales"],
+["Destilación","Compresión","Modelos grandes caros de servir","Entrenar un alumno con salidas del maestro","1503.02531","DeepSeek-R1-Distill, Gemma, modelos pequeños en general"],
+["ReAct","Agentes","Razonar sin actuar o actuar sin razonar","Intercalar pensamiento, acción y observación","2210.03629","Base de casi todos los frameworks de agentes"],
+["RAG","Agentes","Conocimiento desactualizado o privado","Recuperar documentos y condicionar la generación","2005.11401","Productos empresariales, LlamaIndex, LangChain"],
+["Self-play / auto-propuesta de tareas","Auto-mejora","Falta de datos etiquetados","El sistema genera tareas y aprende a resolverlas","2505.03335","AlphaZero, Absolute Zero"],
+["Búsqueda evolutiva con LLM","Auto-mejora","Descubrir algoritmos nuevos","LLM muta programas; un evaluador selecciona","2505.22954","AlphaEvolve (DeepMind), Darwin Gödel Machine"],
+["Sparse Autoencoders","Interpretabilidad","Superposición de conceptos en neuronas","Descomponer activaciones en features dispersas","2406.04093","Anthropic, OpenAI, Google DeepMind (Gemma Scope)"]
+];
+
+/* ======================= MATRIZ DE MODELOS ======================= */
+const FEATS = ["MoE","GQA","MLA","RoPE","Local/SWA","QK-Norm","MTP","FP8/FP4","RLVR","Pesos abiertos"];
+const MODELS = [
+["Llama 3 (Meta, 2024)","2407.21783",["n","y","n","y","n","n","n","n","n","y"]],
+["Llama 4 (Meta, 2025)",null,["y","y","n","p","y","p","n","y","n","y"]],
+["DeepSeek-V3 / R1 (2024–25)","2412.19437",["y","n","y","y","n","n","y","y","y","y"]],
+["Qwen3 (Alibaba, 2025)",null,["p","y","n","y","n","y","n","n","y","y"]],
+["Mixtral 8x7B (Mistral, 2024)","2401.04088",["y","y","n","y","n","n","n","n","n","y"]],
+["Gemma 3 (Google, 2025)",null,["n","y","n","y","y","y","n","n","n","y"]],
+["Kimi K2 (Moonshot, 2025)","2507.20534",["y","n","y","y","n","p","n","n","y","y"]],
+["gpt-oss (OpenAI, 2025)",null,["y","y","n","y","y","n","n","y","y","y"]],
+["OLMo 2 (Ai2, 2025)",null,["n","n","n","y","n","y","n","n","y","y"]],
+["GPT-4/5 (OpenAI)","2303.08774",["u","u","u","u","u","u","u","u","u","n"]],
+["Claude (Anthropic)",null,["u","u","u","u","u","u","u","u","u","n"]],
+["Gemini (Google DeepMind)","2312.11805",["p","u","u","u","u","u","u","u","u","n"]]
+];
+
+/* ======================= LABS ======================= */
+const LABS = [
+{n:"OpenAI",o:"cerrado",m:"GPT-1→GPT-5, serie o, gpt-oss, Codex, Sora",a:"Escalado GPT, RLHF a escala (InstructGPT), modelos de razonamiento (o1), CoT larga con RL, gpt-oss MoE abierto",l:[["GitHub","https://github.com/openai"],["Research","https://openai.com/research/"],["Blog","https://openai.com/news/"],["YouTube","https://www.youtube.com/@OpenAI"],["X","https://x.com/OpenAI"]]},
+{n:"Anthropic",o:"cerrado",m:"Claude (Haiku, Sonnet, Opus, Fable), Claude Code",a:"IA Constitucional, interpretabilidad mecanicista (SAEs, circuitos), Responsible Scaling Policy, MCP, Agent Skills, computer use",l:[["GitHub","https://github.com/anthropics"],["Research","https://www.anthropic.com/research"],["Engineering","https://www.anthropic.com/engineering"],["Transformer Circuits","https://transformer-circuits.pub/"],["YouTube","https://www.youtube.com/@anthropic-ai"],["X","https://x.com/AnthropicAI"]]},
+{n:"Google DeepMind",o:"cerrado",m:"Gemini, Gemma, AlphaGo/Zero, AlphaFold, AlphaEvolve, Genie",a:"Transformer (Google Brain), RL profundo, MoE (GShard, Switch), contexto largo, AlphaEvolve, Frontier Safety Framework",l:[["GitHub","https://github.com/google-deepmind"],["Research","https://deepmind.google/research/"],["Blog","https://deepmind.google/discover/blog/"],["YouTube","https://www.youtube.com/@googledeepmind"],["X","https://x.com/GoogleDeepMind"]]},
+{n:"Google Research",o:"abierto",m:"T5, BERT, PaLM, JAX/XLA, TPU",a:"Attention Is All You Need, BERT, T5, Switch Transformer, JAX",l:[["GitHub","https://github.com/google-research"],["Blog","https://research.google/blog/"],["JAX","https://github.com/jax-ml/jax"]]},
+{n:"Meta (FAIR y Superintelligence Labs)",o:"abierto",m:"LLaMA 1–4, PyTorch, SAM, JEPA",a:"PyTorch, pesos abiertos de gran escala, FSDP, JEPA (LeCun), Llama 4 MoE",l:[["GitHub Llama","https://github.com/meta-llama"],["GitHub FAIR","https://github.com/facebookresearch"],["Research","https://ai.meta.com/research/"],["Blog","https://ai.meta.com/blog/"]]},
+{n:"DeepSeek",o:"abierto",m:"DeepSeek-V2, V3, R1, Math, Coder",a:"MLA, DeepSeekMoE, balanceo sin pérdida auxiliar, MTP, FP8, GRPO, R1-Zero; infraestructura abierta (DeepEP, 3FS, FlashMLA)",l:[["GitHub","https://github.com/deepseek-ai"],["Hugging Face","https://huggingface.co/deepseek-ai"],["X","https://x.com/deepseek_ai"]]},
+{n:"Alibaba Qwen",o:"abierto",m:"Qwen2.5, Qwen3, Qwen-VL, Qwen-Coder",a:"Familias densas y MoE abiertas, modo pensamiento híbrido, ecosistema multilingüe",l:[["GitHub","https://github.com/QwenLM"],["Blog","https://qwenlm.github.io/"],["Hugging Face","https://huggingface.co/Qwen"]]},
+{n:"Mistral AI",o:"abierto",m:"Mistral 7B, Mixtral, Mistral Large, Codestral, Magistral",a:"Primer MoE abierto popular (Mixtral), atención de ventana deslizante",l:[["GitHub","https://github.com/mistralai"],["News","https://mistral.ai/news/"],["Hugging Face","https://huggingface.co/mistralai"]]},
+{n:"xAI",o:"cerrado",m:"Grok 1–4",a:"Clusters masivos (Colossus); Grok-1 publicado con pesos abiertos",l:[["GitHub","https://github.com/xai-org"],["News","https://x.ai/news"],["X","https://x.com/xai"]]},
+{n:"Moonshot AI",o:"abierto",m:"Kimi K1.5, Kimi K2",a:"Optimizador Muon a escala (MuonClip), MoE de 1T, RL agéntico",l:[["GitHub","https://github.com/MoonshotAI"],["Hugging Face","https://huggingface.co/moonshotai"]]},
+{n:"Z.ai (Zhipu)",o:"abierto",m:"GLM-4, GLM-4.5",a:"Modelos GLM abiertos orientados a agentes",l:[["GitHub","https://github.com/zai-org"],["Hugging Face","https://huggingface.co/zai-org"]]},
+{n:"MiniMax",o:"abierto",m:"MiniMax-01, MiniMax-M1",a:"Atención lineal híbrida (lightning attention) a gran escala",l:[["GitHub","https://github.com/MiniMax-AI"],["Hugging Face","https://huggingface.co/MiniMaxAI"]]},
+{n:"ByteDance Seed",o:"abierto",m:"Seed, Doubao, verl",a:"verl (framework de RL), investigación en RL de razonamiento",l:[["GitHub","https://github.com/ByteDance-Seed"],["verl","https://github.com/volcengine/verl"]]},
+{n:"Microsoft Research",o:"abierto",m:"Phi, AutoGen, DeepSpeed, Agent Framework",a:"ZeRO/DeepSpeed, modelos pequeños Phi con datos sintéticos, AutoGen",l:[["GitHub","https://github.com/microsoft"],["Research","https://www.microsoft.com/en-us/research/"]]},
+{n:"NVIDIA",o:"abierto",m:"Nemotron, Megatron, TensorRT-LLM, CUTLASS",a:"Megatron-LM (paralelismo de tensor), hardware y stack de software completo",l:[["GitHub","https://github.com/NVIDIA"],["Research","https://research.nvidia.com/"],["Developer blog","https://developer.nvidia.com/blog/"]]},
+{n:"Ai2 (Allen Institute)",o:"abierto",m:"OLMo, Tülu, Molmo",a:"Modelos totalmente abiertos: datos, código, checkpoints y recetas de post-entrenamiento (RLVR en Tülu 3)",l:[["GitHub","https://github.com/allenai"],["Blog","https://allenai.org/blog"]]},
+{n:"Hugging Face",o:"abierto",m:"Transformers, TRL, SmolLM, FineWeb",a:"Ecosistema abierto, datasets FineWeb, Ultra-Scale Playbook, open-r1",l:[["GitHub","https://github.com/huggingface"],["Papers del día","https://huggingface.co/papers"],["Blog","https://huggingface.co/blog"]]},
+{n:"Safe Superintelligence (SSI)",o:"cerrado",m:"Sin productos públicos",a:"Fundada en 2024 por Ilya Sutskever con un único objetivo: superinteligencia segura. No publica código",l:[["Web","https://ssi.inc/"]]},
+{n:"Thinking Machines Lab",o:"abierto",m:"Tinker (API de fine-tuning)",a:"Fundada por Mira Murati con John Schulman y Lilian Weng; publica investigación en su blog Connectionism",l:[["Web","https://thinkingmachines.ai/"],["Blog","https://thinkingmachines.ai/blog/"]]},
+{n:"EleutherAI",o:"abierto",m:"GPT-J, GPT-NeoX, Pythia",a:"Investigación abierta, lm-evaluation-harness, Pythia para estudiar dinámica de entrenamiento",l:[["GitHub","https://github.com/EleutherAI"],["Web","https://www.eleuther.ai/"]]}
+];
+
+/* ======================= PERSONAS ======================= */
+const PEOPLE = [
+{n:"Ilya Sutskever",r:"Cofundador de SSI; ex científico jefe de OpenAI",must:true,c:"AlexNet (2012), seq2seq (2014), cofundador de OpenAI y artífice de la apuesta por el escalado de GPT. Hoy dirige Safe Superintelligence.",l:[["SSI","https://ssi.inc/"],["X","https://x.com/ilyasut"],["Seq2seq","https://arxiv.org/abs/1409.3215"],["Google Scholar","https://scholar.google.com/citations?user=x04W_mMAAAAJ"]]},
+{n:"Andrej Karpathy",r:"Fundador de Eureka Labs; ex Tesla AI y OpenAI",must:true,c:"El mejor material para aprender desde cero: micrograd, makemore, nanoGPT, llm.c, minbpe, nanochat y la serie Zero to Hero.",l:[["Web","https://karpathy.ai/"],["GitHub","https://github.com/karpathy"],["YouTube","https://www.youtube.com/@AndrejKarpathy"],["Blog","https://karpathy.github.io/"],["X","https://x.com/karpathy"]]},
+{n:"Geoffrey Hinton",r:"Nobel de Física 2024; Universidad de Toronto",must:true,c:"Retropropagación, máquinas de Boltzmann, deep belief nets, dropout, destilación. Hoy centrado en advertir sobre riesgos.",l:[["Web","https://www.cs.toronto.edu/~hinton/"],["Destilación","https://arxiv.org/abs/1503.02531"]]},
+{n:"Yann LeCun",r:"Pionero de las CNN; Premio Turing 2018",must:false,c:"LeNet y redes convolucionales. Defiende modelos del mundo (JEPA) como alternativa a los LLM autoregresivos.",l:[["Web","http://yann.lecun.com/"],["X","https://x.com/ylecun"]]},
+{n:"Yoshua Bengio",r:"Mila; Premio Turing 2018",must:false,c:"Modelo de lenguaje neuronal (2003), atención (con Bahdanau), GANs (con Goodfellow). Lidera trabajo en seguridad de IA.",l:[["Web","https://yoshuabengio.org/"],["Atención","https://arxiv.org/abs/1409.0473"]]},
+{n:"Ashish Vaswani y coautores",r:"Attention Is All You Need",must:true,c:"Los ocho autores del transformer (Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin).",l:[["Paper","https://arxiv.org/abs/1706.03762"]]},
+{n:"Noam Shazeer",r:"Google DeepMind; coautor del transformer",must:true,c:"Coautor del transformer, MoE disperso, Multi-Query Attention, variantes GLU/SwiGLU, Switch Transformer.",l:[["MoE","https://arxiv.org/abs/1701.06538"],["MQA","https://arxiv.org/abs/1911.02150"],["SwiGLU","https://arxiv.org/abs/2002.05202"]]},
+{n:"Tri Dao",r:"Princeton; Together AI",must:true,c:"FlashAttention 1/2/3 y coautor de Mamba. Referencia en kernels conscientes del hardware.",l:[["Web","https://tridao.me/"],["GitHub","https://github.com/Dao-AILab/flash-attention"]]},
+{n:"Albert Gu",r:"Carnegie Mellon; Cartesia",must:false,c:"Modelos de espacio de estados: S4, Mamba, Mamba-2.",l:[["Mamba","https://arxiv.org/abs/2312.00752"],["GitHub","https://github.com/state-spaces/mamba"]]},
+{n:"Chris Olah",r:"Anthropic; interpretabilidad",must:true,c:"Fundador de la interpretabilidad mecanicista moderna: circuitos, superposición, features con SAEs.",l:[["Blog","https://colah.github.io/"],["Transformer Circuits","https://transformer-circuits.pub/"]]},
+{n:"Jared Kaplan y Dario Amodei",r:"Anthropic",must:true,c:"Leyes de escala neuronales; Amodei escribe sobre el impacto de la IA potente.",l:[["Scaling laws","https://arxiv.org/abs/2001.08361"],["Ensayos de Dario","https://www.darioamodei.com/"]]},
+{n:"John Schulman",r:"Thinking Machines Lab; ex OpenAI",must:true,c:"TRPO, PPO y el RLHF de ChatGPT.",l:[["PPO","https://arxiv.org/abs/1707.06347"],["Web","http://joschu.net/"]]},
+{n:"Demis Hassabis y David Silver",r:"Google DeepMind",must:true,c:"AlphaGo, AlphaZero, MuZero, AlphaFold (Nobel de Química 2024 para Hassabis y Jumper).",l:[["AlphaZero","https://arxiv.org/abs/1712.01815"],["DeepMind","https://deepmind.google/"]]},
+{n:"Richard Sutton",r:"Premio Turing 2024; padre del RL moderno",must:true,c:"Reinforcement Learning: An Introduction y el ensayo The Bitter Lesson.",l:[["Web","http://www.incompleteideas.net/"],["The Bitter Lesson","http://www.incompleteideas.net/IncIdeas/BitterLesson.html"],["Libro RL","http://incompleteideas.net/book/the-book-2nd.html"]]},
+{n:"Jason Wei y Denny Zhou",r:"Razonamiento en LLM",must:false,c:"Chain-of-Thought, emergencia, self-consistency.",l:[["CoT","https://arxiv.org/abs/2201.11903"],["Blog de Jason Wei","https://www.jasonwei.net/"]]},
+{n:"Lilian Weng",r:"Thinking Machines Lab; ex OpenAI",must:true,c:"Lil'Log: las mejores síntesis técnicas sobre agentes, RLHF, reward hacking y razonamiento.",l:[["Lil'Log","https://lilianweng.github.io/"]]},
+{n:"Sebastian Raschka",r:"Educador e investigador",must:false,c:"Build a Large Language Model (From Scratch) y comparativas de arquitectura de LLM abiertos.",l:[["Web","https://sebastianraschka.com/"],["GitHub","https://github.com/rasbt"],["Newsletter","https://magazine.sebastianraschka.com/"]]},
+{n:"Nathan Lambert",r:"Ai2; post-entrenamiento",must:false,c:"Tülu 3, RLVR y el libro abierto sobre RLHF.",l:[["Interconnects","https://www.interconnects.ai/"],["RLHF Book","https://rlhfbook.com/"]]},
+{n:"Jürgen Schmidhuber",r:"IDSIA; KAUST",must:false,c:"LSTM (con Hochreiter), máquinas de Gödel: el antecedente teórico de la auto-mejora recursiva.",l:[["Web","https://people.idsia.ch/~juergen/"]]},
+{n:"Fei-Fei Li",r:"Stanford; World Labs",must:false,c:"ImageNet, el dataset que desencadenó la revolución del deep learning; modelos del mundo espaciales.",l:[["Stanford","https://profiles.stanford.edu/fei-fei-li"]]},
+{n:"Percy Liang",r:"Stanford CRFM",must:false,c:"Evaluación holística (HELM), modelos fundacionales, curso CS336 con Tatsu Hashimoto.",l:[["CS336","https://stanford-cs336.github.io/"],["CRFM","https://crfm.stanford.edu/"]]},
+{n:"Chris Lattner",r:"Modular",must:false,c:"LLVM, MLIR, Swift y Mojo: la infraestructura de compiladores bajo la IA.",l:[["Modular","https://www.modular.com/"]]}
+];
+
+/* ======================= HERRAMIENTAS ======================= */
+const TOOLS = [
+{t:"Frameworks de agentes",cols:["Herramienta","Modelo mental","Lenguaje","Multiagente","Punto fuerte","Úsalo cuando"],rows:[
+["LangGraph","Grafo de estados con checkpoints","Python, TS","Sí (subgrafos)","Control fino, persistencia, human-in-the-loop","Necesitas flujos con estado explícito y reanudables"],
+["Claude Agent SDK","El harness de Claude Code como librería","Python, TS","Subagentes","Herramientas de archivo/shell, compactación, skills, MCP nativo","Agentes de código o de trabajo de conocimiento largos con Claude"],
+["OpenAI Agents SDK","Agentes + handoffs + guardrails","Python, TS","Handoffs","Ligero, trazas integradas","Prototipos rápidos y orquestación por traspasos"],
+["Google ADK","Agentes jerárquicos","Python, Java","Sí, A2A","Integración con Gemini y Vertex","Ecosistema Google Cloud"],
+["Microsoft Agent Framework / AutoGen","Conversación entre agentes","Python, .NET","Sí","Patrones multiagente, entorno empresarial","Stack Microsoft / Azure"],
+["CrewAI","Equipos con roles y tareas","Python","Sí","Rápido de montar con roles","Pipelines de roles bien definidos"],
+["smolagents","Agentes que escriben código como acción","Python","Básico","Mínimo y legible","Aprender y experimentar con code agents"],
+["DSPy","Programas declarativos optimizables","Python","Indirecto","Optimiza prompts y pesos automáticamente","Pipelines con métricas claras"],
+["Pydantic AI","Agentes tipados","Python","Básico","Validación de salidas estructuradas","Backends Python tipados"],
+["Desde cero","Bucle while + herramientas","Cualquiera","Tú decides","Control total, sin abstracciones","Siempre al aprender; a menudo en producción"]]},
+{t:"Motores de inferencia",cols:["Motor","Fortaleza","Hardware","MoE / EP","Ideal para"],rows:[
+["vLLM","PagedAttention, ecosistema amplio","NVIDIA, AMD, TPU, CPU","Sí","Serving general de modelos abiertos"],
+["SGLang","RadixAttention, prefix caching, salidas estructuradas","NVIDIA, AMD","Sí (fuerte en DeepSeek)","Agentes con mucho prefijo compartido"],
+["TensorRT-LLM","Máximo rendimiento en NVIDIA","NVIDIA","Sí","Producción con latencia crítica en NVIDIA"],
+["llama.cpp","GGUF, cuantización agresiva, portable","CPU, Apple, GPUs de consumo","Sí","Local y edge"],
+["Ollama","UX simple sobre llama.cpp","Escritorio","Sí","Desarrollo local"],
+["MLX","Nativo Apple Silicon","Apple","Sí","Investigación y local en Mac"]]},
+{t:"Entrenamiento y post-entrenamiento",cols:["Herramienta","Capa","Fortaleza","Escala","Ideal para"],rows:[
+["PyTorch + torchtitan","Pre-entrenamiento","FSDP2, TP, PP, CP nativos","Miles de GPUs","Referencia moderna de PyTorch"],
+["Megatron-LM / Megatron Core","Pre-entrenamiento","Paralelismo 5D maduro","Decenas de miles de GPUs","Escala máxima en NVIDIA"],
+["DeepSpeed","Pre/post-entrenamiento","ZeRO, offload","Grande","Ahorrar memoria"],
+["JAX + MaxText","Pre-entrenamiento","Sharding declarativo, TPU","Muy grande","Ecosistema TPU"],
+["nanoGPT / nanochat / llm.c","Educativo","Código mínimo legible","1–8 GPUs","Aprender de verdad"],
+["TRL","Post-entrenamiento","SFT, DPO, GRPO, RM","Pequeña-media","Empezar con alineamiento"],
+["verl","RL","RL distribuido eficiente para LLM","Grande","GRPO/PPO a escala, RL agéntico"],
+["OpenRLHF","RL","Ray + vLLM","Media-grande","RLHF distribuido"],
+["Unsloth / Axolotl","Fine-tuning","LoRA rápido y barato","1 GPU","Ajustes rápidos"]]},
+{t:"Memoria, RAG y vectores",cols:["Herramienta","Tipo","Fortaleza","Úsalo cuando"],rows:[
+["pgvector","Extensión de Postgres","Un solo sistema transaccional","Ya usas Postgres"],
+["Qdrant","Vector DB","Filtros potentes, Rust","Búsqueda filtrada a escala"],
+["Milvus","Vector DB distribuida","Miles de millones de vectores","Escala muy grande"],
+["Weaviate","Vector DB","Búsqueda híbrida integrada","Híbrido BM25 + vectores"],
+["Chroma","Vector DB embebida","Simplicidad","Prototipos"],
+["FAISS","Librería","Índices ANN de máximo rendimiento","Control a bajo nivel"],
+["LlamaIndex","Framework RAG","Conectores e ingestión","RAG sobre muchas fuentes"]]},
+{t:"Protocolos, evaluación y observabilidad",cols:["Herramienta","Para qué","Notas"],rows:[
+["MCP","Conectar agentes con herramientas y datos","Estándar abierto lanzado por Anthropic en 2024; adoptado por los principales proveedores"],
+["A2A","Comunicación entre agentes","Lanzado por Google en 2025; gobernado por la Linux Foundation"],
+["Inspect AI","Evaluaciones de modelos y agentes","Del UK AI Security Institute; muy usado en evals de seguridad"],
+["lm-evaluation-harness","Benchmarks de modelos base","EleutherAI; estándar de facto"],
+["SWE-bench / Terminal-Bench / OSWorld","Benchmarks de agentes","Tareas reales de código, terminal y escritorio"],
+["Langfuse / LangSmith / Arize Phoenix","Trazas y observabilidad de agentes","Depurar bucles, coste y latencia"],
+["Weights & Biases","Seguimiento de experimentos","Curvas, artefactos y barridos"]]}
+];
+
+/* ======================= CASOS ======================= */
+const CASES = [
+{t:"AlphaGo vence a Lee Sedol",y:2016,layer:13,d:"4–1 contra uno de los mejores jugadores del mundo. Redes de política y valor más MCTS; después AlphaZero aprendió sin datos humanos.",s:["Nature 2016","https://www.nature.com/articles/nature16961"]},
+{t:"AlphaFold y el Nobel de Química",y:2024,layer:6,d:"AlphaFold 2 resolvió en la práctica la predicción de estructura de proteínas (CASP14, 2020) y publicó más de 200 millones de estructuras. Nobel 2024 para Hassabis y Jumper.",s:["Nobel Prize 2024","https://www.nobelprize.org/prizes/chemistry/2024/summary/"]},
+{t:"ChatGPT",y:2022,layer:8,d:"Un modelo GPT-3.5 post-entrenado con RLHF se convirtió en el producto de consumo de adopción más rápida de su momento. Demuestra el valor del post-entrenamiento sobre un modelo base.",s:["OpenAI","https://openai.com/index/chatgpt/"]},
+{t:"DeepSeek-R1",y:2025,layer:8,d:"Razonamiento comparable a o1 con pesos abiertos y receta publicada (GRPO + RLVR), con eficiencia arquitectónica de V3 (MLA, MoE, FP8).",s:["arXiv 2501.12948","https://arxiv.org/abs/2501.12948"]},
+{t:"AlphaEvolve",y:2025,layer:13,d:"Agente evolutivo con Gemini que encontró un algoritmo para multiplicar matrices complejas 4×4 con 48 multiplicaciones y recupera de forma continua en torno al 0,7% del cómputo global de Google con una heurística de planificación.",s:["Google DeepMind","https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"]},
+{t:"Nivel de oro en la IMO 2025",y:2025,layer:9,d:"Gemini Deep Think resolvió 5 de 6 problemas en lenguaje natural dentro del tiempo oficial, con calificación certificada por la IMO. OpenAI anunció un resultado equivalente con un modelo experimental.",s:["Google DeepMind","https://deepmind.google/discover/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"]},
+{t:"Agentes de código en SWE-bench",y:2025,layer:11,d:"De resolver un porcentaje de un dígito de issues reales de GitHub en 2023 a la mayoría de SWE-bench Verified en 2025. Los agentes de código (Claude Code, Codex y otros) son el caso de uso agéntico más maduro.",s:["SWE-bench","https://www.swebench.com/"]},
+{t:"Sistema de investigación multiagente de Anthropic",y:2025,layer:12,d:"Un orquestador con subagentes en paralelo superó a un agente único en su evaluación interna de investigación, a cambio de un consumo de tokens mucho mayor. Caso de estudio honesto sobre cuándo compensa el multiagente.",s:["Anthropic Engineering","https://www.anthropic.com/engineering/multi-agent-research-system"]},
+{t:"GNoME: descubrimiento de materiales",y:2023,layer:13,d:"Google DeepMind predijo 2,2 millones de cristales nuevos, de los cuales unos 380.000 son estables.",s:["Nature 2023","https://www.nature.com/articles/s41586-023-06735-9"]},
+{t:"Horizonte temporal de los agentes (METR)",y:2025,layer:11,d:"METR mide que la duración de las tareas que los agentes completan con 50% de éxito se ha duplicado aproximadamente cada 7 meses durante varios años.",s:["METR","https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"]}
+];
+
+/* ======================= SKILLS ======================= */
+const SKILLS = [
+["Matemáticas","Álgebra lineal y cálculo matricial","Experto","Derivar gradientes de atención y LayerNorm a mano",4],
+["Matemáticas","Probabilidad y teoría de la información","Experto","Derivar DPO desde RLHF con KL",8],
+["Matemáticas","Optimización estocástica","Avanzado","Implementar AdamW y Muon y explicar su dinámica",4],
+["Programación","Python avanzado y asyncio","Experto","Agente concurrente con herramientas asíncronas",11],
+["Programación","NumPy, pandas, Polars","Avanzado","Pipeline de análisis de evals sobre millones de filas",3],
+["Programación","PyTorch interno (autograd, módulos, distribución)","Experto","Transformer + FSDP desde cero",3],
+["Programación","JAX","Intermedio","Reimplementar un MLP con jit, vmap y sharding",3],
+["Sistemas","CUDA y Triton","Avanzado","Kernel de atención por bloques más rápido que el ingenuo",2],
+["Sistemas","Paralelismo distribuido (DP, TP, PP, CP, EP)","Avanzado","Plan de paralelismo justificado para un MoE grande",1],
+["Sistemas","Profiling y MFU","Avanzado","Informe con trazas de Nsight y MFU medido",0],
+["Modelado","Arquitectura transformer y variantes","Experto","Ablaciones de GQA, MLA, MoE, RoPE en modelo propio",6],
+["Modelado","Tokenización y datos","Avanzado","Tokenizador y pipeline de filtrado propios",7],
+["Modelado","Leyes de escala","Avanzado","Ajustar y predecir pérdida con 5 tamaños",7],
+["Alineamiento","SFT, DPO, GRPO, RLVR","Experto","Mejora medible por RL en un benchmark verificable",8],
+["Alineamiento","Reward modeling y reward hacking","Avanzado","Catálogo de hacks encontrados y mitigaciones",8],
+["Razonamiento","Cómputo en test y verificadores","Avanzado","Curva precisión vs. tokens con best-of-N y PRM",9],
+["Inferencia","Serving, cuantización, especulativa","Avanzado","Benchmark de 3 motores con SLOs",10],
+["Agentes","Diseño de harness y context engineering","Experto","Agente de código que resuelve issues reales",11],
+["Agentes","MCP, Agent Skills, A2A","Avanzado","Servidor MCP y skill publicados",11],
+["Agentes","Evaluación de agentes","Experto","Suite de evals con jueces y tests deterministas",11],
+["Multiagente","Topologías y coordinación","Avanzado","Comparativa agente único vs. orquestador",12],
+["Seguridad","Prompt injection y sandboxing","Avanzado","Red-team de tu propio agente",11],
+["Seguridad","Interpretabilidad (SAEs, circuitos)","Intermedio","Features interpretadas en tu modelo",13],
+["Investigación","Leer, reproducir y escribir papers","Experto","Reproducción pública + paper original",13]
+];
+
+/* ======================= FUENTES ======================= */
+const SOURCES = [
+{t:"Papers (diario)",items:[["arXiv cs.CL — nuevos","https://arxiv.org/list/cs.CL/new","Lenguaje natural","diario"],["arXiv cs.LG — nuevos","https://arxiv.org/list/cs.LG/new","Machine learning","diario"],["arXiv cs.AI — nuevos","https://arxiv.org/list/cs.AI/new","IA general","diario"],["arXiv cs.MA — nuevos","https://arxiv.org/list/cs.MA/new","Sistemas multiagente","diario"],["arXiv cs.AR — nuevos","https://arxiv.org/list/cs.AR/new","Arquitectura de hardware","semanal"],["Hugging Face Daily Papers","https://huggingface.co/papers","Selección comunitaria con votos","diario"],["OpenReview (ICLR, NeurIPS)","https://openreview.net/","Revisiones públicas de conferencias","por conferencia"]]},
+{t:"Código (semanal)",items:[["GitHub Trending — Python","https://github.com/trending/python?since=weekly","Repos en auge","semanal"],["Hugging Face Models (tendencia)","https://huggingface.co/models?sort=trending","Modelos abiertos nuevos","semanal"],["Releases de vLLM","https://github.com/vllm-project/vllm/releases","Soporte de nuevas arquitecturas","semanal"],["Releases de Transformers","https://github.com/huggingface/transformers/releases","Arquitecturas que llegan al ecosistema","semanal"]]},
+{t:"Medición del progreso",items:[["Epoch AI — datos de modelos y cómputo","https://epoch.ai/data","Tendencias de cómputo, datos y coste","mensual"],["LMArena","https://lmarena.ai/","Preferencias humanas por pares","semanal"],["Artificial Analysis","https://artificialanalysis.ai/","Calidad, velocidad y precio por API","semanal"],["SWE-bench","https://www.swebench.com/","Agentes de código","mensual"],["METR","https://metr.org/","Horizonte temporal de agentes y evals de riesgo","mensual"],["ARC Prize","https://arcprize.org/","Razonamiento abstracto","mensual"],["Stanford AI Index","https://hai.stanford.edu/ai-index","Informe anual del estado de la IA","anual"]]},
+{t:"Blogs de laboratorios",items:[["Anthropic Engineering","https://www.anthropic.com/engineering","Agentes, harness, evals","semanal"],["Transformer Circuits","https://transformer-circuits.pub/","Interpretabilidad","mensual"],["OpenAI Research","https://openai.com/research/","Investigación de OpenAI","semanal"],["Google DeepMind Blog","https://deepmind.google/discover/blog/","Investigación de DeepMind","semanal"],["Meta AI Blog","https://ai.meta.com/blog/","Llama y FAIR","semanal"],["Qwen Blog","https://qwenlm.github.io/","Lanzamientos Qwen","por lanzamiento"],["Thinking Machines — Connectionism","https://thinkingmachines.ai/blog/","Investigación abierta","mensual"]]},
+{t:"Blogs y newsletters de investigadores",items:[["Lil'Log (Lilian Weng)","https://lilianweng.github.io/","Síntesis técnicas profundas","mensual"],["Karpathy blog","https://karpathy.github.io/","Ensayos y tutoriales","ocasional"],["Interconnects (Nathan Lambert)","https://www.interconnects.ai/","Post-entrenamiento y modelos abiertos","semanal"],["Ahead of AI (Sebastian Raschka)","https://magazine.sebastianraschka.com/","Arquitecturas y papers","quincenal"],["Import AI (Jack Clark)","https://jack-clark.net/","Política y research","semanal"],["SemiAnalysis","https://semianalysis.com/","Hardware y centros de datos","semanal"],["The Batch (DeepLearning.AI)","https://www.deeplearning.ai/the-batch/","Resumen semanal","semanal"]]},
+{t:"Vídeo y cursos",items:[["Andrej Karpathy (YouTube)","https://www.youtube.com/@AndrejKarpathy","Zero to Hero, Deep Dive into LLMs","ocasional"],["Stanford Online (CS336, CS224N, CS25)","https://www.youtube.com/@stanfordonline","Cursos completos","por curso"],["GPU MODE","https://www.youtube.com/@GPUMODE","Kernels y sistemas","semanal"],["Yannic Kilcher","https://www.youtube.com/@YannicKilcher","Lectura de papers","semanal"],["Umar Jamil","https://www.youtube.com/@umarjamilai","Implementaciones desde cero","mensual"],["3Blue1Brown","https://www.youtube.com/@3blue1brown","Intuición matemática","ocasional"],["Dwarkesh Podcast","https://www.youtube.com/@DwarkeshPatel","Entrevistas largas con investigadores","semanal"],["Machine Learning Street Talk","https://www.youtube.com/@MachineLearningStreetTalk","Debates técnicos","semanal"],["Berkeley LLM Agents (MOOC)","https://llmagents-learning.org/","Curso de agentes","por curso"]]},
+{t:"Libros y referencias permanentes",items:[["Understanding Deep Learning","https://udlbook.github.io/udlbook/","Prince, gratuito","base"],["Dive into Deep Learning","https://d2l.ai/","Con código","base"],["Build a LLM From Scratch (repo)","https://github.com/rasbt/LLMs-from-scratch","Raschka","base"],["How to Scale Your Model","https://jax-ml.github.io/scaling-book/","Google DeepMind","base"],["Ultra-Scale Playbook","https://huggingface.co/spaces/nanotron/ultrascale-playbook","Hugging Face","base"],["RLHF Book","https://rlhfbook.com/","Nathan Lambert","base"],["Reinforcement Learning: An Introduction","http://incompleteideas.net/book/the-book-2nd.html","Sutton y Barto","base"]]}
+];
+
+/* ======================= RENDER ======================= */
+const $ = s => document.querySelector(s);
+function paperLink(p){ const [id,title,y,unv]=p; const href = unv?SRCH(title):AX(id); return `<div class="paper"><span class="y">${y}</span><a href="${href}" target="_blank" rel="noopener">${esc(title)}</a>${unv?' <span class="pill mut">buscar</span>':''}</div>`; }
+
+function renderKpis(){
+  const nP = new Set(LAYERS.flatMap(l=>l.papers.filter(p=>!p[3]).map(p=>p[0]))).size;
+  const nR = new Set(LAYERS.flatMap(l=>l.repos.map(r=>r[0]))).size;
+  const k=[[LAYERS.length,"capas"],[nP,"papers verificados"],[nR,"repositorios"],[LABS.length,"laboratorios"],[ALGS.length,"algoritmos"],[PEOPLE.length,"fichas de científicos"]];
+  $("#kpis").innerHTML = k.map(([b,s])=>`<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join("");
+}
+function renderStack(){
+  $("#stack").innerHTML = LAYERS.map(l=>`<button class="band" style="--hue:${l.hue}" data-n="${l.n}" aria-pressed="false"><span class="n">L${l.n}</span><span class="t">${esc(l.name)}<span class="s">${esc(l.short)}</span></span></button>`).join("");
+  $("#stack").addEventListener("click",e=>{const b=e.target.closest(".band"); if(b) selectLayer(+b.dataset.n, true);});
+}
+function selectLayer(n, scroll){
+  const l = LAYERS[n];
+  document.querySelectorAll(".band").forEach(b=>b.setAttribute("aria-pressed", b.dataset.n==n));
+  try{localStorage.setItem("atlas-layer",n)}catch(e){}
+  const below = n>0?LAYERS[n-1].name:"—", above = n<LAYERS.length-1?LAYERS[n+1].name:"—";
+  $("#detail").style.borderTop = `4px solid ${l.hue}`;
+  $("#detail").innerHTML = `
+   <div class="eyebrow">Capa L${l.n} · depende de: ${esc(below)} · sostiene: ${esc(above)}</div>
+   <h3>${esc(l.name)}</h3><p class="lead">${esc(l.lead)}</p>
+   <div class="block"><h4>Mecanismo</h4><div class="mech">${esc(l.mech)}</div></div>
+   <div class="cols">
+    <div class="block"><h4>Conceptos que debes dominar</h4><ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>
+    <div class="block"><h4>Papers fundamentales</h4>${l.papers.map(paperLink).join("")}
+      <h4>Repositorios oficiales</h4><div class="chips">${l.repos.map(([r,t])=>`<a class="chip" href="${GH(r)}" target="_blank" rel="noopener">${esc(t)}</a>`).join("")}</div>
+      <h4>Lecturas y vídeos</h4><ul>${l.reading.map(([t,u])=>`<li><a href="${u}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join("")}</ul>
+      <h4>Skills</h4><div class="chips">${l.skills.map(s=>`<span class="chip">${esc(s)}</span>`).join("")}</div>
+    </div>
+   </div>
+   <div class="cols">
+    <div class="block"><h4>Examen doctoral</h4>${l.exam.map(q=>`<div class="qa">${esc(q)}</div>`).join("")}</div>
+    <div class="block"><h4>Proyecto de la capa</h4><p>${esc(l.project)}</p>
+      <button class="btn ghost" type="button" id="ask-layer">Preguntar al tutor sobre esta capa</button></div>
+   </div>`;
+  $("#ask-layer").onclick=()=>{ $("#t-layer").value=n; $("#t-mode").value="examen"; $("#t-q").value=`Hazme un examen de 5 preguntas sobre ${l.name}, de menor a mayor dificultad, con soluciones detalladas al final.`; location.hash="tutor"; };
+  if(scroll && window.innerWidth<900) $("#detail").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function renderTimeline(){
+  $("#timeline").innerHTML = ERAS.map(([name,span,evs])=>`<div class="era"><h3>${esc(name)} <small>${span}</small></h3><ul class="tl">${evs.map(([y,b,s,L])=>`<li style="--hue:${LAYERS[L].hue}"><span class="yr">${y}</span><span class="ev"><b>${esc(b)}</b> <span>· ${esc(s)} · L${L}</span></span></li>`).join("")}</ul></div>`).join("");
+}
+let done = {}; try{done=JSON.parse(localStorage.getItem("atlas-done")||"{}")}catch(e){}
+function renderCurriculum(){
+  $("#curriculum").innerHTML = PHASES.map((p,i)=>`<details class="phase" ${i===0?"open":""}><summary><span class="ph-n">F${i}</span><span class="ph-t">${esc(p.t)}<small>${p.w} · capa principal L${p.layer} ${esc(LAYERS[p.layer].name)}</small></span><span class="bar"><i id="pb-${i}"></i></span></summary>
+   <div class="ph-body"><div class="block"><h4>Tareas</h4>${p.tasks.map((t,j)=>`<label class="task"><input type="checkbox" id="t-${i}-${j}" data-k="${i}-${j}" ${done[i+"-"+j]?"checked":""}><span>${esc(t)}</span></label>`).join("")}</div>
+   <div class="block"><h4>Lecturas</h4><ul>${p.read.map(r=>`<li>${esc(r)}</li>`).join("")}</ul><h4>Entregable</h4><p>${esc(p.deliv)}</p></div></div></details>`).join("");
+  $("#curriculum").addEventListener("change",e=>{const k=e.target.dataset.k; if(!k)return; done[k]=e.target.checked; try{localStorage.setItem("atlas-done",JSON.stringify(done))}catch(_){} updateProgress();});
+  updateProgress();
+}
+function updateProgress(){
+  let tot=0,ok=0;
+  PHASES.forEach((p,i)=>{let d=0;p.tasks.forEach((_,j)=>{if(done[i+"-"+j])d++});tot+=p.tasks.length;ok+=d;const el=$("#pb-"+i);if(el)el.style.width=(100*d/p.tasks.length)+"%";});
+  const pct=Math.round(100*ok/tot); $("#overall-bar").style.width=pct+"%"; $("#overall-txt").textContent=`${pct}% · ${ok}/${tot} tareas`;
+}
+function renderAlgs(){
+  const cats=[...new Set(ALGS.map(a=>a[1]))]; $("#alg-cat").innerHTML+=cats.map(c=>`<option>${esc(c)}</option>`).join("");
+  const draw=()=>{const q=$("#alg-q").value.toLowerCase(),c=$("#alg-cat").value;
+    $("#alg-table tbody").innerHTML = ALGS.filter(a=>(!c||a[1]===c)&&(!q||a.join(" ").toLowerCase().includes(q))).map(a=>{
+      const id=a[4].replace("*",""); const src = id==="—"?"—":`<a href="${AX(id)}" target="_blank" rel="noopener" class="mono">${esc(a[4])}</a>`;
+      return `<tr><td><b>${esc(a[0])}</b></td><td><span class="chip">${esc(a[1])}</span></td><td>${esc(a[2])}</td><td>${esc(a[3])}</td><td>${src}</td><td>${esc(a[5])}</td></tr>`}).join("");};
+  $("#alg-q").oninput=draw; $("#alg-cat").onchange=draw; draw();
+}
+function renderModels(){
+  const sym={y:'<span class="y">●</span>',n:'<span class="n">○</span>',p:'<span class="p">◐</span>',u:'<span class="u">?</span>'};
+  $("#model-table").innerHTML = `<thead><tr><th>Familia</th>${FEATS.map(f=>`<th>${f}</th>`).join("")}</tr></thead><tbody>${MODELS.map(([m,id,v])=>`<tr><td>${id?`<a href="${AX(id)}" target="_blank" rel="noopener">${esc(m)}</a>`:esc(m)}</td>${v.map(x=>`<td class="c">${sym[x]}</td>`).join("")}</tr>`).join("")}</tbody>`;
+}
+function linkChips(ls){return ls.map(([t,u])=>`<a class="chip" href="${u}" target="_blank" rel="noopener">${esc(t)}</a>`).join("")}
+function renderLabs(){
+  const draw=()=>{const q=$("#lab-q").value.toLowerCase(),o=$("#lab-open").value;
+   $("#labs").innerHTML = LABS.filter(l=>(!o||l.o===o)&&(!q||(l.n+l.m+l.a).toLowerCase().includes(q))).map(l=>`<div class="card"><h3>${esc(l.n)} <span class="pill ${l.o==="abierto"?"ok":"mut"}">${l.o==="abierto"?"pesos abiertos":"principalmente cerrado"}</span></h3><div class="role">${esc(l.m)}</div><p>${esc(l.a)}</p><div class="links">${linkChips(l.l)}</div></div>`).join("");};
+  $("#lab-q").oninput=draw; $("#lab-open").onchange=draw; draw();
+}
+function renderPeople(){
+  $("#people").innerHTML = PEOPLE.map(p=>`<div class="card"><h3>${esc(p.n)} ${p.must?'<span class="pill ok">lectura obligatoria</span>':''}</h3><div class="role">${esc(p.r)}</div><p>${esc(p.c)}</p><div class="links">${linkChips(p.l)}</div></div>`).join("");
+}
+function renderTools(){
+  $("#tools").innerHTML = TOOLS.map(g=>`<h3 style="margin:22px 0 10px;font-size:1.15rem">${esc(g.t)}</h3><div class="tbl-wrap"><table><thead><tr>${g.cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${g.rows.map(r=>`<tr>${r.map((c,i)=>`<td>${i===0?`<b>${esc(c)}</b>`:esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`).join("");
+}
+function renderCases(){
+  $("#cases").innerHTML = CASES.map(c=>`<div class="card" style="border-top:3px solid ${LAYERS[c.layer].hue}"><div class="role mono">${c.y} · L${c.layer} ${esc(LAYERS[c.layer].name)}</div><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><div class="links"><a class="chip" href="${c.s[1]}" target="_blank" rel="noopener">Fuente: ${esc(c.s[0])}</a></div></div>`).join("");
+}
+function renderSkills(){
+  const lv={Experto:"ok",Avanzado:"warn",Intermedio:"mut"};
+  $("#skills-table tbody").innerHTML = SKILLS.map(s=>`<tr><td>${esc(s[0])}</td><td><b>${esc(s[1])}</b></td><td><span class="pill ${lv[s[2]]}">${s[2]}</span></td><td>${esc(s[3])}</td><td class="mono">L${s[4]}</td></tr>`).join("");
+}
+function renderSources(){
+  $("#sources").innerHTML = SOURCES.map(g=>`<div class="src-group"><h3>${esc(g.t)}</h3><div class="src-list">${g.items.map(([t,u,d,c])=>`<a class="src" href="${u}" target="_blank" rel="noopener"><b>${esc(t)}</b><span>${esc(d)}</span> <code>${esc(c)}</code></a>`).join("")}</div></div>`).join("");
+}
+
+/* ======================= TUTOR ======================= */
+function initTutor(){
+  $("#t-layer").innerHTML = `<option value="">Sin capa concreta</option>` + LAYERS.map(l=>`<option value="${l.n}">L${l.n} · ${esc(l.name)}</option>`).join("");
+  let ctrl=null, sample=null;
+  const status=$("#t-status"), out=$("#t-out"), go=$("#t-go"), stop=$("#t-stop");
+  const modes={explicar:"Explica a nivel doctoral, con intuición, formalismo matemático, implementación en PyTorch cuando aplique, y conexiones con las capas adyacentes de la pila.",examen:"Genera un examen doctoral riguroso. Preguntas numeradas de menor a mayor dificultad; al final, soluciones completas con derivaciones.",comparar:"Compara con una tabla en texto plano y criterios técnicos explícitos (rendimiento, coste, madurez, casos de uso, limitaciones). Termina con una recomendación según escenario.",paper:"Analiza el paper: problema, idea central, mecanismo, resultados, en qué capa de la pila (L0-L13) encaja, qué técnica anterior mejora o sustituye, limitaciones y cómo reproducirlo.",codigo:"Propón un ejercicio de implementación desde cero en Python/PyTorch, con enunciado, esqueleto de código, tests y la solución comentada al final.",plan:"Crea un plan de estudio semanal personalizado con lecturas, implementaciones y entregables, alineado con la pila de 14 capas."};
+  claude.use && claude.use("sample").then(s=>{sample=s; if(!s){status.textContent="El tutor no está disponible en esta vista (por ejemplo, con enlace público). Usa los enlaces del atlas o abre la página en claude.ai."; go.disabled=true;}}).catch(()=>{go.disabled=true;status.textContent="El tutor no está disponible en esta vista.";});
+  $("#tutor-form").addEventListener("submit", async e=>{
+    e.preventDefault(); if(!sample) return;
+    const mode=$("#t-mode").value, ln=$("#t-layer").value, q=$("#t-q").value.trim(); if(!q) return;
+    let ctx=""; if(ln!==""){const l=LAYERS[+ln]; ctx=`\n\nContexto de la capa L${l.n} (${l.name}): ${l.lead}\nConceptos: ${l.concepts.join("; ")}`;}
+    const prompt=`Eres un tutor de arquitectura de IA de nivel doctoral dentro del "Atlas de Arquitectura Agéntica", una pila de 14 capas: ${LAYERS.map(l=>"L"+l.n+" "+l.name).join(", ")}. Responde en español, en texto plano sin markdown pesado, con rigor técnico. Si algo es posterior a tu fecha de corte o no estás seguro, dilo explícitamente y sugiere verificar en arXiv o en la fuente oficial. Nunca inventes identificadores de arXiv.\n\nTarea: ${modes[mode]}${ctx}\n\nEntrada del estudiante:\n${q}`;
+    ctrl=new AbortController(); go.disabled=true; stop.disabled=false; out.textContent="Pensando…"; status.textContent="Generando respuesta…";
+    try{
+      const r=await sample(prompt,{signal:ctrl.signal,modelTier:"complex",cache:false,onText:({text})=>{out.textContent=text;}});
+      out.textContent=r.text; status.textContent=r.truncated?"Respuesta truncada por longitud. Pide la continuación.":"Listo.";
+    }catch(err){
+      if(err&&err.text) out.textContent=err.text;
+      const c=err&&err.code;
+      status.textContent = c==="not_granted"?"Permiso denegado: el tutor queda desactivado en esta carga de página.":c==="rate_limited"?"Demasiadas peticiones. Espera un momento antes de volver a preguntar.":(ctrl.signal.aborted?"Detenido.":"No se pudo obtener respuesta. Inténtalo de nuevo más tarde.");
+      if(c==="not_granted") go.disabled=true;
+    }finally{ if(!(go.disabled&&status.textContent.startsWith("Permiso"))) go.disabled=false; stop.disabled=true; }
+  });
+  stop.onclick=()=>ctrl&&ctrl.abort();
+}
+
+/* ======================= ROUTER ======================= */
+const VIEWS=["pila","cronologia","curriculo","algoritmos","modelos","labs","personas","herramientas","casos","skills","fuentes","tutor"];
+function route(){
+  const h=(location.hash||"#pila").slice(1); const v=VIEWS.includes(h)?h:"pila";
+  VIEWS.forEach(x=>{$("#v-"+x).hidden = x!==v;});
+  document.querySelectorAll("#tabs a").forEach(a=>a.setAttribute("aria-current", a.getAttribute("href")==="#"+v?"page":"false"));
+  const cur=document.querySelector('#tabs a[aria-current="page"]'); if(cur) cur.scrollIntoView({block:"nearest",inline:"nearest"});
+}
+window.addEventListener("hashchange",()=>{route();window.scrollTo(0,0);});
+
+renderKpis(); renderStack();
+let start=6; try{const s=localStorage.getItem("atlas-layer"); if(s!==null&&LAYERS[+s]) start=+s;}catch(e){}
+selectLayer(start,false);
+renderTimeline(); renderCurriculum(); renderAlgs(); renderModels(); renderLabs(); renderPeople(); renderTools(); renderCases(); renderSkills(); renderSources();
+route();
+addEventListener("message",e=>{if(e.source!==window.parent)return;const d=e.data||{};if(d.atlas!=="ir")return;
+  if(d.vista&&VIEWS.includes(d.vista))location.hash="#"+d.vista;if(d.capa!=null&&LAYERS[+d.capa]){location.hash="#pila";selectLayer(+d.capa,true);}});
+try{window.parent!==window&&window.parent.postMessage({atlas:"indice",capas:LAYERS.map(l=>({n:l.n,name:l.name,short:l.short})),vistas:VIEWS},"*");}catch(e){}
+if(window.claude && window.claude.use) initTutor(); else { $("#t-go").disabled=true; $("#t-status").textContent="El tutor solo funciona dentro de claude.ai."; $("#t-layer").innerHTML=LAYERS.map(l=>`<option>L${l.n} · ${esc(l.name)}</option>`).join(""); }
+</script>
+
+</body></html>

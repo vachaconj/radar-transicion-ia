@@ -3,9 +3,10 @@ const XDOM=[
   {k:"pulso",n:"1",t:"Pulso",c:"--signal",q:"¿Cómo va la transición a la IA agéntica hoy?",d:"Índice ITA, radar de 45 indicadores oficiales, historia, sectores y exposición de tu ocupación.",tabs:["inicio","radar"]},
   {k:"consultoria",n:"2",t:"Consultoría",c:"--experiencia",q:"¿Qué hacer en cada país, sector y organización?",d:"Soberanía IA (instrumento ESIA), bitácora de casos de los 19 sectores y biblioteca de fuentes oficiales verificadas.",tabs:["soberania","casos","biblioteca"]},
   {k:"framework",n:"3",t:"Framework",c:"--agentes",q:"¿Cómo se diseña y opera una organización con agentes?",d:"AOF al estilo TM Forum: procesos, datos, aplicaciones, arquitectura, niveles de autonomía y KPIs.",tabs:["aof"]},
-  {k:"ecosistema",n:"4",t:"Ecosistema",c:"--herramientas",q:"¿Quién mueve la frontera y con qué riesgos?",d:"Grafo vivo de tecnologías y repos, personas clave, riesgos ARCS y el pronóstico AI 2027 contrastado.",tabs:["mando","personas","arcs","futuro"]}];
-const XTAB={inicio:"Observatorio",radar:"Radar",soberania:"Soberanía IA",casos:"Casos por sector",biblioteca:"Biblioteca",aof:"Framework AOF",mando:"Centro de Mando",personas:"Personas",arcs:"Riesgos ARCS",futuro:"Pronóstico 2027"};
-const XORD=XDOM.flatMap(d=>d.tabs);
+  {k:"ecosistema",n:"4",t:"Ecosistema",c:"--herramientas",q:"¿Quién mueve la frontera y con qué riesgos?",d:"Grafo vivo de tecnologías y repos, personas clave, riesgos ARCS y el pronóstico AI 2027 contrastado.",tabs:["mando","personas","arcs","futuro"]},
+  {k:"atlas",n:"5",t:"Atlas",c:"--memoria",q:"¿Cómo se construye un sistema agéntico, del transistor al enjambre?",d:"Atlas de arquitectura agéntica: pila de 14 capas (L0–L13), cronología, currículo doctoral de 52 semanas, algoritmos, modelos, laboratorios, científicos, herramientas, skills, fuentes y tutor IA.",tabs:["atlas"]}];
+const XTAB={inicio:"Observatorio",radar:"Radar",soberania:"Soberanía IA",casos:"Casos por sector",biblioteca:"Biblioteca",aof:"Framework AOF",mando:"Centro de Mando",personas:"Personas",arcs:"Riesgos ARCS",futuro:"Pronóstico 2027",atlas:"Atlas agéntico"};
+const XORD=XDOM.flatMap(d=>d.tabs);const XATLAS={capas:[]};
 const xdomDe=t=>XDOM.find(d=>d.tabs.includes(t))||XDOM[0];
 const xnorm=s=>String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 const xnf=(v,d=1)=>v==null||isNaN(v)?"—":Number(v).toFixed(d).replace(".",",");
@@ -251,6 +252,7 @@ function experiencia(D){
     mando:{q:"¿Qué se mueve hoy en el ecosistema técnico de la IA agéntica?",r:"El grafo une framework, inventario y GitHub (ahora también en 3D). Debajo: anillos de tecnologías, modelos de frontera, noticias oficiales, papers, modelos abiertos y repositorios.",n:[[D.kpis?.nodos||0,"nodos"],[D.kpis?.repos||0,"repos"],[fmt(D.kpis?.estrellas||0),"estrellas"],[D.kpis?.senales||0,"señales 72 h"]]},
     personas:{q:"¿Quién decide el rumbo de la IA y cómo se conectan entre sí?",r:"Directorio de personas clave con trayectoria, aportes, postura y actividad reciente; la genealogía muestra el flujo de talento entre laboratorios.",n:[[(D.personas||[]).length,"personas"],[new Set((D.personas||[]).map(p=>p.org)).size,"organizaciones"],[(D.voces||[]).length,"voces recientes"]]},
     arcs:{q:"¿Qué riesgos de alineamiento, contención y soberanía importan, y cuánto?",r:"Cada riesgo tiene severidad, probabilidad, tendencia, marcos que lo tratan, actores y fuente. Empieza por la matriz y baja a la ficha.",n:[[(D.arcs||[]).length,"riesgos"],[Object.keys(D.arcs_cats||{}).length||4,"categorías"],[(D.arcs||[]).filter(a=>a.tendencia==="sube").length,"al alza"]]},
+    atlas:{q:"¿Cómo se construye un sistema agéntico, del transistor al enjambre de agentes?",r:"Catorce capas que dependen unas de otras: silicio, sistemas, kernels, frameworks, aprendizaje, redes profundas, transformer, pre-entrenamiento, post-entrenamiento, razonamiento, inferencia, agentes, multiagente y auto-mejora. Cada capa trae conceptos, mecanismo, papers verificados en arXiv, repositorios, preguntas de examen y un proyecto. Usa las pestañas del atlas para cambiar de vista.",n:[[14,"capas"],[12,"vistas"],[87,"papers verificados"],[52,"semanas de currículo"]]},
     futuro:{q:"¿Se está cumpliendo el escenario AI 2027?",r:"Cada hito del pronóstico de ai-2027.com contrastado con lo que ocurrió: cumplido, parcial, adelantado, atrasado o pendiente.",n:[[h27.length||"—","hitos"]]}};
   const panes={};document.querySelectorAll(".pane").forEach(p=>panes[p.dataset.pane]=p);
   Object.entries(LEDE).forEach(([t,L])=>{const p=panes[t];if(!p)return;const d=xdomDe(t),i=d.tabs.indexOf(t);
@@ -279,7 +281,7 @@ function experiencia(D){
   function xsync(t){const d=xdomDe(t);document.body.dataset.tab=t;XLS.set("x_last_"+d.k,t);
     bar.querySelectorAll(".xdom").forEach(b=>b.setAttribute("aria-current",b.dataset.d===d.k));
     $("#xsubs").style.setProperty("--c",`var(${d.c})`);$("#xsubs").innerHTML=d.tabs.map((x,i)=>`<button class="xsub" data-go="${x}" aria-current="${x===t?"page":"false"}"><span class="xn">${d.n}.${i+1}</span>${esc(XTAB[x])}</button>`).join("");
-    cur=null;indice(t);miga(t);if(t==="inicio")portada();if(t==="radar")r1();if(t==="mando")g01();document.title=`${XTAB[t]} · ADN Radar`;}
+    cur=null;indice(t);miga(t);if(t==="inicio")portada();if(t==="radar")r1();if(t==="mando")g01();if(t==="atlas"){const f=$("#atlasfr");if(f&&!f.src)f.src=f.dataset.src;}document.title=`${XTAB[t]} · ADN Radar`;}
   const _tab=tab;tab=function(t,sub){if(!XTAB[t])t="inicio";if(zoomed)unzoom();_tab(t,sub);xsync(t);};
   // ---- portada
   let r3=null,pinit=false;
@@ -373,6 +375,9 @@ function experiencia(D){
     bib.forEach(b=>add("Fuentes","§","--gobierno",b.titulo,`${b.emisor} · ${NP[b.ambito]||b.ambito} · ${b.tipo}`,()=>window.BIBsel&&window.BIBsel(b.id)));
     (D.personas||[]).forEach(p=>add("Personas","☺","--modelos",p.nombre,`${p.rol||""} · ${p.org||""}`,()=>window.PERsel&&window.PERsel(p.id)));
     (D.arcs||[]).forEach(a=>add("Riesgos ARCS","△","--agentes",a.nombre,`${a.cat_nombre||a.cat} · ${a.sub||""}`,()=>window.ARCSsel&&window.ARCSsel(a.id)));
+    const AV={pila:"Pila L0–L13",cronologia:"Cronología 1943–2026",curriculo:"Currículo doctoral",algoritmos:"Inventario de algoritmos",modelos:"Matriz de modelos",labs:"Laboratorios",personas:"Científicos",herramientas:"Herramientas",casos:"Casos de éxito",skills:"Mapa de skills",fuentes:"Radar de fuentes",tutor:"Tutor IA"};
+    Object.entries(AV).forEach(([v,l])=>add("Atlas","⌬","--memoria","Atlas · "+l,"Atlas de arquitectura agéntica",()=>atlasIr({vista:v})));
+    (XATLAS.capas||[]).forEach(c=>add("Atlas","⌬","--memoria",`L${c.n} · ${c.name}`,"Atlas · "+(c.short||""),()=>atlasIr({capa:c.n})));
     (D.nodos||[]).forEach(n=>add("Grafo","◌","--herramientas",n.nombre,`${n.tipo} · ${(D.grupos||{})[n.grupo]||n.grupo}`,()=>window.ADNfocus&&window.ADNfocus(n.id)));
     return X;}
   const hl=(s,q)=>{if(!q)return esc(s);const t=xnorm(s),k=t.indexOf(q.split(" ")[0]);return k<0?esc(s):esc(s.slice(0,k))+"<mark>"+esc(s.slice(k,k+q.split(" ")[0].length))+"</mark>"+esc(s.slice(k+q.split(" ")[0].length));};
@@ -389,6 +394,18 @@ function experiencia(D){
   $("#xpq").addEventListener("input",buscar);
   $("#xpq").addEventListener("keydown",e=>{if(e.key==="ArrowDown"){e.preventDefault();ix=Math.min(res.length-1,ix+1);marcar();}else if(e.key==="ArrowUp"){e.preventDefault();ix=Math.max(0,ix-1);marcar();}else if(e.key==="Enter"){e.preventDefault();abrir(ix);}});
   pal.addEventListener("click",e=>{if(e.target===pal)cerrarPal();});$("#xsearch").onclick=abrirPal;
+  // ---- atlas: navegación, índice y puente del tutor (capacidad sample de esta página)
+  function atlasIr(m){tab("atlas");const f=$("#atlasfr");if(!f)return;if(!f.src)f.src=f.dataset.src;const go=()=>f.contentWindow&&f.contentWindow.postMessage(Object.assign({atlas:"ir"},m),"*");
+    if(f.dataset.listo)setTimeout(go,60);else f.addEventListener("load",()=>setTimeout(go,200),{once:true});}
+  const ACT={};
+  addEventListener("message",async e=>{const f=$("#atlasfr");if(!f||e.source!==f.contentWindow)return;const d=e.data||{},rep=m=>f.contentWindow.postMessage(Object.assign({id:d.id},m),"*");
+    if(d.atlas==="indice"){XATLAS.capas=d.capas||[];f.dataset.listo=1;IDX=null;return;}
+    const S=async()=>{try{return window.claude&&window.claude.use?await window.claude.use("sample"):null;}catch(err){return null;}};
+    if(d.atlas==="has"){rep({t:"has",ok:!!(await S())});}
+    else if(d.atlas==="abort"){ACT[d.id]&&ACT[d.id].abort();}
+    else if(d.atlas==="sample"){const s=await S();if(!s){rep({t:"err",code:"unavailable"});return;}const ac=new AbortController();ACT[d.id]=ac;
+      try{const r=await s(String(d.input||"").slice(0,20000),{signal:ac.signal,modelTier:d.modelTier==="complex"?"complex":"default",cache:false,onText:({text})=>rep({t:"text",text})});rep({t:"done",text:r.text,truncated:r.truncated});}
+      catch(err){rep({t:"err",code:err&&err.code,message:err&&err.message,text:err&&err.text});}finally{delete ACT[d.id];}}});
   // ---- recorrido guiado
   const PASOS=[
     {t:"inicio",s:"#x3dsec",h:"El Observatorio en 3D",p:"Cada columna es un indicador oficial (Epoch AI, FRED, OCDE, Banco Mundial…). Cuanto más alta y más cerca del centro, más acelera. El color es la capa: azul IA, ámbar Economía, verde Civilización. Arrastra para girar y toca una columna."},

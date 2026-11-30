@@ -65,6 +65,9 @@ def main():
 
     html = documento(cuerpo)  # archivo autónomo: doble clic, sin servidor
     (AQUI / "ADN_Centro_de_Mando.html").write_text(html, encoding="utf-8")
+    atlas = AQUI / "portal" / "atlas.html"  # sección Atlas (página propia cargada en un iframe)
+    if atlas.exists():
+        shutil.copy2(atlas, AQUI / "atlas.html")
     print("OK ->", AQUI / "ADN_Centro_de_Mando.html")
     if publico:  # sitio estático para GitHub Pages: carga adn_grafo.json y registros_publicos.json por fetch
         sitio = AQUI / "sitio"
@@ -73,6 +76,8 @@ def main():
         shutil.copy2(AQUI / "datos" / "adn_grafo.json", sitio / "adn_grafo.json")
         if reg.exists():
             shutil.copy2(reg, sitio / "registros_publicos.json")
+        if atlas.exists():
+            shutil.copy2(atlas, sitio / "atlas.html")
         (sitio / ".nojekyll").write_text("", encoding="utf-8")
         print("OK sitio ->", sitio)
         return
@@ -83,6 +88,8 @@ def main():
         destino = Path(od) / "IA-Dominio"
         destino.mkdir(exist_ok=True)
         shutil.copy2(AQUI / "ADN_Centro_de_Mando.html", destino / "ADN_Centro_de_Mando.html")
+        if atlas.exists():
+            shutil.copy2(atlas, destino / "atlas.html")
         print("Copia en OneDrive ->", destino / "ADN_Centro_de_Mando.html")
 
 
