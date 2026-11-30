@@ -8,7 +8,7 @@ function radar(D){
   const sci=v=>v>=1e15?v.toExponential(2).replace(".",",").replace("e+"," × 10^"):nf(v);
   const scol=s=>s==null?css("--faint"):s>=70?"#4ee0a0":s>=55?"#9be7c4":s>=45?"#8a97a8":s>=30?"#ffb98a":"#ff7a45";
   const anillo=s=>s==null?"Sin dato reciente":s>=70?"Acelera fuerte":s>=55?"Acelera":s>=45?"Ritmo normal":s>=30?"Frena":"Frena fuerte";
-  const crecTxt=i=>i.crec==null?"—":i.transf==="log"?`${i.crec>=0?"+":""}${nf(i.crec,1)} % en 12 meses`:`${i.crec>=0?"+":""}${nf(i.crec)} ${i.transf==="logit"?"puntos":""} en 12 meses`;
+  const crecTxt=i=>i.crec==null?"—":i.transf==="log"?`${i.crec>=0?"+":""}${nf(i.crec,1)} % en 12 meses`:`${i.crec>=0?"+":""}${nf(i.crec)} ${/%/.test(i.unidad||"")?"pp":"puntos"} en 12 meses`;
   const st={sel:null,capas:new Set(CAPS),soloIdx:false,sector:null,pesos:{...R.pesos}};
   try{const w=JSON.parse(localStorage.getItem("radar_pesos")||"null");if(w&&CAPS.every(k=>typeof w[k]==="number"))st.pesos=w;}catch(e){}
   const md=txt=>{const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/(^|\s)_(.+?)_(?=\s|$)/g,"$1<em>$2</em>");
@@ -166,7 +166,7 @@ function radar(D){
     const pinta=()=>{A=$("#rpa").value;B=$("#rpb").value;try{localStorage.setItem("radar_pais",A);localStorage.setItem("radar_pais_b",B);}catch(e){}
       $("#rpt").innerHTML=`<thead><tr><th>Indicador</th><th>${esc(nom(A))}</th><th>${esc(nom(B))}</th><th>Mundo</th><th>${esc(nom(A))} vs. ${esc(nom(B))}</th><th>Tendencia ${esc(nom(A))}</th></tr></thead><tbody>`+
       Object.entries(P.indicadores).map(([c,m])=>{const a=ult(c,A),b=ult(c,B),w=ult(c,"WLD");const r=a&&b&&b[1]?a[1]/b[1]:null;
-        return `<tr><td>${esc(m.nombre)}<br><small style="color:var(--faint)">${esc(m.unidad)}</small></td><td>${a?`<b>${nf(a[1])}</b> <small style="color:var(--faint)">${a[0]}</small>`:"—"}</td><td>${b?`${nf(b[1])} <small style="color:var(--faint)">${b[0]}</small>`:"—"}</td><td>${w?`${nf(w[1])} <small style="color:var(--faint)">${w[0]}</small>`:"—"}</td>
+        const yr=x=>{const v=new Date().getFullYear()-x>5;return `<small style="color:${v?"var(--warn)":"var(--faint)"}" title="${v?"Dato con más de 5 años: compáralo con cautela":""}">${x}${v?" ⚠":""}</small>`;};return `<tr><td title="${esc(m.def||"")}">${esc(m.nombre)}<br><small style="color:var(--faint)">${esc(m.unidad)}</small>${m.no_mide?`<br><small style="color:var(--warn)">No mide: ${esc(m.no_mide)}</small>`:""}</td><td>${a?`<b>${nf(a[1])}</b> ${yr(a[0])}`:"—"}</td><td>${b?`${nf(b[1])} ${yr(b[0])}`:"—"}</td><td>${w?`${nf(w[1])} ${yr(w[0])}`:"—"}</td>
         <td>${r!=null?`<span class="rd-bar" style="display:block;width:140px"><i style="width:${Math.min(100,100*r)}%;background:${r>=1?"#4ee0a0":r>=.6?"#ffd34d":"#ff7a45"}"></i></span><small>${nf(100*r,0)} % del nivel de ${esc(nom(B))}</small>`:"—"}</td><td>${spark((P.datos[c]?.[A]||[]).map(x=>[x[0]+"-12-31",x[1]]),{w:110,h:24,col:css("--signal"),pad:2})}</td></tr>`;}).join("")+"</tbody>";
       $("#rpn").textContent=`Elige tu país: se recuerda en este navegador. Fuente: ${P.fuente}.`;};
     $("#rpa").onchange=pinta;$("#rpb").onchange=pinta;pinta();}

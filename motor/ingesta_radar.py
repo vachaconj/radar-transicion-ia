@@ -41,50 +41,52 @@ SECTORES = {
     "soberania": ("Soberanía y difusión", "Civilización"),
 }
 FRED = [  # id, serie, nombre, sector, unidad, transf, sentido, nota
-    ("k5", "IPG3344S", "Producción de semiconductores (EE.UU.)", "computo", "índice 2017=100", "log", 1, "Producción industrial, semiconductores y componentes."),
+    ("k5", "IPG3344S", "Producción de semiconductores (EE.UU.)", "computo", "índice 2022=100", "log", 1, "Producción industrial, semiconductores y componentes."),
     ("k6", "PCU33443344", "Precio de semiconductores (PPI EE.UU.)", "computo", "índice", "log", -1, "Si baja, el cómputo se abarata."),
-    ("k7", "IPG2211S", "Generación eléctrica (EE.UU.)", "computo", "índice 2017=100", "log", 1, "La IA tira de la demanda eléctrica."),
+    ("k7", "IPG2211S", "Producción del sector eléctrico: generación, transmisión y distribución (EE.UU.)", "computo", "índice 2022=100", "log", 1, "La IA tira de la demanda eléctrica."),
     ("k8", "APU000072610", "Precio de la electricidad (EE.UU.)", "computo", "USD/kWh", "log", 0, "Contexto: presión de costo energético."),
     ("i1", "A679RC1Q027SBEA", "Inversión en equipos y software de información (EE.UU.)", "inversion", "mil M USD anual", "log", 1, "BEA, inversión fija privada."),
     ("i2", "B985RC1Q027SBEA", "Inversión en software (EE.UU.)", "inversion", "mil M USD anual", "log", 1, "BEA, productos de propiedad intelectual."),
-    ("i3", "Y033RC1Q027SBEA", "Inversión en equipo no residencial (EE.UU.)", "inversion", "mil M USD anual", "log", 1, "Incluye servidores y centros de datos."),
-    ("i5", "NASDAQCOM", "Índice NASDAQ Composite", "inversion", "puntos", "log", 1, "Termómetro del mercado tecnológico. No es recomendación de inversión."),
+    ("i3", "Y033RC1Q027SBEA", "Inversión en equipo no residencial (EE.UU.)", "inversion", "mil M USD anual", "log", 1, "Incluye servidores y equipo informático; los edificios de centros de datos no (están en estructuras)."),
+    ("i5", "NASDAQCOM", "Índice NASDAQ Composite", "inversion", "puntos (cierre)", "log", 0, "Contexto: termómetro del mercado tecnológico; que suba no significa necesariamente que la transición acelere. No es recomendación de inversión."),
     ("a3", "CES5051800001", "Empleo en infraestructura de cómputo y hosting (EE.UU.)", "adopcion", "miles", "log", 1, "Proveedores de cómputo, procesamiento de datos y hosting."),
     ("a4", "PCU518210518210", "Precio del procesamiento de datos y hosting (PPI EE.UU.)", "adopcion", "índice", "log", -1, "Si baja, adoptar cuesta menos."),
     ("t1", "OPHNFB", "Productividad laboral (EE.UU.)", "trabajo", "índice 2017=100", "log", 1, "Producto por hora, sector empresarial no agrícola."),
     ("t2", "GDPC1", "PIB real (EE.UU.)", "trabajo", "mil M USD 2017", "log", 1, "Crecimiento económico agregado."),
     ("t3", "CES6054150001", "Empleo en diseño de sistemas informáticos (EE.UU.)", "trabajo", "miles", "log", 0, "Contexto: primera línea de exposición a agentes de código."),
     ("t4", "USINFO", "Empleo en el sector información (EE.UU.)", "trabajo", "miles", "log", 0, "Contexto: medios, software, telecom, datos."),
-    ("t5", "JTS540099JOL", "Vacantes en servicios profesionales (EE.UU.)", "trabajo", "miles", "log", 0, "Contexto: demanda de trabajo de oficina calificado."),
+    ("t5", "JTS540099JOL", "Vacantes en servicios profesionales y empresariales (EE.UU.)", "trabajo", "miles", "log", 0, "Contexto: JOLTS, sector de servicios profesionales y empresariales."),
     ("t6", "UNRATE", "Tasa de desempleo (EE.UU.)", "trabajo", "%", "dif", 0, "Contexto macro."),
 ]
 OWID = [  # id, slug, entidad, columna(s), nombre, sector, unidad, transf, sentido, nota
-    ("i4", "private-investment-in-artificial-intelligence", "World", "private_investment", "Inversión privada mundial en IA", "inversion", "USD", "log", 1, "Stanford AI Index vía OWID (anual)."),
-    ("i6", "global-investment-in-generative-ai", "World", "generative_ai", "Inversión mundial en IA generativa", "inversion", "USD", "log", 1, "Stanford AI Index vía OWID (anual)."),
-    ("i7", "monthly-spending-data-center-us", "United States", "datacenter_construction_spending_real", "Construcción de centros de datos (EE.UU.)", "inversion", "USD/mes (real)", "log", 1, "Census Bureau vía OWID."),
-    ("i8", "nvidia-quarterly-revenue-segment", "Data centers and AI", "revenue", "Ingresos de NVIDIA por centros de datos e IA", "inversion", "USD/trimestre", "log", 1, "Proxy de la demanda mundial de cómputo de IA. No es recomendación de inversión."),
+    ("i4", "private-investment-in-artificial-intelligence", "World", "private_investment", "Inversión privada mundial en IA", "inversion", "USD constantes de 2021", "log", 1, "Stanford AI Index vía OWID (anual). Financiamiento externo a empresas de IA no cotizadas (rondas > 1,5 M USD); excluye la inversión propia de las grandes tecnológicas."),
+    ("i6", "global-investment-in-generative-ai", "World", "generative_ai", "Inversión privada en empresas de IA generativa no cotizadas (mundo)", "inversion", "USD constantes de 2021", "log", 1, "Stanford AI Index vía OWID (anual). Excluye la inversión propia de las grandes tecnológicas."),
+    ("i7", "monthly-spending-data-center-us", "United States", "datacenter_construction_spending_real", "Construcción de centros de datos (EE.UU.)", "inversion", "USD constantes de 2021/mes", "log", 1, "Census Bureau vía OWID. Solo obra civil; excluye servidores y equipos."),
+    ("i8", "nvidia-quarterly-revenue-segment", "Data centers and AI", "revenue", "Ingresos de NVIDIA por centros de datos e IA", "inversion", "USD/trimestre fiscal", "log", 1, "Proxy de la demanda mundial de cómputo de IA. Trimestres fiscales de NVIDIA (p. ej. may–jul). No es recomendación de inversión."),
     ("k9", "data-centers-share-electricity-demand", "World", "total_electricity_consumption__share_of_total_electricity_demand__historical", "Centros de datos en la demanda eléctrica mundial", "computo", "% del total", "dif", 1, "IEA vía OWID (anual)."),
     ("a2", "annual-industrial-robots-installed", "World", "industrial_robot_installations", "Robots industriales instalados (mundo)", "adopcion", "unidades/año", "log", 1, "IFR vía OWID (anual)."),
     ("a5", "share-companies-using-artificial-intelligence", "North America", "pct_of_respondents", "Empresas que usan IA (Norteamérica)", "adopcion", "% de encuestadas", "logit", 1, "Encuesta McKinsey vía OWID (anual)."),
     ("a6", "share-artificial-intelligence-job-postings", "United States", "ai_job_postings_share", "Vacantes que piden habilidades de IA (EE.UU.)", "adopcion", "% de vacantes", "dif", 1, "Lightcast vía OWID (anual)."),
-    ("a7", "passenger-kilometers-traveled-self-driving-taxis", "California", "totalpmt", "Robotaxis: pasajeros-milla en California", "adopcion", "millas/mes", "log", 1, "CPUC vía OWID. Adopción física de agentes autónomos."),
+    ("a7", "passenger-kilometers-traveled-self-driving-taxis", "California", "totalpmt", "Robotaxis: pasajeros-km recorridos en California (servicio comercial)", "adopcion", "pasajeros-km/mes", "log", 1, "CPUC vía OWID. Adopción física de agentes autónomos."),
     ("s1", "annual-scholarly-publications-on-artificial-intelligence", "World", "num_articles__field_all", "Publicaciones científicas sobre IA (mundo)", "ciencia", "artículos/año", "log", 1, "CSET vía OWID (anual)."),
-    ("s2", "cumulative-number-of-large-scale-ai-systems-by-country", "World", "cumulative_count", "Sistemas de IA a gran escala (acumulado mundial)", "ciencia", "sistemas", "log", 1, "Epoch vía OWID: >10^23 FLOP."),
+    ("s2", "cumulative-number-of-large-scale-ai-systems-by-country", "All large-scale AI systems", "cumulative_count", "Sistemas de IA a gran escala (acumulado mundial)", "ciencia", "sistemas", "log", 1, "Epoch vía OWID: modelos entrenados con más de 10^23 FLOP."),
     ("s3", "attendance-major-artificial-intelligence-conferences", "Total", "attendees", "Asistencia a grandes conferencias de IA", "ciencia", "personas/año", "log", 1, "NeurIPS, ICML, IROS... vía OWID."),
-    ("g1", "americans-worry-work-being-automated", "All working adults", "fairly_worried+very_worried", "Trabajadores preocupados por la automatización (EE.UU.)", "seguridad", "% bastante o muy preocupados", "dif", 1, "Gallup vía OWID. Presión social de la transición."),
+    ("g1", "americans-worry-work-being-automated", "All working adults", "fairly_worried+very_worried", "Trabajadores preocupados por la automatización (EE.UU.)", "seguridad", "% bastante o muy preocupados", "dif", 0, "Contexto: YouGov vía OWID, encuesta semestral (n≈500): preocupación porque su tipo de trabajo se automatice durante su vida. Una sola encuesta con margen de error amplio no basta para mover el índice."),
 ]
-WB_IND = {  # Banco Mundial: capa por país
-    "IT.NET.USER.ZS": ("Usuarios de internet", "% población"),
-    "IT.NET.BBND.P2": ("Banda ancha fija", "por 100 hab."),
-    "GB.XPD.RSDV.GD.ZS": ("Gasto en I+D", "% del PIB"),
-    "SP.POP.SCIE.RD.P6": ("Investigadores en I+D", "por millón hab."),
-    "TX.VAL.TECH.MF.ZS": ("Exportaciones de alta tecnología", "% manufacturas"),
-    "BX.GSR.CCIS.ZS": ("Exportaciones de servicios TIC", "% servicios"),
-    "SE.TER.ENRR": ("Matrícula en educación superior", "% bruto"),
-    "SL.TLF.ADVN.ZS": ("Fuerza laboral con educación avanzada", "% de la PEA"),
-    "EG.ELC.ACCS.ZS": ("Acceso a electricidad", "% población"),
-    "NY.GDP.PCAP.PP.KD": ("PIB per cápita (PPA)", "USD 2021"),
+WB_IND = {  # Banco Mundial: capa por país · (nombre, unidad, definición oficial resumida, lo que NO mide)
+    "IT.NET.USER.ZS": ("Usuarios de internet", "% población", "Personas que usaron internet en los últimos 3 meses, desde cualquier lugar o dispositivo.", "No mide calidad ni velocidad de la conexión."),
+    "IT.NET.BBND.P2": ("Banda ancha fija", "por 100 hab.", "Suscripciones fijas a internet de al menos 256 kbit/s.", "No mide la velocidad real ni la cobertura móvil."),
+    "GB.XPD.RSDV.GD.ZS": ("Gasto en I+D", "% del PIB", "Gasto interno bruto en investigación y desarrollo (empresas, Estado, universidades y sin fines de lucro).", "No mide la productividad ni los resultados de esa inversión."),
+    "SP.POP.SCIE.RD.P6": ("Investigadores en I+D", "por millón hab.", "Profesionales dedicados a investigación y desarrollo por millón de habitantes.", "No mide la calidad ni el impacto de lo que investigan."),
+    "IP.JRN.ARTC.SC.PM": ("Artículos científicos y técnicos", "por millón hab.", "Artículos en revistas arbitradas y congresos de ciencia e ingeniería (Scopus, vía NSF), divididos por la población.", "Cuenta publicaciones, no citas ni impacto."),
+    "IP.PAT.RESD.PM": ("Patentes solicitadas por residentes", "por millón hab.", "Solicitudes de patente presentadas por residentes del país (vía PCT u oficina nacional), divididas por la población.", "Son solicitudes, no patentes concedidas ni explotadas."),
+    "TX.VAL.TECH.MF.ZS": ("Exportaciones de alta tecnología", "% manufacturas", "Productos con alta intensidad de I+D (aeroespacial, computadoras, farmacia, instrumentos, maquinaria eléctrica) sobre las exportaciones manufactureras.", "Puede reflejar ensambladoras extranjeras, no tecnología propia; en economías primarias la base manufacturera es pequeña."),
+    "BX.GSR.CCIS.ZS": ("Exportaciones de servicios TIC", "% servicios", "Servicios de informática, comunicaciones e información sobre el total de servicios exportados.", "Es una proporción: no indica el volumen absoluto."),
+    "SE.TER.ENRR": ("Matrícula bruta en educación superior", "% bruto", "Matriculados en educación superior, de cualquier edad, frente a la población en edad oficial de cursarla.", "Mide cantidad de matriculados, no calidad, graduación ni competencias."),
+    "EG.ELC.ACCS.ZS": ("Acceso a electricidad", "% población", "Población con acceso a electricidad.", "No mide la confiabilidad ni el costo del suministro."),
+    "NY.GDP.PCAP.PP.KD": ("PIB per cápita (PPA)", "USD 2021", "Producto interno bruto por habitante en paridad de poder adquisitivo, dólares constantes de 2021.", "No mide la distribución del ingreso."),
 }
+WB_POR_MILLON = {"IP.JRN.ARTC.SC.PM": "IP.JRN.ARTC.SC", "IP.PAT.RESD.PM": "IP.PAT.RESD"}  # se dividen por SP.POP.TOTL
 WB_PAISES = ("ARG;BOL;CHL;COL;CRI;CUB;DOM;ECU;SLV;GTM;HND;MEX;NIC;PAN;PRY;PER;PRI;ESP;URY;VEN;GNQ;BRA;PRT;"
              "USA;CAN;CHN;IND;JPN;KOR;DEU;FRA;GBR;ISR;ARE;SAU;SGP;WLD;LCN;EUU;HIC;MIC")
 
@@ -129,7 +131,8 @@ def maximo_corrido(eventos, desde=None):
     if desde:
         y, m = max((y, m), desde)
     out, i, mx = [], 0, None
-    while (y, m) <= (HOY.year, HOY.month):
+    fin = (int(ev[-1][0][:4]), int(ev[-1][0][5:7]))  # termina en el mes del último resultado real
+    while (y, m) <= fin:
         lim = date.fromordinal(fin_de_mes(y, m)).isoformat()
         while i < len(ev) and ev[i][0] <= lim:
             mx = ev[i][1] if mx is None else max(mx, ev[i][1])
@@ -173,7 +176,7 @@ def fuente_fred():
     return out
 
 
-def fecha_owid(r):
+def fecha_owid(r, fiscal=False):
     if r.get("year"):
         return f"{r['year']}-12-31"
     if r.get("month"):
@@ -181,7 +184,7 @@ def fecha_owid(r):
         return date.fromordinal(fin_de_mes(y, m)).isoformat()
     if r.get("quarter"):
         y, q = int(r["quarter"][:4]), int(r["quarter"][-1])
-        return date.fromordinal(fin_de_mes(y, 3 * q)).isoformat()
+        return date.fromordinal(fin_de_mes(y, 3 * q - 2 if fiscal else 3 * q)).isoformat()
     return (r.get("day") or "")[:10]
 
 
@@ -195,11 +198,12 @@ def fuente_owid():
     for id_, slug, ent, col, nombre, sector, unidad, transf, sentido, nota in OWID:
         txt = bajar(f"https://ourworldindata.org/grapher/{slug}.csv?v=1&csvType=full&useColumnShortNames=true").decode("utf-8", "replace")
         filas = list(csv.DictReader(io.StringIO(txt)))
-        serie = [[fecha_owid(r), valor_owid(r, col)] for r in filas if r.get("entity") == ent and valor_owid(r, col) is not None]
+        fis = slug.startswith("nvidia")
+        serie = [[fecha_owid(r, fis), valor_owid(r, col)] for r in filas if r.get("entity") == ent and valor_owid(r, col) is not None]
         if not serie:  # sin fila "World": suma de todas las entidades por fecha
             suma = {}
             for r in filas:
-                if valor_owid(r, col) is not None:
+                if valor_owid(r, col) is not None and not r.get("entity", "").startswith("All "):
                     suma[fecha_owid(r)] = suma.get(fecha_owid(r), 0) + valor_owid(r, col)
             serie = [[f, v] for f, v in suma.items()]
         if id_ == "s2":  # antes de 2021 la base es casi cero y distorsiona el ritmo
@@ -212,15 +216,12 @@ def fuente_owid():
         time.sleep(0.2)
     # cuota de China en sistemas a gran escala
     f = extra.get("owid_gran_escala") or []
-    w = {}
-    for r in f:
-        if fnum(r.get("cumulative_count")) is not None:
-            w[r["year"]] = w.get(r["year"], 0) + fnum(r["cumulative_count"])
+    w = {r["year"]: fnum(r["cumulative_count"]) for r in f if r.get("entity") == "All large-scale AI systems" and fnum(r.get("cumulative_count"))}
     c = {r["year"]: fnum(r["cumulative_count"]) for r in f if r["entity"] == "China"}
     serie = [[f"{y}-12-31", round(100 * c[y] / w[y], 2)] for y in sorted(w) if w[y] and c.get(y) is not None]
     out.append(ind("v2", "Cuota de China en sistemas de IA a gran escala", "soberania", "% del total mundial", "dif", 1,
                    "Our World in Data (Epoch)", "https://ourworldindata.org/grapher/cumulative-number-of-large-scale-ai-systems-by-country",
-                   serie, "Sube = el poder de modelos se reparte entre más polos.", freq="anual"))
+                   serie, "Sube = el poder de modelos se reparte entre más polos. Un modelo desarrollado por organizaciones de varios países cuenta para cada uno.", freq="anual"))
     return out
 
 
@@ -244,21 +245,21 @@ def fuente_epoch():
                    maximo_corrido([(r["date"], fnum(r["eci"])) for r in e], (2020, 1)), "Combina decenas de benchmarks en una escala."))
     cerr = maximo_corrido([(r["date"], fnum(r["eci"])) for r in e if r.get("Accessibility group") != "Open weights"], (2021, 1))
     abie = dict(maximo_corrido([(r["date"], fnum(r["eci"])) for r in e if r.get("Accessibility group") == "Open weights"], (2021, 1)))
-    out.append(ind("v1", "Brecha cerrado vs. abierto (ECI)", "soberania", "puntos ECI", "dif", -1, "Epoch AI", url_b,
+    out.append(ind("v1", "Brecha cerrado vs. abierto (ECI)", "soberania", "puntos ECI", "dif", 0, "Epoch AI", url_b,
                    [[f, round(v - abie[f], 2)] for f, v in cerr if f in abie],
-                   "Si baja, los modelos de pesos abiertos alcanzan a la frontera: más difusión y soberanía."))
+                   "Contexto: si baja, los modelos de pesos abiertos alcanzan a la frontera. No entra al índice porque coincide con v4 cuando el mejor modelo abierto es chino."))
     usa = maximo_corrido([(r["date"], fnum(r["eci"])) for r in e if "United States" in (r.get("Country (of organization)") or "")], (2021, 1))
     chn = dict(maximo_corrido([(r["date"], fnum(r["eci"])) for r in e if "China" in (r.get("Country (of organization)") or "")], (2021, 1)))
     out.append(ind("v4", "Brecha EE.UU. vs. China (ECI)", "soberania", "puntos ECI", "dif", -1, "Epoch AI", url_b,
                    [[f, round(v - chn[f], 2)] for f, v in usa if f in chn], "Si baja, la frontera es más multipolar."))
-    for id_, arch, col, nombre, nota in [
-        ("c4", "swe_bench_verified.csv", "Best score (across scorers)", "SWE-bench Verified (mejor modelo)", "Resolver incidencias reales de software."),
-        ("c5", "frontiermath.csv", "Best score (across scorers)", "FrontierMath (mejor modelo)", "Matemática de investigación."),
-        ("c6", "gpqa_diamond.csv", "Best score (across scorers)", "GPQA Diamond (mejor modelo)", "Ciencia de nivel doctorado."),
-        ("c7", "gdpval_external.csv", "Win Rate (%)", "GDPval: gana a expertos humanos", "Tareas de trabajo con valor económico, 44 ocupaciones."),
+    for id_, arch, col, nombre, nota, unidad_b in [
+        ("c4", "swe_bench_verified.csv", "Best score (across scorers)", "SWE-bench Verified (mejor modelo)", "Resolver incidencias reales de software. Epoch dejó de evaluar modelos nuevos en este benchmark en junio de 2026.", "% de tareas resueltas"),
+        ("c5", "frontiermath_tiers_1_3_v2.csv", "Best score (across scorers)", "FrontierMath v2, niveles 1–3 (mejor modelo)", "Matemática de investigación. Serie v2 (desde jun-2026): no se compara con la v1.", "% de problemas resueltos"),
+        ("c6", "gpqa_diamond.csv", "Best score (across scorers)", "GPQA Diamond (mejor modelo)", "Ciencia de nivel doctorado.", "% de preguntas acertadas"),
+        ("c7", "gdpval_external.csv", "Win Rate (%)", "GDPval: el modelo gana al experto humano", "Tareas de trabajo con valor económico, 44 ocupaciones. Excluye empates.", "% de tareas en que gana al experto (sin empates)"),
     ]:
         t = tabla(arch)
-        out.append(ind(id_, nombre, "capacidad", "% de acierto", "logit", 1, "Epoch AI", url_b,
+        out.append(ind(id_, nombre, "capacidad", unidad_b, "logit", 1, "Epoch AI", url_b,
                        [[f, round(100 * v, 2)] for f, v in maximo_corrido([(r["Release date"], fnum(r.get(col))) for r in t], (2022, 1))], nota))
     # modelos notables
     nm = list(csv.DictReader(io.StringIO(bajar("https://epoch.ai/data/notable_ai_models.csv", 120).decode("utf-8", "replace"))))
@@ -273,20 +274,20 @@ def fuente_epoch():
     cl = [r for r in cl if (r.get("Status") or "").startswith("Exist") and (r.get("First Operational Date") or "")[:4].isdigit()]
     out.append(ind("k2", "Cómputo instalado en clusters de IA", "computo", "H100 equivalentes", "log", 1, "Epoch AI",
                    "https://epoch.ai/data/gpu-clusters", acumulado([(r["First Operational Date"], fnum(r["H100 equivalents"])) for r in cl]),
-                   "Suma acumulada de clusters operativos (sin dar de baja los antiguos)."))
+                   "Suma acumulada de clusters operativos (sin dar de baja los antiguos). Epoch no registra clusters nuevos desde jul-2025."))
     tot = acumulado([(r["First Operational Date"], fnum(r["H100 equivalents"])) for r in cl])
     fuera = dict(acumulado([(r["First Operational Date"], fnum(r["H100 equivalents"])) for r in cl
                             if "United States" not in (r.get("Country") or "")]))
     out.append(ind("v3", "Cuota del cómputo de IA fuera de EE.UU.", "soberania", "% de H100e", "dif", 1, "Epoch AI",
-                   "https://epoch.ai/data/gpu-clusters", [[f, round(100 * fuera.get(f, 0) / v, 2)] for f, v in tot if v and f >= "2018"],
+                   "https://epoch.ai/data/gpu-clusters", [[f, round(100 * ult_menor(fuera, f) / v, 2)] for f, v in tot if v and f >= "2018"],
                    "Sube = el cómputo se reparte geográficamente."))
     # hardware
     hw = list(csv.DictReader(io.StringIO(bajar("https://epoch.ai/data/ml_hardware.csv", 120).decode("utf-8", "replace"))))
-    out.append(ind("k3", "Eficiencia del mejor chip de IA", "computo", "FLOP/s por vatio (FP16)", "log", 1, "Epoch AI",
+    out.append(ind("k3", "Eficiencia FP16 del mejor chip con TDP publicado", "computo", "FLOP/s por vatio (FP16)", "log", 0, "Epoch AI",
                    "https://epoch.ai/data/machine-learning-hardware",
                    maximo_corrido([(r["Release date"], (fnum(r.get("Tensor-FP16/BF16 performance (FLOP/s)")) or 0) / fnum(r["TDP (W)"]))
                                    for r in hw if fnum(r.get("TDP (W)")) and fnum(r.get("Tensor-FP16/BF16 performance (FLOP/s)"))], (2016, 1)),
-                   "Más cómputo por unidad de energía."))
+                   "Contexto: solo mide FP16; no capta las mejoras en FP8/FP4 de los chips recientes, por eso no entra al índice."))
     out.append(ind("k4", "Rendimiento del mejor chip de IA", "computo", "FLOP/s (FP16)", "log", 1, "Epoch AI",
                    "https://epoch.ai/data/machine-learning-hardware",
                    maximo_corrido([(r["Release date"], fnum(r.get("Tensor-FP16/BF16 performance (FLOP/s)"))) for r in hw], (2016, 1)), ""))
@@ -299,6 +300,11 @@ def fuente_epoch():
                                "dueno": (r.get("Owner") or "").replace("#confident", "").replace("#likely", "").strip()} for r in dc],
                              key=lambda x: -x["mw"])[:12]}
     return out, centros
+
+
+def ult_menor(d, f):
+    ks = [k for k in d if k <= f]
+    return d[max(ks)] if ks else 0
 
 
 def acumulado(eventos):
@@ -320,7 +326,8 @@ def acumulado(eventos):
 
 def fuente_banco_mundial():
     paises, datos = {}, {}
-    for cod, (nombre, unidad) in WB_IND.items():
+    crudos = [WB_POR_MILLON.get(c, c) for c in WB_IND] + ["SP.POP.TOTL"]
+    for cod in crudos:
         url = f"https://api.worldbank.org/v2/country/{WB_PAISES}/indicator/{cod}?format=json&date=2000:{HOY.year}&per_page=5000"
         j = json.loads(bajar(url))
         for r in j[1] or []:
@@ -333,7 +340,16 @@ def fuente_banco_mundial():
     for cod in datos:
         for iso in datos[cod]:
             datos[cod][iso].sort()
-    return {"indicadores": {k: {"nombre": v[0], "unidad": v[1]} for k, v in WB_IND.items()}, "paises": paises, "datos": datos,
+    pob = {iso: dict((y, v) for y, v in serie) for iso, serie in datos.get("SP.POP.TOTL", {}).items()}
+    for nuevo, base in WB_POR_MILLON.items():
+        for iso, serie in datos.get(base, {}).items():
+            pm = [[y, round(v / pob[iso][y] * 1e6, 1)] for y, v in serie if pob.get(iso, {}).get(y)]
+            if pm:
+                datos.setdefault(nuevo, {})[iso] = pm
+    datos = {k: v for k, v in datos.items() if k in WB_IND}
+    return {"indicadores": {k: {"nombre": v[0], "unidad": v[1], "def": v[2], "no_mide": v[3],
+                                "url": "https://data.worldbank.org/indicator/" + WB_POR_MILLON.get(k, k)} for k, v in WB_IND.items()},
+            "paises": paises, "datos": datos,
             "fuente": "Banco Mundial · World Development Indicators", "url": "https://data.worldbank.org/"}
 
 

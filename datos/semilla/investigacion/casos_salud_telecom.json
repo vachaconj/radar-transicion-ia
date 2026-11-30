@@ -1,320 +1,1467 @@
 [
-{"id":"S7-PER-01","sector":"S7","titulo":"Triaje digital con IA en emergencias de hospitales de EsSalud La Libertad","organizacion":"EsSalud – Red Asistencial La Libertad","tipo_org":"publica","pais":"PER","anio":2025,
-"problema":"Las salas de emergencia sufrían congestión y largas esperas, y hacía falta priorizar con rapidez los casos más graves.",
-"solucion":"Se registran digitalmente los signos vitales del paciente y un algoritmo de IA sugiere un nivel de prioridad en una escala de cinco niveles, que valida el médico de triaje. El sistema llama automáticamente al paciente por altavoz y muestra su estado de espera en pantallas en tiempo real.",
-"tecnologia":["ML","analítica"],"proceso":"Triaje y priorización en emergencias","autonomia":"asistida","estado":"produccion","resultados":[],
-"riesgos":"La IA solo sugiere la prioridad; la decisión final queda en manos del médico de triaje.",
-"fuentes":[{"titulo":"Hospitales de EsSalud La Libertad implementan sistema de triaje digital","emisor":"Diario Correo","url":"https://diariocorreo.pe/edicion/la-libertad/hospitales-de-essalud-la-libertad-implementan-sistema-de-triaje-digital-trujillo-peru-noticia/","tipo":"prensa","nivel":"B","fecha":"2025-08-01"}]},
-
-{"id":"S7-PER-02","sector":"S7","titulo":"MediVoz: escriba clínico con IA que redacta la consulta en formato SOAP","organizacion":"EsSalud – IETSI","tipo_org":"publica","pais":"PER","anio":2025,
-"problema":"El personal médico dedica mucho tiempo a redactar la historia clínica durante y después de cada consulta.",
-"solucion":"EsSalud desarrolló internamente un escriba clínico que transcribe la conversación de la consulta y la estructura automáticamente en formato SOAP. Fue presentado junto a otros proyectos de IA en el congreso de investigación del IETSI.",
-"tecnologia":["PLN","IA generativa"],"proceso":"Documentación clínica en consulta externa","autonomia":"asistida","estado":"piloto",
-"resultados":[{"metrica":"Reducción del tiempo de redacción","valor":"más de 70%","fuente":1}],
-"riesgos":"",
-"fuentes":[{"titulo":"EsSalud: cinco proyectos con IA buscan transformar los servicios de salud","emisor":"Agencia Andina (Editora Perú)","url":"https://andina.pe/agencia/noticia-essalud-cinco-proyectos-ia-buscan-transformar-los-servicios-salud-1036016.aspx","tipo":"prensa","nivel":"B","fecha":"2025-07-04"}]},
-
-{"id":"S7-PER-03","sector":"S7","titulo":"Nutribot: chatbot de nutrición por WhatsApp para asegurados","organizacion":"EsSalud – IETSI","tipo_org":"publica","pais":"PER","anio":2025,
-"problema":"Los asegurados necesitan orientación nutricional personalizada y basada en evidencia que la consulta presencial no alcanza a cubrir.",
-"solucion":"Chatbot conversacional en WhatsApp que entrega recomendaciones nutricionales personalizadas apoyadas en evidencia científica. Se encuentra en fase piloto dentro de la cartera de proyectos de IA del IETSI.",
-"tecnologia":["PLN","agente"],"proceso":"Promoción de la salud y orientación nutricional","autonomia":"parcial","estado":"piloto",
-"resultados":[{"metrica":"Puntaje de usabilidad","valor":"78.9/100","fuente":1},{"metrica":"Usuarios que mejoraron sus decisiones alimentarias","valor":"85%","fuente":1}],
-"riesgos":"",
-"fuentes":[{"titulo":"EsSalud: cinco proyectos con IA buscan transformar los servicios de salud","emisor":"Agencia Andina (Editora Perú)","url":"https://andina.pe/agencia/noticia-essalud-cinco-proyectos-ia-buscan-transformar-los-servicios-salud-1036016.aspx","tipo":"prensa","nivel":"B","fecha":"2025-07-04"}]},
-
-{"id":"S7-PER-04","sector":"S7","titulo":"IA para optimizar la línea telefónica de citas de EsSalud","organizacion":"EsSalud","tipo_org":"publica","pais":"PER","anio":2025,
-"problema":"Muchas llamadas para pedir cita se rechazaban o no se atendían bien, y los tiempos de espera para una cita podían ir de 30 a 60 días.",
-"solucion":"EsSalud anunció el uso de IA para mejorar la respuesta de su línea telefónica de citas, dentro de un plan que también amplía los turnos y programa especialistas según la demanda de cada hospital.",
-"tecnologia":["PLN","agente"],"proceso":"Agendamiento de citas","autonomia":"parcial","estado":"piloto","resultados":[],
-"riesgos":"La nota no da metas cuantitativas ni resultados tras la implementación.",
-"fuentes":[{"titulo":"EsSalud empleará IA para agilizar aprobación de citas","emisor":"Diario Oficial El Peruano","url":"https://elperuano.pe/noticia/284550-essalud-empleara-ia-para-agilizar-aprobacion-de-citas","tipo":"prensa","nivel":"B","fecha":"2025-12-08"}]},
-
-{"id":"S7-PER-05","sector":"S7","titulo":"Robot social Shany con IA conversacional para niños con cáncer","organizacion":"EsSalud – IETSI / Hospital Edgardo Rebagliati","tipo_org":"publica","pais":"PER","anio":2026,
-"problema":"Los niños hospitalizados en oncología y hematología pediátrica presentan ansiedad y depresión durante su estancia.",
-"solucion":"Robot social con IA conversacional, síntesis de voz y expresiones audiovisuales que conversa con los niños en un entorno supervisado. Lo desarrolló el IETSI con un equipo multidisciplinario y se prueba como prototipo funcional en el Hospital Rebagliati.",
-"tecnologia":["IA generativa","PLN"],"proceso":"Acompañamiento emocional del paciente pediátrico","autonomia":"asistida","estado":"piloto","resultados":[],
-"riesgos":"Las conversaciones ocurren bajo supervisión; la fuente no reporta todavía resultados clínicos medidos.",
-"fuentes":[{"titulo":"EsSalud crea al robot Shany para reducir ansiedad y depresión en pacientes pediátricos","emisor":"Diario Oficial El Peruano","url":"https://elperuano.pe/noticia/301051-essalud-crea-al-robot-shany-para-reducir-ansiedad-y-depresion-en-pacientes-pediatricos","tipo":"prensa","nivel":"B","fecha":"2026-07-25"}]},
-
-{"id":"S7-PER-06","sector":"S7","titulo":"Usos de IA en el Instituto Nacional de Salud del Niño San Borja","organizacion":"Instituto Nacional de Salud del Niño San Borja (MINSA)","tipo_org":"publica","pais":"PER","anio":2023,
-"problema":"Las familias de los pacientes tienen muchas dudas frecuentes de salud, y algunos diagnósticos por imagen, como la medición de la escoliosis, requieren mucho trabajo manual.",
-"solucion":"El instituto evaluó con un estudio una plataforma basada en ChatGPT para responder preguntas frecuentes de las familias, usa desde 2020 el software MEDIS con algoritmos de IA para análisis cardiaco e investiga aprendizaje automático para medir de forma automática el ángulo de Cobb.",
-"tecnologia":["IA generativa","ML","visión"],"proceso":"Información al paciente y diagnóstico por imagen pediátrico","autonomia":"asistida","estado":"piloto",
-"resultados":[{"metrica":"Casos cardiacos procesados con MEDIS","valor":"80","fuente":1},{"metrica":"Preguntas frecuentes evaluadas en el estudio con ChatGPT","valor":"14","fuente":1}],
-"riesgos":"Un comité médico revisó las respuestas generadas por la IA antes de considerarlas útiles.",
-"fuentes":[{"titulo":"Así se usa la inteligencia artificial en el Instituto Nacional de Salud del Niño San Borja","emisor":"Diario Oficial El Peruano","url":"https://www.elperuano.pe/noticia/217565-asi-se-usa-la-inteligencia-artificial-en-el-instituto-nacional-de-salud-del-nino-san-borja","tipo":"prensa","nivel":"B","fecha":"2023-07-10"}]},
-
-{"id":"S7-PER-07","sector":"S7","titulo":"Rayos X digitales con IA para detectar tuberculosis en el primer nivel de atención","organizacion":"Ministerio de Salud (MINSA) – DIRIS Lima Este","tipo_org":"publica","pais":"PER","anio":2025,
-"problema":"La detección temprana de la tuberculosis en el primer nivel de atención es lenta y depende de especialistas que muchos establecimientos no tienen.",
-"solucion":"El MINSA entregó a establecimientos de Lima Este equipos de rayos X digitales con IA, junto a equipos moleculares Truenat, como parte de 'combos tecnológicos' financiados por el Fondo Mundial. La IA ayuda a identificar casos sospechosos en las radiografías.",
-"tecnologia":["visión","ML"],"proceso":"Tamizaje y diagnóstico de tuberculosis","autonomia":"asistida","estado":"escalado",
-"resultados":[{"metrica":"Equipos de rayos X digitales con IA entregados en Lima Este","valor":"6","fuente":1}],
-"riesgos":"",
-"fuentes":[{"titulo":"TB: Minsa entrega equipos de última tecnología a establecimientos de salud de Lima Este","emisor":"Agencia Andina (Editora Perú)","url":"https://andina.pe/agencia/noticia-tb-minsa-entrega-equipos-ultima-tecnologia-a-establecimientos-salud-lima-este-1022864.aspx","tipo":"prensa","nivel":"B","fecha":"2025-03-19"}]},
-
-{"id":"S7-PER-08","sector":"S7","titulo":"Plan nacional de telemamografía con IA para detección temprana de cáncer de mama","organizacion":"Ministerio de Salud (MINSA)","tipo_org":"publica","pais":"PER","anio":2025,
-"problema":"Pocas mujeres acceden al tamizaje de cáncer de mama y en muchas regiones faltan especialistas para leer las mamografías.",
-"solucion":"El MINSA aprobó, mediante la Resolución Ministerial 614-2025-MINSA, un plan 2025-2026 de telemamografía para establecimientos priorizados, que incluye integrar IA en el diagnóstico por imágenes para identificar antes el cáncer de mama.",
-"tecnologia":["visión","ML"],"proceso":"Tamizaje oncológico y telediagnóstico por imagen","autonomia":"asistida","estado":"escalado",
-"resultados":[{"metrica":"Meta de telemamografías 2025-2026","valor":"89,760","fuente":1},{"metrica":"Establecimientos comprendidos","valor":"61","fuente":1}],
-"riesgos":"Las cifras son metas del plan, no resultados medidos.",
-"fuentes":[{"titulo":"Minsa aprueba plan de implementación de telemamografía en establecimientos de salud priorizados 2025-2026","emisor":"Panamericana Televisión","url":"https://www.panamericana.pe/salud/454534-minsa-aprueba-plan-implementacion-telemamografia-establecimientos-salud-priorizados-2025-2026","tipo":"prensa","nivel":"B","fecha":"2025-09-25"}]},
-
-{"id":"S7-PER-09","sector":"S7","titulo":"Tomógrafo simulador con IA para planificar radioterapia en el INEN","organizacion":"Instituto Nacional de Enfermedades Neoplásicas (INEN)","tipo_org":"publica","pais":"PER","anio":2026,
-"problema":"Planificar la radioterapia exige ubicar con precisión los tumores, y eso depende de la calidad de la imagen.",
-"solucion":"El INEN puso en marcha en su Departamento de Radioterapia un tomógrafo simulador con IA que produce imágenes más nítidas para ubicar los tumores y planificar los tratamientos con más precisión.",
-"tecnologia":["visión"],"proceso":"Planificación de radioterapia oncológica","autonomia":"asistida","estado":"produccion",
-"resultados":[{"metrica":"Inversión del equipo (donación)","valor":"aprox. US$2 millones","fuente":1}],
-"riesgos":"",
-"fuentes":[{"titulo":"Minsa inaugura primer tomógrafo simulador con inteligencia artificial de Latinoamérica","emisor":"Diario Oficial El Peruano","url":"https://www.elperuano.pe/noticia/288243-minsa-inaugura-primer-tomografo-simulador-con-inteligencia-artificial-de-latinoamerica","tipo":"prensa","nivel":"B","fecha":"2026-01-30"}]},
-
-{"id":"S7-PER-10","sector":"S7","titulo":"Clínica Internacional adopta ClinicalKey AI para apoyar decisiones clínicas","organizacion":"Clínica Internacional","tipo_org":"privada","pais":"PER","anio":2024,
-"problema":"El personal médico necesita consultar rápido evidencia clínica confiable en pacientes complejos, con varias comorbilidades e interacciones de medicamentos.",
-"solucion":"La clínica firmó un acuerdo con Elsevier para usar ClinicalKey AI, una plataforma de IA generativa con búsqueda conversacional sobre contenido clínico verificado y referencias, que se consulta en el punto de atención.",
-"tecnologia":["IA generativa","PLN"],"proceso":"Soporte a la decisión clínica","autonomia":"asistida","estado":"produccion","resultados":[],
-"riesgos":"Las respuestas se apoyan en contenido clínico basado en evidencia y citan sus referencias; la fuente no da métricas de uso.",
-"fuentes":[{"titulo":"Clínica Internacional de Perú, primer hospital en América Latina en adquirir ClinicalKey AI","emisor":"Elsevier","url":"https://www.elsevier.com/es-es/connect/clinica-internacional-peru-primer-hospital-inteligencia-artificial-en-america-latina","tipo":"proveedor","nivel":"C","fecha":"2024-11-14"}]},
-
-{"id":"S7-CRI-01","sector":"S7","titulo":"Bot de IA para depurar listas de espera quirúrgicas de la CCSS","organizacion":"Caja Costarricense de Seguro Social (CCSS)","tipo_org":"publica","pais":"CRI","anio":2026,
-"problema":"Las listas de espera de consultas, procedimientos y cirugías incluían casos que ya no necesitaban atención, lo que distorsionaba la gestión.",
-"solucion":"Un bot de IA cruza datos del expediente digital (EDUS), el Registro Civil y otros registros para identificar y clasificar casos que pueden salir de la lista, según 15 categorías oficiales. Se entrenó con patrones históricos de depuración y apoya también la localización de pacientes por llamada, SMS y notificaciones.",
-"tecnologia":["ML","RPA","analítica"],"proceso":"Gestión de listas de espera","autonomia":"parcial","estado":"produccion",
-"resultados":[{"metrica":"Pacientes de lista quirúrgica resueltos (2023 a primer trimestre de 2026)","valor":"367,403","fuente":1},{"metrica":"Tasa de depuración","valor":"de 31.2% a 18.2%","fuente":1}],
-"riesgos":"Ninguna exclusión es automática: requiere validación humana, queda registrada con fecha, fuente y justificación, y se somete a la ley de protección de datos.",
-"fuentes":[{"titulo":"CCSS implementa herramienta de inteligencia artificial en intento por bajar listas de espera","emisor":"Teletica","url":"https://www.teletica.com/nacional/ccss-implementa-herramienta-de-inteligencia-artificial-en-intento-por-bajar-listas-de-espera_408381","tipo":"prensa","nivel":"B","fecha":"2026-05-07"}]},
-
-{"id":"S7-CRI-02","sector":"S7","titulo":"Programa Lidia: modelos predictivos de IA sobre el expediente digital EDUS","organizacion":"Caja Costarricense de Seguro Social (CCSS)","tipo_org":"publica","pais":"CRI","anio":2025,
-"problema":"Se buscaba prevenir y detectar a tiempo enfermedades crónicas y graves en la población asegurada.",
-"solucion":"Lidia, creado en 2023 dentro del EDUS, reúne médicos, ingenieros y estadísticos para construir modelos predictivos de diabetes tipo 2, cáncer de mama, enfermedad pulmonar y síndrome coronario agudo, que señalan a los pacientes de riesgo para darles prioridad. Uno de los modelos está en fase piloto.",
-"tecnologia":["ML","analítica"],"proceso":"Prevención y estratificación de riesgo poblacional","autonomia":"asistida","estado":"piloto","resultados":[],
-"riesgos":"Expertos alertan sobre privacidad de datos sensibles, ciberseguridad, calidad de los datos y falta de una ley de IA; la CCSS insiste en que la IA apoya y no reemplaza el diagnóstico.",
-"fuentes":[{"titulo":"Lidia: el programa de inteligencia artificial que crece en la CCSS en medio de un dilema ético","emisor":"Teletica","url":"https://www.teletica.com/salud/lidia-el-programa-de-inteligencia-artificial-que-crece-en-la-ccss-en-medio-de-un-dilema-etico_376322","tipo":"prensa","nivel":"B","fecha":"2025-01-22"}]},
-
-{"id":"S7-URY-01","sector":"S7","titulo":"Telesonografía prenatal con IA en hospitales públicos de ASSE","organizacion":"Administración de los Servicios de Salud del Estado (ASSE)","tipo_org":"publica","pais":"URY","anio":2024,
-"problema":"Las embarazadas del interior debían viajar para hacerse ecografías especializadas de diagnóstico prenatal.",
-"solucion":"ASSE lanzó en el hospital de Canelones, y luego en el de Artigas, un servicio de telesonografía con ecógrafos de nueva generación e IA, dirigido a distancia desde el Centro de Telesonografía del Hospital de la Mujer Pereira Rossell. El sistema analiza datos clínicos para apoyar diagnósticos tempranos.",
-"tecnologia":["visión","ML"],"proceso":"Diagnóstico prenatal por imagen a distancia","autonomia":"asistida","estado":"piloto","resultados":[],
-"riesgos":"",
-"fuentes":[{"titulo":"Canelones sumó decimocuarta base de emergencia del servicio SAME 105","emisor":"Presidencia de la República Oriental del Uruguay","url":"https://www.gub.uy/presidencia/comunicacion/noticias/canelones-sumo-decimocuarta-base-emergencia-del-servicio-same-105","tipo":"comunicado","nivel":"A","fecha":"2024-11-11"}]},
-
-{"id":"S7-COL-01","sector":"S7","titulo":"Reconstrucción de imagen por deep learning en resonancia magnética","organizacion":"Hospital Universitario Fundación Santa Fe de Bogotá","tipo_org":"privada","pais":"COL","anio":2024,
-"problema":"Los estudios de resonancia magnética eran largos, lo que limitaba la capacidad del equipo y retrasaba el inicio de los tratamientos.",
-"solucion":"El hospital incorporó en su resonador SIGNA Voyager la herramienta AIR Recon DL de GE HealthCare, que usa deep learning para mejorar la calidad de imagen y acortar los estudios neurológicos, ortopédicos y de cuerpo.",
-"tecnologia":["visión","ML"],"proceso":"Diagnóstico por imagen (resonancia magnética)","autonomia":"alta","estado":"produccion",
-"resultados":[{"metrica":"Reducción media del tiempo por estudio","valor":"20%","fuente":1}],
-"riesgos":"La propia nota da cifras distintas (hasta 40% en la introducción y 20% de media según el jefe de imágenes).",
-"fuentes":[{"titulo":"Fundación Santa Fe de Bogotá incorpora tecnología con inteligencia artificial","emisor":"Corresponsables Colombia","url":"https://www.corresponsables.com/col/actualidad/ods-3-salud-y-bienestar/fundacion-santa-fe-de-bogota-incorpora-tecnologia-con-inteligencia-artificial-para","tipo":"prensa","nivel":"B","fecha":"2024-01-09"}]},
-
-{"id":"S7-BRA-01","sector":"S7","titulo":"ITMI-Brasil: primer hospital público inteligente del SUS","organizacion":"Ministério da Saúde de Brasil / Hospital das Clínicas FMUSP","tipo_org":"publica","pais":"BRA","anio":2025,
-"problema":"En casos graves, la atención de urgencia puede tardar hasta 17 horas, y la regulación de camas y la atención especializada son lentas.",
-"solucion":"El Ministerio de Salud lanzó el proyecto de un hospital inteligente de 800 camas en el complejo HC-USP, con regulación de camas y apoyo a decisiones clínicas mediante IA, ambulancias conectadas por 5G, telesalud y una red nacional de UTI inteligentes monitorizadas en tiempo real.",
-"tecnologia":["ML","analítica","agente"],"proceso":"Urgencias, regulación de camas y cuidados intensivos","autonomia":"asistida","estado":"piloto",
-"resultados":[{"metrica":"Meta de tiempo de atención de casos graves","valor":"de hasta 17 h a unas 2 h","fuente":1}],
-"riesgos":"Es un proyecto en implantación cuya operación está prevista para finales de 2027; las cifras son metas.",
-"fuentes":[{"titulo":"Ministério da Saúde anuncia criação do primeiro hospital público inteligente do Brasil","emisor":"Agência Gov (EBC)","url":"https://agenciagov.ebc.com.br/noticias/202509/ministerio-da-saude-anuncia-criacao-do-primeiro-hospital-publico-inteligente-do-brasil","tipo":"comunicado","nivel":"A","fecha":"2025-09-04"}]},
-
-{"id":"S7-ESP-01","sector":"S7","titulo":"Scribe: IA generativa que documenta la consulta médica en Quirónsalud","organizacion":"Grupo Quirónsalud","tipo_org":"privada","pais":"ESP","anio":2025,
-"problema":"La carga burocrática de documentar las consultas resta tiempo de atención directa al paciente.",
-"solucion":"Herramienta de IA generativa que transcribe en tiempo real la conversación entre médico y paciente, extrae los datos clínicos relevantes y genera un informe estructurado, además de un informe en lenguaje sencillo para el paciente. Se lanzó a finales de 2024 en los centros del grupo.",
-"tecnologia":["IA generativa","PLN"],"proceso":"Documentación clínica en consulta","autonomia":"asistida","estado":"escalado",
-"resultados":[{"metrica":"Citas médicas atendidas con Scribe","valor":"cerca de 1 millón","fuente":1},{"metrica":"Profesionales que la usan de forma habitual","valor":"más de 5.000","fuente":1}],
-"riesgos":"El médico revisa y valida cada informe antes de incorporarlo a la historia clínica.",
-"fuentes":[{"titulo":"La Inteligencia Artificial transforma ya miles de consultas médicas en España","emisor":"Valencia Plaza (Servimedia)","url":"https://valenciaplaza.com/nr-economia/la-inteligencia-artificial-transforma-ya-miles-de-consultas-medicas-en-espana","tipo":"prensa","nivel":"B","fecha":"2025-06-27"}]},
-
-{"id":"S7-ESP-02","sector":"S7","titulo":"Anatomía patológica 100% digital con herramientas de IA en Osakidetza","organizacion":"Osakidetza – Servicio Vasco de Salud","tipo_org":"publica","pais":"ESP","anio":2026,
-"problema":"El gran volumen de pruebas de anatomía patológica exigía más rapidez y precisión diagnóstica, sobre todo en cáncer.",
-"solucion":"Osakidetza digitalizó por completo su anatomía patológica en cinco hospitales universitarios, con preparaciones digitales de alta resolución y herramientas de IA para gestionar el volumen, mejorar la calidad diagnóstica y avanzar hacia modelos predictivos. Los resultados se integran en la historia clínica electrónica.",
-"tecnologia":["visión","ML"],"proceso":"Diagnóstico en anatomía patológica","autonomia":"asistida","estado":"escalado",
-"resultados":[{"metrica":"Pruebas de anatomía patológica al año","valor":"aprox. 1,3 millones","fuente":1},{"metrica":"Inversión en la digitalización","valor":"más de 9 millones de euros","fuente":1}],
-"riesgos":"",
-"fuentes":[{"titulo":"Osakidetza impulsa un nuevo modelo de diagnóstico más rápido y preciso con la digitalización de la anatomía patológica","emisor":"Gobierno Vasco – Euskadi.eus","url":"https://www.euskadi.eus/gobierno-vasco/-/noticia/2026/osakidetza-impulsa-nuevo-modelo-diagnostico-mas-rapido-y-preciso-digitalizacion-anatomia-patologica/","tipo":"comunicado","nivel":"A","fecha":"2026-05-01"}]},
-
-{"id":"S7-ESP-03","sector":"S7","titulo":"Extensión a toda Andalucía de la IA para detección de tumores y mamografía","organizacion":"Junta de Andalucía – Servicio Andaluz de Salud","tipo_org":"publica","pais":"ESP","anio":2025,
-"problema":"Hacía falta más exactitud en el análisis de tumores y en el cribado del cáncer de mama.",
-"solucion":"Tras un piloto en el Hospital Reina Sofía de Córdoba, la Junta anunció que llevará la IA a equipos de hospitales y centros de salud de las ocho provincias para mejorar la detección de tumores, e incorporó la herramienta al plan de cribado de cáncer de mama.",
-"tecnologia":["visión","ML"],"proceso":"Cribado y diagnóstico oncológico por imagen","autonomia":"asistida","estado":"escalado",
-"resultados":[{"metrica":"Presupuesto para extender el piloto a todas las provincias","valor":"3,7 millones de euros","fuente":1}],
-"riesgos":"La fuente no ofrece datos de exactitud ni de resultados en pacientes.",
-"fuentes":[{"titulo":"La Junta usará la IA en las ocho provincias para mejorar la precisión en la detección de tumores","emisor":"Última Hora (Europa Press)","url":"https://www.ultimahora.es/noticias/comunidades/2025/11/10/2509403/junta-usara-ocho-provincias-para-mejorar-precision-deteccion-tumores.html","tipo":"prensa","nivel":"B","fecha":"2025-11-10"}]},
-
-{"id":"S7-ESP-04","sector":"S7","titulo":"Proyecto trIAje: IA en el triaje telefónico de emergencias del 061 de Andalucía","organizacion":"Centro de Emergencias Sanitarias 061 – Junta de Andalucía","tipo_org":"publica","pais":"ESP","anio":2025,
-"problema":"El centro coordinador atiende millones de llamadas al año y debe detectar enseguida las emergencias vitales y asignar bien los recursos.",
-"solucion":"Proyecto de tres años que aplica IA a los datos que registra el teleoperador y a las respuestas del llamante para anticipar si la llamada es una emergencia vital, predecir la demanda y orientar el envío de recursos. La IA actúa como copiloto del médico coordinador.",
-"tecnologia":["ML","PLN","analítica"],"proceso":"Triaje telefónico y coordinación de emergencias","autonomia":"asistida","estado":"piloto","resultados":[],
-"riesgos":"La decisión clínica sigue en manos del médico coordinador; la IA no lo sustituye.",
-"fuentes":[{"titulo":"Andalucía aplicará la IA al triaje de emergencias del 061 para reducir tiempos de respuesta","emisor":"Andalucía Informa","url":"https://andaluciainforma.es/actualidad/andalucia-aplicara-la-ia-al-triaje-de-emergencias-del-061-para-reducir-tiempos-de-respuesta/","tipo":"prensa","nivel":"B","fecha":"2025-11-17"}]},
-
-{"id":"S7-GBR-01","sector":"S7","titulo":"IA de imagen para ictus desplegada en los centros de ictus del NHS England","organizacion":"NHS England","tipo_org":"publica","pais":"GBR","anio":2025,
-"problema":"Muchos hospitales no tienen neurorradiólogo de guardia, lo que retrasa decidir y organizar el traslado para una trombectomía.",
-"solucion":"La herramienta Brainomix 360 Stroke analiza en tiempo real las tomografías cerebrales para señalar ictus graves y posibles coágulos, y facilita decidir los traslados a centros especializados. Se desplegó en todos los centros de ictus de Inglaterra con financiación del programa AI in Health and Care Award.",
-"tecnologia":["visión","ML"],"proceso":"Diagnóstico por imagen y derivación urgente de ictus","autonomia":"asistida","estado":"escalado",
-"resultados":[{"metrica":"Tasa de trombectomía en los hospitales evaluados","valor":"de 2,3% a 4,6%","fuente":1},{"metrica":"Tasa en hospitales sin la herramienta (comparación)","valor":"de 1,6% a 2,6%","fuente":1}],
-"riesgos":"La evidencia procede de un estudio observacional publicado en The Lancet Digital Health: muestra asociación, no causalidad.",
-"fuentes":[{"titulo":"NHS AI stroke tool doubles treatment rates and saves lives","emisor":"Open Access Government","url":"https://www.openaccessgovernment.org/nhs-ai-stroke-tool-doubles-treatment-rates-and-saves-lives/202017/","tipo":"prensa","nivel":"B","fecha":"2025-12-05"}]},
-
-{"id":"S7-GBR-02","sector":"S7","titulo":"Ensayo EDITH: IA en el programa de cribado de cáncer de mama del NHS","organizacion":"Department of Health and Social Care / NIHR / NHS","tipo_org":"publica","pais":"GBR","anio":2025,
-"problema":"La doble lectura de mamografías consume mucho tiempo de radiólogos, que escasean.",
-"solucion":"Ensayo nacional en el que la IA revisa las mamografías de cribado, detecta cambios sospechosos y señala los casos que requieren estudio adicional, de modo que un solo especialista pueda hacer el trabajo que hoy hacen dos.",
-"tecnologia":["visión","ML"],"proceso":"Cribado poblacional de cáncer de mama","autonomia":"parcial","estado":"piloto",
-"resultados":[{"metrica":"Mujeres incluidas en el ensayo","valor":"casi 700.000","fuente":1},{"metrica":"Centros participantes","valor":"30","fuente":1},{"metrica":"Financiación","valor":"11 millones de libras","fuente":1}],
-"riesgos":"Es un ensayo y todavía no hay resultados; la IA apoya al radiólogo, no lo sustituye.",
-"fuentes":[{"titulo":"World-leading AI trial to tackle breast cancer launched","emisor":"GOV.UK – Department of Health and Social Care","url":"https://www.gov.uk/government/news/world-leading-ai-trial-to-tackle-breast-cancer-launched","tipo":"comunicado","nivel":"A","fecha":"2025-02-04"}]},
-
-{"id":"S7-GBR-03","sector":"S7","titulo":"Evaluación de la IA Mia en el cribado de mama de NHS Grampian","organizacion":"NHS Grampian / Universidad de Aberdeen y Glasgow","tipo_org":"publica","pais":"GBR","anio":2026,
-"problema":"El cribado de mama necesita detectar más cánceres sin aumentar la carga de trabajo ni las rellamadas innecesarias.",
-"solucion":"Se evaluó la IA Mia (Kheiron Medical, hoy DeepHealth) en el cribado rutinario de NHS Grampian, probando 17 formas de integrarla. La mejor configuración usó la IA como segundo lector en lugar de un humano, con un lector de seguridad adicional.",
-"tecnologia":["visión","ML"],"proceso":"Cribado de cáncer de mama (doble lectura)","autonomia":"parcial","estado":"piloto",
-"resultados":[{"metrica":"Aumento de la detección de cáncer de mama","valor":"10,4%","fuente":1},{"metrica":"Reducción potencial de carga de trabajo","valor":"más de 30%","fuente":1},{"metrica":"Mujeres incluidas","valor":"10.889","fuente":1}],
-"riesgos":"El UK National Screening Committee aún no recomienda la IA en el cribado del NHS porque considera insuficiente la evidencia.",
-"fuentes":[{"titulo":"Pioneering study finds AI increases cancer detection by more than 10 percent","emisor":"University of Glasgow","url":"https://www.gla.ac.uk/news/headline_1254128_en.html","tipo":"comunicado","nivel":"B","fecha":"2026-03-13"}]},
-
-{"id":"S11-PER-01","sector":"S11","titulo":"Asesora virtual con IA en la línea de atención 104 de Movistar Perú","organizacion":"Telefónica del Perú (Movistar)","tipo_org":"privada","pais":"PER","anio":2019,
-"problema":"Los clientes tenían que recorrer menús telefónicos para que los derivaran al área correcta.",
-"solucion":"Una asesora virtual con IA en el canal 104 identifica sola el motivo de la llamada, interpreta el contexto y deriva directamente al área que corresponde, sin menús. Se desplegó primero en clientes móviles, prepago y pospago, y luego en el segmento fijo.",
-"tecnologia":["PLN","agente"],"proceso":"Atención telefónica y enrutamiento de llamadas","autonomia":"parcial","estado":"escalado",
-"resultados":[{"metrica":"Clientes móviles atendidos en la primera etapa","valor":"unos 10 mil","fuente":1}],
-"riesgos":"La empresa afirma ser la primera de Sudamérica en hacerlo; la nota no lo verifica ni da métricas de desempeño.",
-"fuentes":[{"titulo":"Movistar usará inteligencia artificial para atender a sus clientes","emisor":"Infomercado","url":"https://infomercado.pe/movistar-usara-inteligencia-artificial-para-atender-a-sus-clientes/","tipo":"prensa","nivel":"B","fecha":"2019-05-31"}]},
-
-{"id":"S11-PER-02","sector":"S11","titulo":"Agent2Sales: IA que analiza llamadas para impulsar ventas en el call center de Entel Perú","organizacion":"Entel Perú – Centro de Conexión Entel","tipo_org":"privada","pais":"PER","anio":2026,
-"problema":"En unas 600 mil llamadas de servicio al mes se perdían oportunidades de venta, y la supervisión se hacía con auditorías manuales esporádicas.",
-"solucion":"La plataforma Agent2Sales analiza los datos de las llamadas para detectar clientes potenciales y oportunidades perdidas. Da paneles a supervisores para hacer coaching basado en datos y a marketing información en tiempo real; se desarrolló con McKinsey y Google Cloud.",
-"tecnologia":["IA generativa","PLN","analítica"],"proceso":"Ventas en el contact center y coaching de agentes","autonomia":"asistida","estado":"produccion",
-"resultados":[{"metrica":"Ventas en llamadas de servicio entrante (en 10 semanas)","valor":"+40%","fuente":1},{"metrica":"Tasa de oferta de los agentes","valor":"se duplicó","fuente":1},{"metrica":"Costo de procesar cada llamada","valor":"menos de un centavo","fuente":1}],
-"riesgos":"La IA apoya a los agentes humanos y no los reemplaza; el NPS mejoró casi un punto sin afectar la satisfacción.",
-"fuentes":[{"titulo":"Entel aplica IA a su call center y se convierte en caso de estudio","emisor":"La Cámara – Cámara de Comercio de Lima","url":"https://lacamara.pe/entel-aplica-ia-a-su-call-center-y-se-convierte-en-caso-de-estudio/","tipo":"prensa","nivel":"B","fecha":"2026-05-11"}]},
-
-{"id":"S11-PER-03","sector":"S11","titulo":"PowerStar: IA que ajusta automáticamente la potencia de la red de Entel Perú","organizacion":"Entel Perú","tipo_org":"privada","pais":"PER","anio":2024,
-"problema":"La red móvil consume mucha energía incluso cuando la demanda es baja.",
-"solucion":"Entel Perú implantó PowerStar, una solución de Huawei que usa datos de tráfico para gestionar la potencia de los sitios según la demanda, sin intervención humana, buscando ahorrar energía sin afectar el rendimiento.",
-"tecnologia":["ML","analítica"],"proceso":"Eficiencia energética de la red de acceso","autonomia":"alta","estado":"produccion",
-"resultados":[{"metrica":"Meta de reducción de consumo en un año","valor":"1,45 millones de kWh","fuente":1}],
-"riesgos":"La fuente mezcla estimaciones de la empresa difíciles de reconciliar; conviene tomar las cifras como metas.",
-"fuentes":[{"titulo":"La integración de inteligencia artificial impulsa la eficiencia energética de la red","emisor":"Revista Economía","url":"https://www.revistaeconomia.com/la-integracion-de-inteligencia-artificial-impulsa-la-eficiencia-energetica-de-la-red/","tipo":"prensa","nivel":"B","fecha":"2024-05-17"}]},
-
-{"id":"S11-PER-04","sector":"S11","titulo":"Nueva Red Móvil Movistar con gestión apoyada en IA","organizacion":"Telefónica del Perú (Movistar)","tipo_org":"privada","pais":"PER","anio":2024,
-"problema":"La red móvil necesitaba renovarse para usar mejor el espectro y bajar el consumo de energía.",
-"solucion":"Proyecto de renovación de más de 5.000 estaciones base con Massive MIMO y Single RAN, que permite una gestión de red apoyada en IA, con mejor uso del espectro y menos consumo energético. Empezó en Lima y en 2025 siguió por las regiones.",
-"tecnologia":["ML","analítica"],"proceso":"Operación y optimización de la red móvil","autonomia":"parcial","estado":"escalado",
-"resultados":[{"metrica":"Estaciones base a renovar","valor":"más de 5.000","fuente":1}],
-"riesgos":"La nota menciona la IA solo de forma general, sin métricas de desempeño.",
-"fuentes":[{"titulo":"Telefónica del Perú anuncia proyecto de renovación tecnológica de su red móvil","emisor":"Corresponsables Perú","url":"https://www.corresponsables.com/per/actualidad/telefonica-del-peru-anuncia-proyecto-de-renovacion-tecnologica-de-su-red-movil","tipo":"prensa","nivel":"B","fecha":"2024-12-19"}]},
-
-{"id":"S11-PER-05","sector":"S11","titulo":"Seguridad MDR de Claro empresas: detección y respuesta a amenazas con IA","organizacion":"Claro Perú (América Móvil)","tipo_org":"privada","pais":"PER","anio":2024,
-"problema":"A las empresas peruanas les cuesta detectar amenazas avanzadas como malware, botnets o vulnerabilidades de día cero.",
-"solucion":"Servicio gestionado desde el Centro de Operaciones de Ciberseguridad (CSOC) de Claro, disponible las 24 horas, que usa IA, aprendizaje automático y análisis de comportamiento para detectar, contener y responder a amenazas, y automatiza la respuesta con playbooks.",
-"tecnologia":["ML","analítica","RPA"],"proceso":"Ciberseguridad gestionada (detección y respuesta)","autonomia":"parcial","estado":"produccion","resultados":[],
-"riesgos":"",
-"fuentes":[{"titulo":"Claro empresas presenta su nuevo servicio Seguridad MDR","emisor":"Claro Perú","url":"https://www.claro.com.pe/portal/pe/recursos_contenido/pdf/NP_Seguridad_MDR_Claro-06022024.pdf","tipo":"comunicado","nivel":"A","fecha":"2024-02-07"}]},
-
-{"id":"S11-BRA-01","sector":"S11","titulo":"I.Ajuda: copiloto de IA generativa para los agentes del call center de Vivo","organizacion":"Telefônica Brasil (Vivo)","tipo_org":"privada","pais":"BRA","anio":2024,
-"problema":"Los agentes tenían que consultar más de 30 sistemas y 2.000 procesos para responder a los clientes.",
-"solucion":"Herramienta de chat con IA generativa, desarrollada con Microsoft, que da a los agentes respuestas directas en una sola pantalla en unos 10 segundos. Mejora con la retroalimentación de los agentes, que revisa un equipo interno.",
-"tecnologia":["IA generativa","PLN"],"proceso":"Atención al cliente en contact center","autonomia":"asistida","estado":"escalado",
-"resultados":[{"metrica":"Agentes que la usan","valor":"11.000","fuente":1},{"metrica":"Tiempo medio de atención (personas)","valor":"-9%","fuente":1},{"metrica":"Tiempo medio de atención (empresas)","valor":"-4%","fuente":1}],
-"riesgos":"Las cifras son datos internos de la empresa, publicados en la sala de prensa del proveedor.",
-"fuentes":[{"titulo":"Vivo, em colaboração com Microsoft, cria IA Generativa para assistente do atendente de call center","emisor":"Microsoft News Center Brasil","url":"https://news.microsoft.com/pt-br/vivo-em-colaboracao-com-microsoft-cria-ia-generativa-para-assistente-do-atendente-de-call-center/","tipo":"proveedor","nivel":"C","fecha":"2024-06-20"}]},
-
-{"id":"S11-BRA-02","sector":"S11","titulo":"IA en routers para reducir visitas técnicas y plan de IVR agéntica en Vivo","organizacion":"Telefônica Brasil (Vivo)","tipo_org":"privada","pais":"BRA","anio":2026,
-"problema":"Las visitas técnicas a domicilio y el IVR por menús numéricos encarecen la atención y la hacen más lenta.",
-"solucion":"Vivo aplica IA en los routers de los clientes para resolver incidencias sin desplazar técnicos, y planea sustituir su IVR numérico por un 'concierge' de IA agéntica totalmente conversacional, apoyado en su data lake y en el bot que usa desde 2018.",
-"tecnologia":["ML","agente","IA generativa"],"proceso":"Soporte técnico y atención telefónica","autonomia":"parcial","estado":"produccion",
-"resultados":[{"metrica":"Reducción de visitas técnicas en el tercer trimestre gracias a IA en routers","valor":"49%","fuente":1}],
-"riesgos":"El IVR agéntico es un plan para finales de 2026, sin resultados publicados todavía.",
-"fuentes":[{"titulo":"Vivo prepara URA de atendimento com IA conversacional","emisor":"Teletime","url":"https://teletime.com.br/03/11/2026/vivo-ura-atendimento-ia-conversacional/","tipo":"prensa","nivel":"B","fecha":"2026-11-03"}]},
-
-{"id":"S11-ARG-01","sector":"S11","titulo":"Personal (Telecom Argentina): IA para operaciones de red, atención y técnicos de campo","organizacion":"Telecom Argentina (Personal)","tipo_org":"privada","pais":"ARG","anio":2026,
-"problema":"La operación de redes, la atención y el soporte técnico tenían que escalar sin que los costos crecieran en la misma medida.",
-"solucion":"Personal avanza hacia operaciones de 'Zero Touch', con agentes de IA que asisten a los especialistas de red. Usa el agente virtual Concierge en llamadas, AI Home Assurance para diagnosticar y reparar a distancia la red del hogar, asistentes para técnicos (H Force) y agentes que ajustan la refrigeración de los data centers.",
-"tecnologia":["agente","IA generativa","ML"],"proceso":"Operación de red, atención telefónica y soporte de campo","autonomia":"parcial","estado":"produccion",
-"resultados":[{"metrica":"Modelos de IA aprobados para uso interno","valor":"más de 100","fuente":1}],
-"riesgos":"Gobierna la adopción con un Gen AI Innovation Hub y una plataforma interna que centraliza las herramientas y controla los costos de nube.",
-"fuentes":[{"titulo":"Personal aplica inteligencia artificial para automatizar su red","emisor":"iProfesional","url":"https://www.iprofesional.com/tecnologia/455658-personal-aplica-inteligencia-artificial-para-automatizar-su-red","tipo":"prensa","nivel":"B","fecha":"2026-05-27"}]},
-
-{"id":"S11-ARG-02","sector":"S11","titulo":"AIOps en Google Cloud para anticipar reclamos y fallas en Telecom Argentina","organizacion":"Telecom Argentina","tipo_org":"privada","pais":"ARG","anio":2021,
-"problema":"Los equipos de aseguramiento de red, calidad y atención tardaban días en analizar incidentes y reclamos con modelos on-premise.",
-"solucion":"Telecom construyó en Google Cloud (BigQuery, Vertex AI) un MVP de AIOps con un modelo de aprendizaje automático que evalúa los reclamos del contact center y ayuda a anticipar incidencias, con el apoyo del partner aeros.",
-"tecnologia":["ML","analítica"],"proceso":"Aseguramiento de red y gestión de reclamos","autonomia":"asistida","estado":"piloto",
-"resultados":[{"metrica":"Base de clientes del MVP","valor":"300.000","fuente":1},{"metrica":"Datos procesados al día","valor":"3,8 TB","fuente":1},{"metrica":"Duración de los procesos","valor":"de días a horas","fuente":1}],
-"riesgos":"El propio caso indica que el proyecto seguía en desarrollo.",
-"fuentes":[{"titulo":"Telecom Argentina acelera a resolução de incidentes técnicos com ferramentas do Google Cloud","emisor":"Google Cloud","url":"https://cloud.google.com/customers/telecom-argentina?hl=pt-BR","tipo":"proveedor","nivel":"C","fecha":"2021"}]},
-
-{"id":"S11-COL-01","sector":"S11","titulo":"ConTIGO Digital / SophIA: IA conversacional en la atención telefónica de Tigo en el sandbox de la CRC","organizacion":"Tigo Colombia (Colombia Móvil / UNE EPM)","tipo_org":"privada","pais":"COL","anio":2025,
-"problema":"Los tiempos de espera en la atención telefónica eran altos.",
-"solucion":"Tigo propuso, en el sandbox regulatorio de la CRC, usar su IA conversacional propia SophIA, que entiende la voz del cliente e identifica el motivo del contacto. Ofrece 13 funciones de autogestión (duplicado de factura, pagos, fallas, etc.) y pasa a un asesor humano si no se resuelve.",
-"tecnologia":["PLN","agente"],"proceso":"Atención telefónica y autogestión","autonomia":"parcial","estado":"piloto",
-"resultados":[{"metrica":"Funcionalidades de autogestión disponibles","valor":"13","fuente":1}],
-"riesgos":"La CRC limita la prueba a un entorno controlado, con seguimiento y control, y medirá CES y FCR dentro del propio flujo.",
-"fuentes":[{"titulo":"Informe preliminar fase de evaluación Proyecto ConTIGO Digital","emisor":"Comisión de Regulación de Comunicaciones (CRC)","url":"https://www.crcom.gov.co/sites/default/files/webcrc/micrositios/documents/Informe-preliminar-evaluacion-ConTIGO-Digital.pdf","tipo":"regulador","nivel":"A","fecha":"2025-08"}]},
-
-{"id":"S11-ESP-01","sector":"S11","titulo":"Agentes de IA (Agentforce) en la atención al cliente de Movistar Plus+","organizacion":"Movistar Plus+ (Grupo Telefónica)","tipo_org":"privada","pais":"ESP","anio":2025,
-"problema":"El soporte debía responder a muchas consultas e incidencias, también fuera del horario del personal.",
-"solucion":"Agentes de IA sobre Salesforce Agentforce responden consultas e incidencias a partir de los artículos de conocimiento y derivan a humanos los casos complejos. Desde julio de 2025 también responden sobre contenidos deportivos con Data Cloud. Empezó como piloto en marzo de 2024 y pasó a producción en marzo de 2025.",
-"tecnologia":["IA generativa","agente","PLN"],"proceso":"Atención al cliente digital","autonomia":"parcial","estado":"produccion",
-"resultados":[{"metrica":"Profesionales de soporte que ya usan los agentes de IA","valor":"70%","fuente":1}],
-"riesgos":"El equipo trabaja en mejorar los casos que el agente no resuelve.",
-"fuentes":[{"titulo":"Movistar Plus+ emprende la atención al cliente con agentes de IA","emisor":"CIO España","url":"https://www.cio.com/article/4091839/movistar-plus-emprende-la-atencion-al-cliente-con-agentes-de-ia.html","tipo":"prensa","nivel":"B","fecha":"2025-11-18"}]},
-
-{"id":"S11-ESP-02","sector":"S11","titulo":"Primera red IP autónoma de nivel 4 asistida por IA de MasOrange","organizacion":"MasOrange","tipo_org":"privada","pais":"ESP","anio":2025,
-"problema":"Gestionar la red IP a mano limita la capacidad de anticipar incidencias y ajustar la calidad en tiempo real.",
-"solucion":"Con Huawei, MasOrange desplegó en Alicante y Valencia una red IP autónoma de nivel 4 (marco del TM Forum) en la que la IA decide y ejecuta acciones dentro de políticas que fija el operador. Detecta incidencias antes de que las note el cliente y ajusta latencia y capacidad automáticamente; está prevista su extensión a todo el país.",
-"tecnologia":["ML","agente","analítica"],"proceso":"Operación autónoma de red IP","autonomia":"alta","estado":"escalado","resultados":[],
-"riesgos":"Las personas mantienen un papel de supervisión y la red actúa solo dentro de políticas predefinidas.",
-"fuentes":[{"titulo":"MasOrange, primer operador en Europa en desplegar una red comercial a gran escala autónoma de nivel 4 asistida por IA","emisor":"MasOrange","url":"https://www.orange.es/static/pdf/2025.05.07_Red-Autonoma-de-nivel-4.pdf","tipo":"comunicado","nivel":"A","fecha":"2025-05-07"}]},
-
-{"id":"S11-ESP-03","sector":"S11","titulo":"Radio Deep Sleep con IA para ahorrar energía en un sitio 5G de Telefónica España","organizacion":"Telefónica España","tipo_org":"privada","pais":"ESP","anio":2022,
-"problema":"Las estaciones base consumen energía aunque el tráfico sea bajo.",
-"solucion":"Telefónica España probó en Madrid la función Radio Deep Sleep Mode de Ericsson, apoyada en algoritmos de IA y aprendizaje automático que apagan de forma inteligente los recursos de radio en horas valle.",
-"tecnologia":["ML"],"proceso":"Eficiencia energética de la red de acceso","autonomia":"alta","estado":"piloto",
-"resultados":[{"metrica":"Ahorro en el consumo total del sitio en 24 h","valor":"hasta 8%","fuente":1},{"metrica":"Ahorro en horas de bajo tráfico","valor":"hasta 26%","fuente":1}],
-"riesgos":"",
-"fuentes":[{"titulo":"Telefónica impulsa la optimización de consumo energético a través de soluciones basadas en IA y machine learning","emisor":"Telefónica","url":"https://www.telefonica.com/es/sala-comunicacion/telefonica-impulsa-la-optimizacion-de-consumo-energetico-a-traves-de-soluciones-basadas-en-inteligencia-artificial-y-machine-learning","tipo":"comunicado","nivel":"A","fecha":"2022-03-02"}]},
-
-{"id":"S11-ESP-04","sector":"S11","titulo":"Autonomous Network Journey: más de 500 casos de IA en producción en las redes de Telefónica","organizacion":"Telefónica (grupo)","tipo_org":"privada","pais":"ESP","anio":2026,
-"problema":"Operar redes cada vez más complejas de forma manual limita la rapidez, la eficiencia y la calidad del servicio.",
-"solucion":"Desde 2021, el programa ANJ aplica IA, gemelos digitales y automatización a la red. En España optimiza la planificación de rutas y costes del despliegue de fibra, en Brasil genera diseños de red IP y en el grupo detecta cortes con reencaminamiento automático del tráfico.",
-"tecnologia":["ML","agente","analítica"],"proceso":"Planificación y operación autónoma de red","autonomia":"condicional","estado":"escalado",
-"resultados":[{"metrica":"Casos de uso de IA en producción","valor":"más de 500","fuente":1},{"metrica":"Casos en nivel 4 de autonomía","valor":"15","fuente":1},{"metrica":"Reducción del consumo energético 2015-2025 (con tráfico x12)","valor":"12%","fuente":2}],
-"riesgos":"La compañía no publica mejoras cuantificadas por cada caso de uso.",
-"fuentes":[{"titulo":"Redes autónomas, IA y automatización avanzada: la estrategia de Telefónica para construir la red del futuro","emisor":"Telefónica","url":"https://www.telefonica.com/es/sala-comunicacion/blog/redes-autonomas-inteligencia-artificial-telefonica/","tipo":"comunicado","nivel":"A","fecha":"2026-08-31"},{"titulo":"Telefónica impulsa redes eficientes y reduce un 12% su consumo energético pese al fuerte crecimiento del tráfico de datos","emisor":"Telefónica","url":"https://www.telefonica.com/es/sala-comunicacion/prensa/telefonica-impulsa-redes-eficientes-reduce-12-consumo-energetico-pese-al-fuerte-crecimiento-trafico-datos/","tipo":"comunicado","nivel":"A","fecha":"2026-05-28"}]},
-
-{"id":"S11-ESP-05","sector":"S11","titulo":"Transcripción, resumen y agentes virtuales con IA generativa en la voz para empresas de Telefónica","organizacion":"Telefónica España","tipo_org":"privada","pais":"ESP","anio":2026,
-"problema":"En las llamadas de empresas y administraciones se pierde información y las gestiones repetitivas absorben tiempo de los agentes.",
-"solucion":"Telefónica incorporó IA generativa a todos sus servicios de voz para empresas: transcripción y resumen de llamadas fijas y móviles, y agentes virtuales (Centrex IA) basados en modelos de lenguaje que automatizan interacciones recurrentes en más de 100 idiomas, por ejemplo para pedir citas sanitarias o atender a la ciudadanía.",
-"tecnologia":["IA generativa","PLN","agente"],"proceso":"Comunicaciones de voz y atención automatizada para clientes empresariales","autonomia":"parcial","estado":"produccion",
-"resultados":[{"metrica":"Reducción media del tiempo de respuesta a llamadas","valor":"60%","fuente":1},{"metrica":"Aumento del volumen de interacciones gestionadas","valor":"más de 10%","fuente":1}],
-"riesgos":"",
-"fuentes":[{"titulo":"Telefónica incorpora la IA a todas sus comunicaciones de voz para empresas","emisor":"Telefónica","url":"https://www.telefonica.com/es/wp-content/uploads/sites/4/2026/08/ndp_telefonica_voz_ia.pdf","tipo":"comunicado","nivel":"A","fecha":"2026-08-10"}]},
-
-{"id":"S11-DEU-01","sector":"S11","titulo":"Gemelo digital con IA para la refrigeración de data centers de Telefónica Alemania","organizacion":"Telefónica Deutschland (O2)","tipo_org":"privada","pais":"DEU","anio":2026,
-"problema":"La refrigeración de data centers y sitios técnicos consume mucha energía y puede obligar a ampliar capacidad antes de tiempo.",
-"solucion":"Con EkkoSense, Telefónica Alemania combina sensores IoT, analítica avanzada y un gemelo digital 3D en tiempo real que vigila los equipos críticos, simula escenarios de fallo y genera recomendaciones automáticas para optimizar la refrigeración.",
-"tecnologia":["ML","analítica"],"proceso":"Gestión energética de data centers","autonomia":"asistida","estado":"produccion",
-"resultados":[{"metrica":"Reducción estimada del consumo de refrigeración (evaluaciones iniciales)","valor":"15-20%","fuente":1}],
-"riesgos":"",
-"fuentes":[{"titulo":"Telefónica impulsa la eficiencia energética de sus data centers con un gemelo digital basado en IA","emisor":"Telefónica","url":"https://www.telefonica.com/es/sala-comunicacion/prensa/telefonica-impulsa-eficiencia-energetica-data-centers-gemelo-digital-basado-ia/","tipo":"comunicado","nivel":"A","fecha":"2026-03-05"}]},
-
-{"id":"S11-DEU-02","sector":"S11","titulo":"RAN Guardian y MINDR: agentes de IA que gestionan la red móvil de Deutsche Telekom","organizacion":"Deutsche Telekom","tipo_org":"privada","pais":"DEU","anio":2026,
-"problema":"Los eventos masivos y los picos de tráfico degradan la red, y gestionarlos manualmente llevaba horas.",
-"solucion":"RAN Guardian, un sistema multiagente construido con Gemini de Google, vigila la red de acceso durante eventos y picos y lanza acciones de corrección de forma autónoma. MINDR extiende el enfoque a radio, transporte y núcleo para detectar, diagnosticar y resolver incidencias antes de que afecten al cliente.",
-"tecnologia":["agente","IA generativa","ML"],"proceso":"Operación y remediación autónoma de la red móvil","autonomia":"alta","estado":"produccion",
-"resultados":[{"metrica":"Acciones de corrección autónomas en el primer mes","valor":"más de 100","fuente":1},{"metrica":"Tiempo de gestión de grandes eventos","valor":"de horas a cerca de un minuto (más de 95% de mejora)","fuente":1}],
-"riesgos":"MINDR está diseñado para una corrección explicable y controlada; su primera versión en producción está prevista para 2026.",
-"fuentes":[{"titulo":"Deutsche Telekom and Google Cloud collaborate for superior network experience with agentic AI","emisor":"Deutsche Telekom","url":"https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/2/mindr-ai-agents-in-telekom-network","tipo":"comunicado","nivel":"A","fecha":"2026-02-25"}]},
-
-{"id":"S11-GBR-01","sector":"S11","titulo":"SuperTOBi: asistente virtual con IA generativa de Vodafone en Europa","organizacion":"Vodafone Group","tipo_org":"privada","pais":"GBR","anio":2024,
-"problema":"El asistente virtual anterior resolvía pocas consultas al primer intento y obligaba a pasar a canales humanos.",
-"solucion":"Vodafone lanzó SuperTOBi, un asistente virtual con IA generativa sobre Microsoft Azure OpenAI, primero en Italia y Portugal y luego en Alemania, Turquía y otros mercados. Lo complementa SuperAgent, un asistente para los propios agentes de atención.",
-"tecnologia":["IA generativa","PLN","agente"],"proceso":"Atención al cliente digital","autonomia":"parcial","estado":"escalado",
-"resultados":[{"metrica":"Resolución al primer contacto (Portugal, citas)","valor":"de 15% a 60%","fuente":1},{"metrica":"NPS online (Portugal)","valor":"+14 puntos, hasta 64","fuente":1},{"metrica":"Inversión reasignada en experiencia de cliente","valor":"140 millones de euros","fuente":1}],
-"riesgos":"",
-"fuentes":[{"titulo":"Meet SuperTOBi, Vodafone's new generative AI virtual assistant now serving customers in multiple countries","emisor":"Vodafone Group","url":"https://www.vodafone.com/news/technology/meet-super-tobi-vodafone-s-new-generative-ai-virtual-assistant-now-serving-customers-in-multiple-countries","tipo":"comunicado","nivel":"A","fecha":"2024-07-04"}]},
-
-{"id":"S11-USA-01","sector":"S11","titulo":"Agentes de IA para los representantes de atención al cliente de AT&T","organizacion":"AT&T","tipo_org":"privada","pais":"USA","anio":2025,
-"problema":"Durante las llamadas, los representantes perdían tiempo buscando información y documentando cada interacción.",
-"solucion":"AT&T usa agentes sobre Azure que buscan contenido verificado con Azure AI Search, resumen el problema y el historial del cliente y actualizan automáticamente las notas de la llamada.",
-"tecnologia":["IA generativa","agente","PLN"],"proceso":"Atención al cliente en contact center","autonomia":"asistida","estado":"escalado",
-"resultados":[{"metrica":"Reducción del tiempo de resolución en atención al cliente","valor":"33%","fuente":1},{"metrica":"Soluciones de IA generativa desplegadas","valor":"71","fuente":1},{"metrica":"Empleados que usan agentes","valor":"más de 100.000","fuente":1}],
-"riesgos":"Las cifras proceden del caso de éxito del proveedor, que describe la métrica del 33% de forma ambigua.",
-"fuentes":[{"titulo":"AT&T customer story (Azure)","emisor":"Microsoft","url":"https://www.microsoft.com/customers/story/25679-at-and-t-azure","tipo":"proveedor","nivel":"C","fecha":"2025-11-18"}]}
+ {
+  "id": "S7-PER-01",
+  "sector": "S7",
+  "titulo": "Triaje digital con IA en emergencias de hospitales de EsSalud La Libertad",
+  "organizacion": "EsSalud – Red Asistencial La Libertad",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2025,
+  "problema": "Las salas de emergencia sufrían congestión y largas esperas, y hacía falta priorizar con rapidez los casos más graves.",
+  "solucion": "Se registran digitalmente los signos vitales del paciente y un algoritmo de IA sugiere un nivel de prioridad en una escala de cinco niveles, que valida el médico de triaje. El sistema llama automáticamente al paciente por altavoz y muestra su estado de espera en pantallas en tiempo real.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Triaje y priorización en emergencias",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "La IA solo sugiere la prioridad; la decisión final queda en manos del médico de triaje.",
+  "fuentes": [
+   {
+    "titulo": "Hospitales de EsSalud La Libertad implementan sistema de triaje digital",
+    "emisor": "Diario Correo",
+    "url": "https://diariocorreo.pe/edicion/la-libertad/hospitales-de-essalud-la-libertad-implementan-sistema-de-triaje-digital-trujillo-peru-noticia/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-08-01"
+   }
+  ]
+ },
+ {
+  "id": "S7-PER-02",
+  "sector": "S7",
+  "titulo": "MediVoz: escriba clínico con IA que redacta la consulta en formato SOAP",
+  "organizacion": "EsSalud – IETSI",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2025,
+  "problema": "El personal médico dedica mucho tiempo a redactar la historia clínica durante y después de cada consulta.",
+  "solucion": "EsSalud desarrolló internamente un escriba clínico que transcribe la conversación de la consulta y la estructura automáticamente en formato SOAP. Fue presentado junto a otros proyectos de IA en el congreso de investigación del IETSI.",
+  "tecnologia": [
+   "PLN",
+   "IA generativa"
+  ],
+  "proceso": "Documentación clínica en consulta externa",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Reducción del tiempo de redacción (según EsSalud)",
+    "valor": "más de 70%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "EsSalud: cinco proyectos con IA buscan transformar los servicios de salud",
+    "emisor": "Agencia Andina (Editora Perú)",
+    "url": "https://andina.pe/agencia/noticia-essalud-cinco-proyectos-ia-buscan-transformar-los-servicios-salud-1036016.aspx",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-07-04"
+   }
+  ]
+ },
+ {
+  "id": "S7-PER-03",
+  "sector": "S7",
+  "titulo": "Nutribot: chatbot de nutrición por WhatsApp para asegurados",
+  "organizacion": "EsSalud – IETSI",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2025,
+  "problema": "Los asegurados necesitan orientación nutricional personalizada y basada en evidencia que la consulta presencial no alcanza a cubrir.",
+  "solucion": "Chatbot conversacional en WhatsApp que entrega recomendaciones nutricionales personalizadas apoyadas en evidencia científica. Se encuentra en fase piloto dentro de la cartera de proyectos de IA del IETSI.",
+  "tecnologia": [
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Promoción de la salud y orientación nutricional",
+  "autonomia": "parcial",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Puntaje de usabilidad",
+    "valor": "78.9/100",
+    "fuente": 1
+   },
+   {
+    "metrica": "Usuarios que mejoraron sus decisiones alimentarias",
+    "valor": "85%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "EsSalud: cinco proyectos con IA buscan transformar los servicios de salud",
+    "emisor": "Agencia Andina (Editora Perú)",
+    "url": "https://andina.pe/agencia/noticia-essalud-cinco-proyectos-ia-buscan-transformar-los-servicios-salud-1036016.aspx",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-07-04"
+   }
+  ]
+ },
+ {
+  "id": "S7-PER-04",
+  "sector": "S7",
+  "titulo": "IA para optimizar la línea telefónica de citas de EsSalud",
+  "organizacion": "EsSalud",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2025,
+  "problema": "Muchas llamadas para pedir cita se rechazaban o no se atendían bien, y los tiempos de espera para una cita podían ir de 30 a 60 días.",
+  "solucion": "EsSalud anunció el uso de IA para mejorar la respuesta de su línea telefónica de citas, dentro de un plan que también amplía los turnos y programa especialistas según la demanda de cada hospital.",
+  "tecnologia": [
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Agendamiento de citas",
+  "autonomia": "asistida",
+  "estado": "anunciado",
+  "resultados": [],
+  "riesgos": "La nota no da metas cuantitativas ni resultados tras la implementación.",
+  "fuentes": [
+   {
+    "titulo": "EsSalud empleará IA para agilizar aprobación de citas",
+    "emisor": "Diario Oficial El Peruano",
+    "url": "https://elperuano.pe/noticia/284550-essalud-empleara-ia-para-agilizar-aprobacion-de-citas",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-12-08"
+   }
+  ]
+ },
+ {
+  "id": "S7-PER-05",
+  "sector": "S7",
+  "titulo": "Robot social Shany con IA conversacional para niños con cáncer",
+  "organizacion": "EsSalud – IETSI / Hospital Edgardo Rebagliati",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Los niños hospitalizados en oncología y hematología pediátrica presentan ansiedad y depresión durante su estancia.",
+  "solucion": "Robot social con IA conversacional, síntesis de voz y expresiones audiovisuales que conversa con los niños en un entorno supervisado. Lo desarrolló el IETSI con un equipo multidisciplinario y se prueba como prototipo funcional en el Hospital Rebagliati.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Acompañamiento emocional del paciente pediátrico",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "Las conversaciones ocurren bajo supervisión; la fuente no reporta todavía resultados clínicos medidos.",
+  "fuentes": [
+   {
+    "titulo": "EsSalud crea al robot Shany para reducir ansiedad y depresión en pacientes pediátricos",
+    "emisor": "Diario Oficial El Peruano",
+    "url": "https://elperuano.pe/noticia/301051-essalud-crea-al-robot-shany-para-reducir-ansiedad-y-depresion-en-pacientes-pediatricos",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-07-25"
+   }
+  ]
+ },
+ {
+  "id": "S7-PER-06",
+  "sector": "S7",
+  "titulo": "Usos de IA en el Instituto Nacional de Salud del Niño San Borja",
+  "organizacion": "Instituto Nacional de Salud del Niño San Borja (MINSA)",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2023,
+  "problema": "Las familias de los pacientes tienen muchas dudas frecuentes de salud, y algunos diagnósticos por imagen, como la medición de la escoliosis, requieren mucho trabajo manual.",
+  "solucion": "El instituto evaluó con un estudio una plataforma basada en ChatGPT para responder preguntas frecuentes de las familias, usa desde 2020 el software MEDIS con algoritmos de IA para análisis cardiaco e investiga aprendizaje automático para medir de forma automática el ángulo de Cobb.",
+  "tecnologia": [
+   "IA generativa",
+   "ML",
+   "visión"
+  ],
+  "proceso": "Información al paciente y diagnóstico por imagen pediátrico",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Casos cardiacos procesados con MEDIS",
+    "valor": "80",
+    "fuente": 1
+   },
+   {
+    "metrica": "Preguntas frecuentes evaluadas en el estudio con ChatGPT",
+    "valor": "14",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Un comité médico revisó las respuestas generadas por la IA antes de considerarlas útiles.",
+  "fuentes": [
+   {
+    "titulo": "Así se usa la inteligencia artificial en el Instituto Nacional de Salud del Niño San Borja",
+    "emisor": "Diario Oficial El Peruano",
+    "url": "https://www.elperuano.pe/noticia/217565-asi-se-usa-la-inteligencia-artificial-en-el-instituto-nacional-de-salud-del-nino-san-borja",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2023-07-10"
+   }
+  ]
+ },
+ {
+  "id": "S7-PER-07",
+  "sector": "S7",
+  "titulo": "Rayos X digitales con IA para detectar tuberculosis en el primer nivel de atención",
+  "organizacion": "Ministerio de Salud (MINSA) – DIRIS Lima Este",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2025,
+  "problema": "La detección temprana de la tuberculosis en el primer nivel de atención es lenta y depende de especialistas que muchos establecimientos no tienen.",
+  "solucion": "El MINSA entregó a establecimientos de Lima Este equipos de rayos X digitales con IA, junto a equipos moleculares Truenat, como parte de los 33 combos tecnológicos implementados por el MINSA, en su trabajo contra la tuberculosis apoyado por el Fondo Mundial. La IA ayuda a identificar casos sospechosos en las radiografías.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Tamizaje y diagnóstico de tuberculosis",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Equipos de rayos X digitales con IA entregados en Lima Este",
+    "valor": "6",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "TB: Minsa entrega equipos de última tecnología a establecimientos de salud de Lima Este",
+    "emisor": "Agencia Andina (Editora Perú)",
+    "url": "https://andina.pe/agencia/noticia-tb-minsa-entrega-equipos-ultima-tecnologia-a-establecimientos-salud-lima-este-1022864.aspx",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-03-19"
+   }
+  ]
+ },
+ {
+  "id": "S7-PER-08",
+  "sector": "S7",
+  "titulo": "Plan nacional de telemamografía con IA para detección temprana de cáncer de mama",
+  "organizacion": "Ministerio de Salud (MINSA)",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2025,
+  "problema": "Pocas mujeres acceden al tamizaje de cáncer de mama y en muchas regiones faltan especialistas para leer las mamografías.",
+  "solucion": "El MINSA aprobó, mediante la Resolución Ministerial 614-2025-MINSA, un plan 2025-2026 de telemamografía para establecimientos priorizados, que incluye integrar IA en el diagnóstico por imágenes para identificar antes el cáncer de mama. La integración de IA es una acción prevista del plan; no hay despliegue reportado.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Tamizaje oncológico y telediagnóstico por imagen",
+  "autonomia": "asistida",
+  "estado": "anunciado",
+  "resultados": [
+   {
+    "metrica": "Meta de telemamografías 2025-2026",
+    "valor": "89,760",
+    "fuente": 1
+   },
+   {
+    "metrica": "Establecimientos comprendidos",
+    "valor": "61",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Las cifras son metas del plan, no resultados medidos.",
+  "fuentes": [
+   {
+    "titulo": "Minsa aprueba plan de implementación de telemamografía en establecimientos de salud priorizados 2025-2026",
+    "emisor": "Panamericana Televisión",
+    "url": "https://www.panamericana.pe/salud/454534-minsa-aprueba-plan-implementacion-telemamografia-establecimientos-salud-priorizados-2025-2026",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-09-25"
+   }
+  ]
+ },
+ {
+  "id": "S7-PER-09",
+  "sector": "S7",
+  "titulo": "Tomógrafo simulador con IA para planificar radioterapia en el INEN",
+  "organizacion": "Instituto Nacional de Enfermedades Neoplásicas (INEN)",
+  "tipo_org": "publica",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Planificar la radioterapia exige ubicar con precisión los tumores, y eso depende de la calidad de la imagen.",
+  "solucion": "El INEN puso en marcha en su Departamento de Radioterapia un tomógrafo simulador con IA que produce imágenes más nítidas para ubicar los tumores y planificar los tratamientos con más precisión.",
+  "tecnologia": [
+   "visión"
+  ],
+  "proceso": "Planificación de radioterapia oncológica",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Inversión del equipo (donación)",
+    "valor": "aprox. US$2 millones",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Minsa inaugura primer tomógrafo simulador con inteligencia artificial de Latinoamérica",
+    "emisor": "Diario Oficial El Peruano",
+    "url": "https://www.elperuano.pe/noticia/288243-minsa-inaugura-primer-tomografo-simulador-con-inteligencia-artificial-de-latinoamerica",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-01-30"
+   }
+  ]
+ },
+ {
+  "id": "S7-PER-10",
+  "sector": "S7",
+  "titulo": "Clínica Internacional adopta ClinicalKey AI para apoyar decisiones clínicas",
+  "organizacion": "Clínica Internacional",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2024,
+  "problema": "El personal médico necesita consultar rápido evidencia clínica confiable en pacientes complejos, con varias comorbilidades e interacciones de medicamentos.",
+  "solucion": "La clínica firmó un acuerdo con Elsevier para usar ClinicalKey AI, una plataforma de IA generativa con búsqueda conversacional sobre contenido clínico verificado y referencias, que se consulta en el punto de atención.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Soporte a la decisión clínica",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "Las respuestas se apoyan en contenido clínico basado en evidencia y citan sus referencias; la fuente no da métricas de uso.",
+  "fuentes": [
+   {
+    "titulo": "Clínica Internacional de Perú, primer hospital en América Latina en adquirir ClinicalKey AI",
+    "emisor": "Elsevier",
+    "url": "https://www.elsevier.com/es-es/connect/clinica-internacional-peru-primer-hospital-inteligencia-artificial-en-america-latina",
+    "tipo": "proveedor",
+    "nivel": "C",
+    "fecha": "2024-11-14"
+   }
+  ]
+ },
+ {
+  "id": "S7-CRI-01",
+  "sector": "S7",
+  "titulo": "Bot de IA para depurar listas de espera quirúrgicas de la CCSS",
+  "organizacion": "Caja Costarricense de Seguro Social (CCSS)",
+  "tipo_org": "publica",
+  "pais": "CRI",
+  "anio": 2026,
+  "problema": "Las listas de espera de consultas, procedimientos y cirugías incluían casos que ya no necesitaban atención, lo que distorsionaba la gestión.",
+  "solucion": "Un bot de IA cruza datos del expediente digital (EDUS), el Registro Civil y otros registros para identificar y clasificar casos que pueden salir de la lista, según 15 categorías oficiales. Se entrenó con patrones históricos de depuración y apoya también la localización de pacientes por llamada, SMS y notificaciones.",
+  "tecnologia": [
+   "ML",
+   "RPA",
+   "analítica"
+  ],
+  "proceso": "Gestión de listas de espera",
+  "autonomia": "asistida",
+  "estado": "anunciado",
+  "resultados": [
+   {
+    "metrica": "Contexto previo, no atribuible a la IA: pacientes de lista quirúrgica resueltos (2023 a T1 2026)",
+    "valor": "367.403",
+    "fuente": 1
+   },
+   {
+    "metrica": "Objetivo declarado: tiempo para identificar casos candidatos a depuración",
+    "valor": "de semanas a horas (expectativa de la CCSS)",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Ninguna exclusión es automática: requiere validación humana, queda registrada con fecha, fuente y justificación, y se somete a la ley de protección de datos.",
+  "fuentes": [
+   {
+    "titulo": "CCSS implementa herramienta de inteligencia artificial en intento por bajar listas de espera",
+    "emisor": "Teletica",
+    "url": "https://www.teletica.com/nacional/ccss-implementa-herramienta-de-inteligencia-artificial-en-intento-por-bajar-listas-de-espera_408381",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-05-07"
+   }
+  ]
+ },
+ {
+  "id": "S7-CRI-02",
+  "sector": "S7",
+  "titulo": "Programa Lidia: modelos predictivos de IA sobre el expediente digital EDUS",
+  "organizacion": "Caja Costarricense de Seguro Social (CCSS)",
+  "tipo_org": "publica",
+  "pais": "CRI",
+  "anio": 2025,
+  "problema": "Se buscaba prevenir y detectar a tiempo enfermedades crónicas y graves en la población asegurada.",
+  "solucion": "Lidia, creado en 2023 dentro del EDUS, reúne médicos, ingenieros y estadísticos para construir modelos predictivos de diabetes tipo 2, cáncer de mama, enfermedad pulmonar y síndrome coronario agudo, que señalan a los pacientes de riesgo para darles prioridad. Uno de los modelos está en fase piloto.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Prevención y estratificación de riesgo poblacional",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "Expertos alertan sobre privacidad de datos sensibles, ciberseguridad, calidad de los datos y falta de una ley de IA; la CCSS insiste en que la IA apoya y no reemplaza el diagnóstico.",
+  "fuentes": [
+   {
+    "titulo": "Lidia: el programa de inteligencia artificial que crece en la CCSS en medio de un dilema ético",
+    "emisor": "Teletica",
+    "url": "https://www.teletica.com/salud/lidia-el-programa-de-inteligencia-artificial-que-crece-en-la-ccss-en-medio-de-un-dilema-etico_376322",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-01-22"
+   }
+  ]
+ },
+ {
+  "id": "S7-URY-01",
+  "sector": "S7",
+  "titulo": "Telesonografía prenatal con IA en hospitales públicos de ASSE",
+  "organizacion": "Administración de los Servicios de Salud del Estado (ASSE)",
+  "tipo_org": "publica",
+  "pais": "URY",
+  "anio": 2024,
+  "problema": "Las embarazadas del interior debían viajar para hacerse ecografías especializadas de diagnóstico prenatal.",
+  "solucion": "ASSE comenzó a implementar en el hospital de Canelones (y prevé hacerlo en el de Artigas) un servicio de telesonografía con ecógrafos de nueva generación e IA, dirigido a distancia desde el Centro de Telesonografía del Hospital de la Mujer Pereira Rossell. El sistema analiza datos clínicos para apoyar diagnósticos tempranos.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Diagnóstico prenatal por imagen a distancia",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Canelones sumó decimocuarta base de emergencia del servicio SAME 105",
+    "emisor": "Presidencia de la República Oriental del Uruguay",
+    "url": "https://www.gub.uy/presidencia/comunicacion/noticias/canelones-sumo-decimocuarta-base-emergencia-del-servicio-same-105",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2024-11-11"
+   }
+  ]
+ },
+ {
+  "id": "S7-COL-01",
+  "sector": "S7",
+  "titulo": "Reconstrucción de imagen por deep learning en resonancia magnética",
+  "organizacion": "Hospital Universitario Fundación Santa Fe de Bogotá",
+  "tipo_org": "privada",
+  "pais": "COL",
+  "anio": 2022,
+  "problema": "Los estudios de resonancia magnética eran largos, lo que limitaba la capacidad del equipo y retrasaba el inicio de los tratamientos.",
+  "solucion": "El hospital incorporó en su resonador SIGNA Voyager la herramienta AIR Recon DL de GE HealthCare, que usa deep learning para mejorar la calidad de imagen y acortar los estudios neurológicos, ortopédicos y de cuerpo.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Diagnóstico por imagen (resonancia magnética)",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Reducción media del tiempo por estudio",
+    "valor": "20%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La propia nota da cifras distintas (hasta 40% en la introducción y 20% de media según el jefe de imágenes).",
+  "fuentes": [
+   {
+    "titulo": "Fundación Santa Fe de Bogotá incorpora tecnología con inteligencia artificial",
+    "emisor": "Corresponsables Colombia",
+    "url": "https://www.corresponsables.com/col/actualidad/ods-3-salud-y-bienestar/fundacion-santa-fe-de-bogota-incorpora-tecnologia-con-inteligencia-artificial-para",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2024-01-09"
+   }
+  ]
+ },
+ {
+  "id": "S7-BRA-01",
+  "sector": "S7",
+  "titulo": "ITMI-Brasil: primer hospital público inteligente del SUS",
+  "organizacion": "Ministério da Saúde de Brasil / Hospital das Clínicas FMUSP",
+  "tipo_org": "publica",
+  "pais": "BRA",
+  "anio": 2025,
+  "problema": "En casos graves, la atención de urgencia puede tardar hasta 17 horas, y la regulación de camas y la atención especializada son lentas.",
+  "solucion": "El Ministerio de Salud lanzó el proyecto de un hospital inteligente de 800 camas en el complejo HC-USP, con regulación de camas y apoyo a decisiones clínicas mediante IA, ambulancias conectadas por 5G, telesalud y una red nacional de UTI inteligentes monitorizadas en tiempo real.",
+  "tecnologia": [
+   "ML",
+   "analítica",
+   "agente"
+  ],
+  "proceso": "Urgencias, regulación de camas y cuidados intensivos",
+  "autonomia": "asistida",
+  "estado": "anunciado",
+  "resultados": [
+   {
+    "metrica": "Objetivo declarado: tiempo de atención de casos graves",
+    "valor": "de hasta 17 h a unas 2 h",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Es un proyecto en implantación cuya operación está prevista para finales de 2027; las cifras son metas.",
+  "fuentes": [
+   {
+    "titulo": "Ministério da Saúde anuncia criação do primeiro hospital público inteligente do Brasil",
+    "emisor": "Agência Gov (EBC)",
+    "url": "https://agenciagov.ebc.com.br/noticias/202509/ministerio-da-saude-anuncia-criacao-do-primeiro-hospital-publico-inteligente-do-brasil",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2025-09-04"
+   }
+  ]
+ },
+ {
+  "id": "S7-ESP-01",
+  "sector": "S7",
+  "titulo": "Scribe: IA generativa que documenta la consulta médica en Quirónsalud",
+  "organizacion": "Grupo Quirónsalud",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2025,
+  "problema": "La carga burocrática de documentar las consultas resta tiempo de atención directa al paciente.",
+  "solucion": "Herramienta de IA generativa que transcribe en tiempo real la conversación entre médico y paciente, extrae los datos clínicos relevantes y genera un informe estructurado, además de un informe en lenguaje sencillo para el paciente. Se lanzó a finales de 2024 en los centros del grupo.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Documentación clínica en consulta",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Citas médicas atendidas con Scribe",
+    "valor": "cerca de 1 millón",
+    "fuente": 1
+   },
+   {
+    "metrica": "Profesionales que la usan de forma habitual",
+    "valor": "más de 5.000",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "El médico revisa y valida cada informe antes de incorporarlo a la historia clínica.",
+  "fuentes": [
+   {
+    "titulo": "La Inteligencia Artificial transforma ya miles de consultas médicas en España",
+    "emisor": "Valencia Plaza (Servimedia)",
+    "url": "https://valenciaplaza.com/nr-economia/la-inteligencia-artificial-transforma-ya-miles-de-consultas-medicas-en-espana",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-06-27"
+   }
+  ]
+ },
+ {
+  "id": "S7-ESP-03",
+  "sector": "S7",
+  "titulo": "Extensión a toda Andalucía de la IA para detección de tumores y mamografía",
+  "organizacion": "Junta de Andalucía – Servicio Andaluz de Salud",
+  "tipo_org": "publica",
+  "pais": "ESP",
+  "anio": 2025,
+  "problema": "Hacía falta más exactitud en el análisis de tumores y en el cribado del cáncer de mama.",
+  "solucion": "Tras un piloto en el Hospital Reina Sofía de Córdoba, la Junta anunció que llevará la IA a equipos de hospitales y centros de salud de las ocho provincias para mejorar la detección de tumores, e incorporó la herramienta al plan de cribado de cáncer de mama.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Cribado y diagnóstico oncológico por imagen",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Presupuesto anunciado para extender el piloto a todas las provincias",
+    "valor": "3,7 millones de euros",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La fuente no ofrece datos de exactitud ni de resultados en pacientes.",
+  "fuentes": [
+   {
+    "titulo": "La Junta usará la IA en las ocho provincias para mejorar la precisión en la detección de tumores",
+    "emisor": "Última Hora (Europa Press)",
+    "url": "https://www.ultimahora.es/noticias/comunidades/2025/11/10/2509403/junta-usara-ocho-provincias-para-mejorar-precision-deteccion-tumores.html",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-11-10"
+   }
+  ]
+ },
+ {
+  "id": "S7-ESP-04",
+  "sector": "S7",
+  "titulo": "Proyecto trIAje: IA en el triaje telefónico de emergencias del 061 de Andalucía",
+  "organizacion": "Centro de Emergencias Sanitarias 061 – Junta de Andalucía",
+  "tipo_org": "publica",
+  "pais": "ESP",
+  "anio": 2025,
+  "problema": "El centro coordinador atiende millones de llamadas al año y debe detectar enseguida las emergencias vitales y asignar bien los recursos.",
+  "solucion": "Proyecto de tres años que aplica IA a los datos que registra el teleoperador y a las respuestas del llamante para anticipar si la llamada es una emergencia vital, predecir la demanda y orientar el envío de recursos. La IA actúa como copiloto del médico coordinador.",
+  "tecnologia": [
+   "ML",
+   "PLN",
+   "analítica"
+  ],
+  "proceso": "Triaje telefónico y coordinación de emergencias",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "La decisión clínica sigue en manos del médico coordinador; la IA no lo sustituye.",
+  "fuentes": [
+   {
+    "titulo": "Andalucía aplicará la IA al triaje de emergencias del 061 para reducir tiempos de respuesta",
+    "emisor": "Andalucía Informa",
+    "url": "https://andaluciainforma.es/actualidad/andalucia-aplicara-la-ia-al-triaje-de-emergencias-del-061-para-reducir-tiempos-de-respuesta/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-11-17"
+   }
+  ]
+ },
+ {
+  "id": "S7-GBR-01",
+  "sector": "S7",
+  "titulo": "IA de imagen para ictus desplegada en los centros de ictus del NHS England",
+  "organizacion": "NHS England",
+  "tipo_org": "publica",
+  "pais": "GBR",
+  "anio": 2025,
+  "problema": "Muchos hospitales no tienen neurorradiólogo de guardia, lo que retrasa decidir y organizar el traslado para una trombectomía.",
+  "solucion": "La herramienta Brainomix 360 Stroke analiza en tiempo real las tomografías cerebrales para señalar ictus graves y posibles coágulos, y facilita decidir los traslados a centros especializados. Se ha desplegado en más de 70 hospitales del NHS en Inglaterra.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Diagnóstico por imagen y derivación urgente de ictus",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Tasa de trombectomía en los hospitales evaluados",
+    "valor": "de 2,3% a 4,6%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Tasa en hospitales sin la herramienta (comparación)",
+    "valor": "de 1,6% a 2,6%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La evidencia procede de un estudio observacional publicado en The Lancet Digital Health: muestra asociación, no causalidad.",
+  "fuentes": [
+   {
+    "titulo": "NHS AI stroke tool doubles treatment rates and saves lives",
+    "emisor": "Open Access Government",
+    "url": "https://www.openaccessgovernment.org/nhs-ai-stroke-tool-doubles-treatment-rates-and-saves-lives/202017/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-12-05"
+   }
+  ]
+ },
+ {
+  "id": "S7-GBR-02",
+  "sector": "S7",
+  "titulo": "Ensayo EDITH: IA en el programa de cribado de cáncer de mama del NHS",
+  "organizacion": "Department of Health and Social Care / NIHR / NHS",
+  "tipo_org": "publica",
+  "pais": "GBR",
+  "anio": 2025,
+  "problema": "La doble lectura de mamografías consume mucho tiempo de radiólogos, que escasean.",
+  "solucion": "Ensayo nacional en el que la IA revisa las mamografías de cribado, detecta cambios sospechosos y señala los casos que requieren estudio adicional, de modo que un solo especialista pueda hacer el trabajo que hoy hacen dos.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Cribado poblacional de cáncer de mama",
+  "autonomia": "parcial",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Mujeres incluidas en el ensayo",
+    "valor": "casi 700.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "Centros participantes",
+    "valor": "30",
+    "fuente": 1
+   },
+   {
+    "metrica": "Financiación",
+    "valor": "11 millones de libras",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Es un ensayo y todavía no hay resultados; la IA apoya al radiólogo, no lo sustituye.",
+  "fuentes": [
+   {
+    "titulo": "World-leading AI trial to tackle breast cancer launched",
+    "emisor": "GOV.UK – Department of Health and Social Care",
+    "url": "https://www.gov.uk/government/news/world-leading-ai-trial-to-tackle-breast-cancer-launched",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2025-02-04"
+   }
+  ]
+ },
+ {
+  "id": "S7-GBR-03",
+  "sector": "S7",
+  "titulo": "Evaluación de la IA Mia en el cribado de mama de NHS Grampian",
+  "organizacion": "NHS Grampian / Universidad de Aberdeen y Glasgow",
+  "tipo_org": "publica",
+  "pais": "GBR",
+  "anio": 2026,
+  "problema": "El cribado de mama necesita detectar más cánceres sin aumentar la carga de trabajo ni las rellamadas innecesarias.",
+  "solucion": "Se evaluó la IA Mia (Kheiron Medical, hoy DeepHealth) en el cribado rutinario de NHS Grampian, probando 17 formas de integrarla. La mejor configuración usó la IA como segundo lector en lugar de un humano, con un lector de seguridad adicional.",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Cribado de cáncer de mama (doble lectura)",
+  "autonomia": "parcial",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Aumento potencial de la detección de cáncer de mama (mejor escenario de 17 evaluados)",
+    "valor": "10,4%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Reducción potencial de carga de trabajo",
+    "valor": "más de 30%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Mujeres incluidas",
+    "valor": "10.889",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "El UK National Screening Committee aún no recomienda la IA en el cribado del NHS porque considera insuficiente la evidencia.",
+  "fuentes": [
+   {
+    "titulo": "Pioneering study finds AI increases cancer detection by more than 10 percent",
+    "emisor": "University of Glasgow",
+    "url": "https://www.gla.ac.uk/news/headline_1254128_en.html",
+    "tipo": "comunicado",
+    "nivel": "B",
+    "fecha": "2026-03-13"
+   }
+  ]
+ },
+ {
+  "id": "S11-PER-01",
+  "sector": "S11",
+  "titulo": "Asesora virtual con IA en la línea de atención 104 de Movistar Perú",
+  "organizacion": "Telefónica del Perú (Movistar)",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2019,
+  "problema": "Los clientes tenían que recorrer menús telefónicos para que los derivaran al área correcta.",
+  "solucion": "Una asesora virtual con IA en el canal 104 identifica sola el motivo de la llamada, interpreta el contexto y deriva directamente al área que corresponde, sin menús. Se lanzó con unos 10 mil clientes móviles (prepago y pospago); la empresa anunció su extensión al 100 % de móviles y luego al segmento fijo.",
+  "tecnologia": [
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Atención telefónica y enrutamiento de llamadas",
+  "autonomia": "parcial",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Clientes móviles atendidos en la primera etapa",
+    "valor": "unos 10 mil",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La empresa afirma ser la primera de Sudamérica en hacerlo; la nota no lo verifica ni da métricas de desempeño.",
+  "fuentes": [
+   {
+    "titulo": "Movistar usará inteligencia artificial para atender a sus clientes",
+    "emisor": "Infomercado",
+    "url": "https://infomercado.pe/movistar-usara-inteligencia-artificial-para-atender-a-sus-clientes/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2019-05-31"
+   }
+  ]
+ },
+ {
+  "id": "S11-PER-02",
+  "sector": "S11",
+  "titulo": "Agent2Sales: IA que analiza llamadas para impulsar ventas en el call center de Entel Perú",
+  "organizacion": "Entel Perú – Centro de Conexión Entel",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "En unas 600 mil llamadas de servicio al mes se perdían oportunidades de venta, y la supervisión se hacía con auditorías manuales esporádicas.",
+  "solucion": "La plataforma Agent2Sales analiza los datos de las llamadas para detectar clientes potenciales y oportunidades perdidas. Da paneles a supervisores para hacer coaching basado en datos y a marketing información en tiempo real; se desarrolló con McKinsey y Google Cloud.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN",
+   "analítica"
+  ],
+  "proceso": "Ventas en el contact center y coaching de agentes",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Ventas en llamadas de servicio entrante (en 10 semanas) (según McKinsey, implementador)",
+    "valor": "+40%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Tasa de oferta de los agentes (según McKinsey, implementador)",
+    "valor": "se duplicó",
+    "fuente": 1
+   },
+   {
+    "metrica": "Costo de procesar cada llamada (según McKinsey, implementador)",
+    "valor": "menos de un centavo",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La IA apoya a los agentes humanos y no los reemplaza; el NPS mejoró casi un punto sin afectar la satisfacción.",
+  "fuentes": [
+   {
+    "titulo": "Entel aplica IA a su call center y se convierte en caso de estudio",
+    "emisor": "La Cámara – Cámara de Comercio de Lima",
+    "url": "https://lacamara.pe/entel-aplica-ia-a-su-call-center-y-se-convierte-en-caso-de-estudio/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-05-11"
+   }
+  ]
+ },
+ {
+  "id": "S11-PER-03",
+  "sector": "S11",
+  "titulo": "PowerStar: IA que ajusta automáticamente la potencia de la red de Entel Perú",
+  "organizacion": "Entel Perú",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2024,
+  "problema": "La red móvil consume mucha energía incluso cuando la demanda es baja.",
+  "solucion": "Entel Perú implantó PowerStar, una solución de Huawei que usa datos de tráfico para gestionar la potencia de los sitios según la demanda, sin intervención humana, buscando ahorrar energía sin afectar el rendimiento.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Eficiencia energética de la red de acceso",
+  "autonomia": "alta",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Meta de reducción de consumo en un año",
+    "valor": "1,45 millones de kWh",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La fuente mezcla estimaciones de la empresa difíciles de reconciliar; conviene tomar las cifras como metas.",
+  "fuentes": [
+   {
+    "titulo": "La integración de inteligencia artificial impulsa la eficiencia energética de la red",
+    "emisor": "Revista Economía",
+    "url": "https://www.revistaeconomia.com/la-integracion-de-inteligencia-artificial-impulsa-la-eficiencia-energetica-de-la-red/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2024-05-17"
+   }
+  ]
+ },
+ {
+  "id": "S11-BRA-01",
+  "sector": "S11",
+  "titulo": "I.Ajuda: copiloto de IA generativa para los agentes del call center de Vivo",
+  "organizacion": "Telefônica Brasil (Vivo)",
+  "tipo_org": "privada",
+  "pais": "BRA",
+  "anio": 2024,
+  "problema": "Los agentes tenían que consultar más de 30 sistemas y 2.000 procesos para responder a los clientes.",
+  "solucion": "Herramienta de chat con IA generativa, desarrollada con Microsoft, que da a los agentes respuestas directas en una sola pantalla en unos 10 segundos. Mejora con la retroalimentación de los agentes, que revisa un equipo interno.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Atención al cliente en contact center",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Agentes que la usan",
+    "valor": "11.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "Tiempo medio de atención (personas)",
+    "valor": "-9%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Tiempo medio de atención (empresas)",
+    "valor": "-4%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Las cifras son datos internos de la empresa, publicados en la sala de prensa del proveedor.",
+  "fuentes": [
+   {
+    "titulo": "Vivo, em colaboração com Microsoft, cria IA Generativa para assistente do atendente de call center",
+    "emisor": "Microsoft News Center Brasil",
+    "url": "https://news.microsoft.com/pt-br/vivo-em-colaboracao-com-microsoft-cria-ia-generativa-para-assistente-do-atendente-de-call-center/",
+    "tipo": "proveedor",
+    "nivel": "C",
+    "fecha": "2024-06-20"
+   }
+  ]
+ },
+ {
+  "id": "S11-BRA-02",
+  "sector": "S11",
+  "titulo": "IA en routers para reducir visitas técnicas y plan de IVR agéntica en Vivo",
+  "organizacion": "Telefônica Brasil (Vivo)",
+  "tipo_org": "privada",
+  "pais": "BRA",
+  "anio": 2026,
+  "problema": "Las visitas técnicas a domicilio y el IVR por menús numéricos encarecen la atención y la hacen más lenta.",
+  "solucion": "Vivo aplica IA en los routers de los clientes para resolver incidencias sin desplazar técnicos, y planea sustituir su IVR numérico por un 'concierge' de IA agéntica totalmente conversacional, apoyado en su data lake y en el bot que usa desde 2018.",
+  "tecnologia": [
+   "ML",
+   "agente",
+   "IA generativa"
+  ],
+  "proceso": "Soporte técnico y atención telefónica",
+  "autonomia": "parcial",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Reducción de visitas técnicas en el tercer trimestre gracias a IA en routers",
+    "valor": "49%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "El IVR agéntico es un plan para finales de 2026, sin resultados publicados todavía.",
+  "fuentes": [
+   {
+    "titulo": "Vivo prepara URA de atendimento com IA conversacional",
+    "emisor": "Teletime",
+    "url": "https://teletime.com.br/03/11/2026/vivo-ura-atendimento-ia-conversacional/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-11-03"
+   }
+  ]
+ },
+ {
+  "id": "S11-ARG-01",
+  "sector": "S11",
+  "titulo": "Personal (Telecom Argentina): IA para operaciones de red, atención y técnicos de campo",
+  "organizacion": "Telecom Argentina (Personal)",
+  "tipo_org": "privada",
+  "pais": "ARG",
+  "anio": 2026,
+  "problema": "La operación de redes, la atención y el soporte técnico tenían que escalar sin que los costos crecieran en la misma medida.",
+  "solucion": "Personal avanza hacia operaciones de 'Zero Touch', con agentes de IA que asisten a los especialistas de red. Usa el agente virtual Concierge en llamadas, AI Home Assurance para diagnosticar y reparar a distancia la red del hogar, asistentes para técnicos (H Force) y agentes que ajustan la refrigeración de los data centers.",
+  "tecnologia": [
+   "agente",
+   "IA generativa",
+   "ML"
+  ],
+  "proceso": "Operación de red, atención telefónica y soporte de campo",
+  "autonomia": "parcial",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Modelos de IA aprobados para uso interno",
+    "valor": "más de 100",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Gobierna la adopción con un Gen AI Innovation Hub y una plataforma interna que centraliza las herramientas y controla los costos de nube.",
+  "fuentes": [
+   {
+    "titulo": "Personal aplica inteligencia artificial para automatizar su red",
+    "emisor": "iProfesional",
+    "url": "https://www.iprofesional.com/tecnologia/455658-personal-aplica-inteligencia-artificial-para-automatizar-su-red",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-05-27"
+   }
+  ]
+ },
+ {
+  "id": "S11-ARG-02",
+  "sector": "S11",
+  "titulo": "AIOps en Google Cloud para anticipar reclamos y fallas en Telecom Argentina",
+  "organizacion": "Telecom Argentina",
+  "tipo_org": "privada",
+  "pais": "ARG",
+  "anio": 2021,
+  "problema": "Los equipos de aseguramiento de red, calidad y atención tardaban días en analizar incidentes y reclamos con modelos on-premise.",
+  "solucion": "Telecom construyó en Google Cloud (BigQuery, Vertex AI) un MVP de AIOps con un modelo de aprendizaje automático que evalúa los reclamos del contact center y ayuda a anticipar incidencias, con el apoyo del partner aeros.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Aseguramiento de red y gestión de reclamos",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Base de clientes del MVP",
+    "valor": "300.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "Datos procesados al día",
+    "valor": "3,8 TB",
+    "fuente": 1
+   },
+   {
+    "metrica": "Duración de los procesos",
+    "valor": "de días a horas",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "El propio caso indica que el proyecto seguía en desarrollo.",
+  "fuentes": [
+   {
+    "titulo": "Telecom Argentina acelera a resolução de incidentes técnicos com ferramentas do Google Cloud",
+    "emisor": "Google Cloud",
+    "url": "https://cloud.google.com/customers/telecom-argentina?hl=pt-BR",
+    "tipo": "proveedor",
+    "nivel": "C",
+    "fecha": "2021"
+   }
+  ]
+ },
+ {
+  "id": "S11-COL-01",
+  "sector": "S11",
+  "titulo": "ConTIGO Digital / SophIA: IA conversacional en la atención telefónica de Tigo en el sandbox de la CRC",
+  "organizacion": "Tigo Colombia (Colombia Móvil / UNE EPM)",
+  "tipo_org": "privada",
+  "pais": "COL",
+  "anio": 2025,
+  "problema": "Los tiempos de espera en la atención telefónica eran altos.",
+  "solucion": "Tigo propuso, en el sandbox regulatorio de la CRC, usar su IA conversacional propia SophIA, que entiende la voz del cliente e identifica el motivo del contacto. Ofrece 13 funciones de autogestión (duplicado de factura, pagos, fallas, etc.) y pasa a un asesor humano si no se resuelve.",
+  "tecnologia": [
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Atención telefónica y autogestión",
+  "autonomia": "parcial",
+  "estado": "anunciado",
+  "resultados": [
+   {
+    "metrica": "Funcionalidades de autogestión disponibles",
+    "valor": "13",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La CRC limita la prueba a un entorno controlado, con seguimiento y control, y medirá CES y FCR dentro del propio flujo.",
+  "fuentes": [
+   {
+    "titulo": "Informe preliminar fase de evaluación Proyecto ConTIGO Digital",
+    "emisor": "Comisión de Regulación de Comunicaciones (CRC)",
+    "url": "https://www.crcom.gov.co/sites/default/files/webcrc/micrositios/documents/Informe-preliminar-evaluacion-ConTIGO-Digital.pdf",
+    "tipo": "regulador",
+    "nivel": "A",
+    "fecha": "2025-08"
+   }
+  ]
+ },
+ {
+  "id": "S11-ESP-01",
+  "sector": "S11",
+  "titulo": "Agentes de IA (Agentforce) en la atención al cliente de Movistar Plus+",
+  "organizacion": "Movistar Plus+ (Grupo Telefónica)",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2025,
+  "problema": "El soporte debía responder a muchas consultas e incidencias, también fuera del horario del personal.",
+  "solucion": "Agentes de IA sobre Salesforce Agentforce responden consultas e incidencias a partir de los artículos de conocimiento y derivan a humanos los casos complejos. Desde julio de 2025 también responden sobre contenidos deportivos con Data Cloud. Empezó como piloto en marzo de 2024 y pasó a producción en marzo de 2025.",
+  "tecnologia": [
+   "IA generativa",
+   "agente",
+   "PLN"
+  ],
+  "proceso": "Atención al cliente digital",
+  "autonomia": "parcial",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Profesionales de soporte que ya usan los agentes de IA",
+    "valor": "70%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "El equipo trabaja en mejorar los casos que el agente no resuelve.",
+  "fuentes": [
+   {
+    "titulo": "Movistar Plus+ emprende la atención al cliente con agentes de IA",
+    "emisor": "CIO España",
+    "url": "https://www.cio.com/article/4091839/movistar-plus-emprende-la-atencion-al-cliente-con-agentes-de-ia.html",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-11-18"
+   }
+  ]
+ },
+ {
+  "id": "S11-ESP-02",
+  "sector": "S11",
+  "titulo": "Primera red IP autónoma de nivel 4 asistida por IA de MasOrange",
+  "organizacion": "MasOrange",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2025,
+  "problema": "Gestionar la red IP a mano limita la capacidad de anticipar incidencias y ajustar la calidad en tiempo real.",
+  "solucion": "Con Huawei, MasOrange desplegó en Alicante y Valencia una red IP autónoma de nivel 4 (marco del TM Forum) en la que la IA decide y ejecuta acciones dentro de políticas que fija el operador. Detecta incidencias antes de que las note el cliente y ajusta latencia y capacidad automáticamente; está prevista su extensión a todo el país.",
+  "tecnologia": [
+   "ML",
+   "agente",
+   "analítica"
+  ],
+  "proceso": "Operación autónoma de red IP",
+  "autonomia": "alta",
+  "estado": "escalado",
+  "resultados": [],
+  "riesgos": "Las personas mantienen un papel de supervisión y la red actúa solo dentro de políticas predefinidas.",
+  "fuentes": [
+   {
+    "titulo": "MasOrange, primer operador en Europa en desplegar una red comercial a gran escala autónoma de nivel 4 asistida por IA",
+    "emisor": "MasOrange",
+    "url": "https://www.orange.es/static/pdf/2025.05.07_Red-Autonoma-de-nivel-4.pdf",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2025-05-07"
+   }
+  ]
+ },
+ {
+  "id": "S11-ESP-03",
+  "sector": "S11",
+  "titulo": "Radio Deep Sleep con IA para ahorrar energía en un sitio 5G de Telefónica España",
+  "organizacion": "Telefónica España",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2022,
+  "problema": "Las estaciones base consumen energía aunque el tráfico sea bajo.",
+  "solucion": "Telefónica España probó en Madrid la función Radio Deep Sleep Mode de Ericsson, apoyada en algoritmos de IA y aprendizaje automático que apagan de forma inteligente los recursos de radio en horas valle.",
+  "tecnologia": [
+   "ML"
+  ],
+  "proceso": "Eficiencia energética de la red de acceso",
+  "autonomia": "alta",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Ahorro en el consumo total del sitio en 24 h",
+    "valor": "hasta 8%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Ahorro en horas de bajo tráfico",
+    "valor": "hasta 26%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Telefónica impulsa la optimización de consumo energético a través de soluciones basadas en IA y machine learning",
+    "emisor": "Telefónica",
+    "url": "https://www.telefonica.com/es/sala-comunicacion/telefonica-impulsa-la-optimizacion-de-consumo-energetico-a-traves-de-soluciones-basadas-en-inteligencia-artificial-y-machine-learning",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2022-03-02"
+   }
+  ]
+ },
+ {
+  "id": "S11-ESP-04",
+  "sector": "S11",
+  "titulo": "Autonomous Network Journey: más de 500 casos de IA en producción en las redes de Telefónica",
+  "organizacion": "Telefónica (grupo)",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2026,
+  "problema": "Operar redes cada vez más complejas de forma manual limita la rapidez, la eficiencia y la calidad del servicio.",
+  "solucion": "Desde 2021, el programa ANJ aplica IA, gemelos digitales y automatización a la red. En España optimiza la planificación de rutas y costes del despliegue de fibra, en Brasil genera diseños de red IP y en el grupo detecta cortes con reencaminamiento automático del tráfico.",
+  "tecnologia": [
+   "ML",
+   "agente",
+   "analítica"
+  ],
+  "proceso": "Planificación y operación autónoma de red",
+  "autonomia": "condicional",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Casos de uso de IA en producción",
+    "valor": "más de 500",
+    "fuente": 1
+   },
+   {
+    "metrica": "Casos en nivel 4 de autonomía",
+    "valor": "15",
+    "fuente": 1
+   },
+   {
+    "metrica": "Contexto, no atribuible solo a la IA: reducción del consumo energético 2015-2025 por fibra, 5G y automatización (con tráfico x12)",
+    "valor": "12%",
+    "fuente": 2
+   }
+  ],
+  "riesgos": "La compañía no publica mejoras cuantificadas por cada caso de uso.",
+  "fuentes": [
+   {
+    "titulo": "Redes autónomas, IA y automatización avanzada: la estrategia de Telefónica para construir la red del futuro",
+    "emisor": "Telefónica",
+    "url": "https://www.telefonica.com/es/sala-comunicacion/blog/redes-autonomas-inteligencia-artificial-telefonica/",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026-08-31"
+   },
+   {
+    "titulo": "Telefónica impulsa redes eficientes y reduce un 12% su consumo energético pese al fuerte crecimiento del tráfico de datos",
+    "emisor": "Telefónica",
+    "url": "https://www.telefonica.com/es/sala-comunicacion/prensa/telefonica-impulsa-redes-eficientes-reduce-12-consumo-energetico-pese-al-fuerte-crecimiento-trafico-datos/",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026-05-28"
+   }
+  ]
+ },
+ {
+  "id": "S11-ESP-05",
+  "sector": "S11",
+  "titulo": "Transcripción, resumen y agentes virtuales con IA generativa en la voz para empresas de Telefónica",
+  "organizacion": "Telefónica España",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2026,
+  "problema": "En las llamadas de empresas y administraciones se pierde información y las gestiones repetitivas absorben tiempo de los agentes.",
+  "solucion": "Telefónica incorporó IA generativa a todos sus servicios de voz para empresas: transcripción y resumen de llamadas fijas y móviles, y agentes virtuales (Centrex IA) basados en modelos de lenguaje que automatizan interacciones recurrentes en más de 100 idiomas, por ejemplo para pedir citas sanitarias o atender a la ciudadanía.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Comunicaciones de voz y atención automatizada para clientes empresariales",
+  "autonomia": "parcial",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Afirmación comercial del proveedor: reducción media del tiempo de respuesta",
+    "valor": "60%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Afirmación comercial del proveedor: aumento de interacciones gestionadas",
+    "valor": "más de 10%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Telefónica incorpora la IA a todas sus comunicaciones de voz para empresas",
+    "emisor": "Telefónica",
+    "url": "https://www.telefonica.com/es/wp-content/uploads/sites/4/2026/08/ndp_telefonica_voz_ia.pdf",
+    "tipo": "comunicado",
+    "nivel": "C",
+    "fecha": "2026-08-10"
+   }
+  ]
+ },
+ {
+  "id": "S11-DEU-01",
+  "sector": "S11",
+  "titulo": "Gemelo digital con IA para la refrigeración de data centers de Telefónica Alemania",
+  "organizacion": "Telefónica Deutschland (O2)",
+  "tipo_org": "privada",
+  "pais": "DEU",
+  "anio": 2026,
+  "problema": "La refrigeración de data centers y sitios técnicos consume mucha energía y puede obligar a ampliar capacidad antes de tiempo.",
+  "solucion": "Con EkkoSense, Telefónica Alemania combina sensores IoT, analítica avanzada y un gemelo digital 3D en tiempo real que vigila los equipos críticos, simula escenarios de fallo y genera recomendaciones automáticas para optimizar la refrigeración.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Gestión energética de data centers",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Reducción estimada del consumo de refrigeración (evaluaciones iniciales)",
+    "valor": "15-20%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Telefónica impulsa la eficiencia energética de sus data centers con un gemelo digital basado en IA",
+    "emisor": "Telefónica",
+    "url": "https://www.telefonica.com/es/sala-comunicacion/prensa/telefonica-impulsa-eficiencia-energetica-data-centers-gemelo-digital-basado-ia/",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026-03-05"
+   }
+  ]
+ },
+ {
+  "id": "S11-DEU-02",
+  "sector": "S11",
+  "titulo": "RAN Guardian y MINDR: agentes de IA que gestionan la red móvil de Deutsche Telekom",
+  "organizacion": "Deutsche Telekom",
+  "tipo_org": "privada",
+  "pais": "DEU",
+  "anio": 2026,
+  "problema": "Los eventos masivos y los picos de tráfico degradan la red, y gestionarlos manualmente llevaba horas.",
+  "solucion": "RAN Guardian, un sistema multiagente construido con Gemini de Google, vigila la red de acceso durante eventos y picos y lanza acciones de corrección de forma autónoma. MINDR, aún en desarrollo con primeras versiones en producción previstas para 2026, extenderá el enfoque a radio, transporte y núcleo para detectar, diagnosticar y resolver incidencias antes de que afecten al cliente.",
+  "tecnologia": [
+   "agente",
+   "IA generativa",
+   "ML"
+  ],
+  "proceso": "Operación y remediación autónoma de la red móvil",
+  "autonomia": "alta",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Acciones de corrección autónomas en el primer mes",
+    "valor": "más de 100",
+    "fuente": 1
+   },
+   {
+    "metrica": "Tiempo de gestión de grandes eventos",
+    "valor": "de horas a cerca de un minuto (más de 95% de mejora)",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "MINDR está diseñado para una corrección explicable y controlada; su primera versión en producción está prevista para 2026.",
+  "fuentes": [
+   {
+    "titulo": "Deutsche Telekom and Google Cloud collaborate for superior network experience with agentic AI",
+    "emisor": "Deutsche Telekom",
+    "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/2/mindr-ai-agents-in-telekom-network",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026-02-25"
+   }
+  ]
+ },
+ {
+  "id": "S11-GBR-01",
+  "sector": "S11",
+  "titulo": "SuperTOBi: asistente virtual con IA generativa de Vodafone en Europa",
+  "organizacion": "Vodafone Group",
+  "tipo_org": "privada",
+  "pais": "GBR",
+  "anio": 2024,
+  "problema": "El asistente virtual anterior resolvía pocas consultas al primer intento y obligaba a pasar a canales humanos.",
+  "solucion": "Vodafone lanzó SuperTOBi, un asistente virtual con IA generativa sobre Microsoft Azure OpenAI, primero en Italia y Portugal y luego en Alemania, Turquía y otros mercados. Lo complementa SuperAgent, un asistente para los propios agentes de atención.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN",
+   "agente"
+  ],
+  "proceso": "Atención al cliente digital",
+  "autonomia": "parcial",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Resolución al primer contacto (Portugal, citas)",
+    "valor": "de 15% a 60%",
+    "fuente": 1
+   },
+   {
+    "metrica": "NPS online (Portugal)",
+    "valor": "+14 puntos, hasta 64",
+    "fuente": 1
+   },
+   {
+    "metrica": "Inversión reasignada en experiencia de cliente",
+    "valor": "140 millones de euros",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Meet SuperTOBi, Vodafone's new generative AI virtual assistant now serving customers in multiple countries",
+    "emisor": "Vodafone Group",
+    "url": "https://www.vodafone.com/news/technology/meet-super-tobi-vodafone-s-new-generative-ai-virtual-assistant-now-serving-customers-in-multiple-countries",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2024-07-04"
+   }
+  ]
+ },
+ {
+  "id": "S11-USA-01",
+  "sector": "S11",
+  "titulo": "Agentes de IA para los representantes de atención al cliente de AT&T",
+  "organizacion": "AT&T",
+  "tipo_org": "privada",
+  "pais": "USA",
+  "anio": 2025,
+  "problema": "Durante las llamadas, los representantes perdían tiempo buscando información y documentando cada interacción.",
+  "solucion": "AT&T usa agentes sobre Azure que buscan contenido verificado con Azure AI Search, resumen el problema y el historial del cliente y actualizan automáticamente las notas de la llamada.",
+  "tecnologia": [
+   "IA generativa",
+   "agente",
+   "PLN"
+  ],
+  "proceso": "Atención al cliente en contact center",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Reducción del tiempo de búsqueda de información durante las llamadas (según Microsoft/AT&T)",
+    "valor": "33%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Soluciones de IA generativa desplegadas",
+    "valor": "71",
+    "fuente": 1
+   },
+   {
+    "metrica": "Empleados que usan agentes",
+    "valor": "más de 100.000",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Las cifras proceden del caso de éxito del proveedor, que describe la métrica del 33% de forma ambigua.",
+  "fuentes": [
+   {
+    "titulo": "AT&T customer story (Azure)",
+    "emisor": "Microsoft",
+    "url": "https://www.microsoft.com/customers/story/25679-at-and-t-azure",
+    "tipo": "proveedor",
+    "nivel": "C",
+    "fecha": "2025-11-18"
+   }
+  ]
+ }
 ]

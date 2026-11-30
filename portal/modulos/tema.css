@@ -1,0 +1,69 @@
+/* ===== Tema metálico y minimalista (iteración 16): grafito, acero, champán y cobre ===== */
+:root{
+  --bg:#0a0c0f;--panel:#111418;--panel2:#161a1f;--line:#22272e;--line2:#2e353d;
+  --txt:#e3e6ea;--dim:#8c939b;--faint:#59616a;
+  --signal:#d4b483;--ok:#7cc2a0;--warn:#d0a25e;
+  --infra:#c9a063;--modelos:#c08aa2;--herramientas:#86a9c8;--memoria:#9d97c8;--agentes:#c8835f;--experiencia:#8cb89e;--gobierno:#ada4c9;--org:#eef0f2;
+  --metal:linear-gradient(180deg,#e9d7b4 0%,#d4b483 45%,#a98a5c 100%);
+  --acero:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.012) 38%,rgba(255,255,255,0));
+  --glow:0 0 0 1px rgba(212,180,131,.28),0 18px 50px -24px rgba(0,0,0,.9);
+}
+body{background:radial-gradient(1400px 800px at 15% -20%,rgba(134,169,200,.06),transparent 60%),radial-gradient(1000px 700px at 100% 0%,rgba(212,180,131,.045),transparent 60%),var(--bg);letter-spacing:.005em}
+body::after{display:none}
+/* paneles: superficie de metal cepillado, sin esquineros */
+.p{border-radius:10px;border-color:var(--line);background:var(--acero),var(--panel);box-shadow:inset 0 1px 0 rgba(255,255,255,.035),0 20px 44px -34px rgba(0,0,0,.95)}
+.p::before,.p::after{display:none}
+.p:hover{border-color:#3a424b}
+.ph{border-bottom-color:rgba(255,255,255,.05);padding:12px 16px}
+.ph h2{font-weight:500;letter-spacing:.11em;font-size:.86rem;color:#eef0f2}
+.ph .sub{color:var(--faint)}
+.num{border:0;padding:2px 7px;border-radius:4px;background:rgba(255,255,255,.05);color:var(--dim)!important;font-weight:600;letter-spacing:.08em}
+.pb{padding:14px 16px}
+/* barra superior */
+.xbar{background:linear-gradient(180deg,rgba(24,28,33,.92),rgba(14,17,20,.9));border-color:var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 14px 34px -24px #000}
+.xlogo{background:conic-gradient(from 210deg,#f3f4f6,#8c939b,#d4b483,#5a626b,#f3f4f6);box-shadow:0 0 0 1px rgba(255,255,255,.08),0 2px 10px -2px rgba(0,0,0,.8)}
+.xlogo::before{background:#d4b483;box-shadow:none}
+.xdom{font-weight:500;letter-spacing:.09em}
+.xdom i{border-color:rgba(255,255,255,.18)}
+.xdom[aria-current="true"]{background:var(--acero),rgba(255,255,255,.03);border-color:var(--line2)}
+.xdom[aria-current="true"] i{box-shadow:none;border-color:var(--c);color:var(--c)}
+.xsub[aria-current="page"]{background:rgba(255,255,255,.04)}
+.xidx{border-top-color:rgba(255,255,255,.05)}
+.xidx button{border-color:transparent;background:rgba(255,255,255,.025)}
+.xidx button[aria-current="true"]{background:rgba(212,180,131,.10);border-color:rgba(212,180,131,.45)}
+.xprog{background:var(--metal);height:1px}
+/* botones */
+.xbtn{border-color:var(--line2);background:var(--acero),rgba(255,255,255,.02);border-radius:6px}
+.xbtn.pri{background:var(--metal);color:#1a1510;border-color:#c7a676;box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.xbtn.pri:hover{color:#1a1510}
+.tabs button{border-radius:5px;border-color:var(--line2)}
+/* portada */
+.xhero{border-color:var(--line);background:radial-gradient(ellipse at 62% 55%,#141a22 0%,#0c0f13 55%,#08090b 100%)}
+.xhero::after{background:linear-gradient(90deg,rgba(8,9,11,.94),rgba(8,9,11,.6) 55%,transparent)}
+.xh-ita .v{text-shadow:none;background:linear-gradient(180deg,#ffffff 0%,#c9ced4 55%,#8c939b 100%);-webkit-background-clip:text;background-clip:text;color:transparent!important;font-weight:600}
+.xh-ita .e{font-weight:500;letter-spacing:.18em;font-size:1rem}
+.xh-k{color:var(--dim);letter-spacing:.28em}
+.xh-cap .bar i{box-shadow:none}
+.xh-card,.x3info,.x3tip,.xm-tip,.rh-tip,.xt-call,.xtime{background:rgba(14,17,20,.9);border-color:var(--line2)}
+.xtime.past{box-shadow:none;border-color:rgba(212,180,131,.5)}
+.xt-play{background:var(--metal);color:#1a1510}
+.xt-hitos button.on{box-shadow:none}
+.xlede{background:var(--acero),rgba(255,255,255,.012);border-color:var(--line)}
+.xlede .xl::before{width:2px;opacity:.8}
+.xl-q{font-weight:500;letter-spacing:.005em}
+.xl-n div{background:rgba(0,0,0,.18);border-color:var(--line)}
+.xl-n b{font-weight:600}
+.xcapa{background:var(--acero),var(--panel2);border-color:var(--line)}
+.xcapa::after{opacity:.05}
+.xmv{background:var(--panel2);border-color:var(--line)}
+.xmv::before{width:2px}
+.kpi{background:var(--panel2)}
+/* tablas y tarjetas: menos ruido */
+.cs-k{border-top-width:2px;background:var(--acero),var(--panel2);border-color:var(--line)}
+.xzm{border-color:var(--line);border-radius:6px}
+/* superposiciones */
+.xpal-b,.xtour,.xd-cfg{box-shadow:var(--glow);border-color:var(--line2);background:#101317}
+.xtour{border-color:rgba(212,180,131,.5)}
+.xspot{box-shadow:0 0 0 2px rgba(212,180,131,.7),0 0 0 100vmax rgba(4,5,7,.7)!important;border-color:var(--signal)!important}
+/* filtros de luz en gráficos: más sobrios */
+.rd-hist svg path,.rd-ita svg path{filter:none}

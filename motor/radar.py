@@ -252,11 +252,11 @@ def informe(R, G):
     horas = c1["ultimo"][1] / 60 if c1 else None
     tres = []
     if c1:
-        tres.append(f"Los agentes de frontera ya completan tareas de **{fmt(horas)} horas** de trabajo humano (METR, 50 % de éxito).")
+        tres.append(f"En tareas de ingeniería de software, el mejor modelo medido por METR ({c1['ultimo'][0][:7]}) completa con 50 % de éxito tareas que a un experto le toman **{fmt(horas)} horas** (con un intervalo de confianza amplio).")
     if por.get("i8"):
-        tres.append(f"Ingresos de NVIDIA por centros de datos: **{fmt(por['i8']['ultimo'][1])} USD** en el último trimestre ({'+' if (por['i8']['crec'] or 0) >= 0 else ''}{fmt(por['i8']['crec'])} % interanual).")
+        tres.append(f"Ingresos de NVIDIA por centros de datos: **{fmt(por['i8']['ultimo'][1])} USD** en el trimestre fiscal que cerró en {por['i8']['ultimo'][0][:7]} ({'+' if (por['i8']['crec'] or 0) >= 0 else ''}{fmt(por['i8']['crec'])} % interanual).")
     if por.get("c7"):
-        tres.append(f"En GDPval el mejor modelo **gana a expertos humanos en el {fmt(por['c7']['ultimo'][1])} %** de las tareas.")
+        tres.append(f"En GDPval (dato de {por['c7']['ultimo'][0][:7]}) el mejor modelo **supera al experto humano en el {fmt(por['c7']['ultimo'][1])} %** de las tareas, sin contar empates.")
     arcs = R["contexto"]["arcs"]
     feed = sorted(G.get("arcs_feed", []), key=lambda f: f.get("fecha") or "", reverse=True)
     alerta = None

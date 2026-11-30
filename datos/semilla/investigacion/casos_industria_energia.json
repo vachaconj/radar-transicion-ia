@@ -241,42 +241,6 @@
   ]
  },
  {
-  "id": "S1-PER-07",
-  "sector": "S1",
-  "titulo": "Centro de Operaciones Digitales remoto de Las Bambas en Lima",
-  "organizacion": "MMG Las Bambas",
-  "tipo_org": "privada",
-  "pais": "PER",
-  "anio": 2021,
-  "problema": "La mina, en Apurímac y a más de 1.000 km de Lima, necesitaba datos en tiempo real y control remoto de parte de sus operaciones.",
-  "solucion": "Con Nokia y Telefónica se desplegó en 2020 una red privada 4G LTE que conecta sensores y equipos de toda la operación. Sobre ella se montó en Lima un Centro de Operaciones Digitales (fase 1) con roles operativos remotos 24/7, y se ejecutaba una prueba de concepto de perforación remota con Epiroc con miras a automatizarla por completo.",
-  "tecnologia": [
-   "analítica",
-   "autónomo"
-  ],
-  "proceso": "Operación remota de mina y perforación",
-  "autonomia": "parcial",
-  "estado": "piloto",
-  "resultados": [
-   {
-    "metrica": "Roles operativos remotos desde Lima",
-    "valor": "6 (3 activos y 3 en incorporación)",
-    "fuente": 1
-   }
-  ],
-  "riesgos": "Los camiones autónomos solo estaban en evaluación de caso de negocio; gemelos digitales e IIoT figuraban como usos futuros.",
-  "fuentes": [
-   {
-    "titulo": "Las Bambas estrena centro de operaciones digitales desde Lima y evalúa usar camiones autónomos",
-    "emisor": "ProActivo",
-    "url": "https://proactivo.com.pe/las-bambas-estrena-centro-de-operaciones-digitales-desde-lima-y-evalua-usar-camiones-autonomos",
-    "tipo": "prensa",
-    "nivel": "B",
-    "fecha": "2021-04-09"
-   }
-  ]
- },
- {
   "id": "S1-CHL-01",
   "sector": "S1",
   "titulo": "Centro Integrado de Operaciones y machine learning para optimizar el procesamiento en Codelco",
@@ -661,36 +625,6 @@
   ]
  },
  {
-  "id": "S9-ESP-04",
-  "sector": "S9",
-  "titulo": "Estimación automática del tiempo de reposición y reconexión automática en la red de i-DE",
-  "organizacion": "Iberdrola (i-DE Redes Eléctricas Inteligentes)",
-  "tipo_org": "privada",
-  "pais": "ESP",
-  "anio": 2025,
-  "problema": "Ante averías, los clientes no saben cuánto durará el corte y la reposición manual es lenta.",
-  "solucion": "Algoritmos de reconexión automática detectan las faltas de la red y actúan sin intervención del operador. Los clientes registrados en la app de i-DE reciben de forma automática el tiempo estimado de reposición tras una avería, y la IA amplía los datos que se capturan para la toma de decisiones.",
-  "tecnologia": [
-   "ML",
-   "analítica"
-  ],
-  "proceso": "Gestión de incidencias y atención al cliente en distribución eléctrica",
-  "autonomia": "condicional",
-  "estado": "produccion",
-  "resultados": [],
-  "riesgos": "Las páginas oficiales de Iberdrola con métricas de precisión no pudieron abrirse (403), por lo que no se incluyen cifras.",
-  "fuentes": [
-   {
-    "titulo": "Ignacio García-Bosch (Iberdrola): en las zonas afectadas por la dana estamos implementando la red del futuro",
-    "emisor": "El Independiente",
-    "url": "https://www.elindependiente.com/futuro/inteligencia-artificial/2025/10/01/ignacio-garcia-bosch-iberdrola-en-las-zonas-afectadas-por-la-dana-estamos-implementando-la-red-del-futuro/amp/",
-    "tipo": "prensa",
-    "nivel": "B",
-    "fecha": "2025-10-01"
-   }
-  ]
- },
- {
   "id": "S14-PER-01",
   "sector": "S14",
   "titulo": "Detección de peatones con IA en la maquinaria del Muelle Norte del Callao",
@@ -885,7 +819,7 @@
   "pais": "NLD",
   "anio": 2025,
   "problema": "El Harbour Master necesita prever qué buques entrarán y saldrán en las próximas horas para planificar el canal de navegación.",
-  "solucion": "El socio tecnológico BIT desarrolló un modelo entrenado con datos AIS, visitas de buques, reglas de restricción y meteorología. Predice horas reales de llegada y salida y asesora la planificación del canal a 24 horas. Se probó con las terminales APM Terminals Maasvlakte II y Rotterdam World Gateway.",
+  "solucion": "El socio tecnológico BIT desarrolló un modelo entrenado con datos AIS, visitas de buques, reglas de restricción y meteorología. Predice horas reales de llegada y salida y asesora la planificación a 24 horas; en el piloto, la predicción de salidas con datos abiertos resultó menos fiable. Se probó con las terminales APM Terminals Maasvlakte II y Rotterdam World Gateway.",
   "tecnologia": [
    "ML",
    "analítica"
@@ -1144,9 +1078,9 @@
   ],
   "proceso": "Mantenimiento de sistemas de transporte en planta",
   "autonomia": "asistida",
-  "estado": "produccion",
+  "estado": "piloto",
   "resultados": [],
-  "riesgos": "Fuente del proveedor, sin fecha ni cifras de reducción de paradas.",
+  "riesgos": "Fuente del proveedor, sin fecha ni cifras de reducción de paradas. La fuente (proveedor) no precisa si está en producción.",
   "fuentes": [
    {
     "titulo": "The SEAT case: how to implement AI and computer vision to prevent plant downtime",
@@ -1310,37 +1244,6 @@
     "tipo": "prensa",
     "nivel": "B",
     "fecha": "2026-09-11"
-   }
-  ]
- },
- {
-  "id": "S15-PER-02",
-  "sector": "S15",
-  "titulo": "Monitoreo de cultivos agroexportadores con drones, satélite e IA",
-  "organizacion": "SpaceAG",
-  "tipo_org": "privada",
-  "pais": "PER",
-  "anio": 2026,
-  "problema": "Las inspecciones de campo aleatorias y los cuadernos en papel no permiten vigilar miles de hectáreas ni detectar a tiempo fallas, plagas o plantas muertas.",
-  "solucion": "La empresa combina drones de ala fija con cámaras para medir estrés hídrico y vigor (NDVI), imágenes satelitales y apps georreferenciadas con reportes automáticos y alertas por WhatsApp. Sobre millones de datos estandarizados aplica IA para detectar plantas muertas, proyectar cosechas y relacionar variables ambientales con enfermedades como la botritis.",
-  "tecnologia": [
-   "visión",
-   "ML",
-   "analítica"
-  ],
-  "proceso": "Monitoreo agronómico, riego y sanidad vegetal",
-  "autonomia": "asistida",
-  "estado": "produccion",
-  "resultados": [],
-  "riesgos": "La fuente es una entrevista al proveedor y no da cifras por cliente.",
-  "fuentes": [
-   {
-    "titulo": "La transformación del agro peruano: tecnología, innovación y eficiencia",
-    "emisor": "Agraria.pe",
-    "url": "https://agraria.pe/noticias/la-transformacion-del-agro-peruano-tecnologia-innovacion-y-e-41475",
-    "tipo": "prensa",
-    "nivel": "B",
-    "fecha": "2026-01-14"
    }
   ]
  },

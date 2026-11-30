@@ -25,7 +25,7 @@
     "emisor": "El Peruano (diario oficial)",
     "url": "https://elperuano.pe/noticia/292965-mincetur-y-promperu-presentan-el-primer-asistente-virtual-de-viajes-con-ia-en-sudamerica",
     "tipo": "prensa",
-    "nivel": "A",
+    "nivel": "B",
     "fecha": "2026-04-07"
    }
   ]
@@ -112,7 +112,7 @@
   ],
   "proceso": "Planificación de viajes y atención al pasajero",
   "autonomia": "asistida",
-  "estado": "piloto",
+  "estado": "produccion",
   "resultados": [
    {
     "metrica": "Personas que probaron la versión beta",
@@ -565,10 +565,10 @@
   "fuentes": [
    {
     "titulo": "Inteligencia artificial para detectar pérdidas en tuberías de agua",
-    "emisor": "Banco Interamericano de Desarrollo (blog, con autoría de Sedapal)",
+    "emisor": "Banco Interamericano de Desarrollo (blog)",
     "url": "https://www.iadb.org/es/blog/agua-saneamiento-y-residuos-solidos/inteligencia-artificial-para-detectar-perdidas-en-tuberias-de-agua",
-    "tipo": "comunicado",
-    "nivel": "A",
+    "tipo": "blog institucional",
+    "nivel": "B",
     "fecha": "2024-05-08"
    }
   ]
@@ -589,7 +589,7 @@
   ],
   "proceso": "Gestión comercial y lectura de medidores",
   "autonomia": "asistida",
-  "estado": "produccion",
+  "estado": "piloto",
   "resultados": [],
   "riesgos": "La fuente no publica métricas de precisión ni volumen procesado.",
   "fuentes": [
@@ -682,61 +682,6 @@
     "tipo": "prensa",
     "nivel": "B",
     "fecha": "2025-02-12"
-   }
-  ]
- },
- {
-  "id": "S15-CHL-B1",
-  "sector": "S15",
-  "titulo": "Riego inteligente y pronóstico de cosecha con IA en Concha y Toro",
-  "organizacion": "Viña Concha y Toro",
-  "tipo_org": "privada",
-  "pais": "CHL",
-  "anio": 2023,
-  "problema": "El riego representa el 97 % del agua usada en la producción de vino y los pronósticos de cosecha tenían errores altos.",
-  "solucion": "El Centro de Investigación e Innovación de la viña creó una plataforma que cruza datos geográficos de los campos con una red meteorológica para recomendar cuánto regar y enviar órdenes de riego. Además usa IA e imágenes satelitales para medir el vigor de las vides y pronosticar la producción; en 2024 lanzó con Inria Chile la iniciativa Vendimia 5.0 de IA explicable.",
-  "tecnologia": [
-   "ML",
-   "analítica",
-   "visión"
-  ],
-  "proceso": "Riego y pronóstico de rendimiento en viñedos",
-  "autonomia": "asistida",
-  "estado": "escalado",
-  "resultados": [
-   {
-    "metrica": "Ahorro de agua de riego",
-    "valor": "18 % (casi 500 m³ por hectárea)",
-    "fuente": 1
-   },
-   {
-    "metrica": "Superficie con la plataforma de riego",
-    "valor": "1.116 hectáreas (desde 30 ha en 2018)",
-    "fuente": 1
-   },
-   {
-    "metrica": "Error del pronóstico de rendimiento",
-    "valor": "De 20 % a 15 %",
-    "fuente": 1
-   }
-  ],
-  "riesgos": "",
-  "fuentes": [
-   {
-    "titulo": "Artículo de Forbes Chile sobre inteligencia artificial y machine learning en la producción de vinos de Concha y Toro",
-    "emisor": "Forbes Chile",
-    "url": "https://forbes.cl/tecnologia/2023-06-06/inteligencia-artificial-machine-learning-produccion-vinos-conchaytoro",
-    "tipo": "prensa",
-    "nivel": "B",
-    "fecha": "2023-06-06"
-   },
-   {
-    "titulo": "Viña Concha y Toro and Inria Chile join forces to become leaders with Corfo in Industrial Revolution 5.0",
-    "emisor": "Viña Concha y Toro",
-    "url": "https://conchaytoro.com/en/blog/vina-concha-y-toro-and-inria-chile-join-forces-to-become-leaders-with-corfo-in-industrial-revolution-5-0/",
-    "tipo": "comunicado",
-    "nivel": "A",
-    "fecha": "2024-05-14"
    }
   ]
  },
@@ -878,7 +823,7 @@
   "pais": "PER",
   "anio": 2025,
   "problema": "Los estudiantes de último año de secundaria pública tienen brechas en matemáticas y poca orientación para elegir su camino profesional.",
-  "solucion": "El programa Eligiendo Mi Camino combina un tutor de matemáticas personalizado con IA y un orientador profesional con IA en escuelas públicas de Lima. El Banco Mundial destaca que la calidad dependió más de los marcos pedagógicos, instrucciones y rúbricas que de la sofisticación del modelo, y evalúa el diseño con un ensayo aleatorizado.",
+  "solucion": "El programa Eligiendo Mi Camino combina un tutor de matemáticas personalizado con IA y un orientador profesional con IA en escuelas públicas de Lima. El Banco Mundial destaca que la calidad dependió más de los marcos pedagógicos, instrucciones y rúbricas que de la sofisticación del modelo, Por separado, un ensayo aleatorio en 390 escuelas de Lima evaluó una capacitación breve para que los docentes adopten la IA (no el diseño del tutor).",
   "tecnologia": [
    "IA generativa",
    "PLN",
@@ -981,7 +926,7 @@
     "fuente": 1
    },
    {
-    "metrica": "Participantes del piloto",
+    "metrica": "Participantes del piloto de TecGPT en diez universidades de la región (red AIGEN)",
     "valor": "Más de 1.100 (980 estudiantes y 123 profesores)",
     "fuente": 2
    }

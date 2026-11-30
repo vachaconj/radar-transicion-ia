@@ -28,13 +28,13 @@
    },
    {
     "pilar": "P4",
-    "hecho": "La ENIA 2026-2030 se aprobó por RM 152-2026-PCM (publicada el 1 de mayo de 2026); es vinculante para entidades públicas y crea el Oficial de IA y el Catálogo IA Perú.",
+    "hecho": "La ENIA 2026-2030 se aprobó por RM 152-2026-PCM (publicada el 1 de mayo de 2026); se aplica a las entidades de la administración pública, cuyas disposiciones expresamente obligatorias generan responsabilidad, y crea el Oficial de IA y el Catálogo IA Perú.",
     "fecha": "2026-05-01",
     "fuente": "PER-RM-152-2026-PCM"
    },
    {
     "pilar": "P6",
-    "hecho": "La propia RM 152-2026-PCM reconoce que la adopción de IA en el Estado es incipiente y fragmentada y que el Perú está por debajo del promedio regional en inversión privada y adopción industrial de IA, según el ILIA 2025.",
+    "hecho": "La propia RM 152-2026-PCM reconoce que la adopción de IA en las entidades públicas tiene un desarrollo incipiente, fragmentado y heterogéneo y, según el ILIA 2025, sitúa al Perú por debajo del promedio regional tanto en inversión privada como en adopción de IA por la industria y el gobierno.",
     "fecha": "2026-05-01",
     "fuente": "PER-RM-152-2026-PCM"
    },
@@ -76,13 +76,19 @@
    },
    {
     "pilar": "P2",
-    "hecho": "Entre enero y junio de 2026 el Centro Nacional de Datos de la PCM realizó 104 asistencias de madurez de datos a 37 entidades públicas.",
+    "hecho": "Entre enero y junio de 2026 el Centro Nacional de Datos de la PCM brindó 104 asistencias técnicas en gobierno, gestión y evaluación de madurez de datos a 37 entidades públicas.",
     "fecha": "2026-08-16",
     "fuente": "PER-MADUREZ-DATOS"
    },
    {
     "pilar": "P6",
-    "hecho": "El Decreto Legislativo 1412 (2018) estableció la gobernanza del gobierno digital (identidad digital, interoperabilidad, seguridad y datos) y la Política Nacional de Transformación Digital al 2030 (DS 085-2023-PCM) fija seis objetivos prioritarios.",
+    "hecho": "El Decreto Legislativo 1412 (2018) aprobó la Ley de Gobierno Digital, que establece la gobernanza de la identidad digital, la interoperabilidad, la seguridad digital y los datos en el Estado.",
+    "fecha": "2018-09-13",
+    "fuente": "PER-DL-1412"
+   },
+   {
+    "pilar": "P6",
+    "hecho": "El DS 085-2023-PCM aprobó la Política Nacional de Transformación Digital al 2030.",
     "fecha": "2023-07-28",
     "fuente": "PER-DS-085-2023-PCM"
    },
@@ -124,13 +130,13 @@
    },
    {
     "pilar": "P3",
-    "hecho": "El ILIA 2026 ubica al Perú entre los países donde se concentra la capacidad de investigación en IA de la región, junto con Argentina, Brasil y México.",
+    "hecho": "El ILIA 2026 menciona al Perú, junto con Argentina, Brasil y México, como ejemplos de los pocos países de la región con capacidad de investigación en IA; sin embargo, el Perú invierte solo 0,18 % del PIB en I+D (2023, Banco Mundial), por debajo del umbral de 0,2 % y lejos de Brasil (1,19 %) o España (1,49 %).",
     "fecha": "2026-10-20",
     "fuente": "LATAM-ILIA-2026"
    },
    {
     "pilar": "P7",
-    "hecho": "La PCM del Perú figura como colaborador estratégico de Latam-GPT, junto con universidades peruanas firmantes.",
+    "hecho": "La PCM del Perú figura como colaborador estratégico de Latam-GPT; entre las instituciones firmantes figuran la Universidad Ricardo Palma y Perú AiMaraLab.",
     "fecha": "2026",
     "fuente": "LATAM-LATAMGPT"
    },
@@ -173,16 +179,16 @@
    "P3": 2,
    "P4": 3,
    "P5": 2,
-   "P6": 3,
+   "P6": 2,
    "P7": 3
   },
   "justificacion": {
    "P1": "No hay capacidad pública de cómputo para IA verificada: el Perú queda fuera del 97,4 % de GPU regional y su pilar de infraestructura en el GAIRI es 45,52.",
    "P2": "Hay un marco de datos completo (Ley 29733, reglamento 2024, ENGD 2026 y portal con 3 688 datasets), pero la madurez de datos de las entidades recién se está diagnosticando.",
-   "P3": "Existen ejes de talento en la ENIA, participación en Latam-GPT y capacidad de investigación relevante en la región, pero no hay modelo nacional propio ni programas de talento en IA verificados.",
+   "P3": "La ENIA tiene un eje de talento y la PCM colabora en Latam-GPT, pero el gasto en I+D es de solo 0,18 % del PIB (2023) y no hay modelo nacional propio ni programas de talento en IA verificados.",
    "P4": "El marco está definido (ley, reglamento por riesgos, ENIA vinculante y Oficial de IA), pero su implementación es reciente y se financia sin presupuesto adicional.",
    "P5": "La seguridad digital tiene reglamento desde 2025 y la ciberdefensa desde 2024, pero no hay instituto de seguridad de IA y la dependencia de cómputo y nube externos es total.",
-   "P6": "El GAIRI valora alto la adopción pública (90,40), pero la propia ENIA reconoce adopción incipiente y fragmentada y menos inversión privada que el promedio regional.",
+   "P6": "La propia ENIA (RM 152-2026-PCM) reconoce una adopción pública incipiente, fragmentada y heterogénea y, según el ILIA 2025, el Perú está por debajo del promedio regional en inversión privada y en adopción de IA por la industria y el gobierno; su pilar de desarrollo y difusión en el GAIRI es 31,57. El 90,40 del GAIRI en adopción pública mide condiciones de gobierno digital, no uso efectivo de IA.",
    "P7": "Adhiere a los Principios de la OCDE y colabora en Latam-GPT, pero no es miembro del GPAI ni tiene un informe RAM de UNESCO verificado."
   }
  },
@@ -261,16 +267,16 @@
   "niveles": {
    "P1": 3,
    "P2": 3,
-   "P3": 4,
+   "P3": 3,
    "P4": 3,
-   "P5": 4,
+   "P5": 3,
    "P6": 3,
    "P7": 4
   },
   "justificacion": {
    "P1": "Integra el pequeño grupo regional con capacidad de GPU relevante, aunque lejos de Brasil.",
    "P2": "Aprobó una ley moderna de datos con agencia propia, pero aún no está vigente.",
-   "P3": "El CENIA lidera Latam-GPT y Chile encabeza el ILIA.",
+   "P3": "El CENIA lidera Latam-GPT, modelo regional abierto lanzado en febrero de 2026, y Chile es el único país de ALC con programas doctorales en IA por habitante comparables a los europeos, pero su gasto en I+D es de solo 0,39 % del PIB.",
    "P4": "Tiene política actualizada, pero su ley de IA sigue en el Congreso.",
    "P5": "Cuenta con ley marco y agencia de ciberseguridad operativas.",
    "P6": "Su pilar de adopción pública en el GAIRI (70,76) es intermedio pese a liderar el ILIA.",
@@ -355,7 +361,7 @@
    "P3": 3,
    "P4": 3,
    "P5": 3,
-   "P6": 4,
+   "P6": 3,
    "P7": 4
   },
   "justificacion": {
@@ -364,7 +370,7 @@
    "P3": "El PBIA financia capacidades, pero no se verificó un modelo nacional de referencia.",
    "P4": "Tiene un plan con presupuesto, pero el marco legal de IA sigue pendiente en la Cámara.",
    "P5": "El GAIRI le da 67,88 en resiliencia; no se verificó un instituto de seguridad de IA.",
-   "P6": "Lidera la región en adopción pública según el GAIRI.",
+   "P6": "Lidera la región en adopción pública según el GAIRI (94,78), pero su desarrollo y difusión de IA es moderado (46,57) y lejano de China (74,67) o Alemania (66,24).",
    "P7": "Participa en el GPAI y la OCDE y colabora en Latam-GPT."
   }
  },
@@ -385,7 +391,7 @@
    },
    {
     "pilar": "P1",
-    "hecho": "Coatlicue supone unos 6 000 millones de pesos de inversión pública y 24 meses de construcción desde enero de 2026 en el IPN.",
+    "hecho": "Coatlicue supone unos 6 000 millones de pesos de inversión pública y 24 meses de construcción desde enero de 2026; al anunciarse, su ubicación estaba por definir y el IPN figuraba como institución colaboradora.",
     "fecha": "2025-11",
     "fuente": "MEX-COATLICUE"
    },
@@ -435,7 +441,7 @@
    }
   ],
   "niveles": {
-   "P1": 2,
+   "P1": 3,
    "P2": 3,
    "P3": 2,
    "P4": 2,
@@ -444,7 +450,7 @@
    "P7": 3
   },
   "justificacion": {
-   "P1": "Coatlicue es un proyecto ambicioso pero aún en construcción (previsto hacia 2028).",
+   "P1": "Tiene un mercado de centros de datos relevante (173 según el AI Index 2026, más que Italia) con regiones de nube locales, y Coatlicue (en construcción, prevista hacia 2028) aportaría el primer gran cómputo público de IA.",
    "P2": "Renovó su ley de datos en 2025, con cambios institucionales recientes.",
    "P3": "Tiene metas de certificación, sin modelo nacional verificado.",
    "P4": "Tiene plan nacional reciente pero no ley de IA, y una capacidad de política baja en el GAIRI (35,00).",
@@ -677,8 +683,8 @@
    "P3": 3,
    "P4": 3,
    "P5": 3,
-   "P6": 4,
-   "P7": 2
+   "P6": 3,
+   "P7": 3
   },
   "justificacion": {
    "P1": "No se verificó capacidad de cómputo para IA significativa (infraestructura de IA en el GAIRI: 56,52).",
@@ -687,7 +693,7 @@
    "P4": "Su estrategia 2024-2030 tiene base legal, pero no hay ley de IA.",
    "P5": "Cuenta con una estrategia de ciberseguridad vigente hasta 2030.",
    "P6": "Tiene alta adopción pública y digitalización estatal.",
-   "P7": "No participa en el GPAI ni en los Principios de la OCDE según OECD.AI."
+   "P7": "No participa en el GPAI ni en los Principios de la OCDE, pero completó su informe RAM de UNESCO (2024), fue el primer país de ALC en firmar el convenio de IA del Consejo de Europa y alberga un hub de fAIr LAC."
   }
  },
  "ESP": {
@@ -695,7 +701,7 @@
   "hechos": [
    {
     "pilar": "P4",
-    "hecho": "España aprobó en mayo de 2024 su Estrategia de IA 2024, con unos 600 M€ movilizados.",
+    "hecho": "España aprobó en mayo de 2024 su Estrategia de IA 2024, dotada con 1 500 M€ procedentes sobre todo del Plan de Recuperación, que se suman a 600 M€ ya movilizados.",
     "fecha": "2024-05-14",
     "fuente": "ESP-ESTRATEGIA-IA-2024"
    },
@@ -745,13 +751,13 @@
    }
   ],
   "niveles": {
-   "P1": 5,
+   "P1": 4,
    "P2": 4,
    "P3": 4,
-   "P4": 5,
+   "P4": 4,
    "P5": 4,
    "P6": 4,
-   "P7": 5
+   "P7": 4
   },
   "justificacion": {
    "P1": "MareNostrum 5 y la AI Factory del BSC sitúan a España entre los líderes de cómputo europeo.",
@@ -816,7 +822,7 @@
    "P2": 4,
    "P3": 4,
    "P4": 4,
-   "P5": 5,
+   "P5": 4,
    "P6": 4,
    "P7": 5
   },

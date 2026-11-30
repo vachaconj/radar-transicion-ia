@@ -19,7 +19,7 @@
   "estado": "escalado",
   "resultados": [
    {
-    "metrica": "Casos de uso de IA generativa en el BCP",
+    "metrica": "Casos de uso de IA generativa en los que trabaja el grupo (según el CEO del BCP)",
     "valor": "alrededor de 250",
     "fuente": 1
    },
@@ -213,7 +213,7 @@
   "pais": "ESP",
   "anio": 2024,
   "problema": "El banco buscaba acelerar la productividad y la innovación de sus empleados con IA generativa de forma gobernada.",
-  "solucion": "Desde mayo de 2024 BBVA repartió licencias de ChatGPT Enterprise en todos los niveles; los empleados crearon GPT propios para tareas como responder consultas legales de clientes, extraer y comparar datos de empresas en análisis de crédito o procesar encuestas de satisfacción en México. Los analistas revisan la salida de la IA antes de usarla.",
+  "solucion": "Desde mayo de 2024 BBVA repartió licencias de ChatGPT Enterprise en todos los niveles; los empleados crearon GPT propios para tareas como responder consultas legales de clientes, extraer y comparar datos de empresas en análisis de crédito o procesar encuestas de satisfacción en México.",
   "tecnologia": [
    "IA generativa",
    "PLN"
@@ -243,7 +243,7 @@
     "fuente": 1
    }
   ],
-  "riesgos": "Los analistas de riesgo revisan la salida de la IA para detectar errores.",
+  "riesgos": "",
   "fuentes": [
    {
     "titulo": "BBVA logra una explosión de innovación entre sus empleados con el despliegue de ChatGPT Enterprise",
@@ -570,7 +570,7 @@
   ],
   "proceso": "Atención, venta consultiva y transacciones",
   "autonomia": "condicional",
-  "estado": "piloto",
+  "estado": "produccion",
   "resultados": [
    {
     "metrica": "Clientes con acceso al lanzamiento",
@@ -609,11 +609,9 @@
   "pais": "CHL",
   "anio": 2025,
   "problema": "El banco buscaba acelerar la productividad de sus colaboradores y la automatización de tareas internas.",
-  "solucion": "Banco de Chile dio acceso a Copilot Chat a su plantilla y formó a colaboradores que crearon herramientas low code ya en uso, como alertas automáticas ante incidencias, registro de ingresos a instalaciones y análisis de riesgo para clientes frutícolas y ganaderos. La alianza contempla además análisis predictivo, atención al cliente y automatización de procesos.",
+  "solucion": "Banco de Chile dio acceso a Copilot Chat a su plantilla y formó a colaboradores que crearon herramientas low code (automatización, no IA) ya en uso, como alertas automáticas ante incidencias, registro de ingresos a instalaciones y análisis de riesgo para clientes frutícolas y ganaderos. La alianza contempla además análisis predictivo, atención al cliente y automatización de procesos.",
   "tecnologia": [
-   "IA generativa",
-   "RPA",
-   "analítica"
+   "IA generativa"
   ],
   "proceso": "Productividad interna, gestión de incidencias y análisis de riesgo",
   "autonomia": "asistida",
@@ -625,7 +623,7 @@
     "fuente": 1
    },
    {
-    "metrica": "Colaboradores que crearon soluciones low code en uso",
+    "metrica": "Colaboradores que crearon soluciones low code en uso (automatización, no IA)",
     "valor": "150",
     "fuente": 1
    }
@@ -734,7 +732,7 @@
   "pais": "PER",
   "anio": 2026,
   "problema": "Los juzgados que atienden violencia contra la mujer y grupos vulnerables enfrentan alta carga y necesitan emitir resoluciones con rapidez.",
-  "solucion": "La Corte de Lima Norte, a través de su laboratorio de IA, desarrolló Amauta.Pro, un asistente virtual que agiliza la emisión de resoluciones en estos procesos. El Poder Judicial lo presenta junto a otras herramientas propias como IUDEX IA (apoyo a la calificación de demandas en el proceso civil oral) y CURIA.",
+  "solucion": "La Corte de Lima Norte, desarrolló Amauta.Pro, un asistente virtual que agiliza la emisión de resoluciones en estos procesos. El Poder Judicial lo presenta junto a otras herramientas propias como IUDEX IA (apoyo a la calificación de demandas en el proceso civil oral) y CURIA.",
   "tecnologia": [
    "PLN"
   ],
@@ -841,7 +839,7 @@
    "visión"
   ],
   "proceso": "Control migratorio de pasajeros",
-  "autonomia": "alta",
+  "autonomia": "condicional",
   "estado": "produccion",
   "resultados": [
    {
@@ -851,7 +849,7 @@
    },
    {
     "metrica": "Movimientos de entrada y salida registrados desde junio de 2025",
-    "valor": "más de 1,2 millones",
+    "valor": "más de 1,1 millones (624.000 entradas y 520.000 salidas; la fuente titula 1,2 millones)",
     "fuente": 2
    }
   ],
@@ -950,10 +948,9 @@
   "pais": "ESP",
   "anio": 2009,
   "problema": "El sistema penitenciario necesitaba estandarizar la valoración del riesgo de reincidencia y violencia de los internos.",
-  "solucion": "Desde 2009 se usa RisCanvi, que puntúa a cada interno en 43 factores de riesgo agrupados en cinco categorías y lo clasifica en riesgo alto, medio o bajo; las entrevistas se repiten cada seis meses y más de 100 validadores revisan los datos. Los profesionales pueden apartarse del resultado.",
+  "solucion": "Desde 2009 se usa RisCanvi, un algoritmo actuarial (no de aprendizaje automático), que puntúa a cada interno en 43 factores de riesgo agrupados en cinco categorías y lo clasifica en riesgo alto, medio o bajo; las entrevistas se repiten cada seis meses y más de 100 validadores revisan los datos. Los profesionales pueden apartarse del resultado.",
   "tecnologia": [
-   "analítica",
-   "ML"
+   "analítica"
   ],
   "proceso": "Gestión penitenciaria y decisiones de permisos y libertad",
   "autonomia": "asistida",
@@ -965,7 +962,7 @@
     "fuente": 1
    }
   ],
-  "riesgos": "Auditorías de 2024 hallaron deficiencias de fiabilidad y opacidad en el cálculo, y subestimación de ciertos riesgos en jóvenes y mujeres; se recomendó reevaluar los modelos.",
+  "riesgos": "Una auditoría de Eticas (2024) halló deficiencias sustanciales de fiabilidad, opacidad en el cálculo y subestimación de ciertos riesgos en jóvenes y mujeres. ",
   "fuentes": [
    {
     "titulo": "Algorithm used in Catalan prisons has 'substantial deficiencies', audit finds",
@@ -1062,7 +1059,7 @@
   "pais": "BRA",
   "anio": 2018,
   "problema": "El tribunal recibe enormes volúmenes de recursos extraordinarios que deben clasificarse por temas de repercusión general.",
-  "solucion": "El STF usa Victor (2018) para identificar recursos ligados a temas de repercusión general, RAFA 2030 para clasificar procesos por ODS, VitórIA para agrupar procesos por similitud textual y MarIA, de IA generativa, para apoyar análisis y redacción de documentos. Despliega modelos de código abierto en servidores de su propio centro de datos.",
+  "solucion": "El STF usa Victor (2018) para identificar recursos ligados a temas de repercusión general, RAFA 2030 para clasificar procesos por ODS, VitórIA para agrupar procesos por similitud textual y MarIA, de IA generativa, para apoyar análisis y redacción de documentos. Está implantando modelos de código abierto en servidores de su propio centro de datos.",
   "tecnologia": [
    "ML",
    "PLN",
@@ -1297,36 +1294,6 @@
   ]
  },
  {
-  "id": "S6-PER-03",
-  "sector": "S6",
-  "titulo": "Totti, robot guía con IA en un supermercado Tottus",
-  "organizacion": "Hipermercados Tottus (Grupo Falabella)",
-  "tipo_org": "privada",
-  "pais": "PER",
-  "anio": 2023,
-  "problema": "Mejorar la orientación de los clientes dentro de la tienda y la experiencia de compra.",
-  "solucion": "Tottus presentó en su tienda del Jockey Plaza un robot fabricado por Pudu Robotics que guía a los clientes por los pasillos, con navegación SLAM, pantalla táctil interactiva y detección de obstáculos; se planeaba rotarlo a otras tiendas.",
-  "tecnologia": [
-   "visión",
-   "robótica"
-  ],
-  "proceso": "Atención y orientación en tienda",
-  "autonomia": "alta",
-  "estado": "piloto",
-  "resultados": [],
-  "riesgos": "",
-  "fuentes": [
-   {
-    "titulo": "Tottus es el primer supermercado del Perú en utilizar un robot con IA: Totti",
-    "emisor": "Infomercado",
-    "url": "https://infomercado.pe/tottus-es-el-primer-supermercado-del-peru-en-utilizar-un-robot-con-ia-totti-100223-gb/",
-    "tipo": "prensa",
-    "nivel": "B",
-    "fecha": "2023-02-10"
-   }
-  ]
- },
- {
   "id": "S6-CHL-02",
   "sector": "S6",
   "titulo": "Jumbo lanza un asistente conversacional con IA que arma el carrito de compras",
@@ -1493,7 +1460,7 @@
    "visión"
   ],
   "proceso": "Experiencia de compra online",
-  "autonomia": "alta",
+  "autonomia": "asistida",
   "estado": "escalado",
   "resultados": [
    {
@@ -1571,7 +1538,7 @@
   ],
   "proceso": "Previsión de demanda y reaprovisionamiento",
   "autonomia": "parcial",
-  "estado": "piloto",
+  "estado": "anunciado",
   "resultados": [],
   "riesgos": "",
   "fuentes": [
@@ -1631,7 +1598,7 @@
   ],
   "proceso": "Productividad interna y soporte a la decisión",
   "autonomia": "asistida",
-  "estado": "produccion",
+  "estado": "piloto",
   "resultados": [],
   "riesgos": "",
   "fuentes": [
@@ -1690,7 +1657,7 @@
   "pais": "DEU",
   "anio": 2024,
   "problema": "Buscar en un surtido enorme con filtros tradicionales dificulta encontrar prendas para ocasiones concretas.",
-  "solucion": "Zalando ofrece a sus clientes registrados un asistente que da consejo de moda personalizado en el idioma local y permite buscar con peticiones en lenguaje natural considerando ubicación, clima y ocasión; combina modelos propios con LLM de OpenAI. Tras una beta en 2023, en octubre de 2024 llegó a todos sus mercados.",
+  "solucion": "Zalando ofrece a sus clientes registrados un asistente que da consejo de moda personalizado en el idioma local y permite buscar con peticiones en lenguaje natural considerando ubicación, clima y ocasión; combina modelos propios con LLM de OpenAI. Tras una beta en 2023, en octubre de 2024 su versión beta llegó a sus 25 mercados (clientes registrados).",
   "tecnologia": [
    "IA generativa",
    "PLN"
@@ -1733,7 +1700,7 @@
   ],
   "proceso": "Descubrimiento de producto y asesoría de compra",
   "autonomia": "asistida",
-  "estado": "escalado",
+  "estado": "piloto",
   "resultados": [],
   "riesgos": "",
   "fuentes": [

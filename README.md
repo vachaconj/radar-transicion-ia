@@ -25,6 +25,7 @@ Se actualiza solo cada día con GitHub Actions y se publica en GitHub Pages.
 - **Navegación por capas**: 4 dominios (Pulso, Consultoría, Framework, Ecosistema), entrada explicativa en cada
   pestaña, índice de paneles fijo, botón para ampliar cualquier panel, buscador global (Ctrl + K) y recorrido guiado.
 - Benchmark y criterios de diseño en [DISENO_VISUAL.md](DISENO_VISUAL.md).
+- **Integridad de datos**: auditoría completa del 30-11-2026 (radar, casos, soberanía y Banco Mundial) en [AUDITORIA_2026-11-30.md](AUDITORIA_2026-11-30.md).
 - **Máquina del tiempo**: el radar 3D recorre los trimestres desde 2018, con hitos marcados y su fuente.
 - **Modo presentación**: láminas para clientes (país frente a EE. UU. y China, brechas, sector, casos, hoja de ruta y fuentes), con exportación a PDF y PNG.
 - **Mapas**: soberanía IA por país (ESIA o por pilar), casos por país y matriz sector × autonomía.

@@ -1,534 +1,867 @@
 [
-  {
-    "id": "S2-PER-01",
-    "sector": "S2",
-    "titulo": "Ferreyros impulsa Cat AI Assistant, agente conversacional para clientes de maquinaria Caterpillar",
-    "organizacion": "Ferreyros (distribuidor Caterpillar en Perú)",
-    "tipo_org": "privada",
-    "pais": "PER",
-    "anio": 2026,
-    "problema": "Los clientes de maquinaria pesada deben consultar varias aplicaciones (flota, repuestos, manuales técnicos) para tomar decisiones de operación y mantenimiento.",
-    "solucion": "Ferreyros promueve en Perú el Cat AI Assistant, un agente basado en IA que responde en tiempo real y de forma personalizada usando datos de las aplicaciones digitales de Caterpillar y de las máquinas. Se integra con VisionLink (gestión de flota), Parts.Cat.Com (repuestos), SIS 2.0 (información técnica para mantenimiento y reparación) y Cat Central. Se prevé una etapa siguiente en la que el asistente estará en la cabina y atenderá consultas por voz de los operadores.",
-    "tecnologia": ["IA generativa", "agente", "PLN"],
-    "proceso": "Gestión de flota, compra de repuestos y soporte técnico de mantenimiento",
-    "autonomia": "asistida",
-    "estado": "produccion",
-    "resultados": [],
-    "riesgos": "Acceso a datos de máquinas y clientes; la empresa indica usuario y contraseña por cliente para resguardar la privacidad.",
-    "fuentes": [
-      {"titulo": "Ferreyros impulsa Cat AI Assistant, nuevo agente de IA en industria de maquinaria pesada", "emisor": "Energiminas", "url": "https://energiminas.com/2026/07/14/ferreyros-impulsa-cat-ai-assistant-nuevo-agente-de-ia-en-industria-de-maquinaria-pesada/", "tipo": "prensa", "nivel": "B", "fecha": "2026-07-14"}
-    ]
-  },
-  {
-    "id": "S2-PER-02",
-    "sector": "S2",
-    "titulo": "Primera flota de camiones mineros autónomos del Perú en Quellaveco, con soporte de Ferreyros",
-    "organizacion": "Anglo American Quellaveco / Ferreyros / Caterpillar",
-    "tipo_org": "privada",
-    "pais": "PER",
-    "anio": 2026,
-    "problema": "El acarreo en mina a tajo abierto en condiciones de lluvia, polvo y niebla exige alta disponibilidad, productividad y seguridad para el personal.",
-    "solucion": "Desde 2021 la mina Quellaveco (Moquegua) opera camiones Cat 794 AC con la solución de autonomía Cat MineStar Command para acarreo. Ferreyros, distribuidor de Caterpillar, brinda soporte permanente a la flota con personal en sitio las 24 horas.",
-    "tecnologia": ["autónomo", "robótica"],
-    "proceso": "Acarreo de material en mina a tajo abierto",
-    "autonomia": "alta",
-    "estado": "escalado",
-    "resultados": [
-      {"metrica": "Camiones autónomos en operación", "valor": "34 Cat 794 AC", "fuente": 1},
-      {"metrica": "Material acarreado de forma autónoma (hito reconocido por Caterpillar)", "valor": "500 millones de toneladas", "fuente": 1},
-      {"metrica": "Personal de Ferreyros dando servicio en sitio", "valor": "más de 400 trabajadores", "fuente": 2}
-    ],
-    "riesgos": "Dependencia del proveedor tecnológico y necesidad de reconvertir operadores a funciones de supervisión.",
-    "fuentes": [
-      {"titulo": "Liderazgo autónomo", "emisor": "Energiminas", "url": "https://energiminas.com/2026/07/27/liderazgo-autonomo/", "tipo": "prensa", "nivel": "B", "fecha": "2026-07-27"},
-      {"titulo": "Caterpillar autonomous 794 AC fleet at Quellaveco passes 500 Mt hauled milestone", "emisor": "International Mining", "url": "https://im-mining.com/2026/06/24/caterpillar-autonomous-794-ac-fleet-at-quellaveco-passes-500-mt-hauled-milestone/", "tipo": "prensa", "nivel": "B", "fecha": "2026-06-24"}
-    ]
-  },
-  {
-    "id": "S2-PER-03",
-    "sector": "S2",
-    "titulo": "Primera flota autónoma de cargadores subterráneos Cat en la unidad Romina de Volcan",
-    "organizacion": "Volcan Compañía Minera / Ferreyros / Caterpillar",
-    "tipo_org": "privada",
-    "pais": "PER",
-    "anio": 2026,
-    "problema": "La carga y acarreo en minería subterránea por subniveles expone a los operadores a zonas de riesgo y limita la productividad por operador.",
-    "solucion": "Ferreyros implementó en la unidad Romina cargadores de bajo perfil Cat R1600H con MineStar Command for Underground. El acarreo y la descarga se hacen de forma autónoma y la carga se realiza a distancia desde una estación de control; un solo controlador puede manejar hasta tres cargadores a la vez.",
-    "tecnologia": ["autónomo", "robótica"],
-    "proceso": "Carguío, acarreo y descarga en mina subterránea",
-    "autonomia": "condicional",
-    "estado": "produccion",
-    "resultados": [
-      {"metrica": "Cargadores que puede operar simultáneamente un controlador", "valor": "hasta 3", "fuente": 1}
-    ],
-    "riesgos": "La fuente no reporta aún resultados operativos medidos.",
-    "fuentes": [
-      {"titulo": "Ferreyros y Volcan marcan un hito en minería peruana con primera flota autónoma de cargadores subterráneos Cat", "emisor": "ProActivo", "url": "https://proactivo.com.pe/ferreyros-y-volcan-marcan-un-hito-en-mineria-peruana-con-primera-flota-autonoma-de-cargadores-subterraneos-cat/", "tipo": "prensa", "nivel": "B", "fecha": "2026-06-16"}
-    ]
-  },
-  {
-    "id": "S2-CHL-01",
-    "sector": "S2",
-    "titulo": "Gabriela Mistral (Codelco): mina con flota de acarreo 100% autónoma de Komatsu",
-    "organizacion": "Codelco División Gabriela Mistral / Komatsu",
-    "tipo_org": "publica",
-    "pais": "CHL",
-    "anio": 2023,
-    "problema": "El acarreo continuo en la mina exige operación 24 horas con seguridad y rendimiento constante de los camiones.",
-    "solucion": "La división opera camiones de extracción autónomos con el sistema FrontRunner de Komatsu, que navegan por GPS en rutas predeterminadas a velocidad constante y activan sistemas de emergencia para esquivar o detenerse ante obstáculos. La flota recibió actualizaciones de los sistemas FrontRunner y de despacho.",
-    "tecnologia": ["autónomo", "robótica"],
-    "proceso": "Acarreo de mineral en mina a tajo abierto",
-    "autonomia": "alta",
-    "estado": "escalado",
-    "resultados": [
-      {"metrica": "Mineral transportado con camiones autónomos", "valor": "1.000 millones de toneladas", "fuente": 2},
-      {"metrica": "Tamaño de la flota autónoma", "valor": "20 camiones de extracción", "fuente": 2}
-    ],
-    "riesgos": "",
-    "fuentes": [
-      {"titulo": "Innovación y camiones autónomos", "emisor": "Codelco", "url": "https://www.codelco.com/sustentabilidad/publicaciones/informe-sustentable/innovacion-y-camiones-autonomo", "tipo": "informe anual", "nivel": "A", "fecha": "s.f."},
-      {"titulo": "División Gabriela Mistral logra importante hito con camiones de extracción autónomos", "emisor": "Minería Chilena", "url": "https://www.mch.cl/division-gabriela-mistral-logra-importante-hito-con-camiones-de-extraccion-autonomos/", "tipo": "prensa", "nivel": "B", "fecha": "2023-07-05"}
-    ]
-  },
-  {
-    "id": "S2-GLB-01",
-    "sector": "S2",
-    "titulo": "Komatsu alcanza 1.000 camiones de acarreo autónomos ultra class con FrontRunner",
-    "organizacion": "Komatsu",
-    "tipo_org": "privada",
-    "pais": "GLB",
-    "anio": 2026,
-    "problema": "Las grandes minas buscan mejorar utilización de activos y seguridad en el acarreo de alto tonelaje.",
-    "solucion": "Komatsu comercializa desde 2008 el sistema de acarreo autónomo FrontRunner y en 2026 puso en servicio su camión autónomo número 1.000, un 930E-5AT en Nevada Gold Mines (Barrick). El sistema opera en minas de Norteamérica, Sudamérica, Australia y Europa.",
-    "tecnologia": ["autónomo", "robótica"],
-    "proceso": "Acarreo de material en minería a tajo abierto",
-    "autonomia": "alta",
-    "estado": "escalado",
-    "resultados": [
-      {"metrica": "Camiones autónomos ultra class en servicio", "valor": "1.000", "fuente": 1},
-      {"metrica": "Material movido por clientes de FrontRunner desde su lanzamiento", "valor": "más de 11.500 millones de toneladas", "fuente": 1},
-      {"metrica": "Impacto social estimado en 2024 (según Komatsu Report 2025)", "valor": "aprox. 2.400 millones de dólares", "fuente": 1}
-    ],
-    "riesgos": "Cifras reportadas por el fabricante, sin verificación independiente.",
-    "fuentes": [
-      {"titulo": "Komatsu becomes first OEM to commission 1,000 ultra-class autonomous haul trucks", "emisor": "Komatsu", "url": "https://www.komatsu.com/en-us/newsroom/2026/komatsu-becomes-first-oem-to-commission-1000-ultra-class-autonomous-haul-trucks", "tipo": "comunicado", "nivel": "A", "fecha": "2026-04-21"}
-    ]
-  },
-  {
-    "id": "S2-DEU-01",
-    "sector": "S2",
-    "titulo": "Siemens Industrial Copilot: IA generativa para ingeniería de automatización, adoptada por thyssenkrupp Automation Engineering",
-    "organizacion": "Siemens / thyssenkrupp Automation Engineering",
-    "tipo_org": "privada",
-    "pais": "DEU",
-    "anio": 2024,
-    "problema": "Los fabricantes de máquinas especiales enfrentan presión competitiva y escasez de ingenieros de automatización para programar PLC y configurar máquinas.",
-    "solucion": "Siemens, con Microsoft (Azure OpenAI), desarrolló un copiloto de IA generativa que genera código SCL para PLC, lo integra en TIA Portal y crea visualizaciones en WinCC Unified. thyssenkrupp Automation Engineering lo integró en una máquina de inspección de calidad de baterías de autos eléctricos y planea usarlo a escala en la ingeniería de sus máquinas desde 2025.",
-    "tecnologia": ["IA generativa", "PLN"],
-    "proceso": "Ingeniería y programación de automatización de máquinas",
-    "autonomia": "asistida",
-    "estado": "escalado",
-    "resultados": [
-      {"metrica": "Empresas que usan el Industrial Copilot (oct. 2024)", "valor": "más de 100 en Europa y EE. UU.", "fuente": 1},
-      {"metrica": "Tiempo para crear visualizaciones de panel", "valor": "30 segundos", "fuente": 1},
-      {"metrica": "Adaptación requerida del código generado", "valor": "20%", "fuente": 1}
-    ],
-    "riesgos": "El código generado requiere revisión humana; Siemens planea versión on-premise por soberanía de datos.",
-    "fuentes": [
-      {"titulo": "Siemens and Microsoft scale industrial AI", "emisor": "Microsoft / Siemens", "url": "https://news.microsoft.com/2024/10/24/siemens-and-microsoft-scale-industrial-ai/", "tipo": "comunicado", "nivel": "A", "fecha": "2024-10-24"},
-      {"titulo": "Siemens Industrial Copilot expanded, adopted by thyssenkrupp", "emisor": "Siemens AG", "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:dfb94c91-d98e-4ab1-8015-b15a7216c1d7/HQDIPR202411117042EN.pdf", "tipo": "comunicado", "nivel": "A", "fecha": "2024-11-12"}
-    ]
-  },
-  {
-    "id": "S4-ESP-01",
-    "sector": "S4",
-    "titulo": "Renault Group: inspecciones asistidas por IA y metaverso industrial en las plantas de Palencia y Valladolid",
-    "organizacion": "Renault Group (Hub Industrial Iberia)",
-    "tipo_org": "privada",
-    "pais": "ESP",
-    "anio": 2025,
-    "problema": "Detectar defectos de calidad a tiempo en líneas de alta cadencia y reducir costes y consumo energético de las fábricas.",
-    "solucion": "Renault conectó casi el 90% de sus líneas a un gemelo digital (metaverso industrial) que procesa unos 5.000 millones de datos diarios, y despliega inspecciones visuales asistidas por IA. En España, Palencia fue la primera planta del grupo en desplegar la plataforma Plant Connect, que usa modelos predictivos y alertas sobre soldaduras, espesor de pintura y consumo de gas.",
-    "tecnologia": ["visión", "ML", "analítica"],
-    "proceso": "Control de calidad en carrocería, pintura y montaje; gestión energética",
-    "autonomia": "parcial",
-    "estado": "escalado",
-    "resultados": [
-      {"metrica": "Inspecciones asistidas por IA en líneas del grupo", "valor": "más de 3.000, de ellas 500 en Palencia", "fuente": 1},
-      {"metrica": "Reducción de consumo energético 2021-2024", "valor": "26%", "fuente": 1},
-      {"metrica": "Ahorros asociados al metaverso industrial en 2023", "valor": "270 millones de euros", "fuente": 1},
-      {"metrica": "Puntos de IA instalados (Plant Connect)", "valor": "más de 1.800", "fuente": 2}
-    ],
-    "riesgos": "",
-    "fuentes": [
-      {"titulo": "Artificial intelligence and the automotive industry at the heart of our strategy", "emisor": "Renault Group", "url": "https://www.renaultgroup.com/en/magazine/technology/artificial-intelligence-and-the-automotive-industry-at-the-heart-of-our-strategy/", "tipo": "comunicado", "nivel": "A", "fecha": "2025-09-04"},
-      {"titulo": "Plant Connect: el cerebro de inteligencia artificial que monitoriza cada coche en las fábricas de Renault", "emisor": "Motor16", "url": "https://www.motor16.com/las-ultimas-noticias/plant-connect-renault-ia/", "tipo": "prensa", "nivel": "B", "fecha": "2026-07-14"}
-    ]
-  },
-  {
-    "id": "S4-ESP-02",
-    "sector": "S4",
-    "titulo": "Stellantis Zaragoza lidera IA4Q, consorcio de IA para calidad e inspección industrial",
-    "organizacion": "Stellantis Zaragoza (con ITA y Universidad de Zaragoza)",
-    "tipo_org": "privada",
-    "pais": "ESP",
-    "anio": 2024,
-    "problema": "La planta necesita tecnologías propias de inspección de calidad en plena transición a la electrificación.",
-    "solucion": "Stellantis Zaragoza encabeza el proyecto IA4Q (Inteligencia Artificial para Calidad e Inspección en Plantas Industriales), con seis pymes, el Instituto Tecnológico de Aragón y la Universidad de Zaragoza. Abarca 19 proyectos basados en IA entre 2024 y 2027, cofinanciados por el programa TransMisiones (CDTI y AEI).",
-    "tecnologia": ["visión", "ML"],
-    "proceso": "Inspección de calidad en fabricación de vehículos",
-    "autonomia": "parcial",
-    "estado": "piloto",
-    "resultados": [
-      {"metrica": "Inversión prevista", "valor": "más de 10 millones de euros", "fuente": 1},
-      {"metrica": "Proyectos de IA en el consorcio", "valor": "19 (2024-2027)", "fuente": 1}
-    ],
-    "riesgos": "Proyecto de I+D; la fuente no reporta resultados de calidad medidos.",
-    "fuentes": [
-      {"titulo": "Stellantis Zaragoza avanza en el desarrollo de nuevas tecnologías a través de IA4Q-Inteligencia Artificial", "emisor": "Stellantis / Instituto Tecnológico de Aragón", "url": "https://www.ita.es/wp-content/uploads/2024/03/CP_20240306_StellantisZaragoza_IA4Q.pdf", "tipo": "comunicado", "nivel": "A", "fecha": "2024-03-06"}
-    ]
-  },
-  {
-    "id": "S4-ESP-03",
-    "sector": "S4",
-    "titulo": "SEAT: visión artificial e IA para detectar defectos en los carriles electrificados de la línea de producción",
-    "organizacion": "SEAT S.A. (Martorell) / Minsait",
-    "tipo_org": "privada",
-    "pais": "ESP",
-    "anio": 2023,
-    "problema": "Los fallos en los carriles electrificados que mueven la línea de producción provocan paradas y requieren detectarse y localizarse rápido.",
-    "solucion": "Minsait desarrolló para SEAT un sistema de captura de imágenes con algoritmos de visión artificial e IA entrenados con los tipos de defecto definidos junto a la planta. Detecta anomalías de forma automática y las geolocaliza mediante códigos QR para orientar el mantenimiento preventivo.",
-    "tecnologia": ["visión", "ML"],
-    "proceso": "Mantenimiento preventivo de infraestructura de línea de montaje",
-    "autonomia": "parcial",
-    "estado": "produccion",
-    "resultados": [],
-    "riesgos": "Caso de proveedor sin métricas cuantitativas; beneficios solo cualitativos (menos incidencias y paradas).",
-    "fuentes": [
-      {"titulo": "The SEAT case: how to implement AI and computer vision to prevent plant downtime", "emisor": "Minsait (Indra)", "url": "https://www.minsait.com/en/projects/the-seat-case-how-to-implement-ai-and-computer-vision-to-prevent-plant-downtime", "tipo": "proveedor", "nivel": "C", "fecha": "s.f."}
-    ]
-  },
-  {
-    "id": "S4-DEU-01",
-    "sector": "S4",
-    "titulo": "BMW GenAI4Q: IA que personaliza las inspecciones de calidad de cada vehículo en Ratisbona",
-    "organizacion": "BMW Group (planta de Ratisbona)",
-    "tipo_org": "privada",
-    "pais": "DEU",
-    "anio": 2025,
-    "problema": "En una línea que fabrica combustión, híbridos y eléctricos con muchas variantes, las inspecciones de calidad estándar no se ajustan a cada vehículo.",
-    "solucion": "El piloto GenAI4Q, desarrollado con la startup Datagon AI, analiza datos del modelo, el equipamiento y la producción en tiempo real para definir el alcance y orden de las inspecciones de cada auto. Las entrega en una app móvil y permite registrar hallazgos por voz con reconocimiento y transcripción automáticos.",
-    "tecnologia": ["IA generativa", "ML", "PLN"],
-    "proceso": "Inspección de calidad en montaje final",
-    "autonomia": "asistida",
-    "estado": "piloto",
-    "resultados": [],
-    "riesgos": "",
-    "fuentes": [
-      {"titulo": "Inteligencia artificial como impulsora de la calidad", "emisor": "BMW Group", "url": "https://newsroom.bmwgroup.com/americas/es-mx/inteligencia-artificial-como-impulsora-de-la-calidad-es-mx", "tipo": "comunicado", "nivel": "A", "fecha": "2025-04-29"}
-    ]
-  },
-  {
-    "id": "S4-PER-01",
-    "sector": "S4",
-    "titulo": "Divemotor usa IA para mantenimiento predictivo y monitoreo de vehículos en taller",
-    "organizacion": "Divemotor",
-    "tipo_org": "privada",
-    "pais": "PER",
-    "anio": 2026,
-    "problema": "Las flotas de buses y camiones en minería y transporte de carga sufren tiempos de inactividad por fallas atendidas de forma reactiva.",
-    "solucion": "Divemotor incorporó IA en posventa para mantenimiento predictivo y monitoreo en tiempo real de unidades en taller, con el fin de anticipar fallas. También usa un agente de WhatsApp 24 horas para atención al cliente.",
-    "tecnologia": ["ML", "analítica", "agente"],
-    "proceso": "Posventa: mantenimiento de flotas y atención al cliente",
-    "autonomia": "asistida",
-    "estado": "produccion",
-    "resultados": [],
-    "riesgos": "La fuente no da cifras de impacto de la IA.",
-    "fuentes": [
-      {"titulo": "Divemotor acelera su apuesta por GNV y electrificación: nuevos buses y vans para minería y transporte urbano en 2026", "emisor": "Gestión", "url": "https://gestion.pe/economia/empresas/divemotor-acelera-su-apuesta-por-gnv-y-electrificacion-nuevos-buses-y-vans-para-mineria-y-transporte-urbano-en-2026-noticia/", "tipo": "prensa", "nivel": "B", "fecha": "2026-04-14"}
-    ]
-  },
-  {
-    "id": "S4-PER-02",
-    "sector": "S4",
-    "titulo": "Mitsubishi Motors Perú lanza asesora virtual con IA generativa para ventas",
-    "organizacion": "Mitsubishi Motors Perú (Grupo Astara)",
-    "tipo_org": "privada",
-    "pais": "PER",
-    "anio": 2025,
-    "problema": "Los interesados en comprar un vehículo necesitan respuesta inmediata para cotizar o agendar pruebas de manejo fuera del horario comercial.",
-    "solucion": "Con Astara Mobility se desarrolló una asistente virtual con IA generativa en la web y WhatsApp Business, disponible 24/7, que conversa con el cliente, cierra cotizaciones, agenda test drives y lo conecta con concesionarios. Perú fue el primer mercado latinoamericano tras dos pilotos en Europa.",
-    "tecnologia": ["IA generativa", "agente", "PLN"],
-    "proceso": "Ventas y generación de cotizaciones",
-    "autonomia": "parcial",
-    "estado": "produccion",
-    "resultados": [
-      {"metrica": "Leads atendidos que terminaron en cotización (prueba de un mes)", "valor": "80%", "fuente": 1}
-    ],
-    "riesgos": "Contenido patrocinado; cifras declaradas por la marca sin verificación.",
-    "fuentes": [
-      {"titulo": "Mitsubishi Motors presentó a su asesora virtual inteligente con IA generativa", "emisor": "Forbes Perú (contenido patrocinado)", "url": "https://forbes.pe/brand-voice/2025-12-02/mitsubishi-motors-presento-a-su-asesora-virtual-inteligente-con-ia-generativa/", "tipo": "proveedor", "nivel": "C", "fecha": "2025-12-02"}
-    ]
-  },
-  {
-    "id": "S5-ESP-01",
-    "sector": "S5",
-    "titulo": "Cuatrecasas implanta CELIA, su herramienta de IA generativa construida con Harvey",
-    "organizacion": "Cuatrecasas",
-    "tipo_org": "privada",
-    "pais": "ESP",
-    "anio": 2023,
-    "problema": "La redacción, revisión y búsqueda de información jurídica consume mucho tiempo de los abogados.",
-    "solucion": "Cuatrecasas lanzó CELIA (Cuatrecasas Experto Legal IA), basada en modelos de lenguaje de OpenAI mediante una alianza con Harvey, para redactar documentos, analizarlos, buscar información jurídica y responder consultas. Tras un piloto se formó a los profesionales enfatizando la revisión de los resultados; según prensa especializada se usa también en sus oficinas de Chile, Colombia, México y Perú.",
-    "tecnologia": ["IA generativa", "PLN"],
-    "proceso": "Redacción y revisión de documentos legales, investigación jurídica",
-    "autonomia": "asistida",
-    "estado": "escalado",
-    "resultados": [
-      {"metrica": "Abogados en el piloto", "valor": "más de 100", "fuente": 1}
-    ],
-    "riesgos": "Riesgo de errores del modelo; la firma exige revisión cuidadosa de las respuestas.",
-    "fuentes": [
-      {"titulo": "Cuatrecasas sella una alianza estratégica con Harvey para implantar la IA generativa", "emisor": "Cuatrecasas", "url": "https://www.cuatrecasas.com/es/portugal/art/cuatrecasas-sella-una-alianza-estrategica-con-harvey-para-implantar-la-ia-generativa", "tipo": "comunicado", "nivel": "A", "fecha": "2023-09-26"},
-      {"titulo": "Latin American law firms slowly warm to artificial intelligence", "emisor": "Law.com Legaltech News", "url": "https://www.law.com/legaltechnews/2024/03/14/latin-american-law-firms-slowly-warm-to-artificial-intelligence-397-83430", "tipo": "prensa", "nivel": "B", "fecha": "2024-03-14"}
-    ]
-  },
-  {
-    "id": "S5-ESP-02",
-    "sector": "S5",
-    "titulo": "Garrigues desarrolla GA_IA, plataforma propia de IA generativa sobre su gestor documental",
-    "organizacion": "Garrigues",
-    "tipo_org": "privada",
-    "pais": "ESP",
-    "anio": 2024,
-    "problema": "Los abogados dedican tiempo a tareas repetitivas y necesitan explotar el conocimiento de la firma con confidencialidad.",
-    "solucion": "Garrigues creó GA_IA, asistente que combina modelos propios entrenados con sus datos y modelos comerciales (ChatGPT, Harvey, Gemini), integrado con su gestión documental, cuyos documentos se están vectorizando. Funciona como asistente personal para abogados y personal de sus oficinas, con nube de Microsoft y despliegue de Copilot.",
-    "tecnologia": ["IA generativa", "PLN"],
-    "proceso": "Gestión del conocimiento y asistencia en tareas jurídicas",
-    "autonomia": "asistida",
-    "estado": "produccion",
-    "resultados": [
-      {"metrica": "Documentos en el gestor documental en vectorización", "valor": "más de 200 millones", "fuente": 1},
-      {"metrica": "Inversión en innovación y digitalización (5 años)", "valor": "69 millones de dólares", "fuente": 1}
-    ],
-    "riesgos": "Confidencialidad de datos de clientes; la firma lo aborda con modelos propios y política interna de uso de IA.",
-    "fuentes": [
-      {"titulo": "Así funciona la nueva plataforma de inteligencia artificial generativa de Garrigues", "emisor": "Asuntos Legales (La República)", "url": "https://www.asuntoslegales.com.co/consumidor/asi-funciona-la-nueva-plataforma-de-inteligencia-artificial-generativa-de-garrigues-3866957", "tipo": "prensa", "nivel": "B", "fecha": "2024-05-24"},
-      {"titulo": "Estudios de abogados internacionales despliegan sus desarrollos de IA en operaciones locales", "emisor": "Diario Financiero", "url": "https://www.df.cl/empresas/entre-codigos/estudios-internacionales-despliegan-sus-desarrollos-de-ia-en-operaciones", "tipo": "prensa", "nivel": "B", "fecha": "2024-06-28"}
-    ]
-  },
-  {
-    "id": "S5-ESP-03",
-    "sector": "S5",
-    "titulo": "Uría Menéndez da acceso a IA generativa a todos sus profesionales (Harvey, Legora, ChatGPT Enterprise)",
-    "organizacion": "Uría Menéndez",
-    "tipo_org": "privada",
-    "pais": "ESP",
-    "anio": 2025,
-    "problema": "El despacho busca eficiencia en tareas jurídicas y de soporte con herramientas seguras.",
-    "solucion": "Todos los profesionales de Uría Menéndez tienen acceso a IA generativa: los abogados usan Legora y Harvey y el resto del personal ChatGPT Enterprise. Su Grupo de Inteligencia Artificial impulsa además proyectos de automatización documental (AutodocUM) y de gestión de asuntos complejos (MomentUM).",
-    "tecnologia": ["IA generativa", "PLN"],
-    "proceso": "Trabajo jurídico, automatización documental y soporte",
-    "autonomia": "asistida",
-    "estado": "escalado",
-    "resultados": [],
-    "riesgos": "",
-    "fuentes": [
-      {"titulo": "Uría Menéndez celebra su primer UM LegalTech Day", "emisor": "Uría Menéndez", "url": "https://www.uria.com/es/prensa/1399-uria-menendez-celebra-su-primer-um-legaltech-day", "tipo": "comunicado", "nivel": "A", "fecha": "2025-04-24"}
-    ]
-  },
-  {
-    "id": "S5-GLB-01",
-    "sector": "S5",
-    "titulo": "PwC firma alianza global con Harvey para su práctica legal",
-    "organizacion": "PwC",
-    "tipo_org": "privada",
-    "pais": "GLB",
-    "anio": 2023,
-    "problema": "Los abogados deben analizar grandes volúmenes de información para dar respuestas rápidas a los clientes.",
-    "solucion": "PwC acordó con Harvey incorporar tecnología de OpenAI a su práctica legal para generar ideas y recomendaciones a partir de grandes volúmenes de datos, siempre con supervisión y revisión de los profesionales. También planteó ofrecer la plataforma a clientes y entrenar modelos propios con Harvey.",
-    "tecnologia": ["IA generativa", "PLN"],
-    "proceso": "Asesoría legal y análisis documental",
-    "autonomia": "asistida",
-    "estado": "escalado",
-    "resultados": [
-      {"metrica": "Profesionales legales con acceso", "valor": "más de 4.000", "fuente": 1},
-      {"metrica": "Países de la red", "valor": "150", "fuente": 1}
-    ],
-    "riesgos": "Se exige supervisión humana permanente de los resultados.",
-    "fuentes": [
-      {"titulo": "PwC incorporará tecnología Open AI y ChatGPT al trabajo de sus profesionales en el área legal", "emisor": "CIO España", "url": "https://www.cio.com/article/1314045/pwc-incorporara-tecnologia-open-ai-y-chatgpt-al-trabajo-de-sus-profesionales-en-el-area-legal.html", "tipo": "prensa", "nivel": "B", "fecha": "2023-03-20"}
-    ]
-  },
-  {
-    "id": "S5-CHL-01",
-    "sector": "S5",
-    "titulo": "DLA Piper usa Aiscension para detectar comunicaciones de riesgo en auditoría de libre competencia en Chile",
-    "organizacion": "DLA Piper",
-    "tipo_org": "privada",
-    "pais": "CHL",
-    "anio": 2024,
-    "problema": "Revisar manualmente grandes volúmenes de comunicaciones en casos de colusión o soborno es lento.",
-    "solucion": "DLA Piper emplea Aiscension, herramienta de IA lanzada en 2021 para casos de carteles (con un módulo posterior de soborno), que detecta comunicaciones riesgosas en grandes volúmenes de datos. Se ha usado en Chile en una auditoría de libre competencia ordenada por el Tribunal de Defensa de la Libre Competencia.",
-    "tecnologia": ["ML", "PLN"],
-    "proceso": "Revisión documental y compliance de libre competencia",
-    "autonomia": "asistida",
-    "estado": "produccion",
-    "resultados": [
-      {"metrica": "Velocidad frente a revisión manual (declarada por la firma)", "valor": "91% más rápido", "fuente": 1}
-    ],
-    "riesgos": "Cifra declarada por la firma, no verificada.",
-    "fuentes": [
-      {"titulo": "Estudios de abogados internacionales despliegan sus desarrollos de IA en operaciones locales", "emisor": "Diario Financiero", "url": "https://www.df.cl/empresas/entre-codigos/estudios-internacionales-despliegan-sus-desarrollos-de-ia-en-operaciones", "tipo": "prensa", "nivel": "B", "fecha": "2024-06-28"}
-    ]
-  },
-  {
-    "id": "S5-PER-01",
-    "sector": "S5",
-    "titulo": "Lemontech pilotea LIA Memory, agente de IA que registra horas de abogados, en estudios peruanos",
-    "organizacion": "Lemontech (con estudios de abogados en Perú no identificados)",
-    "tipo_org": "privada",
-    "pais": "PER",
-    "anio": 2026,
-    "problema": "Los abogados pierden horas facturables y tiempo en el registro manual de su trabajo y en tareas administrativas.",
-    "solucion": "LIA Memory es un agente de IA que detecta en tiempo real en qué trabaja el abogado a partir de calendarios y pantallas de Office o Google y le propone las horas a cargar, que él aprueba, edita o rechaza. Se pilotea en cinco estudios grandes de Perú y 30 de Latinoamérica.",
-    "tecnologia": ["agente", "IA generativa"],
-    "proceso": "Registro de tiempos y facturación en estudios jurídicos",
-    "autonomia": "asistida",
-    "estado": "piloto",
-    "resultados": [
-      {"metrica": "Estudios en piloto", "valor": "5 en Perú y 30 en Latinoamérica", "fuente": 1}
-    ],
-    "riesgos": "Monitoreo de la actividad en pantalla de los abogados plantea temas de privacidad laboral; la reducción de más de 50% de carga administrativa es una promesa del proveedor, no un resultado medido.",
-    "fuentes": [
-      {"titulo": "Lemontech lanza LIA Memory en Perú, la IA que promete reducir en 50% la carga administrativa de los abogados", "emisor": "Infomercado", "url": "https://infomercado.pe/lemontech-lanza-lia-memory-en-peru-la-ia-que-promete-reducir-en-50-la-carga-administrativa-de-los-abogados/", "tipo": "prensa", "nivel": "C", "fecha": "2026-04-16"}
-    ]
-  },
-  {
-    "id": "S8-ESP-01",
-    "sector": "S8",
-    "titulo": "idealista lanza su app en ChatGPT y un asistente de IA que atiende llamadas de anuncios",
-    "organizacion": "idealista",
-    "tipo_org": "privada",
-    "pais": "ESP",
-    "anio": 2026,
-    "problema": "Los buscadores de vivienda quieren buscar en lenguaje natural y los profesionales pierden contactos cuando no pueden atender llamadas.",
-    "solucion": "En marzo de 2026 idealista lanzó una app en ChatGPT que permite buscar en toda su oferta con lenguaje cotidiano, comparar y resumir anuncios. En noviembre de 2026 presentó un asistente de IA que responde llamadas de interesados (solo perdidas o todas, 24 horas), resuelve dudas del anuncio y del entorno, cualifica el contacto y guarda transcripción en su Inbox.",
-    "tecnologia": ["IA generativa", "agente", "PLN"],
-    "proceso": "Búsqueda de inmuebles y cualificación de contactos comerciales",
-    "autonomia": "parcial",
-    "estado": "produccion",
-    "resultados": [],
-    "riesgos": "Tratamiento de datos personales de los interesados (financiación, edad, convivientes) durante las llamadas.",
-    "fuentes": [
-      {"titulo": "idealista launches its app on ChatGPT", "emisor": "idealista", "url": "https://www.idealista.com/en/news/property-for-sale-in-spain/2026/03/13/887103-idealista-launches-its-app-on-chatgpt", "tipo": "comunicado", "nivel": "A", "fecha": "2026-03-13"},
-      {"titulo": "idealista lanza un asistente de IA que responde a las llamadas de los anuncios de los profesionales inmobiliarios", "emisor": "idealista", "url": "https://www.idealista.com/news/inmobiliario/blog-de-idealista/2026/11/24/925902-idealista-lanza-un-asistente-de-ia-que-responde-a-las-llamadas-de-los", "tipo": "comunicado", "nivel": "A", "fecha": "2026-11-24"}
-    ]
-  },
-  {
-    "id": "S8-ESP-02",
-    "sector": "S8",
-    "titulo": "Fotocasa lanza la Búsqueda Asistida por IA en lenguaje natural",
-    "organizacion": "Fotocasa (Adevinta)",
-    "tipo_org": "privada",
-    "pais": "ESP",
-    "anio": 2025,
-    "problema": "Configurar múltiples filtros de búsqueda genera fricción para quien busca vivienda.",
-    "solucion": "Fotocasa permite describir por texto o voz la vivienda deseada; la IA interpreta la petición y la traduce en filtros (habitaciones, baños, superficie, precio) aplicados al inventario. Nació de un hackathon interno en junio de 2025 y se desarrolló con recursos propios sobre AWS.",
-    "tecnologia": ["IA generativa", "PLN"],
-    "proceso": "Búsqueda de inmuebles en portal",
-    "autonomia": "asistida",
-    "estado": "produccion",
-    "resultados": [],
-    "riesgos": "",
-    "fuentes": [
-      {"titulo": "Fotocasa apuesta por la IA para hacer más eficiente y personalizada la experiencia de compra, venta o alquiler", "emisor": "CIO España", "url": "https://www.cio.com/article/4088537/fotocasa-apuesta-por-la-ia-para-hacer-mas-eficiente-y-personalizada-la-experiencia-de-compra-venta-o-alquiler.html", "tipo": "prensa", "nivel": "B", "fecha": "2025-11-12"}
-    ]
-  },
-  {
-    "id": "S8-ESP-03",
-    "sector": "S8",
-    "titulo": "Metrovacesa lanza MiA, agente conversacional de IA generativa para cualificar clientes",
-    "organizacion": "Metrovacesa",
-    "tipo_org": "privada",
-    "pais": "ESP",
-    "anio": 2025,
-    "problema": "La promotora necesitaba atender y cualificar contactos de compradores con rapidez en varios canales e idiomas.",
-    "solucion": "Metrovacesa desarrolló en tres meses MiA sobre Google Cloud (Vertex AI) con Making Science: un agente multilingüe 24/7 en idealista, Fotocasa y su web que registra cada conversación, se alimenta de una base de conocimiento diaria y se integra con el CRM.",
-    "tecnologia": ["IA generativa", "agente", "PLN"],
-    "proceso": "Atención comercial y cualificación de leads de vivienda nueva",
-    "autonomia": "parcial",
-    "estado": "produccion",
-    "resultados": [
-      {"metrica": "Reducción del tiempo medio de atención", "valor": "38%", "fuente": 1},
-      {"metrica": "Valoración de utilidad (77% de encuestados)", "valor": "8,75 sobre 10", "fuente": 1},
-      {"metrica": "Potencial de negocio de contactos de las primeras semanas", "valor": "90,7 millones de euros", "fuente": 1}
-    ],
-    "riesgos": "",
-    "fuentes": [
-      {"titulo": "Metrovacesa lanza MiA, un agente virtual conversacional basado en IA generativa", "emisor": "CIO España", "url": "https://www.cio.com/article/4063228/metrovacesa-lanza-mia-un-agente-virtual-conversacional-basado-en-ia-generativa.html", "tipo": "prensa", "nivel": "B", "fecha": "2025-09-25"}
-    ]
-  },
-  {
-    "id": "S8-BRA-01",
-    "sector": "S8",
-    "titulo": "QuintoAndar lanza QPreço y búsqueda de inmuebles con IA generativa",
-    "organizacion": "QuintoAndar",
-    "tipo_org": "privada",
-    "pais": "BRA",
-    "anio": 2025,
-    "problema": "Compradores e inquilinos tienen dificultad para saber el precio justo de un inmueble y para buscar por características difíciles de filtrar.",
-    "solucion": "QPreço estima el valor de venta o alquiler con datos públicos e históricos (registros de IPTU, transacciones y anuncios activos) y lo clasifica como debajo, dentro o encima de la media de la zona. La búsqueda con IA generativa permite describir el inmueble en una conversación y usa ML para identificar características en las fotos de los anuncios.",
-    "tecnologia": ["IA generativa", "ML", "visión"],
-    "proceso": "Valoración automática y búsqueda de inmuebles",
-    "autonomia": "asistida",
-    "estado": "produccion",
-    "resultados": [],
-    "riesgos": "La fuente no publica métricas de precisión de la valoración.",
-    "fuentes": [
-      {"titulo": "QuintoAndar lança experiência inédita de precificação e busca de imóveis por IA generativa em evento no Ibirapuera", "emisor": "QuintoAndar", "url": "https://www.quintoandar.com.br/guias/especiais/quinto-andar-lanca-ia-para-precificacao-e-busca-de-imoveis/", "tipo": "comunicado", "nivel": "A", "fecha": "2025-02-04"}
-    ]
-  },
-  {
-    "id": "S8-PER-01",
-    "sector": "S8",
-    "titulo": "V&V Grupo Inmobiliario implementa VYVIA, plataforma de IA multiagente para ventas y posventa",
-    "organizacion": "V&V Grupo Inmobiliario",
-    "tipo_org": "privada",
-    "pais": "PER",
-    "anio": 2025,
-    "problema": "La atención comercial, la posventa y la gestión interna estaban dispersas y generaban tiempos de espera para clientes.",
-    "solucion": "En 2025 la inmobiliaria implementó VYVIA, interfaz conversacional basada en modelos de lenguaje y arquitectura multiagente que accede a datos de clientes y ejecuta acciones en tiempo real, unificando atención comercial, posventa y gestión interna.",
-    "tecnologia": ["IA generativa", "agente", "PLN"],
-    "proceso": "Atención comercial, posventa y gestión interna",
-    "autonomia": "parcial",
-    "estado": "produccion",
-    "resultados": [
-      {"metrica": "Consultas operativas resolubles automáticamente (estimación de la empresa)", "valor": "30% a 40%", "fuente": 1}
-    ],
-    "riesgos": "Resultados sobre NPS y tiempos de espera aún no medidos según la fuente.",
-    "fuentes": [
-      {"titulo": "IA en el sector inmobiliario: cómo está cambiando la forma de vender y gestionar la postventa", "emisor": "Revista Economía", "url": "https://www.revistaeconomia.com/ia-en-el-sector-inmobiliario-como-esta-cambiando-la-forma-de-vender-y-gestionar-la-postventa/", "tipo": "prensa", "nivel": "B", "fecha": "2026-03-24"}
-    ]
-  },
-  {
-    "id": "S8-PER-02",
-    "sector": "S8",
-    "titulo": "Propulse aplica IA y machine learning para perfilar compradores de vivienda para inmobiliarias",
-    "organizacion": "Propulse",
-    "tipo_org": "privada",
-    "pais": "PER",
-    "anio": 2024,
-    "problema": "Las inmobiliarias no conocen bien los factores emocionales y racionales que mueven la decisión de compra de vivienda.",
-    "solucion": "La startup peruana Propulse analiza múltiples fuentes de datos con IA y machine learning para modelar el comportamiento del comprador y entrega a las inmobiliarias perfiles de prospectos para segmentar. Analizó, por ejemplo, interacciones de clientes de Los Portales.",
-    "tecnologia": ["ML", "analítica"],
-    "proceso": "Segmentación y perfilamiento de prospectos inmobiliarios",
-    "autonomia": "asistida",
-    "estado": "produccion",
-    "resultados": [],
-    "riesgos": "Uso de datos de clientes para perfilamiento; la fuente no da métricas.",
-    "fuentes": [
-      {"titulo": "La IA es el nuevo asesor inmobiliario: tecnología predice precios y conoce mejor al cliente", "emisor": "Gestión", "url": "https://gestion.pe/tu-dinero/inmobiliarias/la-ia-es-el-nuevo-asesor-inmobiliario-tecnologia-predice-precios-y-conoce-mejor-al-cliente-machine-learning-precio-de-vivienda-noticia/", "tipo": "prensa", "nivel": "B", "fecha": "2024-09-22"}
-    ]
-  }
+ {
+  "id": "S2-PER-01",
+  "sector": "S2",
+  "titulo": "Ferreyros impulsa Cat AI Assistant, agente conversacional para clientes de maquinaria Caterpillar",
+  "organizacion": "Ferreyros (distribuidor Caterpillar en Perú)",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Los clientes de maquinaria pesada deben consultar varias aplicaciones (flota, repuestos, manuales técnicos) para tomar decisiones de operación y mantenimiento.",
+  "solucion": "Ferreyros promueve en Perú el Cat AI Assistant, un agente basado en IA que responde en tiempo real y de forma personalizada usando datos de las aplicaciones digitales de Caterpillar y de las máquinas. Se integra con VisionLink (gestión de flota), Parts.Cat.Com (repuestos), SIS 2.0 (información técnica para mantenimiento y reparación) y Cat Central. Se prevé una etapa siguiente en la que el asistente estará en la cabina y atenderá consultas por voz de los operadores.",
+  "tecnologia": [
+   "IA generativa",
+   "agente",
+   "PLN"
+  ],
+  "proceso": "Gestión de flota, compra de repuestos y soporte técnico de mantenimiento",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "Acceso a datos de máquinas y clientes; la empresa indica usuario y contraseña por cliente para resguardar la privacidad.",
+  "fuentes": [
+   {
+    "titulo": "Ferreyros impulsa Cat AI Assistant, nuevo agente de IA en industria de maquinaria pesada",
+    "emisor": "Energiminas",
+    "url": "https://energiminas.com/2026/07/14/ferreyros-impulsa-cat-ai-assistant-nuevo-agente-de-ia-en-industria-de-maquinaria-pesada/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-07-14"
+   }
+  ]
+ },
+ {
+  "id": "S2-PER-03",
+  "sector": "S2",
+  "titulo": "Primera flota autónoma de cargadores subterráneos Cat en la unidad Romina de Volcan",
+  "organizacion": "Volcan Compañía Minera / Ferreyros / Caterpillar",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "La carga y acarreo en minería subterránea por subniveles expone a los operadores a zonas de riesgo y limita la productividad por operador.",
+  "solucion": "Ferreyros viene implementando en la unidad Romina, donde iniciarán labores de producción, cargadores de bajo perfil Cat R1600H con MineStar Command for Underground. El acarreo y la descarga se hacen de forma autónoma y la carga se realiza a distancia desde una estación de control; un solo controlador puede manejar hasta tres cargadores a la vez.",
+  "tecnologia": [
+   "autónomo",
+   "robótica"
+  ],
+  "proceso": "Carguío, acarreo y descarga en mina subterránea",
+  "autonomia": "condicional",
+  "estado": "implementacion",
+  "resultados": [
+   {
+    "metrica": "Cargadores que puede operar simultáneamente un controlador",
+    "valor": "hasta 3",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "La fuente no reporta aún resultados operativos medidos.",
+  "fuentes": [
+   {
+    "titulo": "Ferreyros y Volcan marcan un hito en minería peruana con primera flota autónoma de cargadores subterráneos Cat",
+    "emisor": "ProActivo",
+    "url": "https://proactivo.com.pe/ferreyros-y-volcan-marcan-un-hito-en-mineria-peruana-con-primera-flota-autonoma-de-cargadores-subterraneos-cat/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-06-16"
+   }
+  ]
+ },
+ {
+  "id": "S2-CHL-01",
+  "sector": "S2",
+  "titulo": "Gabriela Mistral (Codelco): mina con flota de acarreo 100% autónoma de Komatsu",
+  "organizacion": "Codelco División Gabriela Mistral / Komatsu",
+  "tipo_org": "publica",
+  "pais": "CHL",
+  "anio": 2023,
+  "problema": "El acarreo continuo en la mina exige operación 24 horas con seguridad y rendimiento constante de los camiones.",
+  "solucion": "La división opera camiones de extracción autónomos con el sistema FrontRunner de Komatsu, que navegan por GPS en rutas predeterminadas a velocidad constante y activan sistemas de emergencia para esquivar o detenerse ante obstáculos. La flota recibió actualizaciones de los sistemas FrontRunner y de despacho.",
+  "tecnologia": [
+   "autónomo",
+   "robótica"
+  ],
+  "proceso": "Acarreo de mineral en mina a tajo abierto",
+  "autonomia": "alta",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Mineral transportado con camiones autónomos",
+    "valor": "1.000 millones de toneladas",
+    "fuente": 2
+   },
+   {
+    "metrica": "Tamaño de la flota autónoma",
+    "valor": "20 camiones de extracción",
+    "fuente": 2
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Innovación y camiones autónomos",
+    "emisor": "Codelco",
+    "url": "https://www.codelco.com/sustentabilidad/publicaciones/informe-sustentable/innovacion-y-camiones-autonomo",
+    "tipo": "informe anual",
+    "nivel": "A",
+    "fecha": "s.f."
+   },
+   {
+    "titulo": "División Gabriela Mistral logra importante hito con camiones de extracción autónomos",
+    "emisor": "Minería Chilena",
+    "url": "https://www.mch.cl/division-gabriela-mistral-logra-importante-hito-con-camiones-de-extraccion-autonomos/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2023-07-05"
+   }
+  ]
+ },
+ {
+  "id": "S2-GLB-01",
+  "sector": "S2",
+  "titulo": "Komatsu alcanza 1.000 camiones de acarreo autónomos ultra class con FrontRunner",
+  "organizacion": "Komatsu",
+  "tipo_org": "privada",
+  "pais": "GLB",
+  "anio": 2026,
+  "problema": "Las grandes minas buscan mejorar utilización de activos y seguridad en el acarreo de alto tonelaje.",
+  "solucion": "Komatsu comercializa desde 2008 el sistema de acarreo autónomo FrontRunner y en 2026 puso en servicio su camión autónomo número 1.000, un 930E-5AT en Nevada Gold Mines (Barrick). El sistema opera en minas de Norteamérica, Sudamérica, Australia y Europa.",
+  "tecnologia": [
+   "autónomo",
+   "robótica"
+  ],
+  "proceso": "Acarreo de material en minería a tajo abierto",
+  "autonomia": "alta",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Camiones autónomos ultra class en servicio",
+    "valor": "1.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "Material movido por clientes de FrontRunner desde su lanzamiento",
+    "valor": "más de 11.500 millones de toneladas",
+    "fuente": 1
+   },
+   {
+    "metrica": "Impacto social estimado en 2024 (según Komatsu Report 2025)",
+    "valor": "aprox. 2.400 millones de dólares",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Cifras reportadas por el fabricante, sin verificación independiente.",
+  "fuentes": [
+   {
+    "titulo": "Komatsu becomes first OEM to commission 1,000 ultra-class autonomous haul trucks",
+    "emisor": "Komatsu",
+    "url": "https://www.komatsu.com/en-us/newsroom/2026/komatsu-becomes-first-oem-to-commission-1000-ultra-class-autonomous-haul-trucks",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026-04-21"
+   }
+  ]
+ },
+ {
+  "id": "S2-DEU-01",
+  "sector": "S2",
+  "titulo": "Siemens Industrial Copilot: IA generativa para ingeniería de automatización, adoptada por thyssenkrupp Automation Engineering",
+  "organizacion": "Siemens / thyssenkrupp Automation Engineering",
+  "tipo_org": "privada",
+  "pais": "DEU",
+  "anio": 2024,
+  "problema": "Los fabricantes de máquinas especiales enfrentan presión competitiva y escasez de ingenieros de automatización para programar PLC y configurar máquinas.",
+  "solucion": "Siemens, con Microsoft (Azure OpenAI), desarrolló un copiloto de IA generativa que genera código SCL para PLC, lo integra en TIA Portal y crea visualizaciones en WinCC Unified. thyssenkrupp Automation Engineering lo integró en una máquina de inspección de calidad de baterías de autos eléctricos y planea usarlo a escala en la ingeniería de sus máquinas desde 2025.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Ingeniería y programación de automatización de máquinas",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Empresas que usan el Industrial Copilot (oct. 2024)",
+    "valor": "más de 100 en Europa y EE. UU.",
+    "fuente": 1
+   },
+   {
+    "metrica": "Tiempo para crear visualizaciones de panel",
+    "valor": "30 segundos",
+    "fuente": 1
+   },
+   {
+    "metrica": "Adaptación requerida del código generado",
+    "valor": "20%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "El código generado requiere revisión humana; Siemens planea versión on-premise por soberanía de datos.",
+  "fuentes": [
+   {
+    "titulo": "Siemens and Microsoft scale industrial AI",
+    "emisor": "Microsoft / Siemens",
+    "url": "https://news.microsoft.com/2024/10/24/siemens-and-microsoft-scale-industrial-ai/",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2024-10-24"
+   },
+   {
+    "titulo": "Siemens Industrial Copilot expanded, adopted by thyssenkrupp",
+    "emisor": "Siemens AG",
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:dfb94c91-d98e-4ab1-8015-b15a7216c1d7/HQDIPR202411117042EN.pdf",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2024-11-12"
+   }
+  ]
+ },
+ {
+  "id": "S4-ESP-01",
+  "sector": "S4",
+  "titulo": "Renault Group: inspecciones asistidas por IA y metaverso industrial en las plantas de Palencia y Valladolid",
+  "organizacion": "Renault Group (Hub Industrial Iberia)",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2025,
+  "problema": "Detectar defectos de calidad a tiempo en líneas de alta cadencia y reducir costes y consumo energético de las fábricas.",
+  "solucion": "Renault conectó casi el 90% de sus líneas a un gemelo digital (metaverso industrial) que procesa unos 5.000 millones de datos diarios, y despliega inspecciones visuales asistidas por IA. En España, Palencia fue la primera planta del grupo en desplegar la plataforma Plant Connect, que usa modelos predictivos y alertas sobre soldaduras, espesor de pintura y consumo de gas.",
+  "tecnologia": [
+   "visión",
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Control de calidad en carrocería, pintura y montaje; gestión energética",
+  "autonomia": "parcial",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Inspecciones asistidas por IA en líneas del grupo",
+    "valor": "más de 3.000, de ellas 500 en Palencia",
+    "fuente": 1
+   },
+   {
+    "metrica": "Reducción de consumo energético 2021-2024",
+    "valor": "26%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Ahorros atribuidos por Renault a la IA en todo el grupo en 2023 (sobre todo logística y energía)",
+    "valor": "270 millones de euros",
+    "fuente": 1
+   },
+   {
+    "metrica": "Puntos de IA instalados (Plant Connect)",
+    "valor": "más de 1.800",
+    "fuente": 2
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Artificial intelligence and the automotive industry at the heart of our strategy",
+    "emisor": "Renault Group",
+    "url": "https://www.renaultgroup.com/en/magazine/technology/artificial-intelligence-and-the-automotive-industry-at-the-heart-of-our-strategy/",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2025-09-04"
+   },
+   {
+    "titulo": "Plant Connect: el cerebro de inteligencia artificial que monitoriza cada coche en las fábricas de Renault",
+    "emisor": "Motor16",
+    "url": "https://www.motor16.com/las-ultimas-noticias/plant-connect-renault-ia/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-07-14"
+   }
+  ]
+ },
+ {
+  "id": "S4-ESP-02",
+  "sector": "S4",
+  "titulo": "Stellantis Zaragoza lidera IA4Q, consorcio de IA para calidad e inspección industrial",
+  "organizacion": "Stellantis Zaragoza (con ITA y Universidad de Zaragoza)",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2024,
+  "problema": "La planta necesita tecnologías propias de inspección de calidad en plena transición a la electrificación.",
+  "solucion": "Stellantis Zaragoza encabeza el proyecto IA4Q (Inteligencia Artificial para Calidad e Inspección en Plantas Industriales), con seis pymes, el Instituto Tecnológico de Aragón y la Universidad de Zaragoza. Abarca 19 proyectos basados en IA entre 2024 y 2027, cofinanciados por el programa TransMisiones (CDTI y AEI).",
+  "tecnologia": [
+   "visión",
+   "ML"
+  ],
+  "proceso": "Inspección de calidad en fabricación de vehículos",
+  "autonomia": "asistida",
+  "estado": "anunciado",
+  "resultados": [
+   {
+    "metrica": "Inversión prevista",
+    "valor": "más de 10 millones de euros",
+    "fuente": 1
+   },
+   {
+    "metrica": "Proyectos de IA en el consorcio",
+    "valor": "19 (2024-2027)",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Proyecto de I+D; la fuente no reporta resultados de calidad medidos.",
+  "fuentes": [
+   {
+    "titulo": "Stellantis Zaragoza avanza en el desarrollo de nuevas tecnologías a través de IA4Q-Inteligencia Artificial",
+    "emisor": "Stellantis / Instituto Tecnológico de Aragón",
+    "url": "https://www.ita.es/wp-content/uploads/2024/03/CP_20240306_StellantisZaragoza_IA4Q.pdf",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2024-03-06"
+   }
+  ]
+ },
+ {
+  "id": "S4-DEU-01",
+  "sector": "S4",
+  "titulo": "BMW GenAI4Q: IA que personaliza las inspecciones de calidad de cada vehículo en Ratisbona",
+  "organizacion": "BMW Group (planta de Ratisbona)",
+  "tipo_org": "privada",
+  "pais": "DEU",
+  "anio": 2025,
+  "problema": "En una línea que fabrica combustión, híbridos y eléctricos con muchas variantes, las inspecciones de calidad estándar no se ajustan a cada vehículo.",
+  "solucion": "El piloto GenAI4Q, desarrollado con la startup Datagon AI, analiza datos del modelo, el equipamiento y la producción en tiempo real para definir el alcance y orden de las inspecciones de cada auto. Las entrega en una app móvil y permite registrar hallazgos por voz con reconocimiento y transcripción automáticos.",
+  "tecnologia": [
+   "IA generativa",
+   "ML",
+   "PLN"
+  ],
+  "proceso": "Inspección de calidad en montaje final",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Inteligencia artificial como impulsora de la calidad",
+    "emisor": "BMW Group",
+    "url": "https://newsroom.bmwgroup.com/americas/es-mx/inteligencia-artificial-como-impulsora-de-la-calidad-es-mx",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2025-04-29"
+   }
+  ]
+ },
+ {
+  "id": "S4-PER-01",
+  "sector": "S4",
+  "titulo": "Divemotor usa IA para mantenimiento predictivo y monitoreo de vehículos en taller",
+  "organizacion": "Divemotor",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Las flotas de buses y camiones en minería y transporte de carga sufren tiempos de inactividad por fallas atendidas de forma reactiva.",
+  "solucion": "Divemotor incorporó IA en posventa para mantenimiento predictivo y monitoreo en tiempo real de unidades en taller, con el fin de anticipar fallas. También usa un canal de WhatsApp 24 horas con respuestas automatizadas (no descrito como IA).",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Posventa: mantenimiento de flotas y atención al cliente",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "La fuente no da cifras de impacto de la IA.",
+  "fuentes": [
+   {
+    "titulo": "Divemotor acelera su apuesta por GNV y electrificación: nuevos buses y vans para minería y transporte urbano en 2026",
+    "emisor": "Gestión",
+    "url": "https://gestion.pe/economia/empresas/divemotor-acelera-su-apuesta-por-gnv-y-electrificacion-nuevos-buses-y-vans-para-mineria-y-transporte-urbano-en-2026-noticia/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-04-14"
+   }
+  ]
+ },
+ {
+  "id": "S4-PER-02",
+  "sector": "S4",
+  "titulo": "Mitsubishi Motors Perú lanza asesora virtual con IA generativa para ventas",
+  "organizacion": "Mitsubishi Motors Perú (Grupo Astara)",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2025,
+  "problema": "Los interesados en comprar un vehículo necesitan respuesta inmediata para cotizar o agendar pruebas de manejo fuera del horario comercial.",
+  "solucion": "Con Astara Mobility se desarrolló una asistente virtual con IA generativa en la web y WhatsApp Business, disponible 24/7, que conversa con el cliente, cierra cotizaciones, agenda test drives y lo conecta con concesionarios. Perú fue el primer mercado latinoamericano tras dos pilotos en Europa.",
+  "tecnologia": [
+   "IA generativa",
+   "agente",
+   "PLN"
+  ],
+  "proceso": "Ventas y generación de cotizaciones",
+  "autonomia": "parcial",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Leads atendidos que terminaron en cotización (prueba de un mes)",
+    "valor": "80%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Contenido patrocinado; cifras declaradas por la marca sin verificación.",
+  "fuentes": [
+   {
+    "titulo": "Mitsubishi Motors presentó a su asesora virtual inteligente con IA generativa",
+    "emisor": "Forbes Perú (contenido patrocinado)",
+    "url": "https://forbes.pe/brand-voice/2025-12-02/mitsubishi-motors-presento-a-su-asesora-virtual-inteligente-con-ia-generativa/",
+    "tipo": "proveedor",
+    "nivel": "C",
+    "fecha": "2025-12-02"
+   }
+  ]
+ },
+ {
+  "id": "S5-ESP-01",
+  "sector": "S5",
+  "titulo": "Cuatrecasas implanta CELIA, su herramienta de IA generativa construida con Harvey",
+  "organizacion": "Cuatrecasas",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2023,
+  "problema": "La redacción, revisión y búsqueda de información jurídica consume mucho tiempo de los abogados.",
+  "solucion": "Cuatrecasas lanzó CELIA (Cuatrecasas Experto Legal IA), basada en modelos de lenguaje de OpenAI mediante una alianza con Harvey, para redactar documentos, analizarlos, buscar información jurídica y responder consultas. Tras un piloto se formó a los profesionales enfatizando la revisión de los resultados; según prensa especializada se usa también en sus oficinas de Chile, Colombia, México y Perú.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Redacción y revisión de documentos legales, investigación jurídica",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Abogados en el piloto",
+    "valor": "más de 100",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Riesgo de errores del modelo; la firma exige revisión cuidadosa de las respuestas.",
+  "fuentes": [
+   {
+    "titulo": "Cuatrecasas sella una alianza estratégica con Harvey para implantar la IA generativa",
+    "emisor": "Cuatrecasas",
+    "url": "https://www.cuatrecasas.com/es/portugal/art/cuatrecasas-sella-una-alianza-estrategica-con-harvey-para-implantar-la-ia-generativa",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2023-09-26"
+   },
+   {
+    "titulo": "Latin American law firms slowly warm to artificial intelligence",
+    "emisor": "Law.com Legaltech News",
+    "url": "https://www.law.com/legaltechnews/2024/03/14/latin-american-law-firms-slowly-warm-to-artificial-intelligence-397-83430",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2024-03-14"
+   }
+  ]
+ },
+ {
+  "id": "S5-ESP-02",
+  "sector": "S5",
+  "titulo": "Garrigues desarrolla GA_IA, plataforma propia de IA generativa sobre su gestor documental",
+  "organizacion": "Garrigues",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2024,
+  "problema": "Los abogados dedican tiempo a tareas repetitivas y necesitan explotar el conocimiento de la firma con confidencialidad.",
+  "solucion": "Garrigues creó GA_IA, asistente que combina modelos propios entrenados con sus datos y modelos comerciales (ChatGPT, Harvey, Gemini), integrado con su gestión documental, cuyos documentos se están vectorizando. Funciona como asistente personal para abogados y personal de sus oficinas, con nube de Microsoft y despliegue de Copilot.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Gestión del conocimiento y asistencia en tareas jurídicas",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Documentos en el gestor documental en vectorización",
+    "valor": "más de 200 millones",
+    "fuente": 1
+   },
+   {
+    "metrica": "Inversión en innovación y digitalización (5 años)",
+    "valor": "69 millones de dólares",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Confidencialidad de datos de clientes; la firma lo aborda con modelos propios y política interna de uso de IA.",
+  "fuentes": [
+   {
+    "titulo": "Así funciona la nueva plataforma de inteligencia artificial generativa de Garrigues",
+    "emisor": "Asuntos Legales (La República)",
+    "url": "https://www.asuntoslegales.com.co/consumidor/asi-funciona-la-nueva-plataforma-de-inteligencia-artificial-generativa-de-garrigues-3866957",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2024-05-24"
+   },
+   {
+    "titulo": "Estudios de abogados internacionales despliegan sus desarrollos de IA en operaciones locales",
+    "emisor": "Diario Financiero",
+    "url": "https://www.df.cl/empresas/entre-codigos/estudios-internacionales-despliegan-sus-desarrollos-de-ia-en-operaciones",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2024-06-28"
+   }
+  ]
+ },
+ {
+  "id": "S5-ESP-03",
+  "sector": "S5",
+  "titulo": "Uría Menéndez da acceso a IA generativa a todos sus profesionales (Harvey, Legora, ChatGPT Enterprise)",
+  "organizacion": "Uría Menéndez",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2025,
+  "problema": "El despacho busca eficiencia en tareas jurídicas y de soporte con herramientas seguras.",
+  "solucion": "Todos los profesionales de Uría Menéndez tienen acceso a IA generativa: los abogados usan Legora y Harvey y el resto del personal ChatGPT Enterprise. Su Grupo de Inteligencia Artificial impulsa además proyectos de automatización documental (AutodocUM) y de gestión de asuntos complejos (MomentUM).",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Trabajo jurídico, automatización documental y soporte",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Uría Menéndez celebra su primer UM LegalTech Day",
+    "emisor": "Uría Menéndez",
+    "url": "https://www.uria.com/es/prensa/1399-uria-menendez-celebra-su-primer-um-legaltech-day",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2025-04-24"
+   }
+  ]
+ },
+ {
+  "id": "S5-GLB-01",
+  "sector": "S5",
+  "titulo": "PwC firma alianza global con Harvey para su práctica legal",
+  "organizacion": "PwC",
+  "tipo_org": "privada",
+  "pais": "GLB",
+  "anio": 2023,
+  "problema": "Los abogados deben analizar grandes volúmenes de información para dar respuestas rápidas a los clientes.",
+  "solucion": "PwC acordó con Harvey incorporar tecnología de OpenAI a su práctica legal para generar ideas y recomendaciones a partir de grandes volúmenes de datos, siempre con supervisión y revisión de los profesionales. También planteó ofrecer la plataforma a clientes y entrenar modelos propios con Harvey.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Asesoría legal y análisis documental",
+  "autonomia": "asistida",
+  "estado": "escalado",
+  "resultados": [
+   {
+    "metrica": "Profesionales legales con acceso",
+    "valor": "más de 4.000",
+    "fuente": 1
+   },
+   {
+    "metrica": "Países de la red",
+    "valor": "150",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Se exige supervisión humana permanente de los resultados.",
+  "fuentes": [
+   {
+    "titulo": "PwC incorporará tecnología Open AI y ChatGPT al trabajo de sus profesionales en el área legal",
+    "emisor": "CIO España",
+    "url": "https://www.cio.com/article/1314045/pwc-incorporara-tecnologia-open-ai-y-chatgpt-al-trabajo-de-sus-profesionales-en-el-area-legal.html",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2023-03-20"
+   }
+  ]
+ },
+ {
+  "id": "S5-CHL-01",
+  "sector": "S5",
+  "titulo": "DLA Piper usa Aiscension para detectar comunicaciones de riesgo en auditoría de libre competencia en Chile",
+  "organizacion": "DLA Piper",
+  "tipo_org": "privada",
+  "pais": "CHL",
+  "anio": 2024,
+  "problema": "Revisar manualmente grandes volúmenes de comunicaciones en casos de colusión o soborno es lento.",
+  "solucion": "DLA Piper emplea Aiscension, herramienta de IA lanzada en 2021 para casos de carteles (con un módulo posterior de soborno), que detecta comunicaciones riesgosas en grandes volúmenes de datos. Se ha usado en Chile en una auditoría de libre competencia ordenada por el Tribunal de Defensa de la Libre Competencia.",
+  "tecnologia": [
+   "ML",
+   "PLN"
+  ],
+  "proceso": "Revisión documental y compliance de libre competencia",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Velocidad frente a revisión manual (declarada por la firma)",
+    "valor": "91% más rápido",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Cifra declarada por la firma, no verificada.",
+  "fuentes": [
+   {
+    "titulo": "Estudios de abogados internacionales despliegan sus desarrollos de IA en operaciones locales",
+    "emisor": "Diario Financiero",
+    "url": "https://www.df.cl/empresas/entre-codigos/estudios-internacionales-despliegan-sus-desarrollos-de-ia-en-operaciones",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2024-06-28"
+   }
+  ]
+ },
+ {
+  "id": "S5-PER-01",
+  "sector": "S5",
+  "titulo": "Lemontech pilotea LIA Memory, agente de IA que registra horas de abogados, en estudios peruanos",
+  "organizacion": "Lemontech (con estudios de abogados en Perú no identificados)",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2026,
+  "problema": "Los abogados pierden horas facturables y tiempo en el registro manual de su trabajo y en tareas administrativas.",
+  "solucion": "LIA Memory es un agente de IA que detecta en tiempo real en qué trabaja el abogado a partir de calendarios y pantallas de Office o Google y le propone las horas a cargar, que él aprueba, edita o rechaza. Se pilotea en cinco estudios grandes de Perú y 30 de Latinoamérica.",
+  "tecnologia": [
+   "agente",
+   "IA generativa"
+  ],
+  "proceso": "Registro de tiempos y facturación en estudios jurídicos",
+  "autonomia": "asistida",
+  "estado": "piloto",
+  "resultados": [
+   {
+    "metrica": "Estudios en piloto",
+    "valor": "5 en Perú y 30 en Latinoamérica",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Monitoreo de la actividad en pantalla de los abogados plantea temas de privacidad laboral; la reducción de más de 50% de carga administrativa es una promesa del proveedor, no un resultado medido.",
+  "fuentes": [
+   {
+    "titulo": "Lemontech lanza LIA Memory en Perú, la IA que promete reducir en 50% la carga administrativa de los abogados",
+    "emisor": "Infomercado",
+    "url": "https://infomercado.pe/lemontech-lanza-lia-memory-en-peru-la-ia-que-promete-reducir-en-50-la-carga-administrativa-de-los-abogados/",
+    "tipo": "prensa (declaraciones del proveedor)",
+    "nivel": "C",
+    "fecha": "2026-04-16"
+   }
+  ]
+ },
+ {
+  "id": "S8-ESP-01",
+  "sector": "S8",
+  "titulo": "idealista lanza su app en ChatGPT y un asistente de IA que atiende llamadas de anuncios",
+  "organizacion": "idealista",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2026,
+  "problema": "Los buscadores de vivienda quieren buscar en lenguaje natural y los profesionales pierden contactos cuando no pueden atender llamadas.",
+  "solucion": "En marzo de 2026 idealista lanzó una app en ChatGPT que permite buscar en toda su oferta con lenguaje cotidiano, comparar y resumir anuncios. En noviembre de 2026 presentó un asistente de IA que responde llamadas de interesados (solo perdidas o todas, 24 horas), resuelve dudas del anuncio y del entorno, cualifica el contacto y guarda transcripción en su Inbox.",
+  "tecnologia": [
+   "IA generativa",
+   "agente",
+   "PLN"
+  ],
+  "proceso": "Búsqueda de inmuebles y cualificación de contactos comerciales",
+  "autonomia": "parcial",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "Tratamiento de datos personales de los interesados (financiación, edad, convivientes) durante las llamadas.",
+  "fuentes": [
+   {
+    "titulo": "idealista launches its app on ChatGPT",
+    "emisor": "idealista",
+    "url": "https://www.idealista.com/en/news/property-for-sale-in-spain/2026/03/13/887103-idealista-launches-its-app-on-chatgpt",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026-03-13"
+   },
+   {
+    "titulo": "idealista lanza un asistente de IA que responde a las llamadas de los anuncios de los profesionales inmobiliarios",
+    "emisor": "idealista",
+    "url": "https://www.idealista.com/news/inmobiliario/blog-de-idealista/2026/11/24/925902-idealista-lanza-un-asistente-de-ia-que-responde-a-las-llamadas-de-los",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2026-11-24"
+   }
+  ]
+ },
+ {
+  "id": "S8-ESP-02",
+  "sector": "S8",
+  "titulo": "Fotocasa lanza la Búsqueda Asistida por IA en lenguaje natural",
+  "organizacion": "Fotocasa (Adevinta)",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2025,
+  "problema": "Configurar múltiples filtros de búsqueda genera fricción para quien busca vivienda.",
+  "solucion": "Fotocasa permite describir por texto o voz la vivienda deseada; la IA interpreta la petición y la traduce en filtros (habitaciones, baños, superficie, precio) aplicados al inventario. Nació de un hackathon interno en junio de 2025 y se desarrolló con recursos propios sobre AWS.",
+  "tecnologia": [
+   "IA generativa",
+   "PLN"
+  ],
+  "proceso": "Búsqueda de inmuebles en portal",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Fotocasa apuesta por la IA para hacer más eficiente y personalizada la experiencia de compra, venta o alquiler",
+    "emisor": "CIO España",
+    "url": "https://www.cio.com/article/4088537/fotocasa-apuesta-por-la-ia-para-hacer-mas-eficiente-y-personalizada-la-experiencia-de-compra-venta-o-alquiler.html",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-11-12"
+   }
+  ]
+ },
+ {
+  "id": "S8-ESP-03",
+  "sector": "S8",
+  "titulo": "Metrovacesa lanza MiA, agente conversacional de IA generativa para cualificar clientes",
+  "organizacion": "Metrovacesa",
+  "tipo_org": "privada",
+  "pais": "ESP",
+  "anio": 2025,
+  "problema": "La promotora necesitaba atender y cualificar contactos de compradores con rapidez en varios canales e idiomas.",
+  "solucion": "Metrovacesa desarrolló en tres meses MiA sobre Google Cloud (Vertex AI) con Making Science: un agente multilingüe 24/7 en idealista, Fotocasa y su web que registra cada conversación, se alimenta de una base de conocimiento diaria y se integra con el CRM.",
+  "tecnologia": [
+   "IA generativa",
+   "agente",
+   "PLN"
+  ],
+  "proceso": "Atención comercial y cualificación de leads de vivienda nueva",
+  "autonomia": "parcial",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Reducción del tiempo medio de atención",
+    "valor": "38%",
+    "fuente": 1
+   },
+   {
+    "metrica": "Valoración de utilidad (77% de encuestados)",
+    "valor": "8,75 sobre 10",
+    "fuente": 1
+   },
+   {
+    "metrica": "Potencial de negocio de contactos de las primeras semanas",
+    "valor": "90,7 millones de euros",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "",
+  "fuentes": [
+   {
+    "titulo": "Metrovacesa lanza MiA, un agente virtual conversacional basado en IA generativa",
+    "emisor": "CIO España",
+    "url": "https://www.cio.com/article/4063228/metrovacesa-lanza-mia-un-agente-virtual-conversacional-basado-en-ia-generativa.html",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2025-09-25"
+   }
+  ]
+ },
+ {
+  "id": "S8-BRA-01",
+  "sector": "S8",
+  "titulo": "QuintoAndar lanza QPreço y búsqueda de inmuebles con IA generativa",
+  "organizacion": "QuintoAndar",
+  "tipo_org": "privada",
+  "pais": "BRA",
+  "anio": 2025,
+  "problema": "Compradores e inquilinos tienen dificultad para saber el precio justo de un inmueble y para buscar por características difíciles de filtrar.",
+  "solucion": "QPreço estima el valor de venta o alquiler con datos públicos e históricos (registros de IPTU, transacciones y anuncios activos) y lo clasifica como debajo, dentro o encima de la media de la zona. La búsqueda con IA generativa permite describir el inmueble en una conversación y usa ML para identificar características en las fotos de los anuncios.",
+  "tecnologia": [
+   "IA generativa",
+   "ML",
+   "visión"
+  ],
+  "proceso": "Valoración automática y búsqueda de inmuebles",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "La fuente no publica métricas de precisión de la valoración.",
+  "fuentes": [
+   {
+    "titulo": "QuintoAndar lança experiência inédita de precificação e busca de imóveis por IA generativa em evento no Ibirapuera",
+    "emisor": "QuintoAndar",
+    "url": "https://www.quintoandar.com.br/guias/especiais/quinto-andar-lanca-ia-para-precificacao-e-busca-de-imoveis/",
+    "tipo": "comunicado",
+    "nivel": "A",
+    "fecha": "2025-02-04"
+   }
+  ]
+ },
+ {
+  "id": "S8-PER-01",
+  "sector": "S8",
+  "titulo": "V&V Grupo Inmobiliario implementa VYVIA, plataforma de IA multiagente para ventas y posventa",
+  "organizacion": "V&V Grupo Inmobiliario",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2025,
+  "problema": "La atención comercial, la posventa y la gestión interna estaban dispersas y generaban tiempos de espera para clientes.",
+  "solucion": "En 2025 la inmobiliaria implementó VYVIA, interfaz conversacional basada en modelos de lenguaje y arquitectura multiagente que accede a datos de clientes y ejecuta acciones en tiempo real, unificando atención comercial, posventa y gestión interna.",
+  "tecnologia": [
+   "IA generativa",
+   "agente",
+   "PLN"
+  ],
+  "proceso": "Atención comercial, posventa y gestión interna",
+  "autonomia": "parcial",
+  "estado": "produccion",
+  "resultados": [
+   {
+    "metrica": "Consultas operativas resolubles automáticamente (estimación de la empresa)",
+    "valor": "30% a 40%",
+    "fuente": 1
+   }
+  ],
+  "riesgos": "Resultados sobre NPS y tiempos de espera aún no medidos según la fuente.",
+  "fuentes": [
+   {
+    "titulo": "IA en el sector inmobiliario: cómo está cambiando la forma de vender y gestionar la postventa",
+    "emisor": "Revista Economía",
+    "url": "https://www.revistaeconomia.com/ia-en-el-sector-inmobiliario-como-esta-cambiando-la-forma-de-vender-y-gestionar-la-postventa/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2026-03-24"
+   }
+  ]
+ },
+ {
+  "id": "S8-PER-02",
+  "sector": "S8",
+  "titulo": "Propulse aplica IA y machine learning para perfilar compradores de vivienda para inmobiliarias",
+  "organizacion": "Propulse",
+  "tipo_org": "privada",
+  "pais": "PER",
+  "anio": 2024,
+  "problema": "Las inmobiliarias no conocen bien los factores emocionales y racionales que mueven la decisión de compra de vivienda.",
+  "solucion": "La startup peruana Propulse analiza múltiples fuentes de datos con IA y machine learning para modelar el comportamiento del comprador y entrega a las inmobiliarias perfiles de prospectos para segmentar. Analizó, por ejemplo, interacciones de clientes de Los Portales.",
+  "tecnologia": [
+   "ML",
+   "analítica"
+  ],
+  "proceso": "Segmentación y perfilamiento de prospectos inmobiliarios",
+  "autonomia": "asistida",
+  "estado": "produccion",
+  "resultados": [],
+  "riesgos": "Uso de datos de clientes para perfilamiento; la fuente no da métricas.",
+  "fuentes": [
+   {
+    "titulo": "La IA es el nuevo asesor inmobiliario: tecnología predice precios y conoce mejor al cliente",
+    "emisor": "Gestión",
+    "url": "https://gestion.pe/tu-dinero/inmobiliarias/la-ia-es-el-nuevo-asesor-inmobiliario-tecnologia-predice-precios-y-conoce-mejor-al-cliente-machine-learning-precio-de-vivienda-noticia/",
+    "tipo": "prensa",
+    "nivel": "B",
+    "fecha": "2024-09-22"
+   }
+  ]
+ }
 ]

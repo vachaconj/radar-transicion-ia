@@ -139,3 +139,9 @@
 .cs-gcl i{position:relative!important;transform:none!important;top:0!important;display:inline-block;width:10px;height:10px}
 .cs-gcl i.me{width:12px;height:12px}
 .cs-gapd summary{cursor:pointer;font-size:.66rem;color:var(--herramientas);margin:6px 0}
+
+.cs-def{font-size:.62rem;color:var(--dim);margin:2px 0 6px;line-height:1.4}
+.cs-def em{font-style:normal;color:var(--warn)}
+.cs-bar.viejo{opacity:.45}
+.cs-bar.viejo .t::after{content:"dato antiguo, no se compara";font-size:.58rem;color:var(--faint);padding-left:6px}
+.cs-bar small.ant{color:var(--warn)}
