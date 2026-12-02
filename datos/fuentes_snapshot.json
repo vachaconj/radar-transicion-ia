@@ -1,26 +1,202 @@
 {
- "generado": "2026-12-01T00:03:43+00:00",
+ "generado": "2026-12-02T09:00:41+00:00",
  "estado": {
   "Hugging Face Hub": {
    "ok": true,
    "items": 70,
-   "seg": 4.5,
-   "fecha": "2026-12-01T00:03:43+00:00"
+   "seg": 6.2,
+   "fecha": "2026-12-02T09:00:41+00:00"
   },
   "arXiv": {
-   "ok": true,
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden",
    "items": 50,
-   "seg": 3.0,
    "fecha": "2026-12-01T00:03:43+00:00"
   },
   "Epoch AI": {
    "ok": true,
    "items": 127,
-   "seg": 0.5,
-   "fecha": "2026-12-01T00:03:43+00:00"
+   "seg": 0.1,
+   "fecha": "2026-12-02T09:00:41+00:00"
   }
  },
  "noticias": [
+  {
+   "fuente": "NVIDIA Blog",
+   "titulo": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "fecha": "2026-12-02T01:19:00Z",
+   "resumen": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-cert",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Blog",
+   "titulo": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+   "fecha": "2026-12-01T23:13:57Z",
+   "resumen": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were program",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Blog",
+   "titulo": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+   "fecha": "2026-12-01T22:23:50Z",
+   "resumen": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. ",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Blog",
+   "titulo": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "fecha": "2026-12-01T22:12:59Z",
+   "resumen": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, ",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Technical Blog",
+   "titulo": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+   "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+   "fecha": "2026-12-01T19:58:05Z",
+   "resumen": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Technical Blog",
+   "titulo": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+   "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+   "fecha": "2026-12-01T19:40:00Z",
+   "resumen": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space...",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Technical Blog",
+   "titulo": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+   "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
+   "fecha": "2026-12-01T19:00:00Z",
+   "resumen": "Cellular networks continuously exchange radio signals with devices. Those signals also reflect off vehicles, buildings, and moving objects. Integrated sensing...",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Technical Blog",
+   "titulo": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+   "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+   "fecha": "2026-12-01T19:00:00Z",
+   "resumen": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Blog",
+   "titulo": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "fecha": "2026-12-01T18:00:22Z",
+   "resumen": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new ",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "OpenAI",
+   "titulo": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "fecha": "2026-12-01T16:30:00Z",
+   "resumen": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "Hugging Face",
+   "titulo": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "fecha": "2026-12-01T15:56:55Z",
+   "resumen": "",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "Hugging Face",
+   "titulo": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "fecha": "2026-12-01T15:50:26Z",
+   "resumen": "",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "NVIDIA Blog",
+   "titulo": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+   "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+   "fecha": "2026-12-01T10:00:52Z",
+   "resumen": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and ",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Blog",
+   "titulo": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+   "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+   "fecha": "2026-12-01T10:00:47Z",
+   "resumen": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit t",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Blog",
+   "titulo": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+   "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+   "fecha": "2026-12-01T10:00:31Z",
+   "resumen": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVID",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Blog",
+   "titulo": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+   "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+   "fecha": "2026-12-01T10:00:26Z",
+   "resumen": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning a",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Blog",
+   "titulo": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+   "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+   "fecha": "2026-12-01T10:00:08Z",
+   "resumen": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA ",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Blog",
+   "titulo": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+   "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+   "fecha": "2026-12-01T10:00:05Z",
+   "resumen": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design product",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Blog",
+   "titulo": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+   "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+   "fecha": "2026-12-01T10:00:04Z",
+   "resumen": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Work",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Blog",
+   "titulo": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+   "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+   "fecha": "2026-12-01T10:00:02Z",
+   "resumen": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum superc",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Blog",
+   "titulo": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+   "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+   "fecha": "2026-12-01T10:00:02Z",
+   "resumen": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable a",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "METR",
+   "titulo": "Takeaways from practicing incident investigation",
+   "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
+   "fecha": "2026-12-01T08:00:00Z",
+   "resumen": "",
+   "categoria": "METR"
+  },
   {
    "fuente": "Hugging Face",
    "titulo": "State of Open Source on Hugging Face: Fall 2026",
@@ -52,14 +228,6 @@
    "fecha": "2026-11-30T17:00:00Z",
    "resumen": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is...",
    "categoria": "NVIDIA"
-  },
-  {
-   "fuente": "Hugging Face",
-   "titulo": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-   "url": "https://huggingface.co/blog/allenai/olmicro",
-   "fecha": "2026-11-30T16:17:39Z",
-   "resumen": "",
-   "categoria": "Laboratorios y estándares"
   },
   {
    "fuente": "Hugging Face",
@@ -167,14 +335,6 @@
   },
   {
    "fuente": "Hugging Face",
-   "titulo": "An Indic Voice Agent with CUGA",
-   "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-   "fecha": "2026-11-25T10:22:09Z",
-   "resumen": "",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "Hugging Face",
    "titulo": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
    "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
    "fecha": "2026-11-25T00:00:00Z",
@@ -200,7 +360,7 @@
   {
    "fuente": "NVIDIA Technical Blog",
    "titulo": "What’s New for Game Developers: AI Animation and RTX Tools",
-   "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools/",
+   "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools-2/",
    "fecha": "2026-11-24T17:00:00Z",
    "resumen": "This month’s NVIDIA game development updates help teams bring new graphics, animation, and local AI capabilities into their engines while balancing image...",
    "categoria": "NVIDIA"
@@ -310,14 +470,6 @@
    "categoria": "NVIDIA"
   },
   {
-   "fuente": "NVIDIA Blog",
-   "titulo": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-   "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-   "fecha": "2026-11-23T17:00:08Z",
-   "resumen": "The elves don’t have to be the only ones busy in the workshop this holiday season. With the lights twinkling and the gift wrap out, it’s the perfect time to give someone — or yourself — a spark to take a hobby to the next level. For some, that means diving int",
-   "categoria": "NVIDIA"
-  },
-  {
    "fuente": "Google AI",
    "titulo": "A more tailored Google Search that’s uniquely yours",
    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
@@ -390,14 +542,6 @@
    "categoria": "Laboratorios y estándares"
   },
   {
-   "fuente": "OpenAI",
-   "titulo": "Can AI help scientists identify promising drug candidates?",
-   "url": "https://openai.com/index/introducing-medchembench",
-   "fecha": "2026-11-20T00:00:00Z",
-   "resumen": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
    "fuente": "Hugging Face",
    "titulo": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
    "url": "https://huggingface.co/blog/inkling2mini",
@@ -438,28 +582,12 @@
    "categoria": "NVIDIA"
   },
   {
-   "fuente": "NVIDIA Blog",
-   "titulo": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
-   "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
-   "fecha": "2026-11-19T20:00:15Z",
-   "resumen": "NVIDIA and Microsoft are extending their full-stack collaboration to help organizations build, customize and deploy intelligent applications — from next-generation infrastructure on Azure to industrial systems and Windows PCs. At Microsoft Ignite, the companie",
-   "categoria": "NVIDIA"
-  },
-  {
    "fuente": "Google AI",
    "titulo": "Introducing Tool Retrieval in the Gemini API",
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
    "fecha": "2026-11-19T18:00:00Z",
    "resumen": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
    "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "NVIDIA Blog",
-   "titulo": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-   "fecha": "2026-11-19T17:00:35Z",
-   "resumen": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that ",
-   "categoria": "NVIDIA"
   },
   {
    "fuente": "Google AI",
@@ -478,36 +606,12 @@
    "categoria": "NVIDIA"
   },
   {
-   "fuente": "NVIDIA Technical Blog",
-   "titulo": "Build Tool-Calling Parsers in Rust with AI Agents",
-   "url": "https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents/",
-   "fecha": "2026-11-19T16:30:46Z",
-   "resumen": "A tool call can arrive in pieces, an argument can be cut short, or model-specific markup can leak into the answer. A frontend parser turns that output, received...",
-   "categoria": "NVIDIA"
-  },
-  {
-   "fuente": "NVIDIA Blog",
-   "titulo": "Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW",
-   "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/",
-   "fecha": "2026-11-19T14:00:12Z",
-   "resumen": "GeForce NOW is kicking off Black Friday with more reasons to make time for gaming. Six-month memberships are back for a limited time. Save 30% on the first six-month term of a Performance or Ultimate membership. Big gaming plans, smaller price tag. Keep the ho",
-   "categoria": "NVIDIA"
-  },
-  {
    "fuente": "Google DeepMind",
    "titulo": "Introducing Gemini 4 Neon",
    "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
    "fecha": "2026-11-18T21:35:43Z",
    "resumen": "",
    "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "NVIDIA Technical Blog",
-   "titulo": "Connecting Energy Use to Scientific Output with Science per Joule",
-   "url": "https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule/",
-   "fecha": "2026-11-18T21:26:33Z",
-   "resumen": "For high-performance computing (HPC) centers operating under a fixed power budget, every joule spent computing needs to translate into useful scientific work....",
-   "categoria": "NVIDIA"
   },
   {
    "fuente": "Hugging Face",
@@ -550,30 +654,6 @@
    "categoria": "Laboratorios y estándares"
   },
   {
-   "fuente": "NVIDIA Technical Blog",
-   "titulo": "Build Training-Ready Physical AI Datasets with Two Prompts in NVIDIA Cosmos",
-   "url": "https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos/",
-   "fecha": "2026-11-18T17:00:00Z",
-   "resumen": "World model accuracy starts with high-quality, diverse training datasets. Yet capturing rare defects, nighttime incidents, and other challenging scenarios is...",
-   "categoria": "NVIDIA"
-  },
-  {
-   "fuente": "NVIDIA Technical Blog",
-   "titulo": "Tackling GPU Bottlenecks in Plane-Wave DFT with K-Point Batching and Mixed Precision",
-   "url": "https://developer.nvidia.com/blog/tackling-gpu-bottlenecks-in-plane-wave-dft-with-k-point-batching-and-mixed-precision/",
-   "fecha": "2026-11-18T15:00:00Z",
-   "resumen": "Training a next-generation machine learning interatomic potential (MLIP) requires ground truth: tens to hundreds of millions of density functional theory (DFT)...",
-   "categoria": "NVIDIA"
-  },
-  {
-   "fuente": "NVIDIA Blog",
-   "titulo": "NVIDIA RTX Spark Compact Desktops Out Now",
-   "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
-   "fecha": "2026-11-18T14:00:31Z",
-   "resumen": "New NVIDIA RTX Spark compact desktops from ASUS, Dell and MSI are available today, bringing local AI agents, image and video generation, and model fine-tuning to a dedicated Windows PC. With up to 128GB of unified memory and NVIDIA’s AI software stack, these s",
-   "categoria": "NVIDIA"
-  },
-  {
    "fuente": "Google AI",
    "titulo": "Put Gemini to work for you",
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
@@ -590,84 +670,12 @@
    "categoria": "Laboratorios y estándares"
   },
   {
-   "fuente": "NVIDIA Blog",
-   "titulo": "Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
-   "url": "https://blogs.nvidia.com/blog/ian-buck-sc26/",
-   "fecha": "2026-11-17T14:00:10Z",
-   "resumen": "NVIDIA’s Ian Buck kicked off the company’s week at SC26 in Chicago on Monday with new tools for AI agents, software that can plan experiments, run code and check results on researchers’ own systems. In NVIDIA’s special address, Buck announced Nemotron for Scie",
-   "categoria": "NVIDIA"
-  },
-  {
-   "fuente": "NVIDIA Blog",
-   "titulo": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
-   "url": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/",
-   "fecha": "2026-11-16T23:00:05Z",
-   "resumen": "At SC26, an annual supercomputing conference taking place this week in Chicago, NVIDIA is introducing the DGX Spark HPC Developer Kit for researchers, academics and developers. The kit is a four-node cluster of NVIDIA DGX Spark systems, each connected directly",
-   "categoria": "NVIDIA"
-  },
-  {
-   "fuente": "NVIDIA Blog",
-   "titulo": "How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future",
-   "url": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/",
-   "fecha": "2026-11-16T20:00:37Z",
-   "resumen": "Deb Shoquist leads operations at NVIDIA, overseeing the supply chain and manufacturing behind its AI platforms. That description sums up the job, but it doesn’t begin to encompass what Shoquist has made possible over decades. Shoquist, her team and their globa",
-   "categoria": "NVIDIA"
-  },
-  {
    "fuente": "Microsoft Research",
    "titulo": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
    "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
    "fecha": "2026-11-16T17:01:35Z",
    "resumen": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It’s a path toward coding agents that learn not only how to solve tasks, ",
    "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "NVIDIA Blog",
-   "titulo": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
-   "url": "https://blogs.nvidia.com/blog/lambda-photonics/",
-   "fecha": "2026-11-16T16:00:51Z",
-   "resumen": "To train an AI model, thousands of GPUs have to work together, requiring a network that’s fast, efficient and resilient. Lambda is tackling the network piece of the puzzle with NVIDIA Photonics co-packaged optics (CPO) switches. The cloud provider is using the",
-   "categoria": "NVIDIA"
-  },
-  {
-   "fuente": "NVIDIA Blog",
-   "titulo": "NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing",
-   "url": "https://blogs.nvidia.com/blog/slurm-quantum-computing-supercomputing/",
-   "fecha": "2026-11-16T16:00:47Z",
-   "resumen": "Quantum processor deployments at supercomputing centers have grown nearly sevenfold over the past five years, with nearly 30 supercomputing centers around the world now in the process of deploying over 50 quantum processors. Many of these centers use Slurm to ",
-   "categoria": "NVIDIA"
-  },
-  {
-   "fuente": "NVIDIA Blog",
-   "titulo": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
-   "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
-   "fecha": "2026-11-16T16:00:25Z",
-   "resumen": "In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference. NVIDIA swept every MLPerf Training v6.1 benchmark and, in its first MLPerf Endpoints ",
-   "categoria": "NVIDIA"
-  },
-  {
-   "fuente": "NVIDIA Blog",
-   "titulo": "NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery",
-   "url": "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/",
-   "fecha": "2026-11-16T16:00:16Z",
-   "resumen": "With expanded NVIDIA CUDA-X libraries, including cuPhoton, cuPotential and cuSpa, researchers can sift through vast amounts of data to accelerate research, from astrophysics and materials science to single-cell biology. The speedups are helping scientists anal",
-   "categoria": "NVIDIA"
-  },
-  {
-   "fuente": "NVIDIA Blog",
-   "titulo": "CUDA at 20: How the Platform Transformed Scientific Computing",
-   "url": "https://blogs.nvidia.com/blog/20-years-cuda/",
-   "fecha": "2026-11-16T16:00:11Z",
-   "resumen": "This week at SC26, NVIDIA is marking two decades of CUDA by honoring the researchers, developers and engineers who helped make GPU computing a foundation for modern science and AI. CUDA’s 20th anniversary presents an occasion to reflect across computing eras, ",
-   "categoria": "NVIDIA"
-  },
-  {
-   "fuente": "NVIDIA Blog",
-   "titulo": "NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics",
-   "url": "https://blogs.nvidia.com/blog/rubin-hpc/",
-   "fecha": "2026-11-16T16:00:01Z",
-   "resumen": "Announced today at SC26, NVIDIA Rubin HPC is a new GPU in the NVIDIA Vera Rubin platform designed to accelerate simulation and data processing for science, engineering and analytics workflows. As agents help scientists and engineers explore more candidate mate",
-   "categoria": "NVIDIA"
   },
   {
    "fuente": "Google AI",
@@ -1046,14 +1054,6 @@
    "categoria": "METR"
   },
   {
-   "fuente": "METR",
-   "titulo": "Chris Painter's testimony to the U.S. Senate on AI agent incidents",
-   "url": "https://metr.org/blog/2026-09-30-chris-painter-senate-testimony/",
-   "fecha": "2026-09-30T07:00:00Z",
-   "resumen": "",
-   "categoria": "METR"
-  },
-  {
    "fuente": "Model Context Protocol",
    "titulo": "The New MCP Roadmap",
    "url": "https://blog.modelcontextprotocol.io/posts/mcp-roadmap/",
@@ -1267,125 +1267,152 @@
    {
     "id": "thinkingmachines/Inkling-2-Mini",
     "autor": "thinkingmachines",
-    "likes": 6941,
-    "descargas": 241735,
+    "likes": 7196,
+    "descargas": 264829,
     "tarea": "image-text-to-text",
     "creado": "2026-11-17T00:26:57",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
    },
    {
+    "id": "Amazon-FMR/Ergo",
+    "autor": "Amazon-FMR",
+    "likes": 1008,
+    "descargas": 41,
+    "tarea": "text-generation",
+    "creado": "2026-11-23T19:59:25",
+    "url": "https://huggingface.co/Amazon-FMR/Ergo"
+   },
+   {
+    "id": "baidu/Unlimited-SVG",
+    "autor": "baidu",
+    "likes": 1054,
+    "descargas": 206,
+    "tarea": "image-text-to-text",
+    "creado": "2026-11-25T03:40:42",
+    "url": "https://huggingface.co/baidu/Unlimited-SVG"
+   },
+   {
     "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "autor": "prism-ml",
-    "likes": 1001,
-    "descargas": 659285,
+    "likes": 1164,
+    "descargas": 793413,
     "tarea": "text-generation",
     "creado": "2026-11-24T16:32:20",
     "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
    },
    {
-    "id": "SulphurAI/Sulphur-3",
-    "autor": "SulphurAI",
-    "likes": 1575,
-    "descargas": 966925,
-    "tarea": "",
-    "creado": "2026-10-31T20:31:01",
-    "url": "https://huggingface.co/SulphurAI/Sulphur-3"
-   },
-   {
-    "id": "unsloth/Inkling-2-Mini-GGUF",
-    "autor": "unsloth",
-    "likes": 1821,
-    "descargas": 4246128,
-    "tarea": "image-text-to-text",
-    "creado": "2026-11-20T13:09:48",
-    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
-   },
-   {
     "id": "kandinskylab/Kandinsky-ImageSR-2.0",
     "autor": "kandinskylab",
-    "likes": 510,
-    "descargas": 2958,
+    "likes": 620,
+    "descargas": 4002,
     "tarea": "image-to-image",
     "creado": "2026-11-24T08:51:19",
     "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
    },
    {
-    "id": "Lightricks/LTX-2.5",
-    "autor": "Lightricks",
-    "likes": 14115,
-    "descargas": 3074880,
-    "tarea": "image-to-video",
-    "creado": "2026-07-23T07:55:24",
-    "url": "https://huggingface.co/Lightricks/LTX-2.5"
+    "id": "SulphurAI/Sulphur-3",
+    "autor": "SulphurAI",
+    "likes": 1650,
+    "descargas": 1033077,
+    "tarea": "",
+    "creado": "2026-10-31T20:31:01",
+    "url": "https://huggingface.co/SulphurAI/Sulphur-3"
+   },
+   {
+    "id": "ibm-granite/granite-docling-v2-2b",
+    "autor": "ibm-granite",
+    "likes": 309,
+    "descargas": 602,
+    "tarea": "image-text-to-text",
+    "creado": "2026-11-23T14:03:57",
+    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
+   },
+   {
+    "id": "mistralai/Mistral-Multimodal-Embed-1B",
+    "autor": "mistralai",
+    "likes": 272,
+    "descargas": 932,
+    "tarea": "feature-extraction",
+    "creado": "2026-11-18T10:39:58",
+    "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
    },
    {
     "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
     "autor": "ISTA-DASLab",
-    "likes": 486,
-    "descargas": 171591,
+    "likes": 553,
+    "descargas": 201798,
     "tarea": "text-generation",
     "creado": "2026-11-26T13:01:01",
     "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
    },
    {
-    "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "autor": "AtomicChat",
-    "likes": 1211,
-    "descargas": 1626620,
+    "id": "unsloth/Inkling-2-Mini-GGUF",
+    "autor": "unsloth",
+    "likes": 1899,
+    "descargas": 4564134,
     "tarea": "image-text-to-text",
-    "creado": "2026-11-20T20:42:23",
-    "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
+    "creado": "2026-11-20T13:09:48",
+    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+   },
+   {
+    "id": "poseljacob/Inkling-2-Mini-tweet-v5",
+    "autor": "poseljacob",
+    "likes": 217,
+    "descargas": 0,
+    "tarea": "",
+    "creado": "2026-11-30T18:02:07",
+    "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5"
+   },
+   {
+    "id": "Lightricks/LTX-2.5",
+    "autor": "Lightricks",
+    "likes": 14304,
+    "descargas": 3075785,
+    "tarea": "image-to-video",
+    "creado": "2026-07-23T07:55:24",
+    "url": "https://huggingface.co/Lightricks/LTX-2.5"
+   },
+   {
+    "id": "google/cellgemma-e4b",
+    "autor": "google",
+    "likes": 217,
+    "descargas": 36,
+    "tarea": "text-generation",
+    "creado": "2026-09-27T03:08:55",
+    "url": "https://huggingface.co/google/cellgemma-e4b"
    },
    {
     "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
     "autor": "nvidia",
-    "likes": 510,
-    "descargas": 2688,
+    "likes": 574,
+    "descargas": 3190,
     "tarea": "text-to-image",
     "creado": "2026-09-24T21:13:25",
     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
    },
    {
-    "id": "llamaindex/OCRia-nano-1",
-    "autor": "llamaindex",
-    "likes": 504,
-    "descargas": 14857,
-    "tarea": "image-to-text",
-    "creado": "2026-11-03T21:44:40",
-    "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
+    "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "autor": "AtomicChat",
+    "likes": 1254,
+    "descargas": 1758702,
+    "tarea": "image-text-to-text",
+    "creado": "2026-11-20T20:42:23",
+    "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
    },
    {
-    "id": "baidu/ERNIE-5.5-Flash-Preview",
-    "autor": "baidu",
-    "likes": 508,
-    "descargas": 5959,
-    "tarea": "text-generation",
-    "creado": "2026-11-23T09:00:29",
-    "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
-   },
-   {
-    "id": "inworld/voice-isolator",
-    "autor": "inworld",
-    "likes": 1124,
-    "descargas": 28393,
-    "tarea": "audio-to-audio",
-    "creado": "2026-11-14T02:14:35",
-    "url": "https://huggingface.co/inworld/voice-isolator"
-   },
-   {
-    "id": "sand-ai/MAGI-2-preview",
-    "autor": "sand-ai",
-    "likes": 501,
+    "id": "sliderforthewin/Looped-Qwen3.8-27B",
+    "autor": "sliderforthewin",
+    "likes": 176,
     "descargas": 0,
-    "tarea": "image-text-to-video",
-    "creado": "2026-08-03T12:34:20",
-    "url": "https://huggingface.co/sand-ai/MAGI-2-preview"
+    "tarea": "",
+    "creado": "2026-11-27T19:12:45",
+    "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B"
    },
    {
     "id": "inclusionAI/Ming-Image-0.2-Design",
     "autor": "inclusionAI",
-    "likes": 344,
-    "descargas": 1300,
+    "likes": 410,
+    "descargas": 1623,
     "tarea": "text-to-image",
     "creado": "2026-11-25T04:02:44",
     "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
@@ -1393,35 +1420,62 @@
    {
     "id": "Qwen/Qwen3.8-27B",
     "autor": "Qwen",
-    "likes": 22141,
-    "descargas": 5121847,
+    "likes": 22249,
+    "descargas": 4953420,
     "tarea": "image-text-to-text",
     "creado": "2026-08-05T08:22:59",
     "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
    },
    {
-    "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
-    "autor": "orcarouter",
-    "likes": 463,
-    "descargas": 27883,
-    "tarea": "text-generation",
-    "creado": "2026-11-23T05:14:32",
-    "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF"
+    "id": "sand-ai/MAGI-2-preview",
+    "autor": "sand-ai",
+    "likes": 567,
+    "descargas": 0,
+    "tarea": "image-text-to-video",
+    "creado": "2026-08-03T12:34:20",
+    "url": "https://huggingface.co/sand-ai/MAGI-2-preview"
    },
    {
     "id": "higurashi-ai/Haru-4B",
     "autor": "higurashi-ai",
-    "likes": 1269,
-    "descargas": 12732,
+    "likes": 1349,
+    "descargas": 13368,
     "tarea": "audio-to-audio",
     "creado": "2026-11-12T11:05:59",
     "url": "https://huggingface.co/higurashi-ai/Haru-4B"
    },
    {
+    "id": "llamaindex/OCRia-nano-1",
+    "autor": "llamaindex",
+    "likes": 552,
+    "descargas": 17416,
+    "tarea": "image-to-text",
+    "creado": "2026-11-03T21:44:40",
+    "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
+   },
+   {
+    "id": "facebook/sam-3d-body-dinov3",
+    "autor": "facebook",
+    "likes": 2514,
+    "descargas": 24036,
+    "tarea": "",
+    "creado": "2025-11-17T18:44:24",
+    "url": "https://huggingface.co/facebook/sam-3d-body-dinov3"
+   },
+   {
+    "id": "oracomputing/Inkling-2-Mini-Ora-GGUF",
+    "autor": "oracomputing",
+    "likes": 124,
+    "descargas": 0,
+    "tarea": "image-text-to-text",
+    "creado": "2026-11-30T13:28:30",
+    "url": "https://huggingface.co/oracomputing/Inkling-2-Mini-Ora-GGUF"
+   },
+   {
     "id": "strata-engine/Inkling-2-Mini-Strata",
     "autor": "strata-engine",
-    "likes": 416,
-    "descargas": 5939,
+    "likes": 454,
+    "descargas": 6428,
     "tarea": "image-text-to-text",
     "creado": "2026-11-21T18:46:06",
     "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata"
@@ -1429,113 +1483,86 @@
    {
     "id": "black-forest-labs/flux-3-image-klein-comfy",
     "autor": "black-forest-labs",
-    "likes": 4990,
-    "descargas": 811799,
+    "likes": 5083,
+    "descargas": 816112,
     "tarea": "image-to-image",
     "creado": "2026-10-14T12:00:13",
     "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
    },
    {
-    "id": "facebook/sam-3d-body-dinov3",
-    "autor": "facebook",
-    "likes": 2383,
-    "descargas": 23083,
-    "tarea": "",
-    "creado": "2025-11-17T18:44:24",
-    "url": "https://huggingface.co/facebook/sam-3d-body-dinov3"
+    "id": "Ekam/Libra-TTS",
+    "autor": "Ekam",
+    "likes": 118,
+    "descargas": 1719,
+    "tarea": "text-to-speech",
+    "creado": "2026-11-19T08:32:49",
+    "url": "https://huggingface.co/Ekam/Libra-TTS"
    },
    {
-    "id": "apple/DepthPro2",
-    "autor": "apple",
-    "likes": 1462,
-    "descargas": 0,
-    "tarea": "depth-estimation",
-    "creado": "2026-11-03T16:55:03",
-    "url": "https://huggingface.co/apple/DepthPro2"
-   },
-   {
-    "id": "ibm-granite/granite-docling-v2-2b",
-    "autor": "ibm-granite",
-    "likes": 109,
-    "descargas": 4,
-    "tarea": "image-text-to-text",
-    "creado": "2026-11-23T14:03:57",
-    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
-   },
-   {
-    "id": "XingChen-AGI/Xing4.1-Preview-NVFP4",
-    "autor": "XingChen-AGI",
-    "likes": 268,
-    "descargas": 1592,
+    "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+    "autor": "orcarouter",
+    "likes": 573,
+    "descargas": 30850,
     "tarea": "text-generation",
-    "creado": "2026-11-23T02:46:05",
-    "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview-NVFP4"
+    "creado": "2026-11-23T05:14:32",
+    "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF"
    },
    {
-    "id": "KRAFTON/Raon-1-mini",
-    "autor": "KRAFTON",
-    "likes": 285,
-    "descargas": 2593,
-    "tarea": "text-generation",
-    "creado": "2026-11-24T13:17:11",
-    "url": "https://huggingface.co/KRAFTON/Raon-1-mini"
+    "id": "inworld/voice-isolator",
+    "autor": "inworld",
+    "likes": 1179,
+    "descargas": 32135,
+    "tarea": "audio-to-audio",
+    "creado": "2026-11-14T02:14:35",
+    "url": "https://huggingface.co/inworld/voice-isolator"
    },
    {
     "id": "facebook/sam3",
     "autor": "facebook",
-    "likes": 8621,
-    "descargas": 1651746,
+    "likes": 8728,
+    "descargas": 1654405,
     "tarea": "mask-generation",
     "creado": "2025-11-07T05:17:48",
     "url": "https://huggingface.co/facebook/sam3"
    },
    {
-    "id": "nari-labs/Qwen3.8-27B-NariQ-GGUF",
-    "autor": "nari-labs",
-    "likes": 350,
-    "descargas": 53903,
-    "tarea": "image-text-to-text",
-    "creado": "2026-11-20T01:27:15",
-    "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF"
-   },
-   {
-    "id": "mistralai/Mistral-Multimodal-Embed-1B",
-    "autor": "mistralai",
-    "likes": 93,
-    "descargas": 28,
-    "tarea": "feature-extraction",
-    "creado": "2026-11-18T10:39:58",
-    "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
-   },
-   {
-    "id": "sliderforthewin/Looped-Qwen3.8-27B",
-    "autor": "sliderforthewin",
-    "likes": 92,
-    "descargas": 0,
-    "tarea": "",
-    "creado": "2026-11-27T19:12:45",
-    "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B"
-   },
-   {
-    "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-    "autor": "DavidAU",
-    "likes": 4595,
-    "descargas": 1982763,
-    "tarea": "image-text-to-text",
-    "creado": "2026-09-01T07:01:09",
-    "url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF"
-   },
-   {
     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "autor": "deepseek-ai",
-    "likes": 6991,
-    "descargas": 553882,
+    "likes": 7063,
+    "descargas": 559637,
     "tarea": "image-text-to-text",
     "creado": "2026-10-17T02:40:38",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
    }
   ],
   "recientes": [
+   {
+    "id": "ibm-granite/granite-vision-5.0-4b-GGUF",
+    "autor": "ibm-granite",
+    "likes": 3,
+    "descargas": 0,
+    "tarea": "",
+    "creado": "2026-12-01T22:49:13",
+    "url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b-GGUF"
+   },
+   {
+    "id": "inclusionAI/Qwen3.8-27B-UBTree",
+    "autor": "inclusionAI",
+    "likes": 8,
+    "descargas": 0,
+    "tarea": "text-generation",
+    "creado": "2026-12-01T11:35:57",
+    "url": "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree"
+   },
+   {
+    "id": "inclusionAI/SingVL_S1_27B",
+    "autor": "inclusionAI",
+    "likes": 2,
+    "descargas": 70,
+    "tarea": "image-text-to-text",
+    "creado": "2026-12-01T02:35:56",
+    "url": "https://huggingface.co/inclusionAI/SingVL_S1_27B"
+   },
    {
     "id": "microsoft/vermeer-L-esm6B-multiscale",
     "autor": "microsoft",
@@ -1555,10 +1582,19 @@
     "url": "https://huggingface.co/microsoft/vermeer-L-CA"
    },
    {
+    "id": "allenai/DR-Tulu2-4B",
+    "autor": "allenai",
+    "likes": 13,
+    "descargas": 0,
+    "tarea": "text-generation",
+    "creado": "2026-11-30T10:42:06",
+    "url": "https://huggingface.co/allenai/DR-Tulu2-4B"
+   },
+   {
     "id": "inclusionAI/ZwZ2-27B-Qwen3.8",
     "autor": "inclusionAI",
     "likes": 3,
-    "descargas": 0,
+    "descargas": 264,
     "tarea": "image-text-to-text",
     "creado": "2026-11-30T08:35:18",
     "url": "https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8"
@@ -1567,10 +1603,28 @@
     "id": "inclusionAI/ZwZ2-27B-Qwen3.8-GGUF",
     "autor": "inclusionAI",
     "likes": 0,
-    "descargas": 0,
+    "descargas": 662,
     "tarea": "image-text-to-text",
     "creado": "2026-11-30T08:04:52",
     "url": "https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8-GGUF"
+   },
+   {
+    "id": "tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B",
+    "autor": "tencent",
+    "likes": 1,
+    "descargas": 0,
+    "tarea": "text-ranking",
+    "creado": "2026-11-30T06:18:18",
+    "url": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B"
+   },
+   {
+    "id": "tencent/Tencent-Yuanbao-Reranker-v1.5-2B",
+    "autor": "tencent",
+    "likes": 0,
+    "descargas": 0,
+    "tarea": "text-ranking",
+    "creado": "2026-11-30T06:18:00",
+    "url": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B"
    },
    {
     "id": "tencent/Hy-Embodied-Apexio-1.0",
@@ -1585,7 +1639,7 @@
     "id": "microsoft/CogACT2-RoboDojo",
     "autor": "microsoft",
     "likes": 0,
-    "descargas": 27,
+    "descargas": 54,
     "tarea": "",
     "creado": "2026-11-26T15:53:40",
     "url": "https://huggingface.co/microsoft/CogACT2-RoboDojo"
@@ -1594,7 +1648,7 @@
     "id": "microsoft/CogACT2-RoboTwin-CleanRandom",
     "autor": "microsoft",
     "likes": 0,
-    "descargas": 18,
+    "descargas": 30,
     "tarea": "",
     "creado": "2026-11-26T15:53:39",
     "url": "https://huggingface.co/microsoft/CogACT2-RoboTwin-CleanRandom"
@@ -1602,8 +1656,8 @@
    {
     "id": "ibm-granite/granite-docling-v2-500m-mlx",
     "autor": "ibm-granite",
-    "likes": 15,
-    "descargas": 0,
+    "likes": 20,
+    "descargas": 198,
     "tarea": "image-text-to-text",
     "creado": "2026-11-26T13:23:52",
     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m-mlx"
@@ -1611,53 +1665,35 @@
    {
     "id": "ibm-granite/granite-docling-v2-2b-mlx",
     "autor": "ibm-granite",
-    "likes": 15,
-    "descargas": 0,
+    "likes": 21,
+    "descargas": 202,
     "tarea": "image-text-to-text",
     "creado": "2026-11-26T13:22:59",
     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b-mlx"
    },
    {
-    "id": "inclusionAI/Skill-Venus-Embedding-0.6B",
-    "autor": "inclusionAI",
-    "likes": 5,
-    "descargas": 0,
-    "tarea": "feature-extraction",
-    "creado": "2026-11-26T13:12:05",
-    "url": "https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B"
-   },
-   {
     "id": "tencent/WePocketModel1.0-4B-MLX",
     "autor": "tencent",
     "likes": 3,
-    "descargas": 379,
+    "descargas": 455,
     "tarea": "image-text-to-text",
     "creado": "2026-11-25T06:25:21",
     "url": "https://huggingface.co/tencent/WePocketModel1.0-4B-MLX"
    },
    {
-    "id": "tencent/WePocketModel1.0-2B-MLX",
-    "autor": "tencent",
-    "likes": 1,
-    "descargas": 295,
+    "id": "baidu/Unlimited-SVG",
+    "autor": "baidu",
+    "likes": 1054,
+    "descargas": 206,
     "tarea": "image-text-to-text",
-    "creado": "2026-11-25T06:25:00",
-    "url": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX"
-   },
-   {
-    "id": "inclusionAI/Ming-Image-0.2-Design",
-    "autor": "inclusionAI",
-    "likes": 344,
-    "descargas": 1300,
-    "tarea": "text-to-image",
-    "creado": "2026-11-25T04:02:44",
-    "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+    "creado": "2026-11-25T03:40:42",
+    "url": "https://huggingface.co/baidu/Unlimited-SVG"
    },
    {
     "id": "nvidia/CodonFM-Encodon-5B-CDWT-v1",
     "autor": "nvidia",
-    "likes": 1,
-    "descargas": 0,
+    "likes": 6,
+    "descargas": 198,
     "tarea": "",
     "creado": "2026-11-25T02:17:40",
     "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1"
@@ -1665,26 +1701,17 @@
    {
     "id": "nvidia/CodonFM-Encodon-5B-v1",
     "autor": "nvidia",
-    "likes": 3,
-    "descargas": 0,
+    "likes": 6,
+    "descargas": 316,
     "tarea": "",
     "creado": "2026-11-24T21:21:14",
     "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1"
    },
    {
-    "id": "tencent/OmniEVIE-4B",
-    "autor": "tencent",
-    "likes": 109,
-    "descargas": 1227,
-    "tarea": "feature-extraction",
-    "creado": "2026-11-24T03:16:57",
-    "url": "https://huggingface.co/tencent/OmniEVIE-4B"
-   },
-   {
     "id": "ibm-granite/granite-docling-v2-2b",
     "autor": "ibm-granite",
-    "likes": 109,
-    "descargas": 4,
+    "likes": 309,
+    "descargas": 602,
     "tarea": "image-text-to-text",
     "creado": "2026-11-23T14:03:57",
     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
@@ -1693,7 +1720,7 @@
     "id": "baidu/ERNIE-5.5-Flash-Preview-BF16",
     "autor": "baidu",
     "likes": 29,
-    "descargas": 1347,
+    "descargas": 1636,
     "tarea": "text-generation",
     "creado": "2026-11-23T09:01:08",
     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview-BF16"
@@ -1702,7 +1729,7 @@
     "id": "baidu/ERNIE-5.5-Flash-Preview-FP8",
     "autor": "baidu",
     "likes": 33,
-    "descargas": 1297,
+    "descargas": 1516,
     "tarea": "text-generation",
     "creado": "2026-11-23T09:00:47",
     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview-FP8"
@@ -1710,8 +1737,8 @@
    {
     "id": "baidu/ERNIE-5.5-Flash-Preview",
     "autor": "baidu",
-    "likes": 508,
-    "descargas": 5959,
+    "likes": 546,
+    "descargas": 7295,
     "tarea": "text-generation",
     "creado": "2026-11-23T09:00:29",
     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
@@ -1720,7 +1747,7 @@
     "id": "allenai/LitAgent-Joint-SFT-9B-lg7eae-2n",
     "autor": "allenai",
     "likes": 0,
-    "descargas": 24,
+    "descargas": 25,
     "tarea": "",
     "creado": "2026-11-20T21:25:01",
     "url": "https://huggingface.co/allenai/LitAgent-Joint-SFT-9B-lg7eae-2n"
@@ -1729,7 +1756,7 @@
     "id": "allenai/ACE2.5-ERA5",
     "autor": "allenai",
     "likes": 1,
-    "descargas": 376,
+    "descargas": 398,
     "tarea": "",
     "creado": "2026-11-19T19:30:57",
     "url": "https://huggingface.co/allenai/ACE2.5-ERA5"
@@ -1737,17 +1764,26 @@
    {
     "id": "thinkingmachines/TML-d24-varloop-research",
     "autor": "thinkingmachines",
-    "likes": 242,
-    "descargas": 6516,
+    "likes": 244,
+    "descargas": 7155,
     "tarea": "image-text-to-text",
     "creado": "2026-11-18T21:23:37",
     "url": "https://huggingface.co/thinkingmachines/TML-d24-varloop-research"
    },
    {
+    "id": "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
+    "autor": "nvidia",
+    "likes": 4,
+    "descargas": 346,
+    "tarea": "text-ranking",
+    "creado": "2026-11-18T20:07:45",
+    "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-NVFP4"
+   },
+   {
     "id": "mistralai/Mistral-Multimodal-Embed-1B",
     "autor": "mistralai",
-    "likes": 93,
-    "descargas": 28,
+    "likes": 272,
+    "descargas": 932,
     "tarea": "feature-extraction",
     "creado": "2026-11-18T10:39:58",
     "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
@@ -1755,26 +1791,17 @@
    {
     "id": "allenai/RoboTracker-Warp",
     "autor": "allenai",
-    "likes": 4,
+    "likes": 5,
     "descargas": 0,
     "tarea": "robotics",
     "creado": "2026-11-18T00:54:55",
     "url": "https://huggingface.co/allenai/RoboTracker-Warp"
    },
    {
-    "id": "allenai/RoboTracker",
-    "autor": "allenai",
-    "likes": 4,
-    "descargas": 0,
-    "tarea": "robotics",
-    "creado": "2026-11-17T23:59:48",
-    "url": "https://huggingface.co/allenai/RoboTracker"
-   },
-   {
     "id": "nvidia/MiMo-V2.6-Flash-RL-NVFP4",
     "autor": "nvidia",
-    "likes": 4,
-    "descargas": 357,
+    "likes": 5,
+    "descargas": 435,
     "tarea": "image-text-to-text",
     "creado": "2026-11-17T02:05:18",
     "url": "https://huggingface.co/nvidia/MiMo-V2.6-Flash-RL-NVFP4"
@@ -1782,26 +1809,17 @@
    {
     "id": "thinkingmachines/Inkling-2-Mini",
     "autor": "thinkingmachines",
-    "likes": 6941,
-    "descargas": 241735,
+    "likes": 7196,
+    "descargas": 264829,
     "tarea": "image-text-to-text",
     "creado": "2026-11-17T00:26:57",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
    },
    {
-    "id": "nvidia/Nemotron-3.5-Rerank-1B-BF16",
-    "autor": "nvidia",
-    "likes": 13,
-    "descargas": 1909,
-    "tarea": "text-ranking",
-    "creado": "2026-11-13T12:05:59",
-    "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16"
-   },
-   {
     "id": "meituan-longcat/LongCat-Video-Avatar-1.6",
     "autor": "meituan-longcat",
-    "likes": 609,
-    "descargas": 7247,
+    "likes": 617,
+    "descargas": 7619,
     "tarea": "",
     "creado": "2026-11-13T02:45:33",
     "url": "https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6"
@@ -1810,7 +1828,7 @@
     "id": "MiniMaxAI/MiniMax-H3-Image-PE",
     "autor": "MiniMaxAI",
     "likes": 123,
-    "descargas": 6311,
+    "descargas": 6475,
     "tarea": "text-generation",
     "creado": "2026-11-08T15:35:23",
     "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE"
@@ -1818,8 +1836,8 @@
    {
     "id": "thinkingmachines/Inkling-2-Small-MXFP8",
     "autor": "thinkingmachines",
-    "likes": 24,
-    "descargas": 3954,
+    "likes": 25,
+    "descargas": 4079,
     "tarea": "image-text-to-text",
     "creado": "2026-11-04T19:51:29",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small-MXFP8"
@@ -1827,8 +1845,8 @@
    {
     "id": "thinkingmachines/Inkling-2-Small",
     "autor": "thinkingmachines",
-    "likes": 1667,
-    "descargas": 132214,
+    "likes": 1680,
+    "descargas": 143220,
     "tarea": "image-text-to-text",
     "creado": "2026-11-04T19:51:05",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small"
@@ -1837,7 +1855,7 @@
     "id": "meituan-longcat/LongCat-2.5-W4A4",
     "autor": "meituan-longcat",
     "likes": 3,
-    "descargas": 1126,
+    "descargas": 1147,
     "tarea": "image-text-to-text",
     "creado": "2026-11-04T13:50:12",
     "url": "https://huggingface.co/meituan-longcat/LongCat-2.5-W4A4"
@@ -1845,8 +1863,8 @@
    {
     "id": "meituan-longcat/LongCat-2.5",
     "autor": "meituan-longcat",
-    "likes": 288,
-    "descargas": 4338,
+    "likes": 289,
+    "descargas": 4527,
     "tarea": "image-text-to-text",
     "creado": "2026-11-04T11:48:50",
     "url": "https://huggingface.co/meituan-longcat/LongCat-2.5"
@@ -1854,8 +1872,8 @@
    {
     "id": "MiniMaxAI/MiniMax-H3-Image",
     "autor": "MiniMaxAI",
-    "likes": 2704,
-    "descargas": 1143718,
+    "likes": 2716,
+    "descargas": 1168714,
     "tarea": "text-to-image",
     "creado": "2026-11-03T06:34:36",
     "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
@@ -1863,35 +1881,17 @@
    {
     "id": "moonshotai/Kimi-K3.1-Pro",
     "autor": "moonshotai",
-    "likes": 2656,
-    "descargas": 130219,
+    "likes": 2701,
+    "descargas": 134523,
     "tarea": "image-text-to-text",
     "creado": "2026-11-02T04:13:51",
     "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
    },
    {
-    "id": "ibm-granite/granite-embedding-748m-vision-r2",
-    "autor": "ibm-granite",
-    "likes": 14,
-    "descargas": 16,
-    "tarea": "visual-document-retrieval",
-    "creado": "2026-10-30T21:37:33",
-    "url": "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
-   },
-   {
-    "id": "baidu/Unlimited-OCR-2",
-    "autor": "baidu",
-    "likes": 750,
-    "descargas": 608806,
-    "tarea": "image-text-to-text",
-    "creado": "2026-10-26T03:57:46",
-    "url": "https://huggingface.co/baidu/Unlimited-OCR-2"
-   },
-   {
     "id": "MiniMaxAI/MiniMax-M3.1-Flash",
     "autor": "MiniMaxAI",
-    "likes": 624,
-    "descargas": 147332,
+    "likes": 629,
+    "descargas": 147850,
     "tarea": "image-text-to-text",
     "creado": "2026-10-17T06:37:50",
     "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
@@ -3498,57 +3498,57 @@
   "OpenAI": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-01T00:03:43+00:00"
+   "fecha": "2026-12-02T09:00:41+00:00"
   },
   "Google DeepMind": {
-   "ok": true,
-   "items": 15,
-   "fecha": "2026-12-01T00:03:43+00:00"
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0",
+   "items": 15
   },
   "Google AI": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-01T00:03:43+00:00"
+   "fecha": "2026-12-02T09:00:41+00:00"
   },
   "Microsoft Research": {
    "ok": true,
    "items": 10,
-   "fecha": "2026-12-01T00:03:43+00:00"
+   "fecha": "2026-12-02T09:00:41+00:00"
   },
   "Hugging Face": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-01T00:03:43+00:00"
+   "fecha": "2026-12-02T09:00:41+00:00"
   },
   "Model Context Protocol": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-01T00:03:43+00:00"
+   "fecha": "2026-12-02T09:00:41+00:00"
   },
   "Linux Foundation": {
    "ok": true,
    "items": 10,
-   "fecha": "2026-12-01T00:03:43+00:00"
+   "fecha": "2026-12-02T09:00:41+00:00"
   },
   "NVIDIA Technical Blog": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-01T00:03:43+00:00"
+   "fecha": "2026-12-02T09:00:41+00:00"
   },
   "NVIDIA Blog": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-01T00:03:43+00:00"
+   "fecha": "2026-12-02T09:00:41+00:00"
   },
   "METR": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-01T00:03:43+00:00"
+   "fecha": "2026-12-02T09:00:41+00:00"
   },
   "Anthropic": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-01T00:03:43+00:00"
+   "fecha": "2026-12-02T09:00:41+00:00"
   }
  }
 }
