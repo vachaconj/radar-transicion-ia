@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-02T09:00:41+00:00",
+ "generado": "2026-12-03T13:21:22+00:00",
  "estado": {
   "Hugging Face Hub": {
    "ok": true,
    "items": 70,
-   "seg": 6.2,
-   "fecha": "2026-12-02T09:00:41+00:00"
+   "seg": 5.7,
+   "fecha": "2026-12-03T13:21:22+00:00"
   },
   "arXiv": {
    "ok": false,
-   "error": "HTTP Error 403: Forbidden",
+   "error": "HTTP Error 406: Not Acceptable",
    "items": 50,
    "fecha": "2026-12-01T00:03:43+00:00"
   },
@@ -17,10 +17,98 @@
    "ok": true,
    "items": 127,
    "seg": 0.1,
-   "fecha": "2026-12-02T09:00:41+00:00"
+   "fecha": "2026-12-03T13:21:22+00:00"
   }
  },
  "noticias": [
+  {
+   "fuente": "Hugging Face",
+   "titulo": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "fecha": "2026-12-03T05:01:31Z",
+   "resumen": "",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "NVIDIA Blog",
+   "titulo": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "fecha": "2026-12-02T21:58:18Z",
+   "resumen": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "Linux Foundation",
+   "titulo": "Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report",
+   "url": "https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report",
+   "fecha": "2026-12-02T20:39:43Z",
+   "resumen": "The Linux Foundation published the fifth annual State of Open Source in Europe report this October, timed to land alongside Open Source Summit Europe. This year's edition draws on survey responses from 367 European organisations and ten structured interviews w",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "OpenAI",
+   "titulo": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "fecha": "2026-12-02T20:00:00Z",
+   "resumen": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "OpenAI",
+   "titulo": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "fecha": "2026-12-02T20:00:00Z",
+   "resumen": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "NVIDIA Technical Blog",
+   "titulo": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+   "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
+   "fecha": "2026-12-02T18:00:00Z",
+   "resumen": "Different RNA sequences can encode the same protein but produce different amounts, making sequence selection a major challenge for therapeutic RNA design. The...",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "NVIDIA Technical Blog",
+   "titulo": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+   "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+   "fecha": "2026-12-02T17:00:00Z",
+   "resumen": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents...",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "Hugging Face",
+   "titulo": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "fecha": "2026-12-02T15:59:23Z",
+   "resumen": "",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "NVIDIA Technical Blog",
+   "titulo": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+   "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+   "fecha": "2026-12-02T15:10:00Z",
+   "resumen": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
+   "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "Hugging Face",
+   "titulo": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "fecha": "2026-12-02T15:06:47Z",
+   "resumen": "",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "OpenAI",
+   "titulo": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "fecha": "2026-12-02T08:00:00Z",
+   "resumen": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "categoria": "Laboratorios y estándares"
+  },
   {
    "fuente": "NVIDIA Blog",
    "titulo": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
@@ -28,6 +116,46 @@
    "fecha": "2026-12-02T01:19:00Z",
    "resumen": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-cert",
    "categoria": "NVIDIA"
+  },
+  {
+   "fuente": "OpenAI",
+   "titulo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "fecha": "2026-12-02T01:05:00Z",
+   "resumen": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "OpenAI",
+   "titulo": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "fecha": "2026-12-02T00:00:00Z",
+   "resumen": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "OpenAI",
+   "titulo": "Momentic builds software tests that adapt as products change",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "fecha": "2026-12-02T00:00:00Z",
+   "resumen": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "OpenAI",
+   "titulo": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "fecha": "2026-12-02T00:00:00Z",
+   "resumen": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "Hugging Face",
+   "titulo": "Voice Code Bench joins the Open ASR Leaderboard",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "fecha": "2026-12-02T00:00:00Z",
+   "resumen": "",
+   "categoria": "Laboratorios y estándares"
   },
   {
    "fuente": "NVIDIA Blog",
@@ -99,14 +227,6 @@
    "url": "https://openai.com/index/openai-aws-reinvent-2026",
    "fecha": "2026-12-01T16:30:00Z",
    "resumen": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "Hugging Face",
-   "titulo": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "fecha": "2026-12-01T15:56:55Z",
-   "resumen": "",
    "categoria": "Laboratorios y estándares"
   },
   {
@@ -302,14 +422,6 @@
    "categoria": "Laboratorios y estándares"
   },
   {
-   "fuente": "NVIDIA Blog",
-   "titulo": "Come for the Games, Stay for the Community With GeForce NOW",
-   "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
-   "fecha": "2026-11-26T14:00:22Z",
-   "resumen": "Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday dev",
-   "categoria": "NVIDIA"
-  },
-  {
    "fuente": "Hugging Face",
    "titulo": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -423,22 +535,6 @@
   },
   {
    "fuente": "OpenAI",
-   "titulo": "How Intentful uses dots to make more time for growth",
-   "url": "https://openai.com/business/customer-stories/intentful-dots",
-   "fecha": "2026-11-24T00:00:00Z",
-   "resumen": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "OpenAI",
-   "titulo": "Clay helps sales teams win with Codex and ChatGPT",
-   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-   "fecha": "2026-11-24T00:00:00Z",
-   "resumen": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "OpenAI",
    "titulo": "How iFood scales coding agents across 15,000 repositories",
    "url": "https://openai.com/business/customer-stories/ifood",
    "fecha": "2026-11-24T00:00:00Z",
@@ -447,10 +543,10 @@
   },
   {
    "fuente": "OpenAI",
-   "titulo": "OpenAI and Cisco introduce Shirudo",
-   "url": "https://openai.com/index/introducing-shirudo",
-   "fecha": "2026-11-23T21:20:00Z",
-   "resumen": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+   "titulo": "Clay helps sales teams win with Codex and ChatGPT",
+   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+   "fecha": "2026-11-24T00:00:00Z",
+   "resumen": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
    "categoria": "Laboratorios y estándares"
   },
   {
@@ -486,43 +582,11 @@
    "categoria": "Laboratorios y estándares"
   },
   {
-   "fuente": "OpenAI",
-   "titulo": "Connected intelligence for in-house legal",
-   "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-   "fecha": "2026-11-23T08:00:00Z",
-   "resumen": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "OpenAI",
-   "titulo": "Richpanel helps companies automate 50% of support in 30 days",
-   "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-   "fecha": "2026-11-23T08:00:00Z",
-   "resumen": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
    "fuente": "Hugging Face",
    "titulo": "How to build and maintain an agentic evaluation",
    "url": "https://huggingface.co/blog/agentic-evals",
    "fecha": "2026-11-23T00:00:00Z",
    "resumen": "",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "OpenAI",
-   "titulo": "Perplexity and Intelligence",
-   "url": "https://openai.com/index/perplexity-and-intelligence",
-   "fecha": "2026-11-22T00:00:00Z",
-   "resumen": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "OpenAI",
-   "titulo": "Combatting adversarial distillation",
-   "url": "https://openai.com/index/combatting-adversarial-distillation",
-   "fecha": "2026-11-20T10:00:00Z",
-   "resumen": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
    "categoria": "Laboratorios y estándares"
   },
   {
@@ -534,14 +598,6 @@
    "categoria": "METR"
   },
   {
-   "fuente": "OpenAI",
-   "titulo": "Hebbia sees improvements in financial research with GPT-6 Astra",
-   "url": "https://openai.com/business/customer-stories/hebbia",
-   "fecha": "2026-11-20T00:00:00Z",
-   "resumen": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
    "fuente": "Hugging Face",
    "titulo": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
    "url": "https://huggingface.co/blog/inkling2mini",
@@ -550,36 +606,12 @@
    "categoria": "Laboratorios y estándares"
   },
   {
-   "fuente": "Hugging Face",
-   "titulo": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-   "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-   "fecha": "2026-11-20T00:00:00Z",
-   "resumen": "",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "NVIDIA Technical Blog",
-   "titulo": "Manage Liquid-Cooled AI Factories with NVIDIA Mission Control",
-   "url": "https://developer.nvidia.com/blog/manage-liquid-cooled-ai-factories-with-nvidia-mission-control/",
-   "fecha": "2026-11-19T22:02:30Z",
-   "resumen": "Managing AI infrastructure such as NVIDIA Vera Rubin NVL72 requires coordinated operation of compute, power, and cooling systems. In liquid-cooled AI factories,...",
-   "categoria": "NVIDIA"
-  },
-  {
    "fuente": "Linux Foundation",
    "titulo": "Innovation at Speed: New Insights from the 2026 State of Open Source in Financial Services",
    "url": "https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services",
    "fecha": "2026-11-19T21:05:45Z",
    "resumen": "In financial services, time has always been money. Every millisecond matters on the trading floor, every redundant engineering cycle represents lost opportunity, and duplicated responses to regulatory requirements are costly, time consuming activities that cou",
    "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "NVIDIA Technical Blog",
-   "titulo": "Reducing Rollout Bottlenecks in Reinforcement Learning with NVIDIA Dynamo",
-   "url": "https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo/",
-   "fecha": "2026-11-19T20:28:13Z",
-   "resumen": "Reinforcement learning (RL) uses rewards to train models to solve problems and complete tasks more successfully. Inference drives this process. Workers generate...",
-   "categoria": "NVIDIA"
   },
   {
    "fuente": "Google AI",
@@ -598,34 +630,10 @@
    "categoria": "Laboratorios y estándares"
   },
   {
-   "fuente": "NVIDIA Technical Blog",
-   "titulo": "Enabling Real-Time AI for Scientific Instruments with GPU-Native Data Acquisition",
-   "url": "https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition/",
-   "fecha": "2026-11-19T17:00:00Z",
-   "resumen": "In science and industry, analyzing sensor measurements in real time can enable AI to adjust processes, guide experiments, and search for better operating...",
-   "categoria": "NVIDIA"
-  },
-  {
    "fuente": "Google DeepMind",
    "titulo": "Introducing Gemini 4 Neon",
    "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
    "fecha": "2026-11-18T21:35:43Z",
-   "resumen": "",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "Hugging Face",
-   "titulo": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-   "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-   "fecha": "2026-11-18T19:54:56Z",
-   "resumen": "",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "Hugging Face",
-   "titulo": "Why your fine-tuning job takes longer than the FLOPs say",
-   "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-   "fecha": "2026-11-18T18:53:43Z",
    "resumen": "",
    "categoria": "Laboratorios y estándares"
   },
@@ -1038,14 +1046,6 @@
    "categoria": "Laboratorios y estándares"
   },
   {
-   "fuente": "Linux Foundation",
-   "titulo": "How Should Enterprises Transition to the Agentic Era?",
-   "url": "https://www.linuxfoundation.org/blog/how-should-enterprises-transition-to-the-agentic-era",
-   "fecha": "2026-10-09T09:30:39Z",
-   "resumen": "This blog was first published on October 6, 2026 at https://blog.irvingwb.com/blog/2026/10/how-should-enterprises-transition-to-the-agentic-era.html and repurposed here with consent from the author.",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
    "fuente": "METR",
    "titulo": "AI systems could cover up misbehavior",
    "url": "https://metr.org/blog/2026-10-06-ai-systems-could-cover-up-misbehavior/",
@@ -1175,6 +1175,22 @@
   },
   {
    "fuente": "Anthropic",
+   "titulo": "Joint statement post quantum cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "fecha": "",
+   "resumen": "",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "Anthropic",
+   "titulo": "Security",
+   "url": "https://www.anthropic.com/news/security",
+   "fecha": "",
+   "resumen": "",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "Anthropic",
    "titulo": "Ipo close",
    "url": "https://www.anthropic.com/news/ipo-close",
    "fecha": "",
@@ -1244,40 +1260,15 @@
    "fecha": "",
    "resumen": "",
    "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "Anthropic",
-   "titulo": "Christopher stubbs joins long term benefit trust",
-   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-   "fecha": "",
-   "resumen": "",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "Anthropic",
-   "titulo": "An update on independent evaluators",
-   "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
-   "fecha": "",
-   "resumen": "",
-   "categoria": "Laboratorios y estándares"
   }
  ],
  "huggingface": {
   "tendencia": [
    {
-    "id": "thinkingmachines/Inkling-2-Mini",
-    "autor": "thinkingmachines",
-    "likes": 7196,
-    "descargas": 264829,
-    "tarea": "image-text-to-text",
-    "creado": "2026-11-17T00:26:57",
-    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-   },
-   {
     "id": "Amazon-FMR/Ergo",
     "autor": "Amazon-FMR",
-    "likes": 1008,
-    "descargas": 41,
+    "likes": 1829,
+    "descargas": 10312,
     "tarea": "text-generation",
     "creado": "2026-11-23T19:59:25",
     "url": "https://huggingface.co/Amazon-FMR/Ergo"
@@ -1285,17 +1276,26 @@
    {
     "id": "baidu/Unlimited-SVG",
     "autor": "baidu",
-    "likes": 1054,
-    "descargas": 206,
+    "likes": 1477,
+    "descargas": 20060,
     "tarea": "image-text-to-text",
     "creado": "2026-11-25T03:40:42",
     "url": "https://huggingface.co/baidu/Unlimited-SVG"
    },
    {
+    "id": "thinkingmachines/Inkling-2-Mini",
+    "autor": "thinkingmachines",
+    "likes": 3957,
+    "descargas": 300528,
+    "tarea": "image-text-to-text",
+    "creado": "2026-11-17T00:26:57",
+    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+   },
+   {
     "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "autor": "prism-ml",
-    "likes": 1164,
-    "descargas": 793413,
+    "likes": 1103,
+    "descargas": 962541,
     "tarea": "text-generation",
     "creado": "2026-11-24T16:32:20",
     "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
@@ -1303,116 +1303,80 @@
    {
     "id": "kandinskylab/Kandinsky-ImageSR-2.0",
     "autor": "kandinskylab",
-    "likes": 620,
-    "descargas": 4002,
+    "likes": 588,
+    "descargas": 7870,
     "tarea": "image-to-image",
     "creado": "2026-11-24T08:51:19",
     "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
    },
    {
-    "id": "SulphurAI/Sulphur-3",
-    "autor": "SulphurAI",
-    "likes": 1650,
-    "descargas": 1033077,
-    "tarea": "",
-    "creado": "2026-10-31T20:31:01",
-    "url": "https://huggingface.co/SulphurAI/Sulphur-3"
-   },
-   {
-    "id": "ibm-granite/granite-docling-v2-2b",
-    "autor": "ibm-granite",
-    "likes": 309,
-    "descargas": 602,
-    "tarea": "image-text-to-text",
-    "creado": "2026-11-23T14:03:57",
-    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
-   },
-   {
-    "id": "mistralai/Mistral-Multimodal-Embed-1B",
-    "autor": "mistralai",
-    "likes": 272,
-    "descargas": 932,
-    "tarea": "feature-extraction",
-    "creado": "2026-11-18T10:39:58",
-    "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
-   },
-   {
     "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
     "autor": "ISTA-DASLab",
-    "likes": 553,
-    "descargas": 201798,
+    "likes": 465,
+    "descargas": 261617,
     "tarea": "text-generation",
     "creado": "2026-11-26T13:01:01",
     "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
    },
    {
-    "id": "unsloth/Inkling-2-Mini-GGUF",
-    "autor": "unsloth",
-    "likes": 1899,
-    "descargas": 4564134,
-    "tarea": "image-text-to-text",
-    "creado": "2026-11-20T13:09:48",
-    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
-   },
-   {
-    "id": "poseljacob/Inkling-2-Mini-tweet-v5",
-    "autor": "poseljacob",
-    "likes": 217,
-    "descargas": 0,
-    "tarea": "",
-    "creado": "2026-11-30T18:02:07",
-    "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5"
-   },
-   {
     "id": "Lightricks/LTX-2.5",
     "autor": "Lightricks",
-    "likes": 14304,
-    "descargas": 3075785,
+    "likes": 13834,
+    "descargas": 3030400,
     "tarea": "image-to-video",
     "creado": "2026-07-23T07:55:24",
     "url": "https://huggingface.co/Lightricks/LTX-2.5"
    },
    {
+    "id": "SulphurAI/Sulphur-3",
+    "autor": "SulphurAI",
+    "likes": 1350,
+    "descargas": 1189108,
+    "tarea": "",
+    "creado": "2026-10-31T20:31:01",
+    "url": "https://huggingface.co/SulphurAI/Sulphur-3"
+   },
+   {
+    "id": "unsloth/Inkling-2-Mini-GGUF",
+    "autor": "unsloth",
+    "likes": 1715,
+    "descargas": 5151924,
+    "tarea": "image-text-to-text",
+    "creado": "2026-11-20T13:09:48",
+    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+   },
+   {
+    "id": "ibm-granite/granite-docling-v2-2b",
+    "autor": "ibm-granite",
+    "likes": 352,
+    "descargas": 6054,
+    "tarea": "image-text-to-text",
+    "creado": "2026-11-23T14:03:57",
+    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
+   },
+   {
     "id": "google/cellgemma-e4b",
     "autor": "google",
-    "likes": 217,
-    "descargas": 36,
+    "likes": 366,
+    "descargas": 6108,
     "tarea": "text-generation",
     "creado": "2026-09-27T03:08:55",
     "url": "https://huggingface.co/google/cellgemma-e4b"
    },
    {
-    "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
-    "autor": "nvidia",
-    "likes": 574,
-    "descargas": 3190,
-    "tarea": "text-to-image",
-    "creado": "2026-09-24T21:13:25",
-    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
-   },
-   {
-    "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "autor": "AtomicChat",
-    "likes": 1254,
-    "descargas": 1758702,
-    "tarea": "image-text-to-text",
-    "creado": "2026-11-20T20:42:23",
-    "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
-   },
-   {
-    "id": "sliderforthewin/Looped-Qwen3.8-27B",
-    "autor": "sliderforthewin",
-    "likes": 176,
-    "descargas": 0,
-    "tarea": "",
-    "creado": "2026-11-27T19:12:45",
-    "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B"
+    "id": "mistralai/Mistral-Multimodal-Embed-1B",
+    "autor": "mistralai",
+    "likes": 302,
+    "descargas": 5017,
+    "tarea": "feature-extraction",
+    "creado": "2026-11-18T10:39:58",
+    "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
    },
    {
     "id": "inclusionAI/Ming-Image-0.2-Design",
     "autor": "inclusionAI",
-    "likes": 410,
-    "descargas": 1623,
+    "likes": 321,
+    "descargas": 2443,
     "tarea": "text-to-image",
     "creado": "2026-11-25T04:02:44",
     "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
@@ -1420,127 +1384,181 @@
    {
     "id": "Qwen/Qwen3.8-27B",
     "autor": "Qwen",
-    "likes": 22249,
-    "descargas": 4953420,
+    "likes": 20840,
+    "descargas": 4634656,
     "tarea": "image-text-to-text",
     "creado": "2026-08-05T08:22:59",
     "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
    },
    {
+    "id": "poseljacob/Inkling-2-Mini-tweet-v5",
+    "autor": "poseljacob",
+    "likes": 287,
+    "descargas": 0,
+    "tarea": "",
+    "creado": "2026-11-30T18:02:07",
+    "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5"
+   },
+   {
+    "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+    "autor": "nvidia",
+    "likes": 470,
+    "descargas": 3877,
+    "tarea": "text-to-image",
+    "creado": "2026-09-24T21:13:25",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+   },
+   {
+    "id": "facebook/sam-3d-body-dinov3",
+    "autor": "facebook",
+    "likes": 2226,
+    "descargas": 25805,
+    "tarea": "",
+    "creado": "2025-11-17T18:44:24",
+    "url": "https://huggingface.co/facebook/sam-3d-body-dinov3"
+   },
+   {
+    "id": "LumineResearch/Lumine2",
+    "autor": "LumineResearch",
+    "likes": 231,
+    "descargas": 1208,
+    "tarea": "image-text-to-text",
+    "creado": "2026-12-02T00:04:35",
+    "url": "https://huggingface.co/LumineResearch/Lumine2"
+   },
+   {
     "id": "sand-ai/MAGI-2-preview",
     "autor": "sand-ai",
-    "likes": 567,
+    "likes": 439,
     "descargas": 0,
     "tarea": "image-text-to-video",
     "creado": "2026-08-03T12:34:20",
     "url": "https://huggingface.co/sand-ai/MAGI-2-preview"
    },
    {
-    "id": "higurashi-ai/Haru-4B",
-    "autor": "higurashi-ai",
-    "likes": 1349,
-    "descargas": 13368,
-    "tarea": "audio-to-audio",
-    "creado": "2026-11-12T11:05:59",
-    "url": "https://huggingface.co/higurashi-ai/Haru-4B"
-   },
-   {
-    "id": "llamaindex/OCRia-nano-1",
-    "autor": "llamaindex",
-    "likes": 552,
-    "descargas": 17416,
-    "tarea": "image-to-text",
-    "creado": "2026-11-03T21:44:40",
-    "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
-   },
-   {
-    "id": "facebook/sam-3d-body-dinov3",
-    "autor": "facebook",
-    "likes": 2514,
-    "descargas": 24036,
-    "tarea": "",
-    "creado": "2025-11-17T18:44:24",
-    "url": "https://huggingface.co/facebook/sam-3d-body-dinov3"
-   },
-   {
-    "id": "oracomputing/Inkling-2-Mini-Ora-GGUF",
-    "autor": "oracomputing",
-    "likes": 124,
+    "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
+    "autor": "alesha-pro",
+    "likes": 199,
     "descargas": 0,
-    "tarea": "image-text-to-text",
-    "creado": "2026-11-30T13:28:30",
-    "url": "https://huggingface.co/oracomputing/Inkling-2-Mini-Ora-GGUF"
-   },
-   {
-    "id": "strata-engine/Inkling-2-Mini-Strata",
-    "autor": "strata-engine",
-    "likes": 454,
-    "descargas": 6428,
-    "tarea": "image-text-to-text",
-    "creado": "2026-11-21T18:46:06",
-    "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata"
-   },
-   {
-    "id": "black-forest-labs/flux-3-image-klein-comfy",
-    "autor": "black-forest-labs",
-    "likes": 5083,
-    "descargas": 816112,
-    "tarea": "image-to-image",
-    "creado": "2026-10-14T12:00:13",
-    "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
-   },
-   {
-    "id": "Ekam/Libra-TTS",
-    "autor": "Ekam",
-    "likes": 118,
-    "descargas": 1719,
-    "tarea": "text-to-speech",
-    "creado": "2026-11-19T08:32:49",
-    "url": "https://huggingface.co/Ekam/Libra-TTS"
-   },
-   {
-    "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
-    "autor": "orcarouter",
-    "likes": 573,
-    "descargas": 30850,
-    "tarea": "text-generation",
-    "creado": "2026-11-23T05:14:32",
-    "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF"
-   },
-   {
-    "id": "inworld/voice-isolator",
-    "autor": "inworld",
-    "likes": 1179,
-    "descargas": 32135,
-    "tarea": "audio-to-audio",
-    "creado": "2026-11-14T02:14:35",
-    "url": "https://huggingface.co/inworld/voice-isolator"
+    "tarea": "",
+    "creado": "2026-12-01T15:39:56",
+    "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next"
    },
    {
     "id": "facebook/sam3",
     "autor": "facebook",
-    "likes": 8728,
-    "descargas": 1654405,
+    "likes": 7644,
+    "descargas": 1595408,
     "tarea": "mask-generation",
     "creado": "2025-11-07T05:17:48",
     "url": "https://huggingface.co/facebook/sam3"
    },
    {
+    "id": "llamaindex/OCRia-nano-1",
+    "autor": "llamaindex",
+    "likes": 438,
+    "descargas": 22633,
+    "tarea": "image-to-text",
+    "creado": "2026-11-03T21:44:40",
+    "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
+   },
+   {
+    "id": "black-forest-labs/flux-3-image-klein-comfy",
+    "autor": "black-forest-labs",
+    "likes": 3968,
+    "descargas": 822055,
+    "tarea": "image-to-image",
+    "creado": "2026-10-14T12:00:13",
+    "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
+   },
+   {
+    "id": "sliderforthewin/Looped-Qwen3.8-27B",
+    "autor": "sliderforthewin",
+    "likes": 188,
+    "descargas": 0,
+    "tarea": "",
+    "creado": "2026-11-27T19:12:45",
+    "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B"
+   },
+   {
+    "id": "strata-engine/Inkling-2-Mini-Strata",
+    "autor": "strata-engine",
+    "likes": 335,
+    "descargas": 6949,
+    "tarea": "image-text-to-text",
+    "creado": "2026-11-21T18:46:06",
+    "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata"
+   },
+   {
+    "id": "caveman-so/caveling-2-mini",
+    "autor": "caveman-so",
+    "likes": 172,
+    "descargas": 1409,
+    "tarea": "image-text-to-text",
+    "creado": "2026-11-29T06:08:37",
+    "url": "https://huggingface.co/caveman-so/caveling-2-mini"
+   },
+   {
     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "autor": "deepseek-ai",
-    "likes": 7063,
-    "descargas": 559637,
+    "likes": 5240,
+    "descargas": 549434,
     "tarea": "image-text-to-text",
     "creado": "2026-10-17T02:40:38",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+   },
+   {
+    "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "autor": "AtomicChat",
+    "likes": 1072,
+    "descargas": 2029583,
+    "tarea": "image-text-to-text",
+    "creado": "2026-11-20T20:42:23",
+    "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
+   },
+   {
+    "id": "Ashmotv/H3-Style-Transfer-LoRA",
+    "autor": "Ashmotv",
+    "likes": 191,
+    "descargas": 12919,
+    "tarea": "image-to-video",
+    "creado": "2026-11-25T15:44:12",
+    "url": "https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA"
+   },
+   {
+    "id": "harness-hub/Inkling-2-Mini-pi-adapted",
+    "autor": "harness-hub",
+    "likes": 172,
+    "descargas": 814,
+    "tarea": "image-text-to-text",
+    "creado": "2026-11-30T14:39:10",
+    "url": "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted"
    }
   ],
   "recientes": [
    {
+    "id": "inclusionAI/LemonDecider-4B-preview",
+    "autor": "inclusionAI",
+    "likes": 0,
+    "descargas": 0,
+    "tarea": "",
+    "creado": "2026-12-03T10:18:04",
+    "url": "https://huggingface.co/inclusionAI/LemonDecider-4B-preview"
+   },
+   {
+    "id": "nvidia/asenavln-4b",
+    "autor": "nvidia",
+    "likes": 0,
+    "descargas": 235,
+    "tarea": "image-text-to-text",
+    "creado": "2026-12-02T18:48:45",
+    "url": "https://huggingface.co/nvidia/asenavln-4b"
+   },
+   {
     "id": "ibm-granite/granite-vision-5.0-4b-GGUF",
     "autor": "ibm-granite",
-    "likes": 3,
-    "descargas": 0,
+    "likes": 13,
+    "descargas": 2286,
     "tarea": "",
     "creado": "2026-12-01T22:49:13",
     "url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b-GGUF"
@@ -1548,8 +1566,8 @@
    {
     "id": "inclusionAI/Qwen3.8-27B-UBTree",
     "autor": "inclusionAI",
-    "likes": 8,
-    "descargas": 0,
+    "likes": 36,
+    "descargas": 1197,
     "tarea": "text-generation",
     "creado": "2026-12-01T11:35:57",
     "url": "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree"
@@ -1557,8 +1575,8 @@
    {
     "id": "inclusionAI/SingVL_S1_27B",
     "autor": "inclusionAI",
-    "likes": 2,
-    "descargas": 70,
+    "likes": 3,
+    "descargas": 562,
     "tarea": "image-text-to-text",
     "creado": "2026-12-01T02:35:56",
     "url": "https://huggingface.co/inclusionAI/SingVL_S1_27B"
@@ -1582,37 +1600,64 @@
     "url": "https://huggingface.co/microsoft/vermeer-L-CA"
    },
    {
-    "id": "allenai/DR-Tulu2-4B",
+    "id": "allenai/molmoweb2_4B",
     "autor": "allenai",
-    "likes": 13,
-    "descargas": 0,
-    "tarea": "text-generation",
-    "creado": "2026-11-30T10:42:06",
-    "url": "https://huggingface.co/allenai/DR-Tulu2-4B"
+    "likes": 10,
+    "descargas": 162,
+    "tarea": "image-text-to-text",
+    "creado": "2026-11-30T19:56:55",
+    "url": "https://huggingface.co/allenai/molmoweb2_4B"
+   },
+   {
+    "id": "allenai/molmoweb2_9B",
+    "autor": "allenai",
+    "likes": 8,
+    "descargas": 100,
+    "tarea": "image-text-to-text",
+    "creado": "2026-11-30T19:54:05",
+    "url": "https://huggingface.co/allenai/molmoweb2_9B"
+   },
+   {
+    "id": "allenai/molmoweb2_9B_stage2",
+    "autor": "allenai",
+    "likes": 2,
+    "descargas": 66,
+    "tarea": "image-text-to-text",
+    "creado": "2026-11-30T19:51:54",
+    "url": "https://huggingface.co/allenai/molmoweb2_9B_stage2"
+   },
+   {
+    "id": "allenai/molmoweb2_9B_stage1",
+    "autor": "allenai",
+    "likes": 2,
+    "descargas": 64,
+    "tarea": "image-text-to-text",
+    "creado": "2026-11-30T19:49:44",
+    "url": "https://huggingface.co/allenai/molmoweb2_9B_stage1"
+   },
+   {
+    "id": "nvidia/Alpamayo2-Edge-Robotics",
+    "autor": "nvidia",
+    "likes": 8,
+    "descargas": 109,
+    "tarea": "robotics",
+    "creado": "2026-11-30T17:35:42",
+    "url": "https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics"
    },
    {
     "id": "inclusionAI/ZwZ2-27B-Qwen3.8",
     "autor": "inclusionAI",
-    "likes": 3,
-    "descargas": 264,
+    "likes": 5,
+    "descargas": 487,
     "tarea": "image-text-to-text",
     "creado": "2026-11-30T08:35:18",
     "url": "https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8"
    },
    {
-    "id": "inclusionAI/ZwZ2-27B-Qwen3.8-GGUF",
-    "autor": "inclusionAI",
-    "likes": 0,
-    "descargas": 662,
-    "tarea": "image-text-to-text",
-    "creado": "2026-11-30T08:04:52",
-    "url": "https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8-GGUF"
-   },
-   {
     "id": "tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B",
     "autor": "tencent",
-    "likes": 1,
-    "descargas": 0,
+    "likes": 5,
+    "descargas": 219,
     "tarea": "text-ranking",
     "creado": "2026-11-30T06:18:18",
     "url": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B"
@@ -1620,26 +1665,35 @@
    {
     "id": "tencent/Tencent-Yuanbao-Reranker-v1.5-2B",
     "autor": "tencent",
-    "likes": 0,
-    "descargas": 0,
+    "likes": 7,
+    "descargas": 256,
     "tarea": "text-ranking",
     "creado": "2026-11-30T06:18:00",
     "url": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B"
    },
    {
-    "id": "tencent/Hy-Embodied-Apexio-1.0",
+    "id": "tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin",
     "autor": "tencent",
     "likes": 0,
     "descargas": 0,
-    "tarea": "",
-    "creado": "2026-11-27T05:46:43",
-    "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0"
+    "tarea": "robotics",
+    "creado": "2026-11-27T06:13:31",
+    "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin"
+   },
+   {
+    "id": "tencent/Hy-Embodied-Apexio-1.0-s-rynn1.1",
+    "autor": "tencent",
+    "likes": 0,
+    "descargas": 0,
+    "tarea": "robotics",
+    "creado": "2026-11-27T06:13:23",
+    "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-rynn1.1"
    },
    {
     "id": "microsoft/CogACT2-RoboDojo",
     "autor": "microsoft",
     "likes": 0,
-    "descargas": 54,
+    "descargas": 72,
     "tarea": "",
     "creado": "2026-11-26T15:53:40",
     "url": "https://huggingface.co/microsoft/CogACT2-RoboDojo"
@@ -1648,7 +1702,7 @@
     "id": "microsoft/CogACT2-RoboTwin-CleanRandom",
     "autor": "microsoft",
     "likes": 0,
-    "descargas": 30,
+    "descargas": 41,
     "tarea": "",
     "creado": "2026-11-26T15:53:39",
     "url": "https://huggingface.co/microsoft/CogACT2-RoboTwin-CleanRandom"
@@ -1657,7 +1711,7 @@
     "id": "ibm-granite/granite-docling-v2-500m-mlx",
     "autor": "ibm-granite",
     "likes": 20,
-    "descargas": 198,
+    "descargas": 671,
     "tarea": "image-text-to-text",
     "creado": "2026-11-26T13:23:52",
     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m-mlx"
@@ -1665,53 +1719,44 @@
    {
     "id": "ibm-granite/granite-docling-v2-2b-mlx",
     "autor": "ibm-granite",
-    "likes": 21,
-    "descargas": 202,
+    "likes": 22,
+    "descargas": 862,
     "tarea": "image-text-to-text",
     "creado": "2026-11-26T13:22:59",
     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b-mlx"
    },
    {
-    "id": "tencent/WePocketModel1.0-4B-MLX",
-    "autor": "tencent",
+    "id": "nvidia/MiniMax-H3-FP8",
+    "autor": "nvidia",
+    "likes": 0,
+    "descargas": 0,
+    "tarea": "text-to-video",
+    "creado": "2026-11-25T17:37:00",
+    "url": "https://huggingface.co/nvidia/MiniMax-H3-FP8"
+   },
+   {
+    "id": "nvidia/MiniMax-H3-NVFP4",
+    "autor": "nvidia",
     "likes": 3,
-    "descargas": 455,
-    "tarea": "image-text-to-text",
-    "creado": "2026-11-25T06:25:21",
-    "url": "https://huggingface.co/tencent/WePocketModel1.0-4B-MLX"
+    "descargas": 1,
+    "tarea": "text-to-video",
+    "creado": "2026-11-25T17:36:23",
+    "url": "https://huggingface.co/nvidia/MiniMax-H3-NVFP4"
    },
    {
     "id": "baidu/Unlimited-SVG",
     "autor": "baidu",
-    "likes": 1054,
-    "descargas": 206,
+    "likes": 1477,
+    "descargas": 20060,
     "tarea": "image-text-to-text",
     "creado": "2026-11-25T03:40:42",
     "url": "https://huggingface.co/baidu/Unlimited-SVG"
    },
    {
-    "id": "nvidia/CodonFM-Encodon-5B-CDWT-v1",
-    "autor": "nvidia",
-    "likes": 6,
-    "descargas": 198,
-    "tarea": "",
-    "creado": "2026-11-25T02:17:40",
-    "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1"
-   },
-   {
-    "id": "nvidia/CodonFM-Encodon-5B-v1",
-    "autor": "nvidia",
-    "likes": 6,
-    "descargas": 316,
-    "tarea": "",
-    "creado": "2026-11-24T21:21:14",
-    "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1"
-   },
-   {
     "id": "ibm-granite/granite-docling-v2-2b",
     "autor": "ibm-granite",
-    "likes": 309,
-    "descargas": 602,
+    "likes": 352,
+    "descargas": 6054,
     "tarea": "image-text-to-text",
     "creado": "2026-11-23T14:03:57",
     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
@@ -1719,8 +1764,8 @@
    {
     "id": "baidu/ERNIE-5.5-Flash-Preview-BF16",
     "autor": "baidu",
-    "likes": 29,
-    "descargas": 1636,
+    "likes": 26,
+    "descargas": 2279,
     "tarea": "text-generation",
     "creado": "2026-11-23T09:01:08",
     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview-BF16"
@@ -1728,8 +1773,8 @@
    {
     "id": "baidu/ERNIE-5.5-Flash-Preview-FP8",
     "autor": "baidu",
-    "likes": 33,
-    "descargas": 1516,
+    "likes": 30,
+    "descargas": 1807,
     "tarea": "text-generation",
     "creado": "2026-11-23T09:00:47",
     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview-FP8"
@@ -1737,80 +1782,35 @@
    {
     "id": "baidu/ERNIE-5.5-Flash-Preview",
     "autor": "baidu",
-    "likes": 546,
-    "descargas": 7295,
+    "likes": 389,
+    "descargas": 10418,
     "tarea": "text-generation",
     "creado": "2026-11-23T09:00:29",
     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
    },
    {
-    "id": "allenai/LitAgent-Joint-SFT-9B-lg7eae-2n",
-    "autor": "allenai",
-    "likes": 0,
-    "descargas": 25,
-    "tarea": "",
-    "creado": "2026-11-20T21:25:01",
-    "url": "https://huggingface.co/allenai/LitAgent-Joint-SFT-9B-lg7eae-2n"
-   },
-   {
-    "id": "allenai/ACE2.5-ERA5",
-    "autor": "allenai",
-    "likes": 1,
-    "descargas": 398,
-    "tarea": "",
-    "creado": "2026-11-19T19:30:57",
-    "url": "https://huggingface.co/allenai/ACE2.5-ERA5"
-   },
-   {
     "id": "thinkingmachines/TML-d24-varloop-research",
     "autor": "thinkingmachines",
-    "likes": 244,
-    "descargas": 7155,
+    "likes": 116,
+    "descargas": 9839,
     "tarea": "image-text-to-text",
     "creado": "2026-11-18T21:23:37",
     "url": "https://huggingface.co/thinkingmachines/TML-d24-varloop-research"
    },
    {
-    "id": "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
-    "autor": "nvidia",
-    "likes": 4,
-    "descargas": 346,
-    "tarea": "text-ranking",
-    "creado": "2026-11-18T20:07:45",
-    "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-NVFP4"
-   },
-   {
     "id": "mistralai/Mistral-Multimodal-Embed-1B",
     "autor": "mistralai",
-    "likes": 272,
-    "descargas": 932,
+    "likes": 302,
+    "descargas": 5017,
     "tarea": "feature-extraction",
     "creado": "2026-11-18T10:39:58",
     "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
    },
    {
-    "id": "allenai/RoboTracker-Warp",
-    "autor": "allenai",
-    "likes": 5,
-    "descargas": 0,
-    "tarea": "robotics",
-    "creado": "2026-11-18T00:54:55",
-    "url": "https://huggingface.co/allenai/RoboTracker-Warp"
-   },
-   {
-    "id": "nvidia/MiMo-V2.6-Flash-RL-NVFP4",
-    "autor": "nvidia",
-    "likes": 5,
-    "descargas": 435,
-    "tarea": "image-text-to-text",
-    "creado": "2026-11-17T02:05:18",
-    "url": "https://huggingface.co/nvidia/MiMo-V2.6-Flash-RL-NVFP4"
-   },
-   {
     "id": "thinkingmachines/Inkling-2-Mini",
     "autor": "thinkingmachines",
-    "likes": 7196,
-    "descargas": 264829,
+    "likes": 3957,
+    "descargas": 300528,
     "tarea": "image-text-to-text",
     "creado": "2026-11-17T00:26:57",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
@@ -1818,8 +1818,8 @@
    {
     "id": "meituan-longcat/LongCat-Video-Avatar-1.6",
     "autor": "meituan-longcat",
-    "likes": 617,
-    "descargas": 7619,
+    "likes": 370,
+    "descargas": 8345,
     "tarea": "",
     "creado": "2026-11-13T02:45:33",
     "url": "https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6"
@@ -1827,8 +1827,8 @@
    {
     "id": "MiniMaxAI/MiniMax-H3-Image-PE",
     "autor": "MiniMaxAI",
-    "likes": 123,
-    "descargas": 6475,
+    "likes": 98,
+    "descargas": 6906,
     "tarea": "text-generation",
     "creado": "2026-11-08T15:35:23",
     "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE"
@@ -1836,8 +1836,8 @@
    {
     "id": "thinkingmachines/Inkling-2-Small-MXFP8",
     "autor": "thinkingmachines",
-    "likes": 25,
-    "descargas": 4079,
+    "likes": 24,
+    "descargas": 4426,
     "tarea": "image-text-to-text",
     "creado": "2026-11-04T19:51:29",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small-MXFP8"
@@ -1845,8 +1845,8 @@
    {
     "id": "thinkingmachines/Inkling-2-Small",
     "autor": "thinkingmachines",
-    "likes": 1680,
-    "descargas": 143220,
+    "likes": 652,
+    "descargas": 159878,
     "tarea": "image-text-to-text",
     "creado": "2026-11-04T19:51:05",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small"
@@ -1855,7 +1855,7 @@
     "id": "meituan-longcat/LongCat-2.5-W4A4",
     "autor": "meituan-longcat",
     "likes": 3,
-    "descargas": 1147,
+    "descargas": 1222,
     "tarea": "image-text-to-text",
     "creado": "2026-11-04T13:50:12",
     "url": "https://huggingface.co/meituan-longcat/LongCat-2.5-W4A4"
@@ -1863,8 +1863,8 @@
    {
     "id": "meituan-longcat/LongCat-2.5",
     "autor": "meituan-longcat",
-    "likes": 289,
-    "descargas": 4527,
+    "likes": 142,
+    "descargas": 4947,
     "tarea": "image-text-to-text",
     "creado": "2026-11-04T11:48:50",
     "url": "https://huggingface.co/meituan-longcat/LongCat-2.5"
@@ -1872,8 +1872,8 @@
    {
     "id": "MiniMaxAI/MiniMax-H3-Image",
     "autor": "MiniMaxAI",
-    "likes": 2716,
-    "descargas": 1168714,
+    "likes": 1578,
+    "descargas": 1270578,
     "tarea": "text-to-image",
     "creado": "2026-11-03T06:34:36",
     "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
@@ -1881,8 +1881,8 @@
    {
     "id": "moonshotai/Kimi-K3.1-Pro",
     "autor": "moonshotai",
-    "likes": 2701,
-    "descargas": 134523,
+    "likes": 1776,
+    "descargas": 143262,
     "tarea": "image-text-to-text",
     "creado": "2026-11-02T04:13:51",
     "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
@@ -1890,8 +1890,8 @@
    {
     "id": "MiniMaxAI/MiniMax-M3.1-Flash",
     "autor": "MiniMaxAI",
-    "likes": 629,
-    "descargas": 147850,
+    "likes": 567,
+    "descargas": 150801,
     "tarea": "image-text-to-text",
     "creado": "2026-10-17T06:37:50",
     "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
@@ -3498,7 +3498,7 @@
   "OpenAI": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-02T09:00:41+00:00"
+   "fecha": "2026-12-03T13:21:22+00:00"
   },
   "Google DeepMind": {
    "ok": false,
@@ -3508,47 +3508,47 @@
   "Google AI": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-02T09:00:41+00:00"
+   "fecha": "2026-12-03T13:21:22+00:00"
   },
   "Microsoft Research": {
    "ok": true,
    "items": 10,
-   "fecha": "2026-12-02T09:00:41+00:00"
+   "fecha": "2026-12-03T13:21:22+00:00"
   },
   "Hugging Face": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-02T09:00:41+00:00"
+   "fecha": "2026-12-03T13:21:22+00:00"
   },
   "Model Context Protocol": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-02T09:00:41+00:00"
+   "fecha": "2026-12-03T13:21:22+00:00"
   },
   "Linux Foundation": {
    "ok": true,
    "items": 10,
-   "fecha": "2026-12-02T09:00:41+00:00"
+   "fecha": "2026-12-03T13:21:22+00:00"
   },
   "NVIDIA Technical Blog": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-02T09:00:41+00:00"
+   "fecha": "2026-12-03T13:21:22+00:00"
   },
   "NVIDIA Blog": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-02T09:00:41+00:00"
+   "fecha": "2026-12-03T13:21:22+00:00"
   },
   "METR": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-02T09:00:41+00:00"
+   "fecha": "2026-12-03T13:21:22+00:00"
   },
   "Anthropic": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-02T09:00:41+00:00"
+   "fecha": "2026-12-03T13:21:22+00:00"
   }
  }
 }
