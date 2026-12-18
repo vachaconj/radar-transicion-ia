@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-17T17:15:54+00:00",
+ "generado": "2026-12-18T16:47:57+00:00",
  "fuente": "api.github.com",
  "orgs": [
   {
    "login": "anthropics",
    "nombre": "Anthropic",
-   "repos_publicos": 123,
-   "seguidores": 106593,
-   "activos_7d": 30,
+   "repos_publicos": 124,
+   "seguidores": 106837,
+   "activos_7d": 34,
    "url": "https://github.com/anthropics"
   },
   {
    "login": "openai",
    "nombre": "OpenAI",
    "repos_publicos": 283,
-   "seguidores": 149091,
+   "seguidores": 149340,
    "activos_7d": 28,
    "url": "https://github.com/openai"
   },
@@ -22,32 +22,32 @@
    "login": "google-deepmind",
    "nombre": "Google DeepMind",
    "repos_publicos": 473,
-   "seguidores": 29141,
-   "activos_7d": 77,
+   "seguidores": 29172,
+   "activos_7d": 29,
    "url": "https://github.com/google-deepmind"
   },
   {
    "login": "NVIDIA",
    "nombre": "NVIDIA",
-   "repos_publicos": 868,
-   "seguidores": 34807,
-   "activos_7d": 196,
+   "repos_publicos": 869,
+   "seguidores": 34865,
+   "activos_7d": 204,
    "url": "https://github.com/NVIDIA"
   },
   {
    "login": "modelcontextprotocol",
    "nombre": "Model Context Protocol",
    "repos_publicos": 49,
-   "seguidores": 52749,
-   "activos_7d": 23,
+   "seguidores": 52775,
+   "activos_7d": 22,
    "url": "https://github.com/modelcontextprotocol"
   },
   {
    "login": "a2aproject",
    "nombre": "A2A Project (Linux Foundation)",
    "repos_publicos": 29,
-   "seguidores": 1886,
-   "activos_7d": 15,
+   "seguidores": 1890,
+   "activos_7d": 16,
    "url": "https://github.com/a2aproject"
   }
  ],
@@ -57,52 +57,52 @@
    "org": "anthropics",
    "nombre": "skills",
    "descripcion": "Public repository for Agent Skills",
-   "estrellas": 208997,
-   "forks": 24469,
+   "estrellas": 209322,
+   "forks": 24506,
    "lenguaje": "Python",
    "temas": [
     "agent-skills"
    ],
    "creado": "2025-09-22",
-   "push": "2026-12-04T17:29:03",
+   "push": "2026-12-17T21:38:31",
    "url": "https://github.com/anthropics/skills",
-   "issues": 1632
+   "issues": 1641
   },
   {
    "id": "anthropics/claude-code",
    "org": "anthropics",
    "nombre": "claude-code",
    "descripcion": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows ",
-   "estrellas": 159509,
-   "forks": 24770,
+   "estrellas": 159587,
+   "forks": 24775,
    "lenguaje": "TypeScript",
    "temas": [],
    "creado": "2025-02-22",
-   "push": "2026-12-17T05:54:42",
+   "push": "2026-12-18T13:55:55",
    "url": "https://github.com/anthropics/claude-code",
-   "issues": 12519
+   "issues": 12556
   },
   {
    "id": "anthropics/claude-cookbooks",
    "org": "anthropics",
    "nombre": "claude-cookbooks",
    "descripcion": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
-   "estrellas": 56422,
-   "forks": 6934,
+   "estrellas": 56458,
+   "forks": 6938,
    "lenguaje": "Jupyter Notebook",
    "temas": [],
    "creado": "2023-08-15",
    "push": "2026-12-15T18:39:55",
    "url": "https://github.com/anthropics/claude-cookbooks",
-   "issues": 441
+   "issues": 448
   },
   {
    "id": "anthropics/claude-plugins-official",
    "org": "anthropics",
    "nombre": "claude-plugins-official",
    "descripcion": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-   "estrellas": 50088,
-   "forks": 5339,
+   "estrellas": 50159,
+   "forks": 5351,
    "lenguaje": "Python",
    "temas": [
     "claude-code",
@@ -110,87 +110,87 @@
     "skills"
    ],
    "creado": "2025-11-20",
-   "push": "2026-12-16T17:35:16",
+   "push": "2026-12-18T06:00:16",
    "url": "https://github.com/anthropics/claude-plugins-official",
-   "issues": 1377
+   "issues": 1383
   },
   {
    "id": "anthropics/financial-services",
    "org": "anthropics",
    "nombre": "financial-services",
    "descripcion": "",
-   "estrellas": 41932,
-   "forks": 5887,
+   "estrellas": 41963,
+   "forks": 5893,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2026-02-23",
    "push": "2026-11-30T17:11:37",
    "url": "https://github.com/anthropics/financial-services",
-   "issues": 242
+   "issues": 243
   },
   {
    "id": "anthropics/prompt-eng-interactive-tutorial",
    "org": "anthropics",
    "nombre": "prompt-eng-interactive-tutorial",
    "descripcion": "Anthropic's Interactive Prompt Engineering Tutorial",
-   "estrellas": 40793,
-   "forks": 4584,
+   "estrellas": 40821,
+   "forks": 4589,
    "lenguaje": "Jupyter Notebook",
    "temas": [],
    "creado": "2024-04-02",
    "push": "2026-12-15T05:06:36",
    "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
-   "issues": 75
+   "issues": 76
   },
   {
    "id": "anthropics/knowledge-work-plugins",
    "org": "anthropics",
    "nombre": "knowledge-work-plugins",
    "descripcion": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
-   "estrellas": 38366,
-   "forks": 4330,
+   "estrellas": 38421,
+   "forks": 4340,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2026-01-23",
-   "push": "2026-12-17T15:32:00",
+   "push": "2026-12-18T16:47:10",
    "url": "https://github.com/anthropics/knowledge-work-plugins",
-   "issues": 200
+   "issues": 201
   },
   {
    "id": "anthropics/claude-quickstarts",
    "org": "anthropics",
    "nombre": "claude-quickstarts",
    "descripcion": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
-   "estrellas": 22744,
-   "forks": 3729,
+   "estrellas": 22760,
+   "forks": 3734,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2024-08-29",
-   "push": "2026-12-14T22:35:40",
+   "push": "2026-12-17T21:07:53",
    "url": "https://github.com/anthropics/claude-quickstarts",
-   "issues": 275
+   "issues": 277
   },
   {
    "id": "anthropics/claude-code-action",
    "org": "anthropics",
    "nombre": "claude-code-action",
    "descripcion": "",
-   "estrellas": 10362,
-   "forks": 2364,
+   "estrellas": 10371,
+   "forks": 2366,
    "lenguaje": "TypeScript",
    "temas": [],
    "creado": "2025-05-19",
-   "push": "2026-12-16T23:24:22",
+   "push": "2026-12-17T22:43:08",
    "url": "https://github.com/anthropics/claude-code-action",
-   "issues": 998
+   "issues": 1000
   },
   {
    "id": "anthropics/claude-for-legal",
    "org": "anthropics",
    "nombre": "claude-for-legal",
    "descripcion": "A suite of plugins for legal workflows",
-   "estrellas": 10270,
-   "forks": 2016,
+   "estrellas": 10274,
+   "forks": 2018,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2026-04-21",
@@ -203,21 +203,21 @@
    "org": "anthropics",
    "nombre": "claude-agent-sdk-python",
    "descripcion": "",
-   "estrellas": 8814,
-   "forks": 1541,
+   "estrellas": 8820,
+   "forks": 1545,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2025-06-11",
-   "push": "2026-12-16T23:59:21",
+   "push": "2026-12-17T19:27:32",
    "url": "https://github.com/anthropics/claude-agent-sdk-python",
-   "issues": 749
+   "issues": 756
   },
   {
    "id": "anthropics/defending-code-reference-harness",
    "org": "anthropics",
    "nombre": "defending-code-reference-harness",
    "descripcion": "Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize",
-   "estrellas": 8082,
+   "estrellas": 8089,
    "forks": 692,
    "lenguaje": "Python",
    "temas": [
@@ -233,21 +233,21 @@
    "org": "anthropics",
    "nombre": "sandbox-runtime",
    "descripcion": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-   "estrellas": 7561,
-   "forks": 702,
+   "estrellas": 7579,
+   "forks": 704,
    "lenguaje": "TypeScript",
    "temas": [],
    "creado": "2025-10-20",
-   "push": "2026-12-16T19:21:32",
+   "push": "2026-12-17T23:17:50",
    "url": "https://github.com/anthropics/sandbox-runtime",
-   "issues": 390
+   "issues": 392
   },
   {
    "id": "anthropics/claude-code-security-review",
    "org": "anthropics",
    "nombre": "claude-code-security-review",
    "descripcion": "An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities.",
-   "estrellas": 7390,
+   "estrellas": 7399,
    "forks": 848,
    "lenguaje": "Python",
    "temas": [],
@@ -261,8 +261,8 @@
    "org": "anthropics",
    "nombre": "claude-plugins-community",
    "descripcion": "Community plugin marketplace for Claude Cowork and Claude Code. Read-only mirror — submit plugins at clau.de/plugin-directory-submission.",
-   "estrellas": 5013,
-   "forks": 378,
+   "estrellas": 5016,
+   "forks": 379,
    "lenguaje": "JavaScript",
    "temas": [],
    "creado": "2026-03-20",
@@ -289,35 +289,35 @@
    "org": "anthropics",
    "nombre": "anthropic-sdk-python",
    "descripcion": "",
-   "estrellas": 4179,
-   "forks": 962,
+   "estrellas": 4185,
+   "forks": 966,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2023-01-17",
    "push": "2026-12-16T16:42:16",
    "url": "https://github.com/anthropics/anthropic-sdk-python",
-   "issues": 276
+   "issues": 281
   },
   {
    "id": "anthropics/commerce-agents",
    "org": "anthropics",
    "nombre": "commerce-agents",
    "descripcion": "Reference blueprint for building shopping and merchant agents with Claude. Examples in retail, commerce, telecom, and entertainment included.",
-   "estrellas": 3602,
-   "forks": 750,
+   "estrellas": 3605,
+   "forks": 749,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2026-09-01",
    "push": "2026-12-11T21:07:17",
    "url": "https://github.com/anthropics/commerce-agents",
-   "issues": 29
+   "issues": 31
   },
   {
    "id": "anthropics/claudes-c-compiler",
    "org": "anthropics",
    "nombre": "claudes-c-compiler",
    "descripcion": "Claude Opus 4.6 wrote a dependency-free C compiler in Rust, with backends targeting x86 (64- and 32-bit), ARM, and RISC-V, capable of compiling a booting Linux kernel.",
-   "estrellas": 2858,
+   "estrellas": 2856,
    "forks": 261,
    "lenguaje": "Rust",
    "temas": [],
@@ -331,7 +331,7 @@
    "org": "anthropics",
    "nombre": "claude-agent-sdk-demos",
    "descripcion": "Claude Code SDK Demos",
-   "estrellas": 2840,
+   "estrellas": 2841,
    "forks": 463,
    "lenguaje": "TypeScript",
    "temas": [],
@@ -359,7 +359,7 @@
    "org": "anthropics",
    "nombre": "formal-math",
    "descripcion": "",
-   "estrellas": 2537,
+   "estrellas": 2544,
    "forks": 302,
    "lenguaje": "Lean",
    "temas": [],
@@ -373,7 +373,7 @@
    "org": "anthropics",
    "nombre": "cwc-workshops",
    "descripcion": "",
-   "estrellas": 2455,
+   "estrellas": 2457,
    "forks": 766,
    "lenguaje": "TypeScript",
    "temas": [],
@@ -387,8 +387,8 @@
    "org": "anthropics",
    "nombre": "jacobian-lens",
    "descripcion": " Companion code for the global workspace interpretability paper",
-   "estrellas": 2252,
-   "forks": 325,
+   "estrellas": 2255,
+   "forks": 324,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2026-07-02",
@@ -401,40 +401,40 @@
    "org": "anthropics",
    "nombre": "anthropic-sdk-typescript",
    "descripcion": "Access to Anthropic's safety-first language model APIs in TypeScript",
-   "estrellas": 2220,
-   "forks": 464,
+   "estrellas": 2222,
+   "forks": 465,
    "lenguaje": "TypeScript",
    "temas": [],
    "creado": "2023-01-30",
    "push": "2026-12-16T16:44:09",
    "url": "https://github.com/anthropics/anthropic-sdk-typescript",
-   "issues": 117
+   "issues": 122
   },
   {
    "id": "anthropics/oss-scanner",
    "org": "anthropics",
    "nombre": "oss-scanner",
    "descripcion": "",
-   "estrellas": 1973,
-   "forks": 1353,
+   "estrellas": 1979,
+   "forks": 1359,
    "lenguaje": "Dockerfile",
    "temas": [],
    "creado": "2026-10-08",
-   "push": "2026-12-17T13:32:15",
+   "push": "2026-12-18T09:21:27",
    "url": "https://github.com/anthropics/oss-scanner",
-   "issues": 86
+   "issues": 94
   },
   {
    "id": "anthropics/claude-agent-sdk-typescript",
    "org": "anthropics",
    "nombre": "claude-agent-sdk-typescript",
    "descripcion": "",
-   "estrellas": 1942,
+   "estrellas": 1946,
    "forks": 269,
    "lenguaje": "Shell",
    "temas": [],
    "creado": "2025-09-27",
-   "push": "2026-12-16T23:14:59",
+   "push": "2026-12-17T18:34:33",
    "url": "https://github.com/anthropics/claude-agent-sdk-typescript",
    "issues": 266
   },
@@ -443,8 +443,8 @@
    "org": "anthropics",
    "nombre": "claude-code-playground",
    "descripcion": "",
-   "estrellas": 1740,
-   "forks": 297,
+   "estrellas": 1749,
+   "forks": 300,
    "lenguaje": "JavaScript",
    "temas": [],
    "creado": "2026-09-25",
@@ -457,8 +457,8 @@
    "org": "anthropics",
    "nombre": "launch-your-agent",
    "descripcion": "Claude Code skills that take a founder from idea to a live Claude Managed Agent: interview, scope a v0, launch in their own account, grade it, iterate, and schedule it",
-   "estrellas": 1739,
-   "forks": 361,
+   "estrellas": 1745,
+   "forks": 362,
    "lenguaje": "HTML",
    "temas": [],
    "creado": "2026-06-16",
@@ -472,7 +472,7 @@
    "nombre": "fermats-last-theorem",
    "descripcion": "",
    "estrellas": 1352,
-   "forks": 125,
+   "forks": 124,
    "lenguaje": "Lean",
    "temas": [],
    "creado": "2026-09-04",
@@ -485,26 +485,26 @@
    "org": "anthropics",
    "nombre": "anthropic-sdk-go",
    "descripcion": "Access to Anthropic's safety-first language model APIs via Go",
-   "estrellas": 1276,
+   "estrellas": 1277,
    "forks": 230,
    "lenguaje": "Go",
    "temas": [],
    "creado": "2024-07-30",
    "push": "2026-12-16T16:42:01",
    "url": "https://github.com/anthropics/anthropic-sdk-go",
-   "issues": 54
+   "issues": 56
   },
   {
    "id": "anthropics/FlashProve",
    "org": "anthropics",
    "nombre": "FlashProve",
    "descripcion": "A research prototype for zero-knowledge proofs of AI inference. Not maintained.",
-   "estrellas": 1134,
-   "forks": 134,
+   "estrellas": 1138,
+   "forks": 133,
    "lenguaje": "Lean",
    "temas": [],
    "creado": "2026-10-30",
-   "push": "2026-10-30T21:00:23",
+   "push": "2026-12-18T16:02:56",
    "url": "https://github.com/anthropics/FlashProve",
    "issues": 5
   },
@@ -513,12 +513,12 @@
    "org": "anthropics",
    "nombre": "claude-code-base-action",
    "descripcion": "This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.",
-   "estrellas": 1103,
+   "estrellas": 1105,
    "forks": 602,
    "lenguaje": "TypeScript",
    "temas": [],
    "creado": "2025-05-19",
-   "push": "2026-12-16T23:24:40",
+   "push": "2026-12-17T18:44:54",
    "url": "https://github.com/anthropics/claude-code-base-action",
    "issues": 14
   },
@@ -527,21 +527,35 @@
    "org": "anthropics",
    "nombre": "buffa",
    "descripcion": "Rust implementation of protobuf with editions support, JSON serialization, and zero-copy views",
-   "estrellas": 968,
-   "forks": 142,
+   "estrellas": 972,
+   "forks": 143,
    "lenguaje": "Rust",
    "temas": [],
    "creado": "2026-03-06",
-   "push": "2026-12-16T18:49:04",
+   "push": "2026-12-18T11:23:56",
    "url": "https://github.com/anthropics/buffa",
-   "issues": 186
+   "issues": 187
+  },
+  {
+   "id": "anthropics/rattle",
+   "org": "anthropics",
+   "nombre": "rattle",
+   "descripcion": "",
+   "estrellas": 928,
+   "forks": 27,
+   "lenguaje": "Rust",
+   "temas": [],
+   "creado": "2026-12-17",
+   "push": "2026-12-17T18:59:46",
+   "url": "https://github.com/anthropics/rattle",
+   "issues": 2
   },
   {
    "id": "anthropics/code-migration-kit-with-claude-code",
    "org": "anthropics",
    "nombre": "code-migration-kit-with-claude-code",
    "descripcion": "Prompts, templates, and scripts for running large-scale language migrations with Claude Code",
-   "estrellas": 821,
+   "estrellas": 823,
    "forks": 84,
    "lenguaje": "Python",
    "temas": [],
@@ -555,7 +569,7 @@
    "org": "anthropics",
    "nombre": "cwc-long-running-agents",
    "descripcion": "",
-   "estrellas": 815,
+   "estrellas": 816,
    "forks": 95,
    "lenguaje": "Shell",
    "temas": [],
@@ -569,7 +583,7 @@
    "org": "anthropics",
    "nombre": "anthropic-cli",
    "descripcion": "The CLI for the Claude API",
-   "estrellas": 780,
+   "estrellas": 782,
    "forks": 142,
    "lenguaje": "Go",
    "temas": [
@@ -589,20 +603,20 @@
    "nombre": "html-effectiveness",
    "descripcion": "HTML effectiveness examples",
    "estrellas": 721,
-   "forks": 65,
+   "forks": 66,
    "lenguaje": "HTML",
    "temas": [],
    "creado": "2026-05-12",
    "push": "2026-07-03T17:37:46",
    "url": "https://github.com/anthropics/html-effectiveness",
-   "issues": 4
+   "issues": 5
   },
   {
    "id": "anthropics/k12-teacher-skills",
    "org": "anthropics",
    "nombre": "k12-teacher-skills",
    "descripcion": "Skills and eval rubrics for K-12 teachers, co-developed with Learning Commons",
-   "estrellas": 699,
+   "estrellas": 701,
    "forks": 121,
    "lenguaje": "Python",
    "temas": [],
@@ -612,54 +626,40 @@
    "issues": 8
   },
   {
-   "id": "anthropics/life-sciences",
-   "org": "anthropics",
-   "nombre": "life-sciences",
-   "descripcion": "Repo for the Claude Code Marketplace to use with the Claude for Life Sciences Launch. This will continue to host the marketplace.json long-term, but not the actual MCP servers.",
-   "estrellas": 683,
-   "forks": 129,
-   "lenguaje": "Python",
-   "temas": [],
-   "creado": "2025-10-17",
-   "push": "2026-12-17T12:46:07",
-   "url": "https://github.com/anthropics/life-sciences",
-   "issues": 24
-  },
-  {
    "id": "openai/codex",
    "org": "openai",
    "nombre": "codex",
    "descripcion": "Coding agent that runs in your terminal",
-   "estrellas": 138925,
-   "forks": 21978,
+   "estrellas": 139051,
+   "forks": 21992,
    "lenguaje": "Rust",
    "temas": [],
    "creado": "2025-04-13",
-   "push": "2026-12-17T16:34:27",
+   "push": "2026-12-18T16:01:43",
    "url": "https://github.com/openai/codex",
-   "issues": 31415
+   "issues": 31589
   },
   {
    "id": "openai/whisper",
    "org": "openai",
    "nombre": "whisper",
    "descripcion": "Robust Speech Recognition via Large-Scale Weak Supervision",
-   "estrellas": 114981,
-   "forks": 13929,
+   "estrellas": 115060,
+   "forks": 13945,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2022-09-16",
    "push": "2026-08-31T17:19:19",
    "url": "https://github.com/openai/whisper",
-   "issues": 210
+   "issues": 214
   },
   {
    "id": "openai/openai-cookbook",
    "org": "openai",
    "nombre": "openai-cookbook",
    "descripcion": "Examples and guides for using the OpenAI API",
-   "estrellas": 78411,
-   "forks": 13178,
+   "estrellas": 78444,
+   "forks": 13182,
    "lenguaje": "Jupyter Notebook",
    "temas": [
     "chatgpt",
@@ -668,17 +668,17 @@
     "openai-api"
    ],
    "creado": "2022-03-11",
-   "push": "2026-12-17T06:19:58",
+   "push": "2026-12-18T08:37:54",
    "url": "https://github.com/openai/openai-cookbook",
-   "issues": 455
+   "issues": 477
   },
   {
    "id": "openai/codex-plugin-cc",
    "org": "openai",
    "nombre": "codex-plugin-cc",
    "descripcion": "Use Codex from Claude Code to review code or delegate tasks.",
-   "estrellas": 36002,
-   "forks": 2505,
+   "estrellas": 36013,
+   "forks": 2506,
    "lenguaje": "JavaScript",
    "temas": [],
    "creado": "2026-03-30",
@@ -691,8 +691,8 @@
    "org": "openai",
    "nombre": "CLIP",
    "descripcion": "CLIP (Contrastive Language-Image Pretraining),  Predict the most relevant text snippet given an image",
-   "estrellas": 34737,
-   "forks": 4069,
+   "estrellas": 34738,
+   "forks": 4068,
    "lenguaje": "Jupyter Notebook",
    "temas": [
     "deep-learning",
@@ -708,25 +708,25 @@
    "org": "openai",
    "nombre": "openai-python",
    "descripcion": "The official Python library for the OpenAI API",
-   "estrellas": 32395,
-   "forks": 5258,
+   "estrellas": 32407,
+   "forks": 5257,
    "lenguaje": "Python",
    "temas": [
     "openai",
     "python"
    ],
    "creado": "2020-10-25",
-   "push": "2026-12-17T16:53:50",
+   "push": "2026-12-18T16:25:26",
    "url": "https://github.com/openai/openai-python",
-   "issues": 62
+   "issues": 66
   },
   {
    "id": "openai/openai-agents-python",
    "org": "openai",
    "nombre": "openai-agents-python",
    "descripcion": "A lightweight, powerful framework for multi-agent workflows",
-   "estrellas": 31324,
-   "forks": 5256,
+   "estrellas": 31357,
+   "forks": 5265,
    "lenguaje": "Python",
    "temas": [
     "agents",
@@ -738,31 +738,31 @@
     "python"
    ],
    "creado": "2025-03-11",
-   "push": "2026-12-17T10:34:41",
+   "push": "2026-12-18T16:45:56",
    "url": "https://github.com/openai/openai-agents-python",
-   "issues": 24
+   "issues": 29
   },
   {
    "id": "openai/skills",
    "org": "openai",
    "nombre": "skills",
    "descripcion": "Skills Catalog for Codex",
-   "estrellas": 30421,
-   "forks": 2176,
+   "estrellas": 30459,
+   "forks": 2180,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2025-11-25",
    "push": "2026-10-28T17:31:41",
    "url": "https://github.com/openai/skills",
-   "issues": 310
+   "issues": 313
   },
   {
    "id": "openai/symphony",
    "org": "openai",
    "nombre": "symphony",
    "descripcion": "Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents.",
-   "estrellas": 28506,
-   "forks": 2923,
+   "estrellas": 28519,
+   "forks": 2924,
    "lenguaje": "Elixir",
    "temas": [],
    "creado": "2026-02-26",
@@ -775,8 +775,8 @@
    "org": "openai",
    "nombre": "swarm",
    "descripcion": "Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team.",
-   "estrellas": 22327,
-   "forks": 2372,
+   "estrellas": 22333,
+   "forks": 2371,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2024-02-22",
@@ -789,8 +789,8 @@
    "org": "openai",
    "nombre": "math",
    "descripcion": "",
-   "estrellas": 21382,
-   "forks": 2285,
+   "estrellas": 21428,
+   "forks": 2286,
    "lenguaje": "Lean",
    "temas": [],
    "creado": "2026-10-06",
@@ -803,8 +803,8 @@
    "org": "openai",
    "nombre": "gpt-oss",
    "descripcion": "gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI",
-   "estrellas": 20617,
-   "forks": 2220,
+   "estrellas": 20623,
+   "forks": 2222,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2025-06-23",
@@ -817,8 +817,8 @@
    "org": "openai",
    "nombre": "evals",
    "descripcion": "Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.",
-   "estrellas": 19939,
-   "forks": 3149,
+   "estrellas": 19949,
+   "forks": 3151,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2023-01-23",
@@ -831,21 +831,21 @@
    "org": "openai",
    "nombre": "tiktoken",
    "descripcion": "tiktoken is a fast BPE tokeniser for use with OpenAI's models.",
-   "estrellas": 19859,
-   "forks": 1730,
+   "estrellas": 19867,
+   "forks": 1736,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2022-12-01",
    "push": "2026-11-08T08:48:20",
    "url": "https://github.com/openai/tiktoken",
-   "issues": 186
+   "issues": 191
   },
   {
    "id": "openai/baselines",
    "org": "openai",
    "nombre": "baselines",
    "descripcion": "OpenAI Baselines: high-quality implementations of reinforcement learning algorithms",
-   "estrellas": 16795,
+   "estrellas": 16797,
    "forks": 4911,
    "lenguaje": "Python",
    "temas": [],
@@ -859,8 +859,8 @@
    "org": "openai",
    "nombre": "codex-security",
    "descripcion": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
-   "estrellas": 14782,
-   "forks": 1207,
+   "estrellas": 14792,
+   "forks": 1210,
    "lenguaje": "TypeScript",
    "temas": [
     "ai-security",
@@ -873,9 +873,9 @@
     "devsecops"
    ],
    "creado": "2026-07-13",
-   "push": "2026-12-17T16:46:09",
+   "push": "2026-12-18T15:54:10",
    "url": "https://github.com/openai/codex-security",
-   "issues": 189
+   "issues": 158
   },
   {
    "id": "openai/shap-e",
@@ -906,12 +906,26 @@
    "issues": 256
   },
   {
+   "id": "openai/plugins",
+   "org": "openai",
+   "nombre": "plugins",
+   "descripcion": "OpenAI Plugins",
+   "estrellas": 11877,
+   "forks": 1397,
+   "lenguaje": "JavaScript",
+   "temas": [],
+   "creado": "2026-03-04",
+   "push": "2026-12-18T00:03:26",
+   "url": "https://github.com/openai/plugins",
+   "issues": 111
+  },
+  {
    "id": "openai/openai-node",
    "org": "openai",
    "nombre": "openai-node",
    "descripcion": "Official JavaScript / TypeScript library for the OpenAI API",
-   "estrellas": 11318,
-   "forks": 1645,
+   "estrellas": 11319,
+   "forks": 1644,
    "lenguaje": "TypeScript",
    "temas": [
     "nodejs",
@@ -919,30 +933,16 @@
     "typescript"
    ],
    "creado": "2021-12-14",
-   "push": "2026-12-17T16:51:50",
+   "push": "2026-12-18T16:25:51",
    "url": "https://github.com/openai/openai-node",
-   "issues": 14
-  },
-  {
-   "id": "openai/plugins",
-   "org": "openai",
-   "nombre": "plugins",
-   "descripcion": "OpenAI Plugins",
-   "estrellas": 10985,
-   "forks": 1322,
-   "lenguaje": "JavaScript",
-   "temas": [],
-   "creado": "2026-03-04",
-   "push": "2026-12-14T22:05:03",
-   "url": "https://github.com/openai/plugins",
-   "issues": 100
+   "issues": 16
   },
   {
    "id": "openai/tart",
    "org": "openai",
    "nombre": "tart",
    "descripcion": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
-   "estrellas": 8343,
+   "estrellas": 8361,
    "forks": 473,
    "lenguaje": "Swift",
    "temas": [
@@ -1022,27 +1022,27 @@
    "nombre": "parameter-golf",
    "descripcion": "Train the smallest LM you can that fits in 16MB. Best model wins!",
    "estrellas": 5206,
-   "forks": 3205,
+   "forks": 3204,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2026-02-09",
    "push": "2026-10-22T23:34:20",
    "url": "https://github.com/openai/parameter-golf",
-   "issues": 1405
+   "issues": 1404
   },
   {
    "id": "openai/simple-evals",
    "org": "openai",
    "nombre": "simple-evals",
    "descripcion": "",
-   "estrellas": 4725,
-   "forks": 535,
+   "estrellas": 4726,
+   "forks": 536,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2024-04-11",
    "push": "2026-04-22T22:16:18",
    "url": "https://github.com/openai/simple-evals",
-   "issues": 85
+   "issues": 89
   },
   {
    "id": "openai/harmony",
@@ -1056,7 +1056,7 @@
    "creado": "2025-07-31",
    "push": "2026-04-08T23:52:09",
    "url": "https://github.com/openai/harmony",
-   "issues": 76
+   "issues": 79
   },
   {
    "id": "openai/transformer-debugger",
@@ -1077,7 +1077,7 @@
    "org": "openai",
    "nombre": "openai-agents-js",
    "descripcion": "A lightweight, powerful framework for multi-agent workflows and voice agents",
-   "estrellas": 4120,
+   "estrellas": 4121,
    "forks": 1054,
    "lenguaje": "TypeScript",
    "temas": [
@@ -1088,16 +1088,16 @@
     "typescript"
    ],
    "creado": "2025-05-31",
-   "push": "2026-12-17T10:55:56",
+   "push": "2026-12-18T08:20:28",
    "url": "https://github.com/openai/openai-agents-js",
-   "issues": 4
+   "issues": 6
   },
   {
    "id": "openai/mcpfs",
    "org": "openai",
    "nombre": "mcpfs",
    "descripcion": "MCP Filesystem Tools",
-   "estrellas": 4053,
+   "estrellas": 4077,
    "forks": 229,
    "lenguaje": "Rust",
    "temas": [],
@@ -1146,11 +1146,11 @@
    "nombre": "openai-go",
    "descripcion": "The official Go library for the OpenAI API",
    "estrellas": 3571,
-   "forks": 365,
+   "forks": 367,
    "lenguaje": "Go",
    "temas": [],
    "creado": "2024-07-22",
-   "push": "2026-12-16T23:15:37",
+   "push": "2026-12-18T03:39:22",
    "url": "https://github.com/openai/openai-go",
    "issues": 35
   },
@@ -1159,7 +1159,7 @@
    "org": "openai",
    "nombre": "human-eval",
    "descripcion": "Code for the paper \"Evaluating Large Language Models Trained on Code\"",
-   "estrellas": 3444,
+   "estrellas": 3447,
    "forks": 483,
    "lenguaje": "Python",
    "temas": [],
@@ -1187,8 +1187,8 @@
    "org": "openai",
    "nombre": "privacy-filter",
    "descripcion": "OpenAI Privacy Filter",
-   "estrellas": 2848,
-   "forks": 260,
+   "estrellas": 2850,
+   "forks": 261,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2026-04-17",
@@ -1202,7 +1202,7 @@
    "nombre": "openai-dotnet",
    "descripcion": "The official .NET library for the OpenAI API",
    "estrellas": 2739,
-   "forks": 446,
+   "forks": 447,
    "lenguaje": "C#",
    "temas": [
     "csharp",
@@ -1210,16 +1210,16 @@
     "openai"
    ],
    "creado": "2024-04-25",
-   "push": "2026-12-17T01:01:13",
+   "push": "2026-12-18T16:29:51",
    "url": "https://github.com/openai/openai-dotnet",
-   "issues": 106
+   "issues": 104
   },
   {
    "id": "openai/openai-quickstart-node",
    "org": "openai",
    "nombre": "openai-quickstart-node",
    "descripcion": "Node.js example app from the OpenAI API quickstart tutorial",
-   "estrellas": 2648,
+   "estrellas": 2647,
    "forks": 1927,
    "lenguaje": "JavaScript",
    "temas": [
@@ -1236,7 +1236,7 @@
    "org": "openai",
    "nombre": "openai-openapi",
    "descripcion": "OpenAPI specification for the OpenAI API",
-   "estrellas": 2610,
+   "estrellas": 2609,
    "forks": 540,
    "lenguaje": null,
    "temas": [
@@ -1244,7 +1244,7 @@
     "openai-api"
    ],
    "creado": "2021-12-14",
-   "push": "2026-12-17T16:15:33",
+   "push": "2026-12-18T16:29:17",
    "url": "https://github.com/openai/openai-openapi",
    "issues": 59
   },
@@ -1253,8 +1253,8 @@
    "org": "google-deepmind",
    "nombre": "mujoco",
    "descripcion": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
-   "estrellas": 19057,
-   "forks": 2314,
+   "estrellas": 19078,
+   "forks": 2320,
    "lenguaje": "C++",
    "temas": [
     "mujoco",
@@ -1262,17 +1262,17 @@
     "robotics"
    ],
    "creado": "2021-08-27",
-   "push": "2026-12-17T17:02:34",
+   "push": "2026-12-18T16:48:24",
    "url": "https://github.com/google-deepmind/mujoco",
-   "issues": 495
+   "issues": 496
   },
   {
    "id": "google-deepmind/deepmind-research",
    "org": "google-deepmind",
    "nombre": "deepmind-research",
    "descripcion": "This repository contains implementations and illustrative code to accompany DeepMind publications",
-   "estrellas": 15383,
-   "forks": 2924,
+   "estrellas": 15384,
+   "forks": 2923,
    "lenguaje": "Jupyter Notebook",
    "temas": [],
    "creado": "2019-01-15",
@@ -1285,7 +1285,7 @@
    "org": "google-deepmind",
    "nombre": "alphafold",
    "descripcion": "Open source code for AlphaFold 2.",
-   "estrellas": 14986,
+   "estrellas": 14985,
    "forks": 2970,
    "lenguaje": "Python",
    "temas": [],
@@ -1300,7 +1300,7 @@
    "nombre": "sonnet",
    "descripcion": "TensorFlow-based neural network library",
    "estrellas": 9982,
-   "forks": 1310,
+   "forks": 1311,
    "lenguaje": "Python",
    "temas": [
     "artificial-intelligence",
@@ -1319,7 +1319,7 @@
    "org": "google-deepmind",
    "nombre": "alphafold3",
    "descripcion": "AlphaFold 3 inference pipeline.",
-   "estrellas": 8882,
+   "estrellas": 8887,
    "forks": 1434,
    "lenguaje": "Python",
    "temas": [],
@@ -1355,7 +1355,7 @@
    "nombre": "weathernext",
    "descripcion": "",
    "estrellas": 7786,
-   "forks": 1001,
+   "forks": 1002,
    "lenguaje": "Python",
    "temas": [
     "weather",
@@ -1364,7 +1364,7 @@
    "creado": "2023-07-14",
    "push": "2026-12-17T10:31:37",
    "url": "https://github.com/google-deepmind/weathernext",
-   "issues": 82
+   "issues": 83
   },
   {
    "id": "google-deepmind/lab",
@@ -1372,7 +1372,7 @@
    "nombre": "lab",
    "descripcion": "A customisable 3D platform for agent-based AI research",
    "estrellas": 7392,
-   "forks": 1406,
+   "forks": 1405,
    "lenguaje": "C",
    "temas": [
     "artificial-intelligence",
@@ -1390,22 +1390,22 @@
    "org": "google-deepmind",
    "nombre": "gemma",
    "descripcion": "Gemma open-weight LLM library, from Google DeepMind",
-   "estrellas": 5943,
-   "forks": 1078,
+   "estrellas": 5949,
+   "forks": 1081,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2024-02-20",
-   "push": "2026-12-17T13:34:15",
+   "push": "2026-12-18T09:45:36",
    "url": "https://github.com/google-deepmind/gemma",
-   "issues": 364
+   "issues": 371
   },
   {
    "id": "google-deepmind/open_spiel",
    "org": "google-deepmind",
    "nombre": "open_spiel",
    "descripcion": "OpenSpiel is a collection of environments and algorithms for research in general reinforcement learning and search/planning in games.",
-   "estrellas": 5673,
-   "forks": 1236,
+   "estrellas": 5676,
+   "forks": 1238,
    "lenguaje": "Python",
    "temas": [
     "cpp",
@@ -1417,7 +1417,7 @@
    "creado": "2019-07-22",
    "push": "2026-12-17T13:34:15",
    "url": "https://github.com/google-deepmind/open_spiel",
-   "issues": 122
+   "issues": 124
   },
   {
    "id": "google-deepmind/graph_nets",
@@ -1446,7 +1446,7 @@
    "org": "google-deepmind",
    "nombre": "alphageometry",
    "descripcion": "",
-   "estrellas": 4918,
+   "estrellas": 4917,
    "forks": 576,
    "lenguaje": "Python",
    "temas": [],
@@ -1482,8 +1482,8 @@
    "org": "google-deepmind",
    "nombre": "mujoco_menagerie",
    "descripcion": "A collection of high-quality models for the MuJoCo physics engine, curated by Google DeepMind.",
-   "estrellas": 4631,
-   "forks": 667,
+   "estrellas": 4637,
+   "forks": 669,
    "lenguaje": "Python",
    "temas": [
     "mujoco",
@@ -1492,14 +1492,14 @@
    "creado": "2022-09-05",
    "push": "2026-12-14T01:06:11",
    "url": "https://github.com/google-deepmind/mujoco_menagerie",
-   "issues": 87
+   "issues": 88
   },
   {
    "id": "google-deepmind/acme",
    "org": "google-deepmind",
    "nombre": "acme",
    "descripcion": "A library of reinforcement learning components and agents",
-   "estrellas": 4110,
+   "estrellas": 4111,
    "forks": 558,
    "lenguaje": "Python",
    "temas": [
@@ -1536,14 +1536,14 @@
    "org": "google-deepmind",
    "nombre": "science-skills",
    "descripcion": "GDM Science Skills to speed up agentic scientific workflows with better grounding and higher token efficiency. Integrate insights from AlphaGenome, AFDB, UniProt and 30+ other databases and tools.",
-   "estrellas": 3849,
-   "forks": 439,
+   "estrellas": 3854,
+   "forks": 438,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2026-05-13",
    "push": "2026-11-10T18:46:47",
    "url": "https://github.com/google-deepmind/science-skills",
-   "issues": 4
+   "issues": 6
   },
   {
    "id": "google-deepmind/dm-haiku",
@@ -1598,7 +1598,7 @@
    "org": "google-deepmind",
    "nombre": "mctx",
    "descripcion": "Monte Carlo tree search in JAX",
-   "estrellas": 2691,
+   "estrellas": 2692,
    "forks": 227,
    "lenguaje": "Python",
    "temas": [
@@ -1630,8 +1630,8 @@
    "org": "google-deepmind",
    "nombre": "mujoco_playground",
    "descripcion": "An open-source library for sim and real robot demos curated by the MuJoCo team.",
-   "estrellas": 2411,
-   "forks": 403,
+   "estrellas": 2415,
+   "forks": 404,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2024-12-03",
@@ -1644,8 +1644,8 @@
    "org": "google-deepmind",
    "nombre": "optax",
    "descripcion": "Optax is a gradient processing and optimization library for JAX.",
-   "estrellas": 2388,
-   "forks": 412,
+   "estrellas": 2389,
+   "forks": 411,
    "lenguaje": "Python",
    "temas": [
     "machine-learning",
@@ -1654,7 +1654,7 @@
    "creado": "2020-06-12",
    "push": "2026-12-11T21:39:36",
    "url": "https://github.com/google-deepmind/optax",
-   "issues": 185
+   "issues": 186
   },
   {
    "id": "google-deepmind/tapnet",
@@ -1662,7 +1662,7 @@
    "nombre": "tapnet",
    "descripcion": "Tracking Any Point (TAP)",
    "estrellas": 2293,
-   "forks": 221,
+   "forks": 222,
    "lenguaje": "Jupyter Notebook",
    "temas": [
     "benchmark",
@@ -1674,7 +1674,7 @@
    "creado": "2022-11-03",
    "push": "2026-11-02T17:40:33",
    "url": "https://github.com/google-deepmind/tapnet",
-   "issues": 41
+   "issues": 42
   },
   {
    "id": "google-deepmind/alphagenome",
@@ -1709,8 +1709,8 @@
    "org": "google-deepmind",
    "nombre": "concordia",
    "descripcion": "A library for generative social simulation",
-   "estrellas": 1984,
-   "forks": 421,
+   "estrellas": 1988,
+   "forks": 425,
    "lenguaje": "Python",
    "temas": [
     "agent-based-simulation",
@@ -1721,7 +1721,7 @@
    "creado": "2023-11-21",
    "push": "2026-12-14T22:16:56",
    "url": "https://github.com/google-deepmind/concordia",
-   "issues": 62
+   "issues": 66
   },
   {
    "id": "google-deepmind/mathematics_dataset",
@@ -1768,7 +1768,7 @@
     "predictive-control"
    ],
    "creado": "2022-12-01",
-   "push": "2026-12-11T13:42:44",
+   "push": "2026-12-17T18:06:06",
    "url": "https://github.com/google-deepmind/mujoco_mpc",
    "issues": 70
   },
@@ -1777,25 +1777,25 @@
    "org": "google-deepmind",
    "nombre": "mujoco_warp",
    "descripcion": "GPU-optimized version of the MuJoCo physics simulator, designed for NVIDIA hardware.",
-   "estrellas": 1714,
-   "forks": 317,
+   "estrellas": 1718,
+   "forks": 321,
    "lenguaje": "Python",
    "temas": [
     "mujoco-warp",
     "nvidia-warp"
    ],
    "creado": "2025-03-17",
-   "push": "2026-12-17T16:59:37",
+   "push": "2026-12-18T16:22:53",
    "url": "https://github.com/google-deepmind/mujoco_warp",
-   "issues": 92
+   "issues": 91
   },
   {
    "id": "google-deepmind/formal-papers",
    "org": "google-deepmind",
    "nombre": "formal-papers",
    "descripcion": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-   "estrellas": 1659,
-   "forks": 200,
+   "estrellas": 1666,
+   "forks": 201,
    "lenguaje": "Lean",
    "temas": [
     "autoformalization",
@@ -1828,17 +1828,17 @@
    "org": "google-deepmind",
    "nombre": "formal-conjectures",
    "descripcion": "A collection of formalized statements of conjectures in Lean.",
-   "estrellas": 1549,
-   "forks": 927,
+   "estrellas": 1553,
+   "forks": 932,
    "lenguaje": "Lean",
    "temas": [
     "formal-mathematics",
     "lean4"
    ],
    "creado": "2025-05-12",
-   "push": "2026-12-17T17:12:14",
+   "push": "2026-12-18T16:21:45",
    "url": "https://github.com/google-deepmind/formal-conjectures",
-   "issues": 2646
+   "issues": 2666
   },
   {
    "id": "google-deepmind/educational",
@@ -1873,7 +1873,7 @@
    "org": "google-deepmind",
    "nombre": "synthid-text",
    "descripcion": "",
-   "estrellas": 1279,
+   "estrellas": 1280,
    "forks": 118,
    "lenguaje": "Python",
    "temas": [],
@@ -1888,7 +1888,7 @@
    "nombre": "android_env",
    "descripcion": "ML research on Android devices.",
    "estrellas": 1269,
-   "forks": 124,
+   "forks": 125,
    "lenguaje": "Python",
    "temas": [
     "android",
@@ -1904,7 +1904,7 @@
    "org": "google-deepmind",
    "nombre": "materials_discovery",
    "descripcion": "",
-   "estrellas": 1257,
+   "estrellas": 1258,
    "forks": 196,
    "lenguaje": "Jupyter Notebook",
    "temas": [],
@@ -1918,8 +1918,8 @@
    "org": "NVIDIA",
    "nombre": "SkillSpector",
    "descripcion": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills befo",
-   "estrellas": 29944,
-   "forks": 2734,
+   "estrellas": 29999,
+   "forks": 2748,
    "lenguaje": "Python",
    "temas": [
     "agent-security",
@@ -1932,17 +1932,17 @@
     "security-scanner"
    ],
    "creado": "2026-03-21",
-   "push": "2026-12-17T10:18:01",
+   "push": "2026-12-17T19:51:12",
    "url": "https://github.com/NVIDIA/SkillSpector",
-   "issues": 312
+   "issues": 327
   },
   {
    "id": "NVIDIA/NemoClaw",
    "org": "NVIDIA",
    "nombre": "NemoClaw",
    "descripcion": "Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference",
-   "estrellas": 23230,
-   "forks": 3262,
+   "estrellas": 23232,
+   "forks": 3265,
    "lenguaje": "Rust",
    "temas": [
     "ai-agents",
@@ -1955,31 +1955,31 @@
     "typescript"
    ],
    "creado": "2026-03-15",
-   "push": "2026-12-17T17:06:53",
+   "push": "2026-12-18T16:17:00",
    "url": "https://github.com/NVIDIA/NemoClaw",
-   "issues": 308
+   "issues": 299
   },
   {
    "id": "NVIDIA/auto-ontology",
    "org": "NVIDIA",
    "nombre": "auto-ontology",
    "descripcion": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM ",
-   "estrellas": 20425,
-   "forks": 1913,
+   "estrellas": 20512,
+   "forks": 1922,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2026-04-27",
-   "push": "2026-12-17T17:16:12",
+   "push": "2026-12-18T16:41:40",
    "url": "https://github.com/NVIDIA/auto-ontology",
-   "issues": 403
+   "issues": 432
   },
   {
    "id": "NVIDIA/Megatron-LM",
    "org": "NVIDIA",
    "nombre": "Megatron-LM",
    "descripcion": "Framework for distributed pre-training and post-training of generative AI models.",
-   "estrellas": 18799,
-   "forks": 4886,
+   "estrellas": 18811,
+   "forks": 4890,
    "lenguaje": "Python",
    "temas": [
     "distributed-training",
@@ -1992,31 +1992,31 @@
     "transformers"
    ],
    "creado": "2019-03-21",
-   "push": "2026-12-17T17:01:49",
+   "push": "2026-12-18T16:45:27",
    "url": "https://github.com/NVIDIA/Megatron-LM",
-   "issues": 2528
+   "issues": 2536
   },
   {
    "id": "NVIDIA/open-gpu-kernel-modules",
    "org": "NVIDIA",
    "nombre": "open-gpu-kernel-modules",
    "descripcion": "NVIDIA Linux open GPU kernel module source",
-   "estrellas": 17741,
-   "forks": 2060,
+   "estrellas": 17744,
+   "forks": 2063,
    "lenguaje": "C",
    "temas": [],
    "creado": "2022-05-02",
    "push": "2026-12-11T19:39:34",
    "url": "https://github.com/NVIDIA/open-gpu-kernel-modules",
-   "issues": 768
+   "issues": 769
   },
   {
    "id": "NVIDIA/TensorRT-LLM",
    "org": "NVIDIA",
    "nombre": "TensorRT-LLM",
    "descripcion": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT ",
-   "estrellas": 15288,
-   "forks": 3041,
+   "estrellas": 15299,
+   "forks": 3043,
    "lenguaje": "Python",
    "temas": [
     "blackwell",
@@ -2027,17 +2027,17 @@
     "rubin"
    ],
    "creado": "2023-08-16",
-   "push": "2026-12-17T16:48:44",
+   "push": "2026-12-18T16:46:26",
    "url": "https://github.com/NVIDIA/TensorRT-LLM",
-   "issues": 2227
+   "issues": 2207
   },
   {
    "id": "NVIDIA/DeepLearningExamples",
    "org": "NVIDIA",
    "nombre": "DeepLearningExamples",
    "descripcion": "State-of-the-Art Deep Learning scripts organized by models - easy to train and deploy with reproducible accuracy and performance on enterprise-grade infrastructure.",
-   "estrellas": 14903,
-   "forks": 3401,
+   "estrellas": 14904,
+   "forks": 3400,
    "lenguaje": "Jupyter Notebook",
    "temas": [
     "computer-vision",
@@ -2060,7 +2060,7 @@
    "nombre": "TensorRT",
    "descripcion": "NVIDIA® TensorRT™ is an SDK for high-performance deep learning inference on NVIDIA GPUs. This repository contains the open source components of TensorRT.",
    "estrellas": 13525,
-   "forks": 2439,
+   "forks": 2441,
    "lenguaje": "C++",
    "temas": [
     "deep-learning",
@@ -2079,21 +2079,21 @@
    "org": "NVIDIA",
    "nombre": "cosmos",
    "descripcion": "NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous vehicles, smart infrastructure, and more.",
-   "estrellas": 12633,
-   "forks": 991,
+   "estrellas": 12643,
+   "forks": 994,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2024-12-30",
-   "push": "2026-12-17T14:38:53",
+   "push": "2026-12-18T04:00:52",
    "url": "https://github.com/NVIDIA/cosmos",
-   "issues": 23
+   "issues": 25
   },
   {
    "id": "NVIDIA/personaplex",
    "org": "NVIDIA",
    "nombre": "personaplex",
    "descripcion": "PersonaPlex code.",
-   "estrellas": 12465,
+   "estrellas": 12466,
    "forks": 1679,
    "lenguaje": "Python",
    "temas": [],
@@ -2121,8 +2121,8 @@
    "org": "NVIDIA",
    "nombre": "cutlass",
    "descripcion": "CUDA Templates and Python DSLs for High-Performance Linear Algebra",
-   "estrellas": 10840,
-   "forks": 2225,
+   "estrellas": 10845,
+   "forks": 2227,
    "lenguaje": "C++",
    "temas": [
     "cpp",
@@ -2134,16 +2134,16 @@
     "python"
    ],
    "creado": "2017-11-30",
-   "push": "2026-12-17T08:35:56",
+   "push": "2026-12-18T01:15:45",
    "url": "https://github.com/NVIDIA/cutlass",
-   "issues": 918
+   "issues": 938
   },
   {
    "id": "NVIDIA/garak",
    "org": "NVIDIA",
    "nombre": "garak",
    "descripcion": "the LLM vulnerability scanner",
-   "estrellas": 10478,
+   "estrellas": 10494,
    "forks": 1631,
    "lenguaje": "Python",
    "temas": [
@@ -2154,17 +2154,17 @@
     "vulnerability-assessment"
    ],
    "creado": "2023-05-10",
-   "push": "2026-12-16T23:17:10",
+   "push": "2026-12-17T23:44:45",
    "url": "https://github.com/NVIDIA/garak",
-   "issues": 689
+   "issues": 697
   },
   {
    "id": "NVIDIA/cuda-samples",
    "org": "NVIDIA",
    "nombre": "cuda-samples",
    "descripcion": "Samples for CUDA Developers which demonstrates features in CUDA Toolkit",
-   "estrellas": 9865,
-   "forks": 2464,
+   "estrellas": 9866,
+   "forks": 2463,
    "lenguaje": "C++",
    "temas": [
     "cuda",
@@ -2175,14 +2175,14 @@
    "creado": "2018-03-27",
    "push": "2026-11-04T20:53:59",
    "url": "https://github.com/NVIDIA/cuda-samples",
-   "issues": 146
+   "issues": 150
   },
   {
    "id": "NVIDIA/cudf",
    "org": "NVIDIA",
    "nombre": "cudf",
    "descripcion": "cuDF - GPU DataFrame Library ",
-   "estrellas": 9832,
+   "estrellas": 9833,
    "forks": 1184,
    "lenguaje": "C++",
    "temas": [
@@ -2196,30 +2196,30 @@
     "dataframe"
    ],
    "creado": "2017-05-07",
-   "push": "2026-12-17T17:15:56",
+   "push": "2026-12-18T16:45:37",
    "url": "https://github.com/NVIDIA/cudf",
-   "issues": 1640
+   "issues": 1700
   },
   {
    "id": "NVIDIA/apex",
    "org": "NVIDIA",
    "nombre": "apex",
    "descripcion": "A PyTorch Extension:  Tools for easy mixed precision and distributed training in Pytorch",
-   "estrellas": 9018,
+   "estrellas": 9019,
    "forks": 1538,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2018-04-23",
    "push": "2026-12-14T22:19:53",
    "url": "https://github.com/NVIDIA/apex",
-   "issues": 785
+   "issues": 786
   },
   {
    "id": "NVIDIA/vid2vid",
    "org": "NVIDIA",
    "nombre": "vid2vid",
    "descripcion": "Pytorch implementation of our method for high-resolution (e.g. 2048x1024) photorealistic video-to-video translation.",
-   "estrellas": 8691,
+   "estrellas": 8690,
    "forks": 1204,
    "lenguaje": "Python",
    "temas": [],
@@ -2233,8 +2233,8 @@
    "org": "NVIDIA",
    "nombre": "Isaac-GR00T",
    "descripcion": "NVIDIA Isaac GR00T N1.7 -  A Foundation Model for Generalist Robots.",
-   "estrellas": 8500,
-   "forks": 1570,
+   "estrellas": 8505,
+   "forks": 1571,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2025-03-11",
@@ -2247,8 +2247,8 @@
    "org": "NVIDIA",
    "nombre": "warp",
    "descripcion": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-   "estrellas": 7461,
-   "forks": 762,
+   "estrellas": 7466,
+   "forks": 766,
    "lenguaje": "Python",
    "temas": [
     "cuda",
@@ -2260,9 +2260,9 @@
     "python"
    ],
    "creado": "2022-03-18",
-   "push": "2026-12-17T07:40:02",
+   "push": "2026-12-18T16:46:15",
    "url": "https://github.com/NVIDIA/warp",
-   "issues": 611
+   "issues": 624
   },
   {
    "id": "NVIDIA/pix2pixHD",
@@ -2311,14 +2311,14 @@
    "org": "NVIDIA",
    "nombre": "Model-Optimizer",
    "descripcion": "A unified library of SOTA model optimization techniques like quantization, distillation, pruning, neural architecture search, speculative decoding, etc. It compresses deep learning models for downstre",
-   "estrellas": 5817,
-   "forks": 879,
+   "estrellas": 5830,
+   "forks": 885,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2024-04-23",
-   "push": "2026-12-17T17:13:14",
+   "push": "2026-12-18T08:08:59",
    "url": "https://github.com/NVIDIA/Model-Optimizer",
-   "issues": 664
+   "issues": 669
   },
   {
    "id": "NVIDIA/DALI",
@@ -2339,9 +2339,9 @@
     "image-augmentation"
    ],
    "creado": "2018-06-01",
-   "push": "2026-12-17T11:51:19",
+   "push": "2026-12-18T11:50:41",
    "url": "https://github.com/NVIDIA/DALI",
-   "issues": 221
+   "issues": 223
   },
   {
    "id": "NVIDIA/cuml",
@@ -2349,7 +2349,7 @@
    "nombre": "cuml",
    "descripcion": "NVIDIA cuML: GPU-Accelerated Machine Learning",
    "estrellas": 5341,
-   "forks": 692,
+   "forks": 693,
    "lenguaje": "Python",
    "temas": [
     "cuda",
@@ -2359,9 +2359,9 @@
     "nvidia"
    ],
    "creado": "2018-10-11",
-   "push": "2026-12-17T14:42:25",
+   "push": "2026-12-18T16:07:04",
    "url": "https://github.com/NVIDIA/cuml",
-   "issues": 786
+   "issues": 787
   },
   {
    "id": "NVIDIA/nccl",
@@ -2369,7 +2369,7 @@
    "nombre": "nccl",
    "descripcion": "Optimized primitives for collective multi-GPU communication",
    "estrellas": 5306,
-   "forks": 1531,
+   "forks": 1532,
    "lenguaje": "C++",
    "temas": [
     "communications",
@@ -2382,7 +2382,7 @@
    "creado": "2015-11-14",
    "push": "2026-12-16T06:36:31",
    "url": "https://github.com/NVIDIA/nccl",
-   "issues": 523
+   "issues": 526
   },
   {
    "id": "NVIDIA/tacotron2",
@@ -2403,8 +2403,8 @@
    "org": "NVIDIA",
    "nombre": "SkillEvaluator",
    "descripcion": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation",
-   "estrellas": 5036,
-   "forks": 479,
+   "estrellas": 5040,
+   "forks": 481,
    "lenguaje": "Python",
    "temas": [
     "agent-evaluation",
@@ -2417,9 +2417,9 @@
     "ci-templates"
    ],
    "creado": "2026-06-24",
-   "push": "2026-12-17T17:11:19",
+   "push": "2026-12-18T06:10:10",
    "url": "https://github.com/NVIDIA/SkillEvaluator",
-   "issues": 43
+   "issues": 41
   },
   {
    "id": "NVIDIA/nvidia-container-toolkit",
@@ -2433,15 +2433,15 @@
    "creado": "2019-11-14",
    "push": "2026-12-17T08:12:44",
    "url": "https://github.com/NVIDIA/nvidia-container-toolkit",
-   "issues": 83
+   "issues": 84
   },
   {
    "id": "NVIDIA/skills",
    "org": "NVIDIA",
    "nombre": "skills",
    "descripcion": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
-   "estrellas": 4483,
-   "forks": 626,
+   "estrellas": 4507,
+   "forks": 632,
    "lenguaje": "Python",
    "temas": [
     "agent-skills",
@@ -2454,16 +2454,16 @@
     "developer-tools"
    ],
    "creado": "2026-02-25",
-   "push": "2026-12-17T16:34:52",
+   "push": "2026-12-18T15:41:08",
    "url": "https://github.com/NVIDIA/skills",
-   "issues": 24
+   "issues": 23
   },
   {
    "id": "NVIDIA/GenerativeAIExamples",
    "org": "NVIDIA",
    "nombre": "GenerativeAIExamples",
    "descripcion": "Generative AI reference workflows optimized for accelerated infrastructure and microservice architecture.",
-   "estrellas": 4255,
+   "estrellas": 4257,
    "forks": 1111,
    "lenguaje": "Jupyter Notebook",
    "temas": [
@@ -2486,8 +2486,8 @@
    "org": "NVIDIA",
    "nombre": "cuda-rust",
    "descripcion": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.",
-   "estrellas": 4211,
-   "forks": 407,
+   "estrellas": 4212,
+   "forks": 409,
    "lenguaje": "Rust",
    "temas": [
     "async",
@@ -2500,56 +2500,33 @@
     "programming-languages"
    ],
    "creado": "2026-04-22",
-   "push": "2026-12-17T16:59:54",
+   "push": "2026-12-18T13:46:25",
    "url": "https://github.com/NVIDIA/cuda-rust",
-   "issues": 245
+   "issues": 241
   },
   {
    "id": "NVIDIA/k8s-device-plugin",
    "org": "NVIDIA",
    "nombre": "k8s-device-plugin",
    "descripcion": "NVIDIA device plugin for Kubernetes",
-   "estrellas": 3944,
+   "estrellas": 3945,
    "forks": 895,
    "lenguaje": "Go",
    "temas": [
     "kubernetes"
    ],
    "creado": "2017-10-10",
-   "push": "2026-12-17T07:44:03",
+   "push": "2026-12-18T07:42:20",
    "url": "https://github.com/NVIDIA/k8s-device-plugin",
-   "issues": 72
-  },
-  {
-   "id": "NVIDIA/TransformerEngine",
-   "org": "NVIDIA",
-   "nombre": "TransformerEngine",
-   "descripcion": "A library for accelerating Transformer models on NVIDIA GPUs, including using 8-bit and 4-bit floating point (FP8 and FP4) precision on Hopper, Ada and Blackwell GPUs, to provide better performance wi",
-   "estrellas": 3638,
-   "forks": 929,
-   "lenguaje": "Python",
-   "temas": [
-    "cuda",
-    "deep-learning",
-    "fp4",
-    "fp8",
-    "gpu",
-    "jax",
-    "machine-learning",
-    "python"
-   ],
-   "creado": "2022-09-20",
-   "push": "2026-12-17T15:53:10",
-   "url": "https://github.com/NVIDIA/TransformerEngine",
-   "issues": 351
+   "issues": 71
   },
   {
    "id": "NVIDIA/physicsnemo",
    "org": "NVIDIA",
    "nombre": "physicsnemo",
    "descripcion": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-   "estrellas": 3610,
-   "forks": 883,
+   "estrellas": 3735,
+   "forks": 888,
    "lenguaje": "Python",
    "temas": [
     "cfd",
@@ -2562,23 +2539,46 @@
     "physics-ai"
    ],
    "creado": "2023-01-26",
-   "push": "2026-12-17T16:50:52",
+   "push": "2026-12-18T15:23:52",
    "url": "https://github.com/NVIDIA/physicsnemo",
    "issues": 150
+  },
+  {
+   "id": "NVIDIA/TransformerEngine",
+   "org": "NVIDIA",
+   "nombre": "TransformerEngine",
+   "descripcion": "A library for accelerating Transformer models on NVIDIA GPUs, including using 8-bit and 4-bit floating point (FP8 and FP4) precision on Hopper, Ada and Blackwell GPUs, to provide better performance wi",
+   "estrellas": 3639,
+   "forks": 933,
+   "lenguaje": "Python",
+   "temas": [
+    "cuda",
+    "deep-learning",
+    "fp4",
+    "fp8",
+    "gpu",
+    "jax",
+    "machine-learning",
+    "python"
+   ],
+   "creado": "2022-09-20",
+   "push": "2026-12-17T22:11:33",
+   "url": "https://github.com/NVIDIA/TransformerEngine",
+   "issues": 358
   },
   {
    "id": "NVIDIA/cuda-python",
    "org": "NVIDIA",
    "nombre": "cuda-python",
    "descripcion": "CUDA Python: Performance meets Productivity",
-   "estrellas": 3440,
+   "estrellas": 3441,
    "forks": 361,
    "lenguaje": "Cython",
    "temas": [],
    "creado": "2021-06-28",
-   "push": "2026-12-17T17:15:47",
+   "push": "2026-12-18T16:38:17",
    "url": "https://github.com/NVIDIA/cuda-python",
-   "issues": 310
+   "issues": 293
   },
   {
    "id": "NVIDIA/flownet2-pytorch",
@@ -2586,7 +2586,7 @@
    "nombre": "flownet2-pytorch",
    "descripcion": "Pytorch implementation of FlowNet 2.0: Evolution of Optical Flow Estimation with Deep Networks",
    "estrellas": 3291,
-   "forks": 751,
+   "forks": 752,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2017-11-20",
@@ -2599,22 +2599,22 @@
    "org": "NVIDIA",
    "nombre": "NeMo-Retriever",
    "descripcion": "NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice. NeMo Retriever Library uses specialized NVIDIA NIM microservices to find, contextualiz",
-   "estrellas": 3021,
-   "forks": 370,
+   "estrellas": 3022,
+   "forks": 369,
    "lenguaje": "Python",
    "temas": [],
    "creado": "2024-08-22",
-   "push": "2026-12-17T15:43:17",
+   "push": "2026-12-17T19:03:10",
    "url": "https://github.com/NVIDIA/NeMo-Retriever",
-   "issues": 271
+   "issues": 270
   },
   {
    "id": "NVIDIA/gpu-operator",
    "org": "NVIDIA",
    "nombre": "gpu-operator",
    "descripcion": "NVIDIA GPU Operator creates, configures, and manages GPUs in Kubernetes",
-   "estrellas": 3015,
-   "forks": 611,
+   "estrellas": 3016,
+   "forks": 612,
    "lenguaje": "Go",
    "temas": [
     "cuda",
@@ -2623,9 +2623,9 @@
     "nvidia"
    ],
    "creado": "2019-02-26",
-   "push": "2026-12-17T17:15:55",
+   "push": "2026-12-18T15:07:39",
    "url": "https://github.com/NVIDIA/gpu-operator",
-   "issues": 137
+   "issues": 130
   },
   {
    "id": "NVIDIA/MinkowskiEngine",
@@ -2655,8 +2655,8 @@
    "org": "NVIDIA",
    "nombre": "cccl",
    "descripcion": "CUDA Core Compute Libraries",
-   "estrellas": 2613,
-   "forks": 594,
+   "estrellas": 2614,
+   "forks": 596,
    "lenguaje": "C++",
    "temas": [
     "accelerated-computing",
@@ -2669,31 +2669,31 @@
     "cuda-programming"
    ],
    "creado": "2020-09-17",
-   "push": "2026-12-17T17:15:00",
+   "push": "2026-12-18T16:13:17",
    "url": "https://github.com/NVIDIA/cccl",
-   "issues": 1831
+   "issues": 1826
   },
   {
    "id": "modelcontextprotocol/servers",
    "org": "modelcontextprotocol",
    "nombre": "servers",
    "descripcion": "Model Context Protocol Reference Servers",
-   "estrellas": 92968,
-   "forks": 12086,
+   "estrellas": 92995,
+   "forks": 12088,
    "lenguaje": "TypeScript",
    "temas": [],
    "creado": "2024-11-19",
-   "push": "2026-12-13T09:08:17",
+   "push": "2026-12-18T07:16:32",
    "url": "https://github.com/modelcontextprotocol/servers",
-   "issues": 12
+   "issues": 15
   },
   {
    "id": "modelcontextprotocol/python-sdk",
    "org": "modelcontextprotocol",
    "nombre": "python-sdk",
    "descripcion": "The official Python SDK for Model Context Protocol servers and clients",
-   "estrellas": 25186,
-   "forks": 4265,
+   "estrellas": 25195,
+   "forks": 4271,
    "lenguaje": "Python",
    "temas": [
     "mcp",
@@ -2702,17 +2702,17 @@
     "python"
    ],
    "creado": "2024-09-24",
-   "push": "2026-12-17T16:25:45",
+   "push": "2026-12-18T15:18:21",
    "url": "https://github.com/modelcontextprotocol/python-sdk",
-   "issues": 195
+   "issues": 200
   },
   {
    "id": "modelcontextprotocol/typescript-sdk",
    "org": "modelcontextprotocol",
    "nombre": "typescript-sdk",
    "descripcion": "The official TypeScript SDK for Model Context Protocol servers and clients",
-   "estrellas": 13933,
-   "forks": 2523,
+   "estrellas": 13940,
+   "forks": 2528,
    "lenguaje": "TypeScript",
    "temas": [
     "mcp",
@@ -2721,17 +2721,17 @@
     "typescript"
    ],
    "creado": "2024-09-24",
-   "push": "2026-12-17T16:05:15",
+   "push": "2026-12-18T08:46:57",
    "url": "https://github.com/modelcontextprotocol/typescript-sdk",
-   "issues": 788
+   "issues": 786
   },
   {
    "id": "modelcontextprotocol/inspector",
    "org": "modelcontextprotocol",
    "nombre": "inspector",
    "descripcion": "Deterministic testing tools for MCP servers",
-   "estrellas": 11518,
-   "forks": 1616,
+   "estrellas": 11522,
+   "forks": 1617,
    "lenguaje": "TypeScript",
    "temas": [
     "cli",
@@ -2742,17 +2742,17 @@
     "web"
    ],
    "creado": "2024-10-03",
-   "push": "2026-12-14T06:26:08",
+   "push": "2026-12-18T07:43:19",
    "url": "https://github.com/modelcontextprotocol/inspector",
-   "issues": 24
+   "issues": 25
   },
   {
    "id": "modelcontextprotocol/modelcontextprotocol",
    "org": "modelcontextprotocol",
    "nombre": "modelcontextprotocol",
    "descripcion": "Specification and documentation for the Model Context Protocol",
-   "estrellas": 9948,
-   "forks": 1970,
+   "estrellas": 9962,
+   "forks": 1971,
    "lenguaje": "TypeScript",
    "temas": [
     "docs",
@@ -2761,51 +2761,51 @@
     "standard"
    ],
    "creado": "2024-09-24",
-   "push": "2026-12-17T05:32:31",
+   "push": "2026-12-18T03:49:38",
    "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
-   "issues": 118
+   "issues": 120
   },
   {
    "id": "modelcontextprotocol/registry",
    "org": "modelcontextprotocol",
    "nombre": "registry",
    "descripcion": "A community driven registry service for Model Context Protocol (MCP) servers.",
-   "estrellas": 7578,
-   "forks": 1084,
+   "estrellas": 7584,
+   "forks": 1086,
    "lenguaje": "Go",
    "temas": [
     "mcp",
     "mcp-servers"
    ],
    "creado": "2025-02-05",
-   "push": "2026-12-16T23:33:08",
+   "push": "2026-12-18T13:29:39",
    "url": "https://github.com/modelcontextprotocol/registry",
-   "issues": 160
+   "issues": 165
   },
   {
    "id": "modelcontextprotocol/go-sdk",
    "org": "modelcontextprotocol",
    "nombre": "go-sdk",
    "descripcion": "The official Go SDK for Model Context Protocol servers and clients. Maintained in collaboration with Google.",
-   "estrellas": 5485,
-   "forks": 639,
+   "estrellas": 5487,
+   "forks": 641,
    "lenguaje": "Go",
    "temas": [
     "go",
     "mcp"
    ],
    "creado": "2025-04-23",
-   "push": "2026-12-17T17:04:36",
+   "push": "2026-12-18T13:32:21",
    "url": "https://github.com/modelcontextprotocol/go-sdk",
-   "issues": 83
+   "issues": 79
   },
   {
    "id": "modelcontextprotocol/csharp-sdk",
    "org": "modelcontextprotocol",
    "nombre": "csharp-sdk",
    "descripcion": "The official C# SDK for Model Context Protocol servers and clients. Maintained in collaboration with Microsoft.",
-   "estrellas": 4697,
-   "forks": 871,
+   "estrellas": 4700,
+   "forks": 872,
    "lenguaje": "C#",
    "temas": [
     "csharp",
@@ -2816,17 +2816,17 @@
     "modelcontextprotocol"
    ],
    "creado": "2025-03-10",
-   "push": "2026-12-16T23:02:20",
+   "push": "2026-12-18T01:26:32",
    "url": "https://github.com/modelcontextprotocol/csharp-sdk",
-   "issues": 247
+   "issues": 251
   },
   {
    "id": "modelcontextprotocol/rust-sdk",
    "org": "modelcontextprotocol",
    "nombre": "rust-sdk",
    "descripcion": "The official Rust SDK for the Model Context Protocol",
-   "estrellas": 4243,
-   "forks": 780,
+   "estrellas": 4248,
+   "forks": 785,
    "lenguaje": "Rust",
    "temas": [
     "mcp",
@@ -2835,17 +2835,17 @@
     "rust"
    ],
    "creado": "2025-02-18",
-   "push": "2026-12-17T15:49:58",
+   "push": "2026-12-18T15:40:10",
    "url": "https://github.com/modelcontextprotocol/rust-sdk",
-   "issues": 99
+   "issues": 105
   },
   {
    "id": "modelcontextprotocol/java-sdk",
    "org": "modelcontextprotocol",
    "nombre": "java-sdk",
    "descripcion": "The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI",
-   "estrellas": 3778,
-   "forks": 1072,
+   "estrellas": 3780,
+   "forks": 1073,
    "lenguaje": "Java",
    "temas": [
     "java",
@@ -2863,7 +2863,7 @@
    "org": "modelcontextprotocol",
    "nombre": "ext-apps",
    "descripcion": "Official repo for spec & SDK of MCP Apps protocol - standard for UIs embedded AI chatbots, served by MCP servers",
-   "estrellas": 3262,
+   "estrellas": 3266,
    "forks": 464,
    "lenguaje": "TypeScript",
    "temas": [
@@ -2898,7 +2898,7 @@
    "org": "modelcontextprotocol",
    "nombre": "php-sdk",
    "descripcion": "The official PHP SDK for Model Context Protocol servers and clients. Maintained in collaboration with The PHP Foundation.",
-   "estrellas": 1699,
+   "estrellas": 1700,
    "forks": 220,
    "lenguaje": "PHP",
    "temas": [
@@ -2910,15 +2910,15 @@
    "creado": "2025-07-15",
    "push": "2026-12-09T08:59:53",
    "url": "https://github.com/modelcontextprotocol/php-sdk",
-   "issues": 97
+   "issues": 99
   },
   {
    "id": "modelcontextprotocol/swift-sdk",
    "org": "modelcontextprotocol",
    "nombre": "swift-sdk",
    "descripcion": "The official Swift SDK for Model Context Protocol servers and clients. Maintained in collaboration with Apple",
-   "estrellas": 1609,
-   "forks": 288,
+   "estrellas": 1640,
+   "forks": 290,
    "lenguaje": "Swift",
    "temas": [
     "ios",
@@ -2928,16 +2928,16 @@
     "swift"
    ],
    "creado": "2025-02-05",
-   "push": "2026-12-17T15:20:12",
+   "push": "2026-12-18T16:17:28",
    "url": "https://github.com/modelcontextprotocol/swift-sdk",
-   "issues": 20
+   "issues": 31
   },
   {
    "id": "modelcontextprotocol/kotlin-sdk",
    "org": "modelcontextprotocol",
    "nombre": "kotlin-sdk",
    "descripcion": "The official Kotlin SDK for Model Context Protocol servers and clients. Maintained in collaboration with JetBrains",
-   "estrellas": 1506,
+   "estrellas": 1507,
    "forks": 279,
    "lenguaje": "Kotlin",
    "temas": [
@@ -2947,7 +2947,7 @@
    "creado": "2024-12-16",
    "push": "2026-12-14T19:12:02",
    "url": "https://github.com/modelcontextprotocol/kotlin-sdk",
-   "issues": 139
+   "issues": 142
   },
   {
    "id": "modelcontextprotocol/quickstart-resources",
@@ -2955,7 +2955,7 @@
    "nombre": "quickstart-resources",
    "descripcion": "A repository of servers and clients from the Model Context Protocol tutorials",
    "estrellas": 1254,
-   "forks": 720,
+   "forks": 719,
    "lenguaje": "TypeScript",
    "temas": [],
    "creado": "2024-12-11",
@@ -2968,8 +2968,8 @@
    "org": "modelcontextprotocol",
    "nombre": "ruby-sdk",
    "descripcion": "The official Ruby SDK for the Model Context Protocol servers and clients.",
-   "estrellas": 980,
-   "forks": 153,
+   "estrellas": 982,
+   "forks": 154,
    "lenguaje": "Ruby",
    "temas": [
     "mcp",
@@ -2978,21 +2978,21 @@
     "ruby"
    ],
    "creado": "2025-02-27",
-   "push": "2026-12-17T15:53:08",
+   "push": "2026-12-18T16:16:33",
    "url": "https://github.com/modelcontextprotocol/ruby-sdk",
-   "issues": 7
+   "issues": 9
   },
   {
    "id": "modelcontextprotocol/ext-skills",
    "org": "modelcontextprotocol",
    "nombre": "ext-skills",
    "descripcion": "MCP Extension for Skills discovery and distribution through MCP primitives. Maintained by the Skills Over MCP Working Group.",
-   "estrellas": 890,
-   "forks": 88,
+   "estrellas": 891,
+   "forks": 89,
    "lenguaje": "TypeScript",
    "temas": [],
    "creado": "2026-02-01",
-   "push": "2026-12-10T01:00:47",
+   "push": "2026-12-18T03:53:05",
    "url": "https://github.com/modelcontextprotocol/ext-skills",
    "issues": 21
   },
@@ -3001,7 +3001,7 @@
    "org": "modelcontextprotocol",
    "nombre": "ext-auth",
    "descripcion": "Extensions to authorization",
-   "estrellas": 190,
+   "estrellas": 191,
    "forks": 64,
    "lenguaje": "MDX",
    "temas": [],
@@ -3015,28 +3015,28 @@
    "org": "modelcontextprotocol",
    "nombre": "conformance",
    "descripcion": "Conformance Tests for MCP",
-   "estrellas": 157,
+   "estrellas": 159,
    "forks": 137,
    "lenguaje": "TypeScript",
    "temas": [],
    "creado": "2025-07-10",
    "push": "2026-12-17T14:41:23",
    "url": "https://github.com/modelcontextprotocol/conformance",
-   "issues": 211
+   "issues": 215
   },
   {
    "id": "modelcontextprotocol/ext-events",
    "org": "modelcontextprotocol",
    "nombre": "ext-events",
    "descripcion": "Incubation space for the MCP Triggers & Events Working Group",
-   "estrellas": 132,
+   "estrellas": 135,
    "forks": 23,
    "lenguaje": "TypeScript",
    "temas": [],
    "creado": "2026-04-09",
    "push": "2026-12-11T11:02:30",
    "url": "https://github.com/modelcontextprotocol/ext-events",
-   "issues": 25
+   "issues": 27
   },
   {
    "id": "modelcontextprotocol/.github",
@@ -3071,7 +3071,7 @@
    "org": "modelcontextprotocol",
    "nombre": "ext-tasks",
    "descripcion": "This repository provides a reference for the tasks extensions to the MCP protocol, allowing for long-running operations, such as Agent communication, in MCP.",
-   "estrellas": 77,
+   "estrellas": 78,
    "forks": 19,
    "lenguaje": "TypeScript",
    "temas": [],
@@ -3107,9 +3107,9 @@
     "infrastructure"
    ],
    "creado": "2025-09-20",
-   "push": "2026-12-17T13:50:22",
+   "push": "2026-12-18T14:01:48",
    "url": "https://github.com/modelcontextprotocol/access",
-   "issues": 1
+   "issues": 2
   },
   {
    "id": "modelcontextprotocol/experimental-ext-file-uploads",
@@ -3121,16 +3121,16 @@
    "lenguaje": null,
    "temas": [],
    "creado": "2026-10-14",
-   "push": "2026-12-14T07:48:53",
+   "push": "2026-12-18T15:22:18",
    "url": "https://github.com/modelcontextprotocol/experimental-ext-file-uploads",
-   "issues": 14
+   "issues": 15
   },
   {
    "id": "modelcontextprotocol/experimental-ext-interceptors",
    "org": "modelcontextprotocol",
    "nombre": "experimental-ext-interceptors",
    "descripcion": "Status: Experimental. This repository provides a multi-language reference implementation of the proposed interceptor extension for the Model Context Protocol (MCP), as described in SEP-2624.",
-   "estrellas": 29,
+   "estrellas": 30,
    "forks": 18,
    "lenguaje": "C#",
    "temas": [
@@ -3147,7 +3147,7 @@
    "org": "modelcontextprotocol",
    "nombre": "ext-server-card",
    "descripcion": "",
-   "estrellas": 28,
+   "estrellas": 30,
    "forks": 9,
    "lenguaje": "TypeScript",
    "temas": [
@@ -3179,20 +3179,20 @@
    "nombre": "transports-wg",
    "descripcion": "Transports Working Group",
    "estrellas": 27,
-   "forks": 14,
+   "forks": 15,
    "lenguaje": "TypeScript",
    "temas": [],
    "creado": "2026-01-08",
    "push": "2026-12-14T12:33:33",
    "url": "https://github.com/modelcontextprotocol/transports-wg",
-   "issues": 23
+   "issues": 25
   },
   {
    "id": "modelcontextprotocol/progressive-disclosure-wg",
    "org": "modelcontextprotocol",
    "nombre": "progressive-disclosure-wg",
    "descripcion": "About experimental exploration of organization for MCP primitives. Maintained by the Primitive Grouping Interest Group.",
-   "estrellas": 18,
+   "estrellas": 19,
    "forks": 7,
    "lenguaje": "JavaScript",
    "temas": [],
@@ -3213,14 +3213,14 @@
    "creado": "2026-02-24",
    "push": "2026-11-20T19:48:27",
    "url": "https://github.com/modelcontextprotocol/agents-ig",
-   "issues": 11
+   "issues": 12
   },
   {
    "id": "modelcontextprotocol/experimental-ext-variants",
    "org": "modelcontextprotocol",
    "nombre": "experimental-ext-variants",
    "descripcion": "Status: Experimental. This repository provides a multi-language reference implementation of the variants proposal for the Model Context Protocol (MCP), as described in SEP-2053.",
-   "estrellas": 14,
+   "estrellas": 15,
    "forks": 3,
    "lenguaje": "Go",
    "temas": [
@@ -3301,9 +3301,9 @@
    "lenguaje": "MDX",
    "temas": [],
    "creado": "2026-03-17",
-   "push": "2026-08-20T17:15:32",
+   "push": "2026-12-18T16:46:59",
    "url": "https://github.com/modelcontextprotocol/experimental-ext-tool-annotations",
-   "issues": 6
+   "issues": 9
   },
   {
    "id": "modelcontextprotocol/core-primitives-wg",
@@ -3324,8 +3324,8 @@
    "org": "a2aproject",
    "nombre": "A2A",
    "descripcion": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
-   "estrellas": 26987,
-   "forks": 2759,
+   "estrellas": 26999,
+   "forks": 2762,
    "lenguaje": "Shell",
    "temas": [
     "a2a",
@@ -3339,14 +3339,14 @@
    "creado": "2025-03-25",
    "push": "2026-12-16T11:10:35",
    "url": "https://github.com/a2aproject/A2A",
-   "issues": 409
+   "issues": 411
   },
   {
    "id": "a2aproject/a2a-python",
    "org": "a2aproject",
    "nombre": "a2a-python",
    "descripcion": "Official Python SDK for the Agent2Agent (A2A) Protocol",
-   "estrellas": 2290,
+   "estrellas": 2292,
    "forks": 599,
    "lenguaje": "Python",
    "temas": [
@@ -3360,9 +3360,9 @@
     "generative-ai"
    ],
    "creado": "2025-05-09",
-   "push": "2026-12-17T13:18:16",
+   "push": "2026-12-18T09:58:27",
    "url": "https://github.com/a2aproject/a2a-python",
-   "issues": 204
+   "issues": 206
   },
   {
    "id": "a2aproject/a2a-samples",
@@ -3370,7 +3370,7 @@
    "nombre": "a2a-samples",
    "descripcion": "Samples using the Agent2Agent (A2A) Protocol",
    "estrellas": 1861,
-   "forks": 800,
+   "forks": 799,
    "lenguaje": "Jupyter Notebook",
    "temas": [
     "a2a",
@@ -3392,20 +3392,20 @@
    "nombre": "a2a-js",
    "descripcion": "Official JavaScript SDK for the Agent2Agent (A2A) Protocol",
    "estrellas": 665,
-   "forks": 203,
+   "forks": 204,
    "lenguaje": "TypeScript",
    "temas": [],
    "creado": "2025-05-27",
    "push": "2026-12-17T12:49:27",
    "url": "https://github.com/a2aproject/a2a-js",
-   "issues": 113
+   "issues": 114
   },
   {
    "id": "a2aproject/a2a-go",
    "org": "a2aproject",
    "nombre": "a2a-go",
    "descripcion": "Golang SDK for A2A Protocol",
-   "estrellas": 528,
+   "estrellas": 529,
    "forks": 137,
    "lenguaje": "Go",
    "temas": [
@@ -3419,9 +3419,32 @@
     "ai"
    ],
    "creado": "2025-05-30",
-   "push": "2026-12-17T16:54:16",
+   "push": "2026-12-18T14:36:26",
    "url": "https://github.com/a2aproject/a2a-go",
-   "issues": 49
+   "issues": 52
+  },
+  {
+   "id": "a2aproject/a2a-java",
+   "org": "a2aproject",
+   "nombre": "a2a-java",
+   "descripcion": "Official Java SDK for the Agent2Agent (A2A) Protocol",
+   "estrellas": 526,
+   "forks": 213,
+   "lenguaje": "Java",
+   "temas": [
+    "a2a",
+    "a2a-client",
+    "a2a-server",
+    "agent2agent",
+    "ai",
+    "ai-agents",
+    "hacktoberfest",
+    "java"
+   ],
+   "creado": "2025-05-02",
+   "push": "2026-12-18T14:34:07",
+   "url": "https://github.com/a2aproject/a2a-java",
+   "issues": 90
   },
   {
    "id": "a2aproject/a2a-inspector",
@@ -3436,29 +3459,6 @@
    "push": "2026-12-14T13:06:52",
    "url": "https://github.com/a2aproject/a2a-inspector",
    "issues": 5
-  },
-  {
-   "id": "a2aproject/a2a-java",
-   "org": "a2aproject",
-   "nombre": "a2a-java",
-   "descripcion": "Official Java SDK for the Agent2Agent (A2A) Protocol",
-   "estrellas": 523,
-   "forks": 213,
-   "lenguaje": "Java",
-   "temas": [
-    "a2a",
-    "a2a-client",
-    "a2a-server",
-    "agent2agent",
-    "ai",
-    "ai-agents",
-    "hacktoberfest",
-    "java"
-   ],
-   "creado": "2025-05-02",
-   "push": "2026-12-17T16:52:36",
-   "url": "https://github.com/a2aproject/a2a-java",
-   "issues": 92
   },
   {
    "id": "a2aproject/a2a-dotnet",
@@ -3479,8 +3479,8 @@
    "org": "a2aproject",
    "nombre": "a2a-cli",
    "descripcion": "The official command-line interface for interacting with A2A (Agent2Agent) compatible agents.",
-   "estrellas": 209,
-   "forks": 36,
+   "estrellas": 211,
+   "forks": 37,
    "lenguaje": "Go",
    "temas": [],
    "creado": "2026-07-28",
@@ -3494,13 +3494,13 @@
    "nombre": "a2a-rs",
    "descripcion": "A2A Rust SDK",
    "estrellas": 130,
-   "forks": 43,
+   "forks": 44,
    "lenguaje": "Rust",
    "temas": [],
    "creado": "2026-04-03",
-   "push": "2026-12-17T14:14:39",
+   "push": "2026-12-18T16:01:48",
    "url": "https://github.com/a2aproject/a2a-rs",
-   "issues": 78
+   "issues": 75
   },
   {
    "id": "a2aproject/a2a-tck",
@@ -3522,13 +3522,13 @@
    "nombre": "agentbridge",
    "descripcion": "General-purpose agent interconnect over A2A",
    "estrellas": 36,
-   "forks": 2,
+   "forks": 3,
    "lenguaje": "Rust",
    "temas": [],
    "creado": "2026-11-19",
-   "push": "2026-12-17T16:54:43",
+   "push": "2026-12-18T15:58:50",
    "url": "https://github.com/a2aproject/agentbridge",
-   "issues": 59
+   "issues": 58
   },
   {
    "id": "a2aproject/polis",
@@ -3540,9 +3540,9 @@
    "lenguaje": "Rust",
    "temas": [],
    "creado": "2026-11-26",
-   "push": "2026-12-17T15:42:27",
+   "push": "2026-12-18T15:15:05",
    "url": "https://github.com/a2aproject/polis",
-   "issues": 8
+   "issues": 9
   },
   {
    "id": "a2aproject/a2a-serve",
@@ -3550,7 +3550,7 @@
    "nombre": "a2a-serve",
    "descripcion": "",
    "estrellas": 16,
-   "forks": 12,
+   "forks": 13,
    "lenguaje": "Go",
    "temas": [],
    "creado": "2026-10-26",
@@ -3579,12 +3579,12 @@
    "descripcion": "SLIMRPC custom protocol binding for A2A.",
    "estrellas": 12,
    "forks": 2,
-   "lenguaje": null,
+   "lenguaje": "Python",
    "temas": [],
    "creado": "2026-05-14",
-   "push": "2026-12-09T21:01:10",
+   "push": "2026-12-18T16:42:52",
    "url": "https://github.com/a2aproject/experimental-cpb-slimrpc",
-   "issues": 17
+   "issues": 6
   },
   {
    "id": "a2aproject/experimental-ext-oid4vp-auth",
@@ -3638,9 +3638,9 @@
    "lenguaje": null,
    "temas": [],
    "creado": "2026-11-06",
-   "push": "2026-11-06T20:18:13",
+   "push": "2026-12-17T18:15:59",
    "url": "https://github.com/a2aproject/experimental-cpb-websocket",
-   "issues": 1
+   "issues": 0
   },
   {
    "id": "a2aproject/a2a-gateway",
@@ -3743,28 +3743,44 @@
  ],
  "releases": [
   {
-   "repo": "openai/codex-security",
-   "org": "openai",
-   "tag": "npm-v0.14.1",
-   "nombre": "Codex Security 0.14.1",
-   "fecha": "2026-12-16T23:04:16",
-   "url": "https://github.com/openai/codex-security/releases/tag/npm-v0.14.1"
+   "repo": "a2aproject/agentbridge",
+   "org": "a2aproject",
+   "tag": "agntcy-agentbridge-cli-v0.9.1",
+   "nombre": "agntcy-agentbridge-cli-v0.9.1",
+   "fecha": "2026-12-18T11:47:29",
+   "url": "https://github.com/a2aproject/agentbridge/releases/tag/agntcy-agentbridge-cli-v0.9.1"
   },
   {
-   "repo": "openai/openai-python",
-   "org": "openai",
-   "tag": "v3.72.0",
-   "nombre": "v3.72.0",
-   "fecha": "2026-12-16T22:29:46",
-   "url": "https://github.com/openai/openai-python/releases/tag/v3.72.0"
+   "repo": "a2aproject/a2a-rs",
+   "org": "a2aproject",
+   "tag": "a2acli-transport-slimrpc-v0.1.10",
+   "nombre": "a2acli-transport-slimrpc-v0.1.10",
+   "fecha": "2026-12-17T23:48:31",
+   "url": "https://github.com/a2aproject/a2a-rs/releases/tag/a2acli-transport-slimrpc-v0.1.10"
   },
   {
-   "repo": "openai/openai-node",
-   "org": "openai",
-   "tag": "v7.77.0",
-   "nombre": "v7.77.0",
-   "fecha": "2026-12-16T22:29:24",
-   "url": "https://github.com/openai/openai-node/releases/tag/v7.77.0"
+   "repo": "a2aproject/a2a-rs",
+   "org": "a2aproject",
+   "tag": "a2a-cli-v0.5.1",
+   "nombre": "a2a-cli-v0.5.1",
+   "fecha": "2026-12-17T23:48:26",
+   "url": "https://github.com/a2aproject/a2a-rs/releases/tag/a2a-cli-v0.5.1"
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "org": "anthropics",
+   "tag": "v2.1.352",
+   "nombre": "v2.1.352",
+   "fecha": "2026-12-17T18:35:15",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "org": "anthropics",
+   "tag": "v2.1.351",
+   "nombre": "v2.1.351",
+   "fecha": "2026-12-16T23:15:14",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351"
   },
   {
    "repo": "google-deepmind/mujoco_warp",
@@ -3783,12 +3799,12 @@
    "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.2.0"
   },
   {
-   "repo": "openai/codex-security",
-   "org": "openai",
-   "tag": "npm-v0.14.0",
-   "nombre": "Codex Security 0.14.0",
-   "fecha": "2026-12-16T19:06:50",
-   "url": "https://github.com/openai/codex-security/releases/tag/npm-v0.14.0"
+   "repo": "modelcontextprotocol/swift-sdk",
+   "org": "modelcontextprotocol",
+   "tag": "1.0.0",
+   "nombre": "1.0.0",
+   "fecha": "2026-12-16T18:04:22",
+   "url": "https://github.com/modelcontextprotocol/swift-sdk/releases/tag/1.0.0"
   },
   {
    "repo": "a2aproject/agentbridge",
@@ -3799,36 +3815,44 @@
    "url": "https://github.com/a2aproject/agentbridge/releases/tag/agntcy-agentbridge-cli-v0.9.0"
   },
   {
-   "repo": "openai/openai-python",
-   "org": "openai",
-   "tag": "v3.71.0",
-   "nombre": "v3.71.0",
-   "fecha": "2026-12-16T06:52:09",
-   "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0"
+   "repo": "modelcontextprotocol/ruby-sdk",
+   "org": "modelcontextprotocol",
+   "tag": "v1.14.0",
+   "nombre": "v1.14.0",
+   "fecha": "2026-12-15T17:16:00",
+   "url": "https://github.com/modelcontextprotocol/ruby-sdk/releases/tag/v1.14.0"
   },
   {
-   "repo": "openai/openai-node",
-   "org": "openai",
-   "tag": "v7.76.0",
-   "nombre": "v7.76.0",
-   "fecha": "2026-12-16T06:50:40",
-   "url": "https://github.com/openai/openai-node/releases/tag/v7.76.0"
+   "repo": "modelcontextprotocol/swift-sdk",
+   "org": "modelcontextprotocol",
+   "tag": "1.0.0-rc.2",
+   "nombre": "1.0.0-rc.2",
+   "fecha": "2026-12-15T12:00:15",
+   "url": "https://github.com/modelcontextprotocol/swift-sdk/releases/tag/1.0.0-rc.2"
   },
   {
-   "repo": "a2aproject/agentbridge",
-   "org": "a2aproject",
-   "tag": "agntcy-agentbridge-cli-v0.8.2",
-   "nombre": "agntcy-agentbridge-cli-v0.8.2",
-   "fecha": "2026-12-11T20:23:38",
-   "url": "https://github.com/a2aproject/agentbridge/releases/tag/agntcy-agentbridge-cli-v0.8.2"
-  },
-  {
-   "repo": "NVIDIA/auto-ontology",
+   "repo": "NVIDIA/TensorRT-LLM",
    "org": "NVIDIA",
-   "tag": "v1.4.0",
-   "nombre": "Auto Ontology 1.4.0",
-   "fecha": "2026-12-09T19:51:22",
-   "url": "https://github.com/NVIDIA/auto-ontology/releases/tag/v1.4.0"
+   "tag": "v1.4.0rc7",
+   "nombre": "v1.4.0rc7",
+   "fecha": "2026-12-15T06:42:19",
+   "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc7"
+  },
+  {
+   "repo": "openai/openai-agents-python",
+   "org": "openai",
+   "tag": "v1.0.0-alpha.7",
+   "nombre": "OpenAI Agents SDK v1.0.0-alpha.7",
+   "fecha": "2026-12-14T18:53:29",
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7"
+  },
+  {
+   "repo": "NVIDIA/warp",
+   "org": "NVIDIA",
+   "tag": "v1.20.1",
+   "nombre": "v1.20.1",
+   "fecha": "2026-12-12T02:06:08",
+   "url": "https://github.com/NVIDIA/warp/releases/tag/v1.20.1"
   },
   {
    "repo": "NVIDIA/cudf",
@@ -3839,28 +3863,28 @@
    "url": "https://github.com/NVIDIA/cudf/releases/tag/v26.12.00"
   },
   {
-   "repo": "modelcontextprotocol/typescript-sdk",
-   "org": "modelcontextprotocol",
-   "tag": "v2.5.0",
-   "nombre": "2.5.0",
-   "fecha": "2026-12-08T15:44:59",
-   "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0"
+   "repo": "NVIDIA/TensorRT-LLM",
+   "org": "NVIDIA",
+   "tag": "v1.4.0rc6",
+   "nombre": "v1.4.0rc6",
+   "fecha": "2026-12-09T15:19:16",
+   "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6"
   },
   {
-   "repo": "modelcontextprotocol/typescript-sdk",
-   "org": "modelcontextprotocol",
-   "tag": "@modelcontextprotocol/server@2.5.0",
-   "nombre": "@modelcontextprotocol/server@2.5.0",
-   "fecha": "2026-12-08T15:38:47",
-   "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server%402.5.0"
+   "repo": "openai/openai-agents-python",
+   "org": "openai",
+   "tag": "v1.0.0-alpha.6",
+   "nombre": "OpenAI Agents SDK v1.0.0-alpha.6",
+   "fecha": "2026-12-09T05:58:13",
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6"
   },
   {
-   "repo": "modelcontextprotocol/go-sdk",
+   "repo": "modelcontextprotocol/ruby-sdk",
    "org": "modelcontextprotocol",
-   "tag": "v1.9.1",
-   "nombre": "v1.9.1",
-   "fecha": "2026-12-07T17:04:34",
-   "url": "https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.9.1"
+   "tag": "v1.13.1",
+   "nombre": "v1.13.1",
+   "fecha": "2026-12-08T04:44:40",
+   "url": "https://github.com/modelcontextprotocol/ruby-sdk/releases/tag/v1.13.1"
   },
   {
    "repo": "google-deepmind/mujoco_warp",
@@ -3879,60 +3903,20 @@
    "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.1.0"
   },
   {
-   "repo": "modelcontextprotocol/go-sdk",
-   "org": "modelcontextprotocol",
-   "tag": "v1.9.0",
-   "nombre": "v1.9.0",
-   "fecha": "2026-11-30T13:31:37",
-   "url": "https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.9.0"
-  },
-  {
-   "repo": "NVIDIA/auto-ontology",
+   "repo": "NVIDIA/warp",
    "org": "NVIDIA",
-   "tag": "v1.3.0",
-   "nombre": "Auto Ontology 1.3.0",
-   "fecha": "2026-11-24T14:56:31",
-   "url": "https://github.com/NVIDIA/auto-ontology/releases/tag/v1.3.0"
+   "tag": "v1.20.0",
+   "nombre": "v1.20.0",
+   "fecha": "2026-11-30T23:46:03",
+   "url": "https://github.com/NVIDIA/warp/releases/tag/v1.20.0"
   },
   {
-   "repo": "NVIDIA/gpu-operator",
-   "org": "NVIDIA",
-   "tag": "v26.7.3",
-   "nombre": "GPU Operator 26.7.3 Release",
-   "fecha": "2026-11-17T20:23:04",
-   "url": "https://github.com/NVIDIA/gpu-operator/releases/tag/v26.7.3"
-  },
-  {
-   "repo": "a2aproject/a2a-go",
-   "org": "a2aproject",
-   "tag": "v2.9.0",
-   "nombre": "v2.9.0",
-   "fecha": "2026-11-17T14:11:04",
-   "url": "https://github.com/a2aproject/a2a-go/releases/tag/v2.9.0"
-  },
-  {
-   "repo": "a2aproject/a2a-java",
-   "org": "a2aproject",
-   "tag": "v1.5.1.Final",
-   "nombre": "v1.5.1.Final",
-   "fecha": "2026-11-09T14:35:32",
-   "url": "https://github.com/a2aproject/a2a-java/releases/tag/v1.5.1.Final"
-  },
-  {
-   "repo": "a2aproject/a2a-go",
-   "org": "a2aproject",
-   "tag": "v2.8.0",
-   "nombre": "v2.8.0",
-   "fecha": "2026-11-06T18:24:10",
-   "url": "https://github.com/a2aproject/a2a-go/releases/tag/v2.8.0"
-  },
-  {
-   "repo": "a2aproject/a2a-java",
-   "org": "a2aproject",
-   "tag": "v1.5.0.Final",
-   "nombre": "v1.5.0.Final",
-   "fecha": "2026-11-03T14:11:33",
-   "url": "https://github.com/a2aproject/a2a-java/releases/tag/v1.5.0.Final"
+   "repo": "openai/openai-dotnet",
+   "org": "openai",
+   "tag": "OpenAI_2.15.0",
+   "nombre": "OpenAI_2.15.0",
+   "fecha": "2026-11-05T07:55:21",
+   "url": "https://github.com/openai/openai-dotnet/releases/tag/OpenAI_2.15.0"
   },
   {
    "repo": "NVIDIA/cudf",
@@ -3943,28 +3927,12 @@
    "url": "https://github.com/NVIDIA/cudf/releases/tag/v26.10.02"
   },
   {
-   "repo": "NVIDIA/gpu-operator",
-   "org": "NVIDIA",
-   "tag": "v26.7.2",
-   "nombre": "GPU Operator 26.7.2 Release",
-   "fecha": "2026-10-14T20:54:42",
-   "url": "https://github.com/NVIDIA/gpu-operator/releases/tag/v26.7.2"
-  },
-  {
-   "repo": "modelcontextprotocol/python-sdk",
-   "org": "modelcontextprotocol",
-   "tag": "v2.3.0",
-   "nombre": "v2.3.0",
-   "fecha": "2026-10-02T22:02:27",
-   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0"
-  },
-  {
-   "repo": "modelcontextprotocol/python-sdk",
-   "org": "modelcontextprotocol",
-   "tag": "v2.2.0",
-   "nombre": "v2.2.0",
-   "fecha": "2026-09-07T15:53:57",
-   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.2.0"
+   "repo": "openai/openai-dotnet",
+   "org": "openai",
+   "tag": "OpenAI_2.14.0",
+   "nombre": "OpenAI_2.14.0",
+   "fecha": "2026-09-15T17:55:00",
+   "url": "https://github.com/openai/openai-dotnet/releases/tag/OpenAI_2.14.0"
   },
   {
    "repo": "google-deepmind/formal-conjectures",
@@ -3975,20 +3943,20 @@
    "url": "https://github.com/google-deepmind/formal-conjectures/releases/tag/bench-v1-lean4.27.0"
   },
   {
-   "repo": "anthropics/life-sciences",
-   "org": "anthropics",
-   "tag": "v1.1.1",
-   "nombre": "v1.1.1",
-   "fecha": "2026-01-09T23:35:45",
-   "url": "https://github.com/anthropics/life-sciences/releases/tag/v1.1.1"
+   "repo": "openai/openai-openapi",
+   "org": "openai",
+   "tag": "2.0.0",
+   "nombre": "2.0.0",
+   "fecha": "2023-06-19T21:44:06",
+   "url": "https://github.com/openai/openai-openapi/releases/tag/2.0.0"
   },
   {
-   "repo": "anthropics/life-sciences",
-   "org": "anthropics",
-   "tag": "v1.0.0",
-   "nombre": "v1.0.0",
-   "fecha": "2025-10-20T17:29:04",
-   "url": "https://github.com/anthropics/life-sciences/releases/tag/v1.0.0"
+   "repo": "openai/openai-openapi",
+   "org": "openai",
+   "tag": "1.3.0",
+   "nombre": "1.3.0",
+   "fecha": "2023-06-13T17:14:47",
+   "url": "https://github.com/openai/openai-openapi/releases/tag/1.3.0"
   }
  ],
  "errores": []
