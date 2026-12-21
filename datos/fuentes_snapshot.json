@@ -1,26 +1,66 @@
 {
- "generado": "2026-12-20T16:08:02+00:00",
+ "generado": "2026-12-21T20:13:40+00:00",
  "estado": {
   "Hugging Face Hub": {
    "ok": true,
    "items": 70,
    "seg": 4.6,
-   "fecha": "2026-12-20T16:08:02+00:00"
+   "fecha": "2026-12-21T20:13:40+00:00"
   },
   "arXiv": {
    "ok": true,
    "items": 50,
-   "seg": 0.5,
-   "fecha": "2026-12-20T16:08:02+00:00"
+   "seg": 0.7,
+   "fecha": "2026-12-21T20:13:40+00:00"
   },
   "Epoch AI": {
    "ok": true,
    "items": 127,
-   "seg": 0.1,
-   "fecha": "2026-12-20T16:08:02+00:00"
+   "seg": 0.2,
+   "fecha": "2026-12-21T20:13:40+00:00"
   }
  },
  "noticias": [
+  {
+   "fuente": "Hugging Face",
+   "titulo": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "fecha": "2026-12-21T18:12:39Z",
+   "resumen": "",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "Hugging Face",
+   "titulo": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "fecha": "2026-12-21T17:08:49Z",
+   "resumen": "",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "OpenAI",
+   "titulo": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "fecha": "2026-12-21T14:00:00Z",
+   "resumen": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "OpenAI",
+   "titulo": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "fecha": "2026-12-21T06:00:00Z",
+   "resumen": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "OpenAI",
+   "titulo": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "fecha": "2026-12-21T05:44:00Z",
+   "resumen": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "categoria": "Laboratorios y estándares"
+  },
   {
    "fuente": "METR",
    "titulo": "Five Basic Questions About Reward Hacking on METR Tasks",
@@ -78,11 +118,11 @@
    "categoria": "Laboratorios y estándares"
   },
   {
-   "fuente": "Hugging Face",
-   "titulo": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "fecha": "2026-12-18T05:00:13Z",
-   "resumen": "",
+   "fuente": "OpenAI",
+   "titulo": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "fecha": "2026-12-18T00:00:00Z",
+   "resumen": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "categoria": "Laboratorios y estándares"
   },
   {
@@ -99,14 +139,6 @@
    "url": "https://openai.com/business/customer-stories/qodo",
    "fecha": "2026-12-18T00:00:00Z",
    "resumen": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "OpenAI",
-   "titulo": "Market beyond your means",
-   "url": "https://openai.com/index/market-beyond-your-means",
-   "fecha": "2026-12-18T00:00:00Z",
-   "resumen": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "categoria": "Laboratorios y estándares"
   },
   {
@@ -366,14 +398,6 @@
    "categoria": "Laboratorios y estándares"
   },
   {
-   "fuente": "OpenAI",
-   "titulo": "The judgement bubble",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "fecha": "2026-12-15T18:00:00Z",
-   "resumen": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
    "fuente": "Google AI",
    "titulo": "A more helpful creative agent in Google Flow",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
@@ -454,28 +478,12 @@
    "categoria": "Laboratorios y estándares"
   },
   {
-   "fuente": "OpenAI",
-   "titulo": "How Meesho lets AI clear low-risk pull requests",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "fecha": "2026-12-15T08:00:00Z",
-   "resumen": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
    "fuente": "METR",
    "titulo": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
    "url": "https://metr.org/blog/2026-12-15-monitorability/",
    "fecha": "2026-12-15T08:00:00Z",
    "resumen": "",
    "categoria": "METR"
-  },
-  {
-   "fuente": "OpenAI",
-   "titulo": "AI use is accelerating. So is the gap between companies.",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
-   "fecha": "2026-12-15T06:00:00Z",
-   "resumen": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-   "categoria": "Laboratorios y estándares"
   },
   {
    "fuente": "Hugging Face",
@@ -627,14 +635,6 @@
    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "fecha": "2026-12-10T13:59:25Z",
    "resumen": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-   "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "Hugging Face",
-   "titulo": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-   "fecha": "2026-12-10T09:18:08Z",
-   "resumen": "",
    "categoria": "Laboratorios y estándares"
   },
   {
@@ -1151,16 +1151,24 @@
   },
   {
    "fuente": "Anthropic",
-   "titulo": "Risk report updates",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "titulo": "Joint statement cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "fecha": "",
    "resumen": "",
    "categoria": "Laboratorios y estándares"
   },
   {
    "fuente": "Anthropic",
-   "titulo": "Joint statement cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "titulo": "Policy",
+   "url": "https://www.anthropic.com/news/policy",
+   "fecha": "",
+   "resumen": "",
+   "categoria": "Laboratorios y estándares"
+  },
+  {
+   "fuente": "Anthropic",
+   "titulo": "Updating claudes constitution",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
    "fecha": "",
    "resumen": "",
    "categoria": "Laboratorios y estándares"
@@ -1223,8 +1231,8 @@
   },
   {
    "fuente": "Anthropic",
-   "titulo": "Policy",
-   "url": "https://www.anthropic.com/news/policy",
+   "titulo": "Risk report updates",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
    "fecha": "",
    "resumen": "",
    "categoria": "Laboratorios y estándares"
@@ -1252,14 +1260,6 @@
    "fecha": "",
    "resumen": "",
    "categoria": "Laboratorios y estándares"
-  },
-  {
-   "fuente": "Anthropic",
-   "titulo": "Roadshow launch",
-   "url": "https://www.anthropic.com/news/roadshow-launch",
-   "fecha": "",
-   "resumen": "",
-   "categoria": "Laboratorios y estándares"
   }
  ],
  "huggingface": {
@@ -1267,8 +1267,8 @@
    {
     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "autor": "deepseek-ai",
-    "likes": 4224,
-    "descargas": 121760,
+    "likes": 4493,
+    "descargas": 134345,
     "tarea": "image-text-to-text",
     "creado": "2026-12-12T15:40:56",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
@@ -1276,70 +1276,52 @@
    {
     "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "autor": "mistralai",
-    "likes": 1887,
-    "descargas": 20465,
+    "likes": 2163,
+    "descargas": 24547,
     "tarea": "image-text-to-text",
     "creado": "2026-12-16T13:29:19",
     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
    },
    {
-    "id": "Qwen/Qwen4-35B-A3B",
-    "autor": "Qwen",
-    "likes": 10857,
-    "descargas": 439362,
-    "tarea": "image-text-to-text",
-    "creado": "2026-12-03T02:45:46",
-    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-   },
-   {
     "id": "meta-models/Muse-Glimmer-1.5-30B",
     "autor": "meta-models",
-    "likes": 962,
-    "descargas": 14907,
+    "likes": 1272,
+    "descargas": 24309,
     "tarea": "image-text-to-text",
     "creado": "2026-12-10T21:32:05",
     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
    },
    {
+    "id": "Qwen/Qwen4-35B-A3B",
+    "autor": "Qwen",
+    "likes": 11058,
+    "descargas": 455790,
+    "tarea": "image-text-to-text",
+    "creado": "2026-12-03T02:45:46",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   },
+   {
     "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
     "autor": "mistralai",
-    "likes": 697,
-    "descargas": 5548,
+    "likes": 788,
+    "descargas": 6537,
     "tarea": "image-text-to-text",
     "creado": "2026-12-16T13:27:53",
     "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
    },
    {
-    "id": "ACE-Music/ACE-Music-V1-Flash",
-    "autor": "ACE-Music",
-    "likes": 1242,
-    "descargas": 11706,
-    "tarea": "text-to-audio",
-    "creado": "2026-12-11T04:24:00",
-    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
-   },
-   {
-    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "autor": "AtomicChat",
-    "likes": 4441,
-    "descargas": 15903735,
-    "tarea": "image-text-to-text",
-    "creado": "2026-12-04T06:23:33",
-    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
-   },
-   {
-    "id": "unsloth/Qwen4-35B-A3B-GGUF",
-    "autor": "unsloth",
-    "likes": 4436,
-    "descargas": 38873202,
-    "tarea": "image-text-to-text",
-    "creado": "2026-12-03T04:11:31",
-    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "autor": "nvidia",
+    "likes": 686,
+    "descargas": 7907,
+    "tarea": "text-generation",
+    "creado": "2026-12-18T05:31:50",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
    },
    {
     "id": "apple/FLiTo",
     "autor": "apple",
-    "likes": 585,
+    "likes": 726,
     "descargas": 0,
     "tarea": "image-to-3d",
     "creado": "2026-12-14T20:22:01",
@@ -1348,35 +1330,71 @@
    {
     "id": "LoyalAI/loyal-6gb",
     "autor": "LoyalAI",
-    "likes": 600,
-    "descargas": 265439,
+    "likes": 695,
+    "descargas": 302373,
     "tarea": "text-generation",
     "creado": "2026-12-16T02:51:33",
     "url": "https://huggingface.co/LoyalAI/loyal-6gb"
    },
    {
-    "id": "Lightricks/LTX-2.5",
-    "autor": "Lightricks",
-    "likes": 16447,
-    "descargas": 3420061,
-    "tarea": "image-to-video",
-    "creado": "2026-07-23T07:55:24",
-    "url": "https://huggingface.co/Lightricks/LTX-2.5"
-   },
-   {
     "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
     "autor": "unsloth",
-    "likes": 423,
-    "descargas": 950703,
+    "likes": 597,
+    "descargas": 1540448,
     "tarea": "image-text-to-text",
     "creado": "2026-12-18T22:10:22",
     "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
    },
    {
+    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "autor": "AtomicChat",
+    "likes": 4578,
+    "descargas": 16469910,
+    "tarea": "image-text-to-text",
+    "creado": "2026-12-04T06:23:33",
+    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+   },
+   {
+    "id": "Lightricks/LTX-2.5",
+    "autor": "Lightricks",
+    "likes": 16635,
+    "descargas": 3497587,
+    "tarea": "image-to-video",
+    "creado": "2026-07-23T07:55:24",
+    "url": "https://huggingface.co/Lightricks/LTX-2.5"
+   },
+   {
+    "id": "unsloth/Qwen4-35B-A3B-GGUF",
+    "autor": "unsloth",
+    "likes": 4514,
+    "descargas": 40032138,
+    "tarea": "image-text-to-text",
+    "creado": "2026-12-03T04:11:31",
+    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+   },
+   {
+    "id": "ACE-Music/ACE-Music-V1-Flash",
+    "autor": "ACE-Music",
+    "likes": 1306,
+    "descargas": 12592,
+    "tarea": "text-to-audio",
+    "creado": "2026-12-11T04:24:00",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+   },
+   {
+    "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+    "autor": "AtomicChat",
+    "likes": 658,
+    "descargas": 1335499,
+    "tarea": "image-text-to-text",
+    "creado": "2026-12-18T22:33:28",
+    "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"
+   },
+   {
     "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "autor": "ISTA-DASLab",
-    "likes": 2523,
-    "descargas": 6218214,
+    "likes": 2593,
+    "descargas": 6395718,
     "tarea": "image-text-to-text",
     "creado": "2026-12-05T18:27:15",
     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
@@ -1384,163 +1402,145 @@
    {
     "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
     "autor": "unsloth",
-    "likes": 515,
-    "descargas": 1618145,
+    "likes": 576,
+    "descargas": 1735781,
     "tarea": "image-text-to-text",
     "creado": "2026-12-14T13:00:05",
     "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF"
    },
    {
-    "id": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-    "autor": "OpenUncensored",
-    "likes": 679,
-    "descargas": 7677,
-    "tarea": "image-text-to-text",
-    "creado": "2026-12-14T12:56:12",
-    "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored"
-   },
-   {
-    "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "autor": "nvidia",
-    "likes": 326,
-    "descargas": 4868,
-    "tarea": "text-generation",
-    "creado": "2026-12-18T05:31:50",
-    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
-   },
-   {
-    "id": "fishaudio/realtime1-mini-thinker",
-    "autor": "fishaudio",
-    "likes": 427,
-    "descargas": 2030,
-    "tarea": "audio-text-to-text",
-    "creado": "2026-12-11T07:23:18",
-    "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker"
-   },
-   {
-    "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "autor": "ideogram-ai",
-    "likes": 1407,
-    "descargas": 492524,
-    "tarea": "image-to-image",
-    "creado": "2026-12-07T17:02:52",
-    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
-   },
-   {
-    "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-    "autor": "AtomicChat",
-    "likes": 622,
-    "descargas": 534671,
-    "tarea": "text-generation",
-    "creado": "2026-12-14T13:04:55",
-    "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF"
-   },
-   {
-    "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-    "autor": "banyohavlusu23",
-    "likes": 555,
-    "descargas": 599064,
-    "tarea": "text-generation",
-    "creado": "2026-12-08T09:53:44",
-    "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF"
-   },
-   {
     "id": "Sandflow/dust-research-v1-9b",
     "autor": "Sandflow",
-    "likes": 398,
-    "descargas": 3570,
+    "likes": 443,
+    "descargas": 3882,
     "tarea": "image-text-to-text",
     "creado": "2026-12-04T15:21:18",
     "url": "https://huggingface.co/Sandflow/dust-research-v1-9b"
    },
    {
-    "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-    "autor": "AtomicChat",
-    "likes": 446,
-    "descargas": 648849,
-    "tarea": "image-text-to-text",
-    "creado": "2026-12-18T22:33:28",
-    "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"
-   },
-   {
-    "id": "SteelmanLabs/Dexter-1-0.8B",
-    "autor": "SteelmanLabs",
-    "likes": 674,
-    "descargas": 5021,
-    "tarea": "robotics",
-    "creado": "2026-12-10T13:37:26",
-    "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
-   },
-   {
-    "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-    "autor": "nvidia",
-    "likes": 396,
-    "descargas": 3690,
-    "tarea": "",
-    "creado": "2026-11-12T12:51:49",
-    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
-   },
-   {
     "id": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
     "autor": "unsloth",
-    "likes": 311,
-    "descargas": 1597000,
+    "likes": 378,
+    "descargas": 2414194,
     "tarea": "",
     "creado": "2026-12-18T11:27:26",
     "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF"
    },
    {
+    "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+    "autor": "AtomicChat",
+    "likes": 689,
+    "descargas": 614641,
+    "tarea": "text-generation",
+    "creado": "2026-12-14T13:04:55",
+    "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF"
+   },
+   {
+    "id": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+    "autor": "OpenUncensored",
+    "likes": 762,
+    "descargas": 8501,
+    "tarea": "image-text-to-text",
+    "creado": "2026-12-14T12:56:12",
+    "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored"
+   },
+   {
+    "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+    "autor": "nvidia",
+    "likes": 463,
+    "descargas": 4033,
+    "tarea": "",
+    "creado": "2026-11-12T12:51:49",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
+   },
+   {
+    "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "autor": "ideogram-ai",
+    "likes": 1498,
+    "descargas": 509410,
+    "tarea": "image-to-image",
+    "creado": "2026-12-07T17:02:52",
+    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
+   },
+   {
     "id": "GeneralReasoning/Relic-Y2K-20B-Chat",
     "autor": "GeneralReasoning",
-    "likes": 285,
-    "descargas": 1697,
+    "likes": 354,
+    "descargas": 2119,
     "tarea": "text-generation",
     "creado": "2026-12-17T10:34:34",
     "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat"
    },
    {
-    "id": "ideogram-ai/Ideogram-4.6-dev",
-    "autor": "ideogram-ai",
-    "likes": 1412,
-    "descargas": 10321,
-    "tarea": "image-to-image",
-    "creado": "2026-12-01T19:10:20",
-    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+    "id": "fishaudio/realtime1-mini-thinker",
+    "autor": "fishaudio",
+    "likes": 486,
+    "descargas": 2222,
+    "tarea": "audio-text-to-text",
+    "creado": "2026-12-11T07:23:18",
+    "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker"
    },
    {
     "id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
     "autor": "meta-models",
-    "likes": 239,
-    "descargas": 600942,
+    "likes": 309,
+    "descargas": 934142,
     "tarea": "image-text-to-text",
     "creado": "2026-12-10T21:32:07",
     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF"
    },
    {
+    "id": "SteelmanLabs/Dexter-1-0.8B",
+    "autor": "SteelmanLabs",
+    "likes": 717,
+    "descargas": 5267,
+    "tarea": "robotics",
+    "creado": "2026-12-10T13:37:26",
+    "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
+   },
+   {
     "id": "naklecha/caramel-2",
     "autor": "naklecha",
-    "likes": 330,
-    "descargas": 5235,
+    "likes": 388,
+    "descargas": 5929,
     "tarea": "text-to-speech",
     "creado": "2026-12-16T01:37:18",
     "url": "https://huggingface.co/naklecha/caramel-2"
    },
    {
-    "id": "ukisai/Swift-Qwen4-35B-A3B",
-    "autor": "ukisai",
-    "likes": 776,
-    "descargas": 7528,
-    "tarea": "image-text-to-text",
-    "creado": "2026-12-07T18:55:29",
-    "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
+    "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+    "autor": "banyohavlusu23",
+    "likes": 608,
+    "descargas": 708467,
+    "tarea": "text-generation",
+    "creado": "2026-12-08T09:53:44",
+    "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF"
+   },
+   {
+    "id": "jesdga/Mistral-5-Nano-Basalt",
+    "autor": "jesdga",
+    "likes": 289,
+    "descargas": 605154,
+    "tarea": "",
+    "creado": "2026-12-17T20:48:06",
+    "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt"
+   },
+   {
+    "id": "black-forest-labs/flux-3-image-klein-comfy",
+    "autor": "black-forest-labs",
+    "likes": 5461,
+    "descargas": 1026350,
+    "tarea": "image-to-image",
+    "creado": "2026-10-14T12:00:13",
+    "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
    }
   ],
   "recientes": [
    {
     "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
     "autor": "nvidia",
-    "likes": 326,
-    "descargas": 4868,
+    "likes": 686,
+    "descargas": 7907,
     "tarea": "text-generation",
     "creado": "2026-12-18T05:31:50",
     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
@@ -1548,16 +1548,43 @@
    {
     "id": "tencent/Qwen4-35B-A3B-DSpine2-b8",
     "autor": "tencent",
-    "likes": 23,
-    "descargas": 3696,
+    "likes": 26,
+    "descargas": 4533,
     "tarea": "text-generation",
     "creado": "2026-12-17T11:44:28",
     "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8"
    },
    {
-    "id": "inclusionAI/GroovaScore",
+    "id": "inclusionAI/finerich_27B",
     "autor": "inclusionAI",
     "likes": 2,
+    "descargas": 0,
+    "tarea": "image-text-to-text",
+    "creado": "2026-12-17T05:59:55",
+    "url": "https://huggingface.co/inclusionAI/finerich_27B"
+   },
+   {
+    "id": "inclusionAI/finerich_8B",
+    "autor": "inclusionAI",
+    "likes": 2,
+    "descargas": 0,
+    "tarea": "image-text-to-text",
+    "creado": "2026-12-17T05:59:38",
+    "url": "https://huggingface.co/inclusionAI/finerich_8B"
+   },
+   {
+    "id": "inclusionAI/finerich_4B",
+    "autor": "inclusionAI",
+    "likes": 2,
+    "descargas": 0,
+    "tarea": "image-text-to-text",
+    "creado": "2026-12-17T05:59:24",
+    "url": "https://huggingface.co/inclusionAI/finerich_4B"
+   },
+   {
+    "id": "inclusionAI/GroovaScore",
+    "autor": "inclusionAI",
+    "likes": 8,
     "descargas": 0,
     "tarea": "",
     "creado": "2026-12-17T02:19:21",
@@ -1567,7 +1594,7 @@
     "id": "allenai/SamudrACE2-CM4",
     "autor": "allenai",
     "likes": 0,
-    "descargas": 145,
+    "descargas": 151,
     "tarea": "",
     "creado": "2026-12-16T19:37:04",
     "url": "https://huggingface.co/allenai/SamudrACE2-CM4"
@@ -1575,8 +1602,8 @@
    {
     "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "autor": "mistralai",
-    "likes": 1887,
-    "descargas": 20465,
+    "likes": 2163,
+    "descargas": 24547,
     "tarea": "image-text-to-text",
     "creado": "2026-12-16T13:29:19",
     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
@@ -1584,8 +1611,8 @@
    {
     "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
     "autor": "mistralai",
-    "likes": 697,
-    "descargas": 5548,
+    "likes": 788,
+    "descargas": 6537,
     "tarea": "image-text-to-text",
     "creado": "2026-12-16T13:27:53",
     "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
@@ -1593,8 +1620,8 @@
    {
     "id": "google/gmr-v4",
     "autor": "google",
-    "likes": 67,
-    "descargas": 23814,
+    "likes": 102,
+    "descargas": 43613,
     "tarea": "",
     "creado": "2026-12-16T11:04:45",
     "url": "https://huggingface.co/google/gmr-v4"
@@ -1603,7 +1630,7 @@
     "id": "google/glr-v4",
     "autor": "google",
     "likes": 31,
-    "descargas": 16989,
+    "descargas": 31182,
     "tarea": "",
     "creado": "2026-12-16T11:03:05",
     "url": "https://huggingface.co/google/glr-v4"
@@ -1612,7 +1639,7 @@
     "id": "google/gnm-expression-mapper-v4",
     "autor": "google",
     "likes": 11,
-    "descargas": 1719,
+    "descargas": 2809,
     "tarea": "",
     "creado": "2026-12-16T11:01:30",
     "url": "https://huggingface.co/google/gnm-expression-mapper-v4"
@@ -1620,7 +1647,7 @@
    {
     "id": "google/gnm-v4",
     "autor": "google",
-    "likes": 45,
+    "likes": 47,
     "descargas": 0,
     "tarea": "",
     "creado": "2026-12-15T15:45:16",
@@ -1629,8 +1656,8 @@
    {
     "id": "allenai/Olmo-Research-Preview-72B-A4B-Base",
     "autor": "allenai",
-    "likes": 18,
-    "descargas": 4,
+    "likes": 20,
+    "descargas": 9,
     "tarea": "text-generation",
     "creado": "2026-12-15T00:58:46",
     "url": "https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base"
@@ -1638,8 +1665,8 @@
    {
     "id": "nvidia/Qwen4-35B-A3B-NVFP4",
     "autor": "nvidia",
-    "likes": 300,
-    "descargas": 10551,
+    "likes": 341,
+    "descargas": 11685,
     "tarea": "text-generation",
     "creado": "2026-12-14T20:00:33",
     "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4"
@@ -1648,7 +1675,7 @@
     "id": "ibm-granite/granite-switch-4.2-preview",
     "autor": "ibm-granite",
     "likes": 3,
-    "descargas": 496,
+    "descargas": 638,
     "tarea": "text-generation",
     "creado": "2026-12-14T17:45:28",
     "url": "https://huggingface.co/ibm-granite/granite-switch-4.2-preview"
@@ -1656,8 +1683,8 @@
    {
     "id": "tencent/LIVoice-Simul-4B",
     "autor": "tencent",
-    "likes": 21,
-    "descargas": 211,
+    "likes": 23,
+    "descargas": 238,
     "tarea": "audio-to-audio",
     "creado": "2026-12-14T11:42:36",
     "url": "https://huggingface.co/tencent/LIVoice-Simul-4B"
@@ -1665,17 +1692,17 @@
    {
     "id": "nvidia/scenefields",
     "autor": "nvidia",
-    "likes": 6,
+    "likes": 8,
     "descargas": 0,
-    "tarea": "image-segmentation",
+    "tarea": "robotics",
     "creado": "2026-12-12T20:37:17",
     "url": "https://huggingface.co/nvidia/scenefields"
    },
    {
     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "autor": "deepseek-ai",
-    "likes": 4224,
-    "descargas": 121760,
+    "likes": 4493,
+    "descargas": 134345,
     "tarea": "image-text-to-text",
     "creado": "2026-12-12T15:40:56",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
@@ -1684,7 +1711,7 @@
     "id": "allenai/molmoweb2_2B_stage2",
     "autor": "allenai",
     "likes": 1,
-    "descargas": 283,
+    "descargas": 346,
     "tarea": "image-text-to-text",
     "creado": "2026-12-12T00:07:25",
     "url": "https://huggingface.co/allenai/molmoweb2_2B_stage2"
@@ -1693,7 +1720,7 @@
     "id": "allenai/molmoweb2_2B_stage1",
     "autor": "allenai",
     "likes": 1,
-    "descargas": 281,
+    "descargas": 343,
     "tarea": "image-text-to-text",
     "creado": "2026-12-12T00:06:34",
     "url": "https://huggingface.co/allenai/molmoweb2_2B_stage1"
@@ -1737,7 +1764,7 @@
    {
     "id": "microsoft/moge-2-vitl",
     "autor": "microsoft",
-    "likes": 13,
+    "likes": 14,
     "descargas": 0,
     "tarea": "",
     "creado": "2026-12-11T03:50:48",
@@ -1746,8 +1773,8 @@
    {
     "id": "thinkingmachines/Inkling-2-Mini-Base",
     "autor": "thinkingmachines",
-    "likes": 595,
-    "descargas": 12336,
+    "likes": 642,
+    "descargas": 12918,
     "tarea": "image-text-to-text",
     "creado": "2026-12-09T21:59:57",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
@@ -1774,7 +1801,7 @@
     "id": "tencent/WePocketModel1.0-2B-MLX-4bit",
     "autor": "tencent",
     "likes": 1,
-    "descargas": 3699,
+    "descargas": 3715,
     "tarea": "image-text-to-text",
     "creado": "2026-12-09T09:34:34",
     "url": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit"
@@ -1783,43 +1810,16 @@
     "id": "tencent/WeMM-Embedding-9B-GGUF",
     "autor": "tencent",
     "likes": 1,
-    "descargas": 1769,
+    "descargas": 2152,
     "tarea": "feature-extraction",
     "creado": "2026-12-07T10:44:36",
     "url": "https://huggingface.co/tencent/WeMM-Embedding-9B-GGUF"
    },
    {
-    "id": "inclusionAI/Ling-3.2-flash",
-    "autor": "inclusionAI",
-    "likes": 309,
-    "descargas": 7394,
-    "tarea": "",
-    "creado": "2026-12-07T02:55:30",
-    "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
-   },
-   {
-    "id": "inclusionAI/SingVL_S1_27B_GGUF",
-    "autor": "inclusionAI",
-    "likes": 0,
-    "descargas": 729,
-    "tarea": "",
-    "creado": "2026-12-04T03:37:01",
-    "url": "https://huggingface.co/inclusionAI/SingVL_S1_27B_GGUF"
-   },
-   {
-    "id": "inclusionAI/LemonDecider-4B-preview",
-    "autor": "inclusionAI",
-    "likes": 4,
-    "descargas": 1278,
-    "tarea": "",
-    "creado": "2026-12-03T10:18:04",
-    "url": "https://huggingface.co/inclusionAI/LemonDecider-4B-preview"
-   },
-   {
     "id": "Qwen/Qwen4-35B-A3B-FP8",
     "autor": "Qwen",
-    "likes": 1134,
-    "descargas": 449286,
+    "likes": 1140,
+    "descargas": 456751,
     "tarea": "image-text-to-text",
     "creado": "2026-12-03T02:46:44",
     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
@@ -1827,8 +1827,8 @@
    {
     "id": "Qwen/Qwen4-35B-A3B",
     "autor": "Qwen",
-    "likes": 10857,
-    "descargas": 439362,
+    "likes": 11058,
+    "descargas": 455790,
     "tarea": "image-text-to-text",
     "creado": "2026-12-03T02:45:46",
     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
@@ -1837,7 +1837,7 @@
     "id": "ibm-granite/granite-vision-5.0-4b-GGUF",
     "autor": "ibm-granite",
     "likes": 21,
-    "descargas": 13908,
+    "descargas": 14145,
     "tarea": "",
     "creado": "2026-12-01T22:49:13",
     "url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b-GGUF"
@@ -1846,7 +1846,7 @@
     "id": "meituan-longcat/VGR-Searcher-9B-SFT",
     "autor": "meituan-longcat",
     "likes": 3,
-    "descargas": 162,
+    "descargas": 173,
     "tarea": "image-text-to-text",
     "creado": "2026-11-27T07:52:17",
     "url": "https://huggingface.co/meituan-longcat/VGR-Searcher-9B-SFT"
@@ -1855,7 +1855,7 @@
     "id": "meituan-longcat/VGR-Searcher-9B",
     "autor": "meituan-longcat",
     "likes": 3,
-    "descargas": 147,
+    "descargas": 164,
     "tarea": "image-text-to-text",
     "creado": "2026-11-27T06:55:20",
     "url": "https://huggingface.co/meituan-longcat/VGR-Searcher-9B"
@@ -1864,7 +1864,7 @@
     "id": "ibm-granite/granite-docling-v2-500m-mlx",
     "autor": "ibm-granite",
     "likes": 23,
-    "descargas": 2978,
+    "descargas": 3064,
     "tarea": "image-text-to-text",
     "creado": "2026-11-26T13:23:52",
     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m-mlx"
@@ -1873,7 +1873,7 @@
     "id": "ibm-granite/granite-docling-v2-2b-mlx",
     "autor": "ibm-granite",
     "likes": 40,
-    "descargas": 4054,
+    "descargas": 4149,
     "tarea": "image-text-to-text",
     "creado": "2026-11-26T13:22:59",
     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b-mlx"
@@ -1881,8 +1881,8 @@
    {
     "id": "baidu/Unlimited-SVG",
     "autor": "baidu",
-    "likes": 3517,
-    "descargas": 57131,
+    "likes": 3555,
+    "descargas": 59313,
     "tarea": "image-text-to-text",
     "creado": "2026-11-25T03:40:42",
     "url": "https://huggingface.co/baidu/Unlimited-SVG"
@@ -1891,7 +1891,7 @@
     "id": "baidu/ERNIE-5.5-Flash-Preview-BF16",
     "autor": "baidu",
     "likes": 18,
-    "descargas": 5873,
+    "descargas": 6067,
     "tarea": "text-generation",
     "creado": "2026-11-23T09:01:08",
     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview-BF16"
@@ -1900,835 +1900,849 @@
  },
  "arxiv": [
   {
-   "id": "2612.29424v1",
-   "titulo": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-   "resumen": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday p",
-   "fecha": "2026-12-17T18:58:00Z",
+   "id": "2612.31345v1",
+   "titulo": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+   "resumen": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternati",
+   "fecha": "2026-12-18T18:53:37Z",
    "autores": [
-    "Qingle Liu",
-    "Chunyu Liu",
-    "Wenyi Li",
-    "Deyao Hong"
-   ],
-   "categorias": [
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.29424v1"
-  },
-  {
-   "id": "2612.29415v1",
-   "titulo": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-   "resumen": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not",
-   "fecha": "2026-12-17T18:56:48Z",
-   "autores": [
-    "Jungwon Choi",
-    "Saehoon Kim",
-    "Byungseok Roh",
-    "Juho Lee"
-   ],
-   "categorias": [
-    "cs.CL",
-    "cs.LG",
-    "cs.SD"
-   ],
-   "url": "http://arxiv.org/abs/2612.29415v1"
-  },
-  {
-   "id": "2612.29398v1",
-   "titulo": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
-   "resumen": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can m",
-   "fecha": "2026-12-17T18:52:19Z",
-   "autores": [
-    "Matthew Gombolay"
-   ],
-   "categorias": [
-    "cs.AI",
-    "cs.HC",
-    "cs.LG",
-    "cs.MA"
-   ],
-   "url": "http://arxiv.org/abs/2612.29398v1"
-  },
-  {
-   "id": "2612.29395v1",
-   "titulo": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
-   "resumen": "Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern agentic AI work only if loyalty and care can be verified by an external auditor. We ask under what conditions an external verifier can determine that an agentic AI system is loyal or careful. W",
-   "fecha": "2026-12-17T18:51:12Z",
-   "autores": [
-    "Sebastian Benthall"
-   ],
-   "categorias": [
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.29395v1"
-  },
-  {
-   "id": "2612.29393v1",
-   "titulo": "Benchmarking Embodied Fluid Intelligence",
-   "resumen": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privilege",
-   "fecha": "2026-12-17T18:51:00Z",
-   "autores": [
-    "Boyang Deng",
-    "Carl Vondrick",
-    "Raja Giryes",
-    "Santhosh Kumar Ramakrishnan"
-   ],
-   "categorias": [
-    "cs.AI",
-    "cs.CV"
-   ],
-   "url": "http://arxiv.org/abs/2612.29393v1"
-  },
-  {
-   "id": "2612.29384v1",
-   "titulo": "Self-Induced Livelock in LLM Agent Harnesses",
-   "resumen": "A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a summary. This compaction can discard a file the model needs. Reading it again can trigger another compaction that discards a different file. We replaced the model with a script that reads missing files ",
-   "fecha": "2026-12-17T18:49:50Z",
-   "autores": [
-    "Xin Xu",
-    "Yuxiang Liu",
-    "Yang Liu",
-    "Jiayu Lu"
-   ],
-   "categorias": [
-    "cs.SE",
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.29384v1"
-  },
-  {
-   "id": "2612.29342v1",
-   "titulo": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
-   "resumen": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we ",
-   "fecha": "2026-12-17T18:34:37Z",
-   "autores": [
-    "Hao Chen",
-    "Guodong Lv",
-    "Kewei Zhang",
-    "Wenbo Huang"
+    "Rui Li",
+    "Zexin He",
+    "Chengkai Jin",
+    "Zhi Hou"
    ],
    "categorias": [
     "cs.RO",
     "cs.AI"
    ],
-   "url": "http://arxiv.org/abs/2612.29342v1"
+   "url": "http://arxiv.org/abs/2612.31345v1"
   },
   {
-   "id": "2612.29325v1",
-   "titulo": "Negotiation-Based Attacks on Language Model Agents",
-   "resumen": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what the task actually needs. This opens a new threat: a service ",
-   "fecha": "2026-12-17T18:25:04Z",
+   "id": "2612.31328v1",
+   "titulo": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+   "resumen": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectorie",
+   "fecha": "2026-12-18T18:47:47Z",
    "autores": [
-    "Abhimanyu Hans",
-    "Octavian Suciu",
-    "Kassem Fawaz",
-    "Tom Goldstein"
+    "Ethan Mendes",
+    "Syrine Belakaria",
+    "Alan Ritter",
+    "Jennifer Neville"
    ],
    "categorias": [
-    "cs.CR",
+    "cs.LG",
     "cs.AI",
     "cs.CL"
    ],
-   "url": "http://arxiv.org/abs/2612.29325v1"
+   "url": "http://arxiv.org/abs/2612.31328v1"
   },
   {
-   "id": "2612.29306v1",
-   "titulo": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
-   "resumen": "LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy. However, most existing evaluations of agents in mixed-motive environments focus on collective outcomes or involve at most a few parties. We introduce PluribusBench, a suite of six consensus-building environments in which up to 20 agents with different prefer",
-   "fecha": "2026-12-17T18:15:06Z",
+   "id": "2612.31309v1",
+   "titulo": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+   "resumen": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major question in this context is when and why such teams become increasingly misaligned if improper actions of some agents are vie",
+   "fecha": "2026-12-18T18:38:11Z",
    "autores": [
-    "Alan Zhu",
-    "Joseph E. Gonzalez"
-   ],
-   "categorias": [
-    "cs.MA",
-    "cs.AI",
-    "cs.CL"
-   ],
-   "url": "http://arxiv.org/abs/2612.29306v1"
-  },
-  {
-   "id": "2612.29305v1",
-   "titulo": "ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation",
-   "resumen": "In long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. Direct evaluation of alternative actions requires rendering and scoring multiple videos. We propose ReelBranch, a reinforcement learning framework that enables local credit assignment and policy updates before the corresponding videos are complete. At each training checkpoint, ReelBran",
-   "fecha": "2026-12-17T18:15:03Z",
-   "autores": [
-    "Hao Shi",
-    "Yongxin Guo",
-    "Xingyuan Bu",
-    "Shilong Li"
+    "Maria-Florina Balcan",
+    "Avrim Blum"
    ],
    "categorias": [
     "cs.AI",
     "cs.LG"
    ],
-   "url": "http://arxiv.org/abs/2612.29305v1"
+   "url": "http://arxiv.org/abs/2612.31309v1"
   },
   {
-   "id": "2612.29296v1",
-   "titulo": "Executable contracts and version selection govern capability retention in artificial intelligence agents",
-   "resumen": "Artificial intelligence agents handing over scientific control software across isolated sessions can archive every revision yet still lose verified physical capability. Built atop OmniForge, we formalize TENET, an executable-contract framework that binds each transferable program to a typed six-tuple record, decouples computational identity from qualification authority via orthogonal cryptographic",
-   "fecha": "2026-12-17T18:11:38Z",
+   "id": "2612.31265v1",
+   "titulo": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+   "resumen": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disentangle communication, workspace, and integration mechanisms across swarms of up to eight coding agents, two frontier and ",
+   "fecha": "2026-12-18T18:16:31Z",
    "autores": [
-    "Tianyi Yu",
-    "Lilin Wang"
+    "Haizhou Shi",
+    "Srijan Bansal",
+    "Zeyu Liu",
+    "Shrey Pandit"
    ],
    "categorias": [
     "cs.AI",
-    "cs.RO",
-    "cs.SE"
+    "cs.LG",
+    "cs.MA"
    ],
-   "url": "http://arxiv.org/abs/2612.29296v1"
+   "url": "http://arxiv.org/abs/2612.31265v1"
   },
   {
-   "id": "2612.29291v1",
-   "titulo": "Coordinating AI Agent Emergency Shutdowns",
-   "resumen": "AI agents have been implicated in a growing number of incidents involving sequences of unsanctioned actions occurring over hours or days. An emergency shutdown can limit ongoing harm by stopping or restricting an agent's activity. To enable such intervention, some lawmakers have proposed requiring \"kill switches\" that allow deployers to rapidly stop AI systems they control. However, the kill switc",
-   "fecha": "2026-12-17T18:07:46Z",
+   "id": "2612.31262v1",
+   "titulo": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+   "resumen": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D r",
+   "fecha": "2026-12-18T18:15:53Z",
    "autores": [
-    "Leon Staufer",
-    "Sam Boger",
-    "Oskar Galeev",
-    "Mick Yang"
+    "Shangxu Ren",
+    "Qiguang Chen",
+    "Yao Lai",
+    "Jinhao Liu"
    ],
    "categorias": [
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.31262v1"
+  },
+  {
+   "id": "2612.31243v1",
+   "titulo": "From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration",
+   "resumen": "Natural language (NL) policy authoring systems translate NL policies into domain-specific languages (DSLs) for automated enforcement, providing an important safety layer for AI agents. However, NL policy statements are often ambiguous: in ''Deny large refunds'' the action to take is clear, but what counts as 'large' is left open. It admits multiple valid interpretations, such as ''amount > $10,000",
+   "fecha": "2026-12-18T18:04:46Z",
+   "autores": [
+    "Wanyu Du",
+    "Sandesh Swamy",
+    "Min Bai"
+   ],
+   "categorias": [
+    "cs.CL"
+   ],
+   "url": "http://arxiv.org/abs/2612.31243v1"
+  },
+  {
+   "id": "2612.31238v1",
+   "titulo": "Learned wait predictions at battery swap stations: online updating helps riders while nightly retraining harms them",
+   "resumen": "Swap stations for electric motorbikes publish how many charged batteries each cabinet holds, but the display reaches riders with a delay. Riders acting on the same old display can empty the cabinets it shows as full. An app could instead learn the wait at each cabinet from the waits that riders actually meet. We study such an app with an agent based model of riders and swap cabinets on a district ",
+   "fecha": "2026-12-18T18:00:35Z",
+   "autores": [
+    "Toan Thang Nguyen",
+    "Daniel Chung",
+    "Duc Tran Trung",
+    "Doanh Nguyen-Ngoc"
+   ],
+   "categorias": [
+    "cs.MA",
+    "cs.LG",
+    "physics.soc-ph"
+   ],
+   "url": "http://arxiv.org/abs/2612.31238v1"
+  },
+  {
+   "id": "2612.31206v1",
+   "titulo": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+   "resumen": "Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf of their owners. However, in many cases, data subjects may include other people in addition to the owner. This gives rise to interdependent privacy (IDP), a condition in which an individual's privacy is affected not only by their own decisions but also by the data-sh",
+   "fecha": "2026-12-18T17:39:25Z",
+   "autores": [
+    "Wesley H. Kwan",
+    "Fabiha Neaz",
+    "Dev Mayank Thakkar",
+    "Rakibul Hasan"
+   ],
+   "categorias": [
+    "cs.CR",
+    "cs.AI",
     "cs.CY",
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.29291v1"
-  },
-  {
-   "id": "2612.29267v1",
-   "titulo": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
-   "resumen": "Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent's policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent's gra",
-   "fecha": "2026-12-17T17:57:48Z",
-   "autores": [
-    "Chuye Hong",
-    "Qiayuan Liao",
-    "Koushil Sreenath"
-   ],
-   "categorias": [
-    "cs.RO",
-    "cs.LG",
-    "cs.MA"
-   ],
-   "url": "http://arxiv.org/abs/2612.29267v1"
-  },
-  {
-   "id": "2612.29219v1",
-   "titulo": "Learning to Bargain Through an Allocation-Sensitive Value Bridge",
-   "resumen": "Learning to bargain within a larger sequential decision problem requires agents to identify which exchanges to make and which proposals others will accept. When the value of an exchange is endogenous to the surrounding task, agents face sparse and high variance reward signals during bargaining. We introduce a hierarchical reinforcement-learning framework that addresses this by learning an allocati",
-   "fecha": "2026-12-17T17:34:12Z",
-   "autores": [
-    "Mazen Hamid",
-    "Jeremy Kedziora"
-   ],
-   "categorias": [
-    "cs.MA",
-    "cs.AI",
-    "cs.LG"
-   ],
-   "url": "http://arxiv.org/abs/2612.29219v1"
-  },
-  {
-   "id": "2612.29210v1",
-   "titulo": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery",
-   "resumen": "Taxonomic identification and discovery are essential to insect biodiversity surveys, where specimens accumulate far faster than experts can examine them. Existing automated methods compare a specimen with known species and make a taxonomic decision from similarity, confidence, or hierarchical scores, or from a multimodal large language model's comparison of retrieved references. However, these met",
-   "fecha": "2026-12-17T17:28:45Z",
-   "autores": [
-    "Jiawei Wang",
-    "Shenghao Wang",
-    "Zexin Huang",
-    "Peijie Ye"
-   ],
-   "categorias": [
-    "cs.AI",
-    "cs.CV",
-    "cs.IR",
-    "cs.MM"
-   ],
-   "url": "http://arxiv.org/abs/2612.29210v1"
-  },
-  {
-   "id": "2612.29176v1",
-   "titulo": "RoPlay: Scaling Imitation Learning Creates Human-Like Agents in Multiplayer 3D Environments",
-   "resumen": "The progress of artificial intelligence is commonly measured by the ability to match or surpass human performance. However, in multiplayer games, an agent must play competently and in a manner that resembles human play. Despite recent advances in generalist game-playing agents, their evaluation has focused almost exclusively on competency. In this paper, we investigate a question that remains open",
-   "fecha": "2026-12-17T17:15:56Z",
-   "autores": [
-    "David Durst",
-    "Yuguang Yue",
-    "Alex Ustimenko",
-    "Thomas Lane"
-   ],
-   "categorias": [
-    "cs.LG",
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.29176v1"
-  },
-  {
-   "id": "2612.29160v1",
-   "titulo": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-   "resumen": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on me",
-   "fecha": "2026-12-17T17:08:15Z",
-   "autores": [
-    "Zhixuan Liu",
-    "Ziyue Xu",
-    "Yixing Zhang",
-    "Zhuoyu Wu"
-   ],
-   "categorias": [
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.29160v1"
-  },
-  {
-   "id": "2612.29155v1",
-   "titulo": "Building Agentic Inference Platforms: The Case for Storage",
-   "resumen": "Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clock time waiting on tool calls and human input. The key-value state of a session that is not actively generating still has to be retained, and that working set can exceed the aggregate HBM and DRAM of the GPU fleet serving it. Scaling that capacity by adding GPU ser",
-   "fecha": "2026-12-17T17:06:47Z",
-   "autores": [
-    "Jonathan Terner",
-    "Lei Pan",
-    "Vasily Tarasov",
-    "Radu Stoica"
-   ],
-   "categorias": [
-    "cs.DC",
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.29155v1"
-  },
-  {
-   "id": "2612.29131v1",
-   "titulo": "EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis",
-   "resumen": "Automated data synthesis helps improve LLMs on long-horizon tool-use tasks, yet existing methods often fail to target specific weaknesses while relying on costly executable environments. To address these limitations, we propose \\textsc{EvoSynth}, a self-evolving, execution-free data synthesis framework that can dynamically adjust the synthetic distribution of training data based on the current cap",
-   "fecha": "2026-12-17T16:56:28Z",
-   "autores": [
-    "Yifan Zhou",
-    "Wenhao Wang",
-    "Ruiwen Hu",
-    "Yaxin Du"
-   ],
-   "categorias": [
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.29131v1"
-  },
-  {
-   "id": "2612.29125v1",
-   "titulo": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
-   "resumen": "Rust is increasingly used to develop CUDA kernels. Implementing these kernels requires substantial engineering effort, motivating the use of large language model (LLM) coding agents. However, bugs in agent-generated kernels can silently corrupt numerical results, a serious risk in model training. We therefore seek to formally verify that agent-generated Rust CUDA kernels satisfy their specificatio",
-   "fecha": "2026-12-17T16:51:08Z",
-   "autores": [
-    "Mahadi Hasan",
-    "Anamul Hoque Emtiaj",
-    "Xiayan Ji",
-    "Wenxi Wang"
-   ],
-   "categorias": [
-    "cs.SE",
-    "cs.AI",
-    "cs.PL"
-   ],
-   "url": "http://arxiv.org/abs/2612.29125v1"
-  },
-  {
-   "id": "2612.29124v1",
-   "titulo": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
-   "resumen": "Coding agents spend substantial token budgets exploring repositories through text searches and code reads. These operations return line-based fragments, often prompting additional queries to identify complete definitions and follow relationships between symbols. Existing approaches reduce this overhead through context pruning or structured navigation, but may introduce additional dependencies, suc",
-   "fecha": "2026-12-17T16:50:53Z",
-   "autores": [
-    "Gwihwan Go",
-    "Yujue Wang",
-    "Chijin Zhou",
-    "Quan Zhang"
-   ],
-   "categorias": [
-    "cs.AI",
-    "cs.MA"
-   ],
-   "url": "http://arxiv.org/abs/2612.29124v1"
-  },
-  {
-   "id": "2612.29118v1",
-   "titulo": "Quantifying Modality Contribution in Continuous User Memory",
-   "resumen": "Personalized desktop agents must transform continuous, multimodal traces of user activity into a memory that contains enough useful information for retrieval while remaining compact over time. However, it remains unclear which observation modalities capture the most useful user knowledge, how complementary those modalities are, and how repeated observations should be consolidated without losing me",
-   "fecha": "2026-12-17T16:48:13Z",
-   "autores": [
-    "Yurii Laba",
-    "Kyrylo Yemets",
-    "Viktor Zozulia",
-    "Yana Kurliak"
-   ],
-   "categorias": [
-    "cs.AI",
-    "cs.CL",
-    "cs.HC",
-    "cs.IR"
-   ],
-   "url": "http://arxiv.org/abs/2612.29118v1"
-  },
-  {
-   "id": "2612.29081v1",
-   "titulo": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
-   "resumen": "Memory selection for large language model (LLM) agents hinges on a fundamental question: How should the value of a memory unit be defined? Existing methods often approximate memory value through relevance or novelty, while generative selectors and learned memory policies can require additional training and interaction. A practical observation is that many real-world agents operate repeatedly withi",
-   "fecha": "2026-12-17T16:29:48Z",
-   "autores": [
-    "Hao Zhou",
-    "Yan Xin",
-    "Mandar Kulkarni",
-    "William Xia"
-   ],
-   "categorias": [
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.29081v1"
-  },
-  {
-   "id": "2612.29063v1",
-   "titulo": "CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis",
-   "resumen": "Agents offer a new route to automating symmetric cryptanalysis, but evaluating their capabilities requires verifying final answers and checking whether analytical conclusions are supported by reliable evidence. Existing benchmarks lack systematic coverage of research-level tasks in symmetric cryptanalysis and struggle to verify whether modelling, solving and verification artifacts jointly support ",
-   "fecha": "2026-12-17T16:22:08Z",
-   "autores": [
-    "Pengyuan Wang",
-    "Xutong Mu",
-    "Xiao Li",
-    "Yuheng Xia"
-   ],
-   "categorias": [
-    "cs.CR",
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.29063v1"
-  },
-  {
-   "id": "2612.29043v1",
-   "titulo": "Modelling Templates: an open, object-oriented modelling language for engineers and agents",
-   "resumen": "Product development rests on model descriptions owned by proprietary files and reachable only through vendor interfaces. Knowledge-based engineering, design optimisation and product lifecycle management have built considerable automation on these descriptions, but every integration remains an adapter to a model it cannot fully read. Agent harnesses, in which language models carry out engineering t",
-   "fecha": "2026-12-17T16:14:40Z",
-   "autores": [
-    "Mehdi Tarkian"
-   ],
-   "categorias": [
-    "cs.CE",
-    "cs.AI",
-    "cs.SE"
-   ],
-   "url": "http://arxiv.org/abs/2612.29043v1"
-  },
-  {
-   "id": "2612.29038v1",
-   "titulo": "daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently",
-   "resumen": "Deep research agents are increasingly important for solving complex, information-intensive tasks that require sustained search and evidence integration, and training on synthetic trajectories has enabled open-source agents to achieve performance competitive with proprietary systems. We ask: Can a small set of high-quality trajectories elicit strong deep research capabilities data efficiently throu",
-   "fecha": "2026-12-17T16:12:08Z",
-   "autores": [
-    "Yikun Wang",
-    "Zhen Huang",
-    "Xuefeng Li",
-    "Chenglin Li"
-   ],
-   "categorias": [
-    "cs.CL"
-   ],
-   "url": "http://arxiv.org/abs/2612.29038v1"
-  },
-  {
-   "id": "2612.29028v1",
-   "titulo": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
-   "resumen": "Long-term memory systems enable LLM agents to retain and reuse information across long-horizon interactions. Existing systems often achieve strong performance through scenario-specific prompt engineering and manually configured workflows, where memory operations are tailored to particular tasks. Although effective within their target settings, such designs require repeated policy engineering as me",
-   "fecha": "2026-12-17T16:05:59Z",
-   "autores": [
-    "Yukai Wu",
-    "Yunpeng Huan",
-    "Shuai Zheng",
-    "Hongguang Zhu"
-   ],
-   "categorias": [
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.29028v1"
-  },
-  {
-   "id": "2612.29005v1",
-   "titulo": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
-   "resumen": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investiga",
-   "fecha": "2026-12-17T15:58:28Z",
-   "autores": [
-    "Junjie Chen",
-    "Yanbin Hao",
-    "Pengyu Liu",
-    "Meng Wang"
-   ],
-   "categorias": [
-    "cs.CL",
-    "cs.CV"
-   ],
-   "url": "http://arxiv.org/abs/2612.29005v1"
-  },
-  {
-   "id": "2612.28911v1",
-   "titulo": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
-   "resumen": "Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates longer jobs to Claude Code or Codex over the Agent Client Protocol (ACP). On Full-Duplex-Bench (FDB v1-v3), ALICE-Live achiev",
-   "fecha": "2026-12-17T15:24:26Z",
-   "autores": [
-    " Project Alicization Team",
-    "Xiangxiang Ji",
-    "Chang Zeng",
-    "Xuan Shi"
-   ],
-   "categorias": [
-    "cs.SD",
-    "cs.AI",
-    "cs.CL"
-   ],
-   "url": "http://arxiv.org/abs/2612.28911v1"
-  },
-  {
-   "id": "2612.28910v1",
-   "titulo": "GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation",
-   "resumen": "GUI agents trained on large corpora of mobile trajectories can solve diverse user tasks, yet adapting them to a specific application without increasing inference latency remains challenging. Exploring the application offline, storing application-specific knowledge, and retrieving relevant experience during navigation offers a promising solution, raising a key question: which previously observed sc",
-   "fecha": "2026-12-17T15:24:07Z",
-   "autores": [
-    "Seyed Mehdi Ayyoubzadeh",
-    "Yang Wang",
-    "Yuanhao Yu"
-   ],
-   "categorias": [
-    "cs.LG",
-    "cs.AI",
-    "cs.CV"
-   ],
-   "url": "http://arxiv.org/abs/2612.28910v1"
-  },
-  {
-   "id": "2612.28888v1",
-   "titulo": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
-   "resumen": "Large language model (LLM)-based coding agents have made substantial progress in automated software engineering, and recent studies further enable them to accumulate reusable knowledge from completed task trajectories. However, as code repositories continuously evolve, accumulated knowledge may become outdated or even mislead agents on new tasks, making it necessary for knowledge to evolve alongsi",
-   "fecha": "2026-12-17T15:13:11Z",
-   "autores": [
-    "Xuyang Zheng",
-    "Zhonghao Jiang",
-    "Zhongxin Liu",
-    "Tao Jiang"
-   ],
-   "categorias": [
-    "cs.AI",
-    "cs.CL",
-    "cs.SE"
-   ],
-   "url": "http://arxiv.org/abs/2612.28888v1"
-  },
-  {
-   "id": "2612.28881v1",
-   "titulo": "AdMuse Video: A Video Agent for End-to-End Advertising Video Production",
-   "resumen": "We present AdMuse Video, an agentic system for automated advertising video production. Given multimodal information about the promoted product, the system aims to generate a comprehensive creative narrative and a set of marketing assets, then compose them into an engaging advertising video. While existing video agents primarily focus on general-purpose video creation, we propose to learn from the ",
-   "fecha": "2026-12-17T15:10:22Z",
-   "autores": [
-    "Yuang Zhang",
-    "Haoran Wang",
-    "Junqi Cheng",
-    "Tianyi Wang"
-   ],
-   "categorias": [
-    "cs.CV",
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.28881v1"
-  },
-  {
-   "id": "2612.28879v1",
-   "titulo": "Native-RUA: Learning to Use Robots Beyond Action Policies",
-   "resumen": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited",
-   "fecha": "2026-12-17T15:07:48Z",
-   "autores": [
-    "Zidong Wang",
-    "Bolun Wang",
-    "Zile Wang",
-    "Runjia Qian"
-   ],
-   "categorias": [
-    "cs.RO",
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.28879v1"
-  },
-  {
-   "id": "2612.28863v1",
-   "titulo": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
-   "resumen": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and sing",
-   "fecha": "2026-12-17T14:59:46Z",
-   "autores": [
-    "Hengjie Zhu",
-    "Yongxin Wang",
-    "Dayan Wu",
-    "Jingxuan Yu"
-   ],
-   "categorias": [
-    "cs.AI",
-    "cs.SE"
-   ],
-   "url": "http://arxiv.org/abs/2612.28863v1"
-  },
-  {
-   "id": "2612.28833v1",
-   "titulo": "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents",
-   "resumen": "Self-evolving agents accumulate lessons and exceptions in reusable skills. SkillZip compresses repeated instructions within a skill, and SkillZip Pro extends this approach to progressively loaded file bundles while preserving loading paths and public entries. However, fewer tokens do not always mean less real billing cost. To turn these token reductions into serving cost savings, a compiler must a",
-   "fecha": "2026-12-17T14:47:37Z",
-   "autores": [
-    "Xiaofan Bai",
-    "Shixin Li",
-    "Chao Liu",
-    "Hongqiang Lin"
-   ],
-   "categorias": [
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.28833v1"
-  },
-  {
-   "id": "2612.28817v1",
-   "titulo": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-   "resumen": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 va",
-   "fecha": "2026-12-17T14:40:56Z",
-   "autores": [
-    "Haoyuan Chen",
-    "Shuo Liang",
-    "Hexin Wang",
-    "Yixing Ma"
-   ],
-   "categorias": [
-    "cs.RO",
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.28817v1"
-  },
-  {
-   "id": "2612.28783v1",
-   "titulo": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
-   "resumen": "A growing line of work lets large language model (LLM) agents communicate through latent signals such as KV-caches, hidden states, embeddings, or fused caches, rather than text, reporting large speedups and accuracy gains over text-based multi-agent systems (MAS) and single agents. The case rests on a \"lossless\" intuition: passing continuous state preserves information that text serialization disc",
-   "fecha": "2026-12-17T14:29:36Z",
-   "autores": [
-    "Qinglin Zeng",
-    "Jusheng Zhang",
-    "Luozhang Xu",
-    "Jiangqi Huang"
-   ],
-   "categorias": [
-    "cs.AI",
-    "cs.CL"
-   ],
-   "url": "http://arxiv.org/abs/2612.28783v1"
-  },
-  {
-   "id": "2612.28768v1",
-   "titulo": "Pine Voice 1.0: Real-Time Reasoning for Complex Tasks",
-   "resumen": "Complex spoken tasks require agents to reason about goals, constraints, and actions while keeping the conversation moving. We present Pine Voice 1.0, a deployed voice agent powered by Pine Live-R1, a model that adaptively interleaves reasoning, spoken responses, tool calls, and speech control. By choosing the order and length of these chunks, the model reasons toward the next conversational decisi",
-   "fecha": "2026-12-17T14:21:00Z",
-   "autores": [
-    "Hao Fu",
-    "Rui Jin",
-    "Arvin Xu",
-    "Noah Shi"
-   ],
-   "categorias": [
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.28768v1"
-  },
-  {
-   "id": "2612.28765v1",
-   "titulo": "MosaicPFN: Behavioral Operator Tables for Agent World Modeling",
-   "resumen": "Interactive agents need environment models that predict how actions change a partially observed world, infer the rule governing each object, and reuse those rules in new layouts. A program can explain interactions in one layout without separating each object's rule from its connections to other objects. When states, inputs, and outputs are finite, we can express the local rule as an equivalent loo",
-   "fecha": "2026-12-17T14:20:03Z",
-   "autores": [
-    "Hongjun Xu",
-    "Jiaxin Bai"
-   ],
-   "categorias": [
-    "cs.AI",
-    "cs.LG"
-   ],
-   "url": "http://arxiv.org/abs/2612.28765v1"
-  },
-  {
-   "id": "2612.28760v1",
-   "titulo": "The Commercial Future of Large Language Models: Revenue Diversification through Advertising-Based Monetization",
-   "resumen": "The rapid adoption of large language models (LLMs) has created new opportunities for AI-enabled services while raising important concerns about their economic sustainability. As competition intensifies and deployment costs remain substantial, providers must develop monetization strategies that generate sustainable revenues while maintaining user engagement. Advertising offers an opportunity to sub",
-   "fecha": "2026-12-17T14:18:52Z",
-   "autores": [
-    "Grzegorz Chodak",
-    "Kamil Adamczewski",
-    "Wiktoria Mieleszczenko-Kowszewicz",
-    "Tomasz Kajdanowicz"
-   ],
-   "categorias": [
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.28760v1"
-  },
-  {
-   "id": "2612.28759v1",
-   "titulo": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
-   "resumen": "Should developers optimize a single-agent system (SAS) or build a multi-agent system (MAS)? Intuition suggests that additional agents, through specialized workflows and separate context windows, should improve performance by scaling test-time compute, dividing subtasks, and avoiding context contamination; we ask whether an optimized SAS can match those gains on modern backbones. We compare optimiz",
-   "fecha": "2026-12-17T14:17:55Z",
-   "autores": [
-    "Max Ruiz Luyten",
-    "Rahul Duggal",
-    "Tomas Pfister",
-    "Mihaela van der Schaar"
-   ],
-   "categorias": [
-    "cs.AI",
-    "cs.CL",
-    "cs.MA"
-   ],
-   "url": "http://arxiv.org/abs/2612.28759v1"
-  },
-  {
-   "id": "2612.28717v1",
-   "titulo": "Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution",
-   "resumen": "Long-horizon capabilities are essential for LLM agents to solve complex tasks that require iterative tool use and multi-step interaction. Reinforcement learning, the predominant training paradigm for such agents, typically provides no intermediate rewards and reveals success only through a terminal reward. Learning from this sparse feedback requires turn-level credit assignment to estimate how eac",
-   "fecha": "2026-12-17T13:59:19Z",
-   "autores": [
-    "Xuyuan Liu",
-    "Yeon Seonwoo",
-    "Limeng Cui",
-    "Tianyu Cao"
-   ],
-   "categorias": [
-    "cs.LG",
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.28717v1"
-  },
-  {
-   "id": "2612.28703v1",
-   "titulo": "LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools",
-   "resumen": "As LLM-based agents advance in autonomous search, web browsing, and tool use, browsers and web tools have become critical infrastructure connecting agents to the open Web. To systematically evaluate their capabilities, we introduce Webstone (https://github.com/lexmount/webstone), an open evaluation framework supporting end-to-end evaluation across multiple tracks, benchmarks, and methods, with met",
-   "fecha": "2026-12-17T13:52:23Z",
-   "autores": [
-    "Siqi Mai",
-    "Chao Bian",
-    "Baohan Mi",
-    "Linkai Liang"
-   ],
-   "categorias": [
-    "cs.IR",
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.28703v1"
-  },
-  {
-   "id": "2612.28679v1",
-   "titulo": "The Non-Player Character Bank",
-   "resumen": "A designed world, however beautiful, is still a script. Open-world games have mastered immersion through narrative, art, and music, yet their inhabitants remain bounded by authored conversations and relationship branches. Game players want more: randomness, free conversation and dynamic relationships. Large language models have begun to loosen the script, but between a model that talks and a chara",
-   "fecha": "2026-12-17T13:37:32Z",
-   "autores": [
-    "Xiao Zhang",
-    "Qianru Meng",
-    "Huiyuan Lai"
-   ],
-   "categorias": [
-    "cs.AI",
-    "cs.CL",
-    "cs.GT",
     "cs.HC"
    ],
-   "url": "http://arxiv.org/abs/2612.28679v1"
+   "url": "http://arxiv.org/abs/2612.31206v1"
   },
   {
-   "id": "2612.28658v1",
-   "titulo": "Agents Recognize Source Inconsistency but Rarely Act on It: Decision-Time Mediation for Grounded Resolution",
-   "resumen": "Agents routinely combine heterogeneous information, including user instructions, external web observations, and agent-maintained state, to make decisions. These sources can disagree in ways that leave no principled basis for privileging one source from the available evidence. Existing work typically assumes a predefined correct source, an authority hierarchy, or an adversarially injected signal; l",
-   "fecha": "2026-12-17T13:29:17Z",
+   "id": "2612.31191v1",
+   "titulo": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
+   "resumen": "Agents' Last Exam (ALE) evaluates AI agents on realistic, expert-level workflows with verifiable outcomes, but its reliance on experts for task construction limits scalability. We propose Paper2ALE, an AI agent system that automatically generates verifiable, long-horizon scientific tasks from research papers, code, and data. Paper2ALE adopts a multi-step, multi-shot approach to reproduce experimen",
+   "fecha": "2026-12-18T17:23:03Z",
    "autores": [
-    "Mohan Li",
-    "Chengyu Yu",
-    "Martin Gjoreski",
-    "Marc Langheinrich"
-   ],
-   "categorias": [
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.28658v1"
-  },
-  {
-   "id": "2612.28639v1",
-   "titulo": "Agentic Data Integration: Towards Understanding Agent-generated Code",
-   "resumen": "Coding agents such as Claude Code can implement end-to-end data integration pipelines and optimize them for specific data use cases. Our experiments with MaDI-Bench showed that agent-generated pipelines often outperform pipelines designed by human data engineers. But the performance of agent-generated pipelines comes at the cost of explainability: For a single use case in our experiments, an agent",
-   "fecha": "2026-12-17T13:18:49Z",
-   "autores": [
-    "Ralph Peeters",
-    "Aaron Steiner",
-    "Christian Bizer"
-   ],
-   "categorias": [
-    "cs.CL",
-    "cs.SE"
-   ],
-   "url": "http://arxiv.org/abs/2612.28639v1"
-  },
-  {
-   "id": "2612.28626v1",
-   "titulo": "Policy-Guided Latent Subgoal Learning for Hierarchical Offline Multi-Agent Goal-Conditioned Reinforcement Learning",
-   "resumen": "Hierarchical goal-conditioned reinforcement learning (GCRL) methods such as HIQL address long horizons through high-level subgoal selection and low-level action execution. Nevertheless, HIQL-CTDE, a hierarchical extension to offline cooperative multi-agent learning under centralized training with decentralized execution (CTDE), encounters a representation supervision gap: centralized value learnin",
-   "fecha": "2026-12-17T13:15:11Z",
-   "autores": [
-    "Shiyi Yang",
-    "Rongpeng Li",
-    "Niannian Wu",
-    "Kechen Meng"
-   ],
-   "categorias": [
-    "cs.AI"
-   ],
-   "url": "http://arxiv.org/abs/2612.28626v1"
-  },
-  {
-   "id": "2612.28614v1",
-   "titulo": "Substrate Before Synthesis: Facts, Abstractions, Perspectives, and Goals as a Provenance-Typed Memory for Agent Continuity",
-   "resumen": "What should an agent keep when its context resets? We propose substrate before synthesis, a design principle that preserves observations verbatim and links each conclusion to its evidence. Proxiima implements this principle in a typed memory model (FAP+G) that distinguishes recorded Facts, derived Abstractions, attributed Perspectives, and Goals. We test how well agents retrieve Facts, whether Abs",
-   "fecha": "2026-12-17T13:10:33Z",
-   "autores": [
-    "Heinrich von Helmolt"
-   ],
-   "categorias": [
-    "cs.AI",
-    "cs.CL"
-   ],
-   "url": "http://arxiv.org/abs/2612.28614v1"
-  },
-  {
-   "id": "2612.28610v1",
-   "titulo": "Budget-Aware State Criticality via Optimal Interventions under Decaying Agency",
-   "resumen": "In reinforcement learning, critical states are situations where the chosen action has a disproportionately large impact on the final outcome. Identifying such critical states is a fundamental challenge, with applications in explainability, credit assignment, and human oversight of autonomous agents. We present CODA (Criticality via Optimal Interventions under Decaying Agency), a framework in which",
-   "fecha": "2026-12-17T13:08:37Z",
-   "autores": [
-    "Niklas Dieckow",
-    "Pierre-Alexandre Murena"
+    "Ruihua Luo",
+    "Yuan Guo",
+    "Jiaxuan Li",
+    "Yilong Chen"
    ],
    "categorias": [
     "cs.AI",
     "cs.LG"
    ],
-   "url": "http://arxiv.org/abs/2612.28610v1"
+   "url": "http://arxiv.org/abs/2612.31191v1"
   },
   {
-   "id": "2612.28589v1",
-   "titulo": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement",
-   "resumen": "Humanoid soccer skills are usually learned on top of a motion prior built from human motion capture, or one skill per run and then combined, and widening them to the full range of initial conditions stays manual and costly -- published systems report 158-192 GPU hours for one such skill -- because each redesign needs a mechanism built for the knowledge it reuses. We propose a human-in-the-loop rec",
-   "fecha": "2026-12-17T13:00:28Z",
+   "id": "2612.31172v1",
+   "titulo": "Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents",
+   "resumen": "Tool-using agents often face a decision after reading independent systems at different times. When those systems expose only aggregates, the agent must decide which additional counts to request and when the available evidence cannot justify a verdict. We introduce a certificate for threshold rules over a matched roster and an evidence planner with a fixed observation budget. Two local revision fen",
+   "fecha": "2026-12-18T17:13:42Z",
    "autores": [
-    "Xiefeng Wu",
-    "Shu Zhang",
-    "Gengyou Liu",
-    "Yilan Lv"
+    "K. Bhargavi",
+    "Muralidhar Kurni"
+   ],
+   "categorias": [
+    "cs.AI",
+    "cs.DB"
+   ],
+   "url": "http://arxiv.org/abs/2612.31172v1"
+  },
+  {
+   "id": "2612.31169v1",
+   "titulo": "Thaw: A Continuous-Time World for Cooperative AI Research",
+   "resumen": "While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained policies acting at a fixed rate, so the cost of deliberation and the demands of cooperation are rarely studied together, and seldom with humans on the same team. We introduce Thaw, an open, deterministic, ",
+   "fecha": "2026-12-18T17:12:45Z",
+   "autores": [
+    "Jeffrey Kent",
+    "Robert Ronan",
+    "Gerasimos Lampouras"
+   ],
+   "categorias": [
+    "cs.AI",
+    "cs.LG",
+    "cs.MA"
+   ],
+   "url": "http://arxiv.org/abs/2612.31169v1"
+  },
+  {
+   "id": "2612.31168v1",
+   "titulo": "AI Negotiators on eBay: Market Data versus General Intelligence",
+   "resumen": "We build AI negotiators for a real market, eBay's Best Offer platform, and measure them against the humans who trade there. Using millions of negotiations, we first fine-tune a language model to reproduce how buyers and sellers bargain and what they write. This clone of the market matches held-out negotiations closely and serves as our laboratory: in it we bound traders' unobserved reservation pri",
+   "fecha": "2026-12-18T17:11:48Z",
+   "autores": [
+    "Matt Backus",
+    "Dirk Bergemann",
+    "Soheil Ghili",
+    "Jianliang He"
+   ],
+   "categorias": [
+    "econ.GN",
+    "cs.AI",
+    "cs.GT",
+    "cs.MA"
+   ],
+   "url": "http://arxiv.org/abs/2612.31168v1"
+  },
+  {
+   "id": "2612.31144v1",
+   "titulo": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+   "resumen": "Frontier machine learning (ML) labs today increasingly rely on white-box monitoring mechanisms for runtime safety interventions. Such mechanisms introspect into the internals of a model, allowing for more accurate and cost-effective safety decisions. However, modern agentic systems are assembled via complex software supply chains, that combine components from many different providers. Deploying wh",
+   "fecha": "2026-12-18T16:52:20Z",
+   "autores": [
+    "Mark Chen",
+    "Andrés Fábrega",
+    "James Austgen",
+    "Samuel Breckenridge"
+   ],
+   "categorias": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.31144v1"
+  },
+  {
+   "id": "2612.31142v1",
+   "titulo": "Evidence-Guided Scientific Agents for Molecular Photophysics",
+   "resumen": "LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We study this gap in molecular photophysics, where multiple mechanisms often coexist and a structural motif can make a mechanism plausible without establishing it. We introduce PhotoMechBench, 120 human-veri",
+   "fecha": "2026-12-18T16:50:59Z",
+   "autores": [
+    "Kuo-cheng Wu",
+    "Zexin Wei",
+    "Zijie Qiu",
+    "Tan Lee"
+   ],
+   "categorias": [
+    "cs.AI",
+    "cs.CL",
+    "physics.chem-ph"
+   ],
+   "url": "http://arxiv.org/abs/2612.31142v1"
+  },
+  {
+   "id": "2612.31059v1",
+   "titulo": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+   "resumen": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to validate coupled modeling assumptions and pinpoint error sources. We present ExecWorld, an agentic framework that closes ",
+   "fecha": "2026-12-18T16:07:50Z",
+   "autores": [
+    "Zikai Wang",
+    "Zhilu Zhang",
+    "Zhixiong Ma",
+    "Hongzhi Zhang"
+   ],
+   "categorias": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.31059v1"
+  },
+  {
+   "id": "2612.31030v1",
+   "titulo": "Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression",
+   "resumen": "Usually, finding a numerical relationship in tabular data means discovering the structure and the parameters of an equation at the same time, while minimising the misfit between the model and the data. Symbolic regression performs this search, but it needs expert configuration, a low error alone can favour an equation that fits for the wrong reason, and a formula is not interpretable on its own. S",
+   "fecha": "2026-12-18T15:57:22Z",
+   "autores": [
+    "Patrik P. Süli",
+    "Gergő Szabó",
+    "György Eigner",
+    "Nándor Fodor"
+   ],
+   "categorias": [
+    "cs.AI",
+    "cs.LG",
+    "cs.SE"
+   ],
+   "url": "http://arxiv.org/abs/2612.31030v1"
+  },
+  {
+   "id": "2612.31028v1",
+   "titulo": "Designing Digital Journalistic Agents: A Three-Country Experiment on Audience Preferences for AI Interlocutors in the News",
+   "resumen": "Newsrooms are experimenting with audience-facing artificial intelligence (AI), yet little is known about how such applications, for instance, digital journalistic agents, should be designed. We contrast two alternative logics of expectation transfer: interaction transfer, which carries general principles of human-technology interaction, such as humanlike cues raising social presence, over to journ",
+   "fecha": "2026-12-18T15:56:41Z",
+   "autores": [
+    "Tobias Rohrbach",
+    "Yulia Kukles",
+    "Victoria Vziatysheva",
+    "Mykola Makhortykh"
    ],
    "categorias": [
     "cs.AI"
    ],
-   "url": "http://arxiv.org/abs/2612.28589v1"
+   "url": "http://arxiv.org/abs/2612.31028v1"
+  },
+  {
+   "id": "2612.31018v1",
+   "titulo": "Thinking Slow about Ethics: Theory of Mind and the Limits of Neural Moral Reasoning",
+   "resumen": "Kahneman's distinction between automatic System~1 and deliberative System 2 reasoning offers a unifying, functional frame for three open problems in ethical AI: measuring what large language models do, verifying when their reasoning is auditable, and specifying the cognitive structure moral agency requires. We argue as a hypothesis extending Kahneman's framework, as previously applied to reasoning",
+   "fecha": "2026-12-18T15:52:48Z",
+   "autores": [
+    "Jessica Ciupa",
+    "Nijesh Upreti",
+    "Vaishak Belle",
+    "Chris Sypherd"
+   ],
+   "categorias": [
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.31018v1"
+  },
+  {
+   "id": "2612.30988v1",
+   "titulo": "LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information",
+   "resumen": "Supply chain disruption recovery requires timely coordination among firms with partial information. We investigate large language model (LLM)-based coordination in simulated production recovery involving a buyer, supplier, and carrier. We evaluate three LLM-based multi-agent settings (baseline, decision aids, and decision aids with guardrails) against a rule-based benchmark using 192 disruption ca",
+   "fecha": "2026-12-18T15:37:46Z",
+   "autores": [
+    "Ge Zheng",
+    "Guangya Hao",
+    "Lea Karbevska",
+    "Alexandra Brintrup"
+   ],
+   "categorias": [
+    "cs.MA",
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30988v1"
+  },
+  {
+   "id": "2612.30972v1",
+   "titulo": "ReFactor: Reflection-Augmented Agentic Video Generation",
+   "resumen": "Narrative video generation requires coordinating multiple tools and adapting subsequent operations to intermediate outputs. Existing approaches typically rely on fixed pipelines or one-shot plans, which often fail when generated outputs deviate from expectations and lack mechanisms for autonomous recovery. We propose ReFactor, a multi-turn agentic framework that formulates narrative video generati",
+   "fecha": "2026-12-18T15:27:01Z",
+   "autores": [
+    "Hohei Chan",
+    "Mingxuan Zhu",
+    "Shiyuan Liu",
+    "Xin Wu"
+   ],
+   "categorias": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30972v1"
+  },
+  {
+   "id": "2612.30952v1",
+   "titulo": "UREA: Read Like a Chemist, Commit Like a Compiler",
+   "resumen": "Chemical synthesis papers distribute reaction details across schemes, tables, captions, and experimental procedures, making faithful automated extraction difficult. We present UREA (UREA Reaction Extracting Agent), an agentic framework for whole-document multimodal reading. A general-purpose vision-language model cross-references figures with text, inspects local regions at will, and maintains a s",
+   "fecha": "2026-12-18T15:15:07Z",
+   "autores": [
+    "Minzhou Li",
+    "Shuntao Yao",
+    "Jinze Liu",
+    "Qi Yang"
+   ],
+   "categorias": [
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30952v1"
+  },
+  {
+   "id": "2612.30927v1",
+   "titulo": "AION: Agentic Intent-Driven Orchestration for AI-Native 6G",
+   "resumen": "Zero-touch management of 6G services requires reconciling the intents of service customers, service providers, and network operators across technological and administrative domains. Intent translation alone, however, does not address how the resulting objectives are grounded, coordinated, and fulfilled. In response, this work presents AION, an agentic intent-driven orchestration framework for AI-n",
+   "fecha": "2026-12-18T15:05:45Z",
+   "autores": [
+    "Dani Termaat",
+    "Marios Avgeris",
+    "Chrysa Papagianni"
+   ],
+   "categorias": [
+    "cs.AI",
+    "cs.MA",
+    "cs.NI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30927v1"
+  },
+  {
+   "id": "2612.30917v1",
+   "titulo": "Beyond AI for Software Engineering: When Agent Skills Leave the Codebase",
+   "resumen": "Generative AI reaches people as patients, clients, and citizens, and software agents extend what it does for them through skills: natural-language instruction files that tell an agent what to do and when. The skill format was designed for software engineering (SE) tasks and carries none of the review that SE applies to code, yet millions of skill files have appeared on GitHub, and which domains th",
+   "fecha": "2026-12-18T15:01:37Z",
+   "autores": [
+    "Matteo Vaccargiu",
+    "Giuseppe Destefanis",
+    "Daniel Graziotin"
+   ],
+   "categorias": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CY"
+   ],
+   "url": "http://arxiv.org/abs/2612.30917v1"
+  },
+  {
+   "id": "2612.30897v1",
+   "titulo": "SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination",
+   "resumen": "Ultrasound examination is a sequential decision-making process: a sonographer interprets the evidence acquired so far, decides where to scan next, and stops once the evidence is sufficient. Previous work on ultrasound AI has largely overlooked this decision loop. In this work, we formulate ultrasound examination as a partially observable Markov decision process (POMDP), in which diagnostic evidenc",
+   "fecha": "2026-12-18T14:51:34Z",
+   "autores": [
+    "Anjie Le",
+    "Zhiyuan Zhu",
+    "Can Peng",
+    "Jacques Souquet"
+   ],
+   "categorias": [
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+   ],
+   "url": "http://arxiv.org/abs/2612.30897v1"
+  },
+  {
+   "id": "2612.30879v1",
+   "titulo": "Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs",
+   "resumen": "Formal verification is a standard part of circuit design, but its runtime is unpredictable in the general case. Polynomial Formal Verification (PFV) addresses this problem by proving that the verification of a whole class of circuits takes polynomial time, e.g., with Binary Decision Diagrams (BDDs). However, these bounds rest on long pen-and-paper case analyses over BDD sizes, and none of them has",
+   "fecha": "2026-12-18T14:42:44Z",
+   "autores": [
+    "Luca Müller",
+    "Rolf Drechsler"
+   ],
+   "categorias": [
+    "cs.LO",
+    "cs.AI",
+    "cs.AR"
+   ],
+   "url": "http://arxiv.org/abs/2612.30879v1"
+  },
+  {
+   "id": "2612.30868v1",
+   "titulo": "The Principal-Agent Problem in Language Models: Small White-Box LMs Audit Black-Box LMs",
+   "resumen": "As agentic AI systems built on foundation models become widely adopted, the interests of their users and providers can diverge, giving rise to a principal-agent problem. For example, providers may benefit from outputs that are unnecessarily long or deceptive, while users want honest, and concise answers. Detecting such behavior is challenging when the user has only black-box access to the remote l",
+   "fecha": "2026-12-18T14:37:20Z",
+   "autores": [
+    "Paul Youssef",
+    "Zhixue Zhao",
+    "Jörg Schlötterer",
+    "Christin Seifert"
+   ],
+   "categorias": [
+    "cs.LG",
+    "cs.CL"
+   ],
+   "url": "http://arxiv.org/abs/2612.30868v1"
+  },
+  {
+   "id": "2612.30834v1",
+   "titulo": "ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing",
+   "resumen": "Developing reliable manipulation policies requires human effort to collect demonstrations, reset scenes, and diagnose deployment failures. ManiCycle autonomously runs this cycle after task and workstation configuration. A coding agent develops task and reset programs, collects verified demonstrations, and trains an initial visuomotor policy. It uses rollout evidence to choose between fine-tuning o",
+   "fecha": "2026-12-18T14:16:53Z",
+   "autores": [
+    "Guangqi Jiang",
+    "Guanxing Qu",
+    "Ningyue Wang",
+    "Mengyu Chen"
+   ],
+   "categorias": [
+    "cs.RO",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "url": "http://arxiv.org/abs/2612.30834v1"
+  },
+  {
+   "id": "2612.30830v1",
+   "titulo": "Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation",
+   "resumen": "Retrieval-augmented generation (RAG) leverages external knowledge bases to enhance the quality of answers produced by large language models (LLMs). However, retrieving relevant documents from large-scale databases can be time-consuming, and existing RAG methods primarily focus on improving accuracy while often overlooking latency. In this paper, we introduce Staged Parallel Speculation (SPS), a tr",
+   "fecha": "2026-12-18T14:15:41Z",
+   "autores": [
+    "Songwei Dong",
+    "Zihan Chen",
+    "Peng Wang",
+    "Cong Shen"
+   ],
+   "categorias": [
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30830v1"
+  },
+  {
+   "id": "2612.30825v1",
+   "titulo": "AgenttackBench: Multi-Host Long-Horizon Penetration Benchmark",
+   "resumen": "Can an agent sustain progress on a long-horizon penetration-testing task when an enterprise intranet presents multiple plausible leads? In the same environment, additional plausible leads can cause agents to stall. We introduce AgenttackBench to evaluate long horizon penetration-testing capability under the combined constraints of enterprise networks and business workflows. The benchmark comprises",
+   "fecha": "2026-12-18T14:10:59Z",
+   "autores": [
+    "Zhonghao Li",
+    "Zhao Shan",
+    "Yuyao Zhang",
+    "Lihong Zhao"
+   ],
+   "categorias": [
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30825v1"
+  },
+  {
+   "id": "2612.30799v1",
+   "titulo": "DynaCAST: Intervention-Grounded State for Long-Horizon Language Agents",
+   "resumen": "Long-horizon language agents need compact persistent state that preserves distinctions in past experience relevant to future decisions. Existing memory objectives emphasize retention or prediction without specifying which state differences should matter when goals, world conditions, or plans change. Learning such a criterion also requires comparing open-ended language actions across histories and ",
+   "fecha": "2026-12-18T13:57:11Z",
+   "autores": [
+    "Haoyu Wang",
+    "Guangyuan Dong",
+    "Liang He",
+    "Shijia Xu"
+   ],
+   "categorias": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30799v1"
+  },
+  {
+   "id": "2612.30761v1",
+   "titulo": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence",
+   "resumen": "Many LLM agent frameworks for automated discovery have emerged recently. They usually bundle single-agent search and multi-agent orchestration designs into one system. Which component drives their gains remains underexplored. To study this, we build Agent Stave, an extensible and composable infrastructure that fairly evaluates these methods. It faithfully ingests task environments, single-agent se",
+   "fecha": "2026-12-18T13:38:44Z",
+   "autores": [
+    "Yihong Tang",
+    "Guilong Li",
+    "Chunwei Yang",
+    "Fengjie Liang"
+   ],
+   "categorias": [
+    "cs.AI",
+    "cs.MA"
+   ],
+   "url": "http://arxiv.org/abs/2612.30761v1"
+  },
+  {
+   "id": "2612.30753v1",
+   "titulo": "Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments",
+   "resumen": "In online Customer Service Automation, the evaluation of Large Language Models (LLMs)-based Agentic AI systems remains a critical challenge due to the lack of interactive environments that capture real-world stateful constraints. This paper presents an interactive evaluation platform built upon the $τ^2$-Bench Dual-Control Environment framework. We construct 87 unique multi-turn evaluation scenari",
+   "fecha": "2026-12-18T13:36:00Z",
+   "autores": [
+    "Ahmad Rizki",
+    "Fadhlan Nazhif Azizy",
+    "Ayu Purwarianti",
+    "Muhammad Fadhil Amri"
+   ],
+   "categorias": [
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30753v1"
+  },
+  {
+   "id": "2612.30670v1",
+   "titulo": "Learning to Resist Poisoned Memories: An Empirical Analysis",
+   "resumen": "LLM-based agents improve their capabilities by storing and reusing prior experiences as memory, but this reliance also creates an attack surface for memory poisoning. Existing safeguards address this threat by screening retrieved memories before they are used for agent reasoning and action. While effective, this paradigm treats memory safety primarily as an access-control problem: it determines wh",
+   "fecha": "2026-12-18T13:01:24Z",
+   "autores": [
+    "Qianshan Wei",
+    "Zheming Zhang",
+    "Zechen Li",
+    "Jiaming Wang"
+   ],
+   "categorias": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30670v1"
+  },
+  {
+   "id": "2612.30658v1",
+   "titulo": "CombiCast: Human-in-the-Loop Multi-Agent Decision Support for Combination-Therapy Partner Selection",
+   "resumen": "Choosing drug combinations requires evidence on efficacy, safety, feasibility, and suitability for the intended patients, drawn from papers, trial registries, and labels. We present CombiCast, a human-in-the-loop decision-support application that discovers, evaluates, and prioritizes potential combination partners for a user defined treatment backbone within a specified clinical context. Its multi",
+   "fecha": "2026-12-18T12:50:42Z",
+   "autores": [
+    "Youhan Lee",
+    "Jongmin Sung",
+    "Yehlin Cho",
+    "Minha Hwang"
+   ],
+   "categorias": [
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30658v1"
+  },
+  {
+   "id": "2612.30657v1",
+   "titulo": "Agentic Proofreading for Live-Cell Microscopy Tracking",
+   "resumen": "Live-cell tracking in time-lapse microscopy is an essential task in modern biomedicine for studying cell migration, proliferation, and lineage dynamics. Yet mainstream analysis software still relies predominantly on a two-stage segmentation-then-linking pipeline. In practice, upstream segmentation errors such as merged cells, split fragments, and missed detections directly trigger downstream linki",
+   "fecha": "2026-12-18T12:50:35Z",
+   "autores": [
+    "Yu Zhou",
+    "Justin Sonneck",
+    "Hang Yin",
+    "Lukas Johanns"
+   ],
+   "categorias": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30657v1"
+  },
+  {
+   "id": "2612.30628v1",
+   "titulo": "From Deterministic Routing to Agentic Systems: Operational Trade-offs in a Voicebot",
+   "resumen": "Does an agentic design improve the opera- tional performance of an LLM-based customer- support voicebot, and at what cost? Field evi- dence is thin. We answer in production, with a two-week A/B test at IKEA in Australia, Italy, and Sweden. It compares a flow-based baseline, which follows predefined steps, with an agen- tic rebuild in which a language model decides which tool to use at each step. T",
+   "fecha": "2026-12-18T12:33:00Z",
+   "autores": [
+    "Luca Bernecker",
+    "Oskar Rasmusson",
+    "Marcel Urrutia Nilsson",
+    "Mateusz Slominski"
+   ],
+   "categorias": [
+    "cs.AI",
+    "cs.SI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30628v1"
+  },
+  {
+   "id": "2612.30616v1",
+   "titulo": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules",
+   "resumen": "We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using textual integer-grid observations in ARC-AGI-3, which is a benchmark of interactive games with unknown rules, controls, and goals. It automatically labels screen changes and uses an LLM judge to compare them with agents' reports, identifying omissions, inaccurate descriptions, and un",
+   "fecha": "2026-12-18T12:22:25Z",
+   "autores": [
+    "Jin Nakamura",
+    "Naoki Takahashi",
+    "Yoshihide Sawada",
+    "Fumiya Uchiyama"
+   ],
+   "categorias": [
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+   ],
+   "url": "http://arxiv.org/abs/2612.30616v1"
+  },
+  {
+   "id": "2612.30598v1",
+   "titulo": "Co-Authoring Interactive 3D Scenes with LLM Agents: Editable Layout Plans and Behavior Nodes in a Running Scene",
+   "resumen": "Agents powered by large language models (LLMs) can generate interactive 3D scenes from natural-language requests, but this form of authoring has several limitations. Natural language can be cumbersome for specifying precise positions, dimensions, and timings; generated implementations may not behave as intended; and users who do not read the generated code have limited means to inspect, correct, o",
+   "fecha": "2026-12-18T12:09:49Z",
+   "autores": [
+    "Phong Nguyen",
+    "Duc Pham",
+    "Tuan Tran Anh",
+    "Muhammad Abu Ahmad"
+   ],
+   "categorias": [
+    "cs.HC",
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30598v1"
+  },
+  {
+   "id": "2612.30585v1",
+   "titulo": "ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows",
+   "resumen": "Large language model multi-agent workflows increasingly use reinforcement learning to optimize specialized agents toward a shared system-level objective. This raises a fundamental question of what should be shared across agents and what should remain agent-specific. Existing parameter-sharing strategies either force multiple agents to update the same adaptation parameters or separate their adaptat",
+   "fecha": "2026-12-18T12:02:42Z",
+   "autores": [
+    "Yuanjun Li",
+    "Dapeng Li",
+    "Lingming Zeng",
+    "Shengtao Zhang"
+   ],
+   "categorias": [
+    "cs.MA",
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30585v1"
+  },
+  {
+   "id": "2612.30583v1",
+   "titulo": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
+   "resumen": "Repository-level coding benchmarks and reinforcement learning (RL) datasets draw many tasks from pull requests where fixes touch only one or two functions because surrounding helper logic is already in place. As agents master these localized fixes, benchmarks lose discriminative power and within-group RL reward variance vanishes, while collecting new pull requests or synthesizing specifications ri",
+   "fecha": "2026-12-18T12:01:28Z",
+   "autores": [
+    "Sicong Li",
+    "Zhaoyang Zhu",
+    "Zihan Liao",
+    "Luyao Ma"
+   ],
+   "categorias": [
+    "cs.CL",
+    "cs.AI",
+    "cs.SE"
+   ],
+   "url": "http://arxiv.org/abs/2612.30583v1"
+  },
+  {
+   "id": "2612.30580v1",
+   "titulo": "ACTS: Controlling Evidence Acquisition Before Writing Questions for Search Agents",
+   "resumen": "Training search agents for open-world problems requires high-quality long-horizon trajectories that remain scarce and costly. The bottleneck begins before teacher rollout: a synthetic question can appear semantically complex yet collapse to one lookup when its clues reside on a single page, while a larger evidence graph may add redundancy without requiring new retrieval. Existing synthesis methods",
+   "fecha": "2026-12-18T11:59:15Z",
+   "autores": [
+    "Yidan Huang",
+    "Wentao Tan",
+    "Yicheng Wang",
+    "Zhixiang Liang"
+   ],
+   "categorias": [
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30580v1"
+  },
+  {
+   "id": "2612.30558v1",
+   "titulo": "When What to Model Is Unclear: Developing Social Simulations for Wicked Policy Problems",
+   "resumen": "Social simulations can help policy practitioners reason about wicked problems involving rare, high-stakes situations difficult to observe directly. Yet informing a concrete setting requires representing consequential context, which may not be fully known in advance. We study how contextualized social simulations can be developed through a 28-month collaboration with emergency preparedness professi",
+   "fecha": "2026-12-18T11:43:04Z",
+   "autores": [
+    "Yuxuan Li",
+    "Kyzyl Monteiro",
+    "Sauvik Das",
+    "Hirokazu Shirado"
+   ],
+   "categorias": [
+    "cs.HC",
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30558v1"
+  },
+  {
+   "id": "2612.30548v1",
+   "titulo": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
+   "resumen": "AI-driven chip design is reshaping electronic design automation (EDA). As Moores Law slows and 3D stacking and chiplet architectures gain traction, AI-enabled toolchains are expected to automate more of the design flow, leaving manual input to specialized tasks. Recent advances in large language models (LLMs) have accelerated hardware-design automation, especially hardware description language (HD",
+   "fecha": "2026-12-18T11:35:56Z",
+   "autores": [
+    "Tishya Sarma Sarkar",
+    "Upasana Mandal",
+    "Sarani Bhattacharya",
+    "Debdeep Mukhopadhyay"
+   ],
+   "categorias": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30548v1"
+  },
+  {
+   "id": "2612.30546v1",
+   "titulo": "InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning",
+   "resumen": "Reinforcement learning with verifiable rewards trains coding and terminal agents from expensive rollouts, yet a task on which every rollout fails yields no group-relative solver signal and is discarded. Such failures need not mark the model's limits: with the weights frozen, different harnesses--the programs that organize the agent's planning, tool use, and verification--recover a substantial shar",
+   "fecha": "2026-12-18T11:35:03Z",
+   "autores": [
+    "Chunyu Sun",
+    "Jiahao Zhang",
+    "Yuchen Cao",
+    "Bowei Zeng"
+   ],
+   "categorias": [
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30546v1"
+  },
+  {
+   "id": "2612.30481v1",
+   "titulo": "AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization",
+   "resumen": "Automated alpha mining aims to extract predictive signals from noisy, nonstationary financial data. However, existing frameworks primarily focus on guiding factor search directions while struggling to systematically refine accumulated factor libraries or evolve the mining methodology itself. To address this limitation, we propose AlphaResearch, a self-evolving agentic apapproach that integrates au",
+   "fecha": "2026-12-18T10:40:28Z",
+   "autores": [
+    "Zhehao Yin",
+    "Yifei Li",
+    "Wencheng Wu",
+    "Yishuo Zhang"
+   ],
+   "categorias": [
+    "cs.AI",
+    "cs.CE"
+   ],
+   "url": "http://arxiv.org/abs/2612.30481v1"
+  },
+  {
+   "id": "2612.30445v1",
+   "titulo": "RIGI-1: Hill-Climbing Medicine",
+   "resumen": "We present RIGI-1, a 122B-parameter assistant for healthcare professionals that rivals frontier models. Across nine medical benchmarks, seven of them public, RIGI-1 scores 72.9 on average, up from 64.4 for its base model, Qwen3.5-122B, and within 1.4 points of GPT-6.1 Sol, the highest-scoring model in our evaluation. RIGI-1 has the highest mean score among the open-weight medical models we evaluat",
+   "fecha": "2026-12-18T10:14:57Z",
+   "autores": [
+    "Saikiran Akkapaka",
+    "Elias Baumann",
+    "Bogdan Danciu",
+    "Imant Daunhawer"
+   ],
+   "categorias": [
+    "cs.CL",
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30445v1"
+  },
+  {
+   "id": "2612.30423v1",
+   "titulo": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
+   "resumen": "Efficient agentic search matters as web answer tools and deep-research assistants interleave reasoning with tool calls on complex search problems. Test-time scaling methods such as beam search raise agent accuracy by spending more inference compute to explore candidate actions at every turn. In agentic search this is costly, because each candidate can issue its own tool calls and grow a long traje",
+   "fecha": "2026-12-18T10:03:42Z",
+   "autores": [
+    "Philipp Schwartenbeck",
+    "Ke Tran",
+    "Srivani Kambhampati",
+    "Adrià de Gispert"
+   ],
+   "categorias": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "url": "http://arxiv.org/abs/2612.30423v1"
+  },
+  {
+   "id": "2612.30413v1",
+   "titulo": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
+   "resumen": "LLM doctors are increasingly popular due to their accessibility, speed and low cost. However, most benchmarks evaluating them are exam-style MCQs - where the full case history is available ab initio and 4 options are provided. Whereas, in the real clinics, patients arrive with an initial complaint, and clinicians ask questions to uncover key case information to make a diagnosis i.e. a multi-turn c",
+   "fecha": "2026-12-18T09:54:51Z",
+   "autores": [
+    "Aniruddha Mukherjee",
+    "Adithya Ubaradka",
+    "Hrishikesh Haritas"
+   ],
+   "categorias": [
+    "cs.CL",
+    "cs.AI",
+    "cs.CE"
+   ],
+   "url": "http://arxiv.org/abs/2612.30413v1"
+  },
+  {
+   "id": "2612.30384v1",
+   "titulo": "MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks",
+   "resumen": "Metal--organic frameworks (MOFs) have demonstrated strong performance in gas adsorption, storage, and separation. However, their modular construction from diverse metal nodes, organic linkers, and framework topologies gives rise to a vast combinatorial design space, making efficient inverse design challenging. Existing MOF generative models can propose candidate structures, yet they often rely hea",
+   "fecha": "2026-12-18T09:33:41Z",
+   "autores": [
+    "Hao Wang",
+    "Kehua Feng",
+    "Jiyu Cui",
+    "Qiang Zhang"
+   ],
+   "categorias": [
+    "cs.AI"
+   ],
+   "url": "http://arxiv.org/abs/2612.30384v1"
+  },
+  {
+   "id": "2612.30367v1",
+   "titulo": "Can Multi-Agent Systems Synthesize Knowledge through Discussions? Analyzing Argumentative Reasoning in Distributed Knowledge Settings",
+   "resumen": "Language model-based multi-agent systems (MAS) have recently demonstrated performance gains over single-agent systems on knowledge-intensive tasks. However, current evaluations mostly assess MAS in settings that do not require knowledge synthesis, as each agent has complete knowledge to solve a task. We aim to bridge the gap of knowledge synthesis evaluation by proposing communication games, where",
+   "fecha": "2026-12-18T09:20:12Z",
+   "autores": [
+    "Jana Grimm",
+    "Michael A. Hedderich",
+    "Barbara Plank"
+   ],
+   "categorias": [
+    "cs.MA",
+    "cs.CL"
+   ],
+   "url": "http://arxiv.org/abs/2612.30367v1"
   }
  ],
  "epoch": {
@@ -3509,57 +3523,57 @@
   "OpenAI": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-20T16:08:02+00:00"
+   "fecha": "2026-12-21T20:13:40+00:00"
   },
   "Google DeepMind": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-20T16:08:02+00:00"
+   "fecha": "2026-12-21T20:13:40+00:00"
   },
   "Google AI": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-20T16:08:02+00:00"
+   "fecha": "2026-12-21T20:13:40+00:00"
   },
   "Microsoft Research": {
    "ok": true,
    "items": 10,
-   "fecha": "2026-12-20T16:08:02+00:00"
+   "fecha": "2026-12-21T20:13:40+00:00"
   },
   "Hugging Face": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-20T16:08:02+00:00"
+   "fecha": "2026-12-21T20:13:40+00:00"
   },
   "Model Context Protocol": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-20T16:08:02+00:00"
+   "fecha": "2026-12-21T20:13:40+00:00"
   },
   "Linux Foundation": {
    "ok": true,
    "items": 10,
-   "fecha": "2026-12-20T16:08:02+00:00"
+   "fecha": "2026-12-21T20:13:40+00:00"
   },
   "NVIDIA Technical Blog": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-20T16:08:02+00:00"
+   "fecha": "2026-12-21T20:13:40+00:00"
   },
   "NVIDIA Blog": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-20T16:08:02+00:00"
+   "fecha": "2026-12-21T20:13:40+00:00"
   },
   "METR": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-20T16:08:02+00:00"
+   "fecha": "2026-12-21T20:13:40+00:00"
   },
   "Anthropic": {
    "ok": true,
    "items": 15,
-   "fecha": "2026-12-20T16:08:02+00:00"
+   "fecha": "2026-12-21T20:13:40+00:00"
   }
  }
 }
