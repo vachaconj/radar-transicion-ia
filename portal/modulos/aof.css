@@ -1,0 +1,47 @@
+/* ===== AOF legible (iteración 19) ===== */
+.subnav{gap:2px;padding:10px 14px;counter-reset:sv;background:rgba(0,0,0,.12)}
+.subnav button{counter-increment:sv;border-radius:6px;border-color:transparent;padding:6px 11px;font-size:.72rem;color:var(--dim);display:inline-flex;gap:6px;align-items:center}
+.subnav button::before{content:counter(sv);font:600 .58rem var(--f-disp);width:16px;height:16px;border-radius:50%;display:inline-grid;place-items:center;border:1px solid var(--line2);color:var(--faint)}
+.subnav button:hover{color:var(--txt);background:rgba(var(--sig-rgb),.06)}
+.subnav button[aria-pressed="true"]{background:rgba(var(--sig-rgb),.12);color:var(--txt);border-color:rgba(var(--sig-rgb),.45);font-weight:600}
+.subnav button[aria-pressed="true"]::before{background:var(--metal);color:#06101c;border-color:transparent}
+/* marco en bandas */
+.am{display:flex;flex-direction:column;gap:8px;margin:10px 0 16px}
+.am-b{display:grid;grid-template-columns:190px minmax(0,1fr);border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel2)}
+.am-b header{padding:14px 16px;background:linear-gradient(160deg,rgba(var(--sig-rgb),calc(.16 - var(--n)*.03)),rgba(var(--sig-rgb),.02));border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;gap:4px}
+.am-b header b{font-family:var(--f-disp);font-size:.98rem;letter-spacing:.03em}
+.am-b header small{color:var(--dim);font-size:.64rem}
+.am-r{display:grid;gap:1px;background:var(--line)}
+.am-c{all:unset;cursor:pointer;background:var(--panel2);padding:14px 16px;display:flex;flex-direction:column;gap:4px;min-width:0;position:relative;transition:background .2s}
+.am-c:hover{background:rgba(var(--sig-rgb),.07)}
+.am-k{font:700 .66rem var(--f-disp);letter-spacing:.14em;color:var(--signal)}
+.am-n{font:700 1.9rem var(--f-disp);line-height:1;padding:6px 8px;margin:2px 0 4px -8px;border-radius:6px;align-self:flex-start;color:var(--txt)}
+.am-n small{font:500 .62rem var(--f-mono);color:var(--dim);margin-left:6px}
+.am-c b{font-family:var(--f-disp);font-size:.86rem}
+.am-a{font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.am-c p{margin:2px 0 0;color:#aab6c4;font-size:.7rem;line-height:1.45}
+.am-go{margin-top:auto;padding-top:6px;font-size:.64rem;color:var(--signal);opacity:0;transition:opacity .2s}
+.am-c:hover .am-go{opacity:1}
+@media (max-width:900px){.am-b{grid-template-columns:minmax(0,1fr)}.am-b header{border-right:0;border-bottom:1px solid var(--line)}.am-r{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media (max-width:520px){.am-r{grid-template-columns:minmax(0,1fr)!important}}
+/* escalera AAL */
+.aal-h{display:grid;grid-template-columns:repeat(3,minmax(0,170px)) minmax(0,1fr);gap:10px;align-items:stretch;margin:10px 0 14px}
+.aal-h>div{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background-color:var(--panel2)}
+.aal-h span{display:block;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.aal-h b{font:700 1.8rem var(--f-disp)}.aal-h b.to{color:var(--signal)}
+.aal-h p{margin:0;color:#aab6c4;font-size:.74rem;align-self:center}
+@media (max-width:900px){.aal-h{grid-template-columns:repeat(3,minmax(0,1fr))}.aal-h p{grid-column:1/-1}}
+.aal-esc{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;align-items:end;min-height:420px;padding:8px 0 4px;border-bottom:2px solid var(--line2)}
+.aal-s{height:var(--h);min-height:0;display:flex}
+.aal-st{flex:1;border:1px solid var(--line2);border-bottom:0;border-radius:8px 8px 0 0;padding:10px 10px 12px;display:flex;flex-direction:column;gap:4px;background:linear-gradient(180deg,rgba(var(--sig-rgb),.10),rgba(var(--sig-rgb),.02)),var(--panel2);overflow:hidden}
+.aal-st .lv{font:700 1.2rem var(--f-disp);color:var(--signal)}
+.aal-st b{font-family:var(--f-disp);font-size:.8rem}
+.aal-st p{margin:0;color:#aab6c4;font-size:.64rem;line-height:1.4;overflow:hidden}
+.aal-bars{margin-top:auto;display:flex;flex-direction:column;gap:4px}
+.aal-bars span{display:grid;grid-template-columns:minmax(0,1fr) 22px 30px;gap:6px;align-items:center;font-size:.6rem;color:var(--dim)}
+.aal-bars i{display:block;height:6px;border-radius:3px;background:#5b6c82}
+.aal-bars .t28 i{background:var(--metal)}
+.aal-bars em{font:700 .72rem var(--f-disp);color:var(--txt);font-style:normal;text-align:right}
+.aal-st .ej{color:var(--faint);font-size:.58rem}
+@media (max-width:900px){.aal-esc{grid-template-columns:minmax(0,1fr);min-height:0}.aal-s{height:auto}.aal-st{border-radius:8px;border-bottom:1px solid var(--line2)}}
+.aal-mx{margin-top:14px}.aal-mx summary{cursor:pointer;color:var(--signal);font-size:.72rem;padding:6px 0}

@@ -254,3 +254,29 @@ body.xz-open{overflow:hidden}
 .xatlas{overflow:hidden}
 #atlasfr{display:block;width:100%;height:calc(100vh - var(--xbar-h) - 70px);min-height:620px;border:0;background:#0c0e11;border-radius:0 0 10px 10px}
 @media (max-width:860px){#atlasfr{height:calc(100vh - 130px);min-height:520px}}
+
+/* radar: rótulos de los datos clave */
+.x3calls{position:absolute;inset:0;pointer-events:none;z-index:2;overflow:hidden}
+.x3c{position:absolute;left:0;top:0;margin-left:10px;padding:5px 9px;background:rgba(7,11,18,.86);border:1px solid rgba(var(--sig-rgb),.35);border-left:2px solid var(--signal);border-radius:4px;font-size:.62rem;white-space:nowrap;display:flex;flex-direction:column;gap:1px;transition:opacity .3s;backdrop-filter:blur(4px)}
+.x3c::before{content:"";position:absolute;left:-11px;bottom:-1px;width:11px;height:1px;background:var(--signal);transform-origin:right;transform:rotate(-38deg)}
+.x3c b{font-family:var(--f-disp);font-weight:600;color:var(--txt);font-size:.7rem}
+.x3c span{display:flex;gap:8px;align-items:baseline}
+.x3c em{font-style:normal;font-family:var(--f-disp);font-weight:700;font-size:.9rem}
+.x3c i{font-style:normal;color:var(--dim)}.x3c i.up{color:var(--ok)}.x3c i.dn{color:#e07a5f}
+@media (max-width:700px){.x3c{font-size:.56rem;padding:3px 6px}.x3c b{font-size:.6rem}}
+
+.x3n{position:absolute;left:0;top:0;margin:-30px 0 0 -11px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font:700 .66rem var(--f-disp);color:#06101c;background:var(--metal);box-shadow:0 0 0 2px rgba(7,11,18,.9),0 0 14px -2px var(--signal);transition:opacity .3s}
+.x3keys{position:absolute;right:18px;top:18px;z-index:2;width:min(340px,34%);background:rgba(7,11,18,.84);backdrop-filter:blur(8px);border:1px solid var(--line2);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:2px}
+.x3keys[hidden]{display:none}
+.x3keys .k{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--signal);padding:2px 6px 6px}
+.x3keys button{all:unset;cursor:pointer;display:grid;grid-template-columns:22px minmax(0,1fr) auto auto;gap:8px;align-items:center;padding:6px;border-radius:6px;font-size:.7rem}
+.x3keys button:hover{background:rgba(var(--sig-rgb),.08)}
+.x3keys .n{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font:700 .62rem var(--f-disp);color:#06101c;background:var(--metal)}
+.x3keys .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--txt)}
+.x3keys .t small{display:block;color:var(--dim);font-size:.58rem}
+.x3keys em{font-style:normal;font:700 .95rem var(--f-disp)}
+.x3keys i{font-style:normal;font-size:.62rem;white-space:nowrap}.x3keys i.up{color:var(--ok)}.x3keys i.dn{color:#e07a5f}
+.xh-card.on~.x3keys,.xhero:has(.xh-card.on) .x3keys{opacity:.12;pointer-events:none}
+@media (max-width:860px){.x3keys{position:static;width:auto;margin:10px 12px 0;order:2}.x3keys .t small{display:none}}
+.x3keys,.x3keys button,.x3keys .t{text-transform:none;letter-spacing:0}
+.x3keys .t{font-family:var(--f-disp);font-weight:600;font-size:.74rem}
