@@ -1,0 +1,47 @@
+/* ===== Línea de tiempo viva y simulador (iteración 18) ===== */
+.tl-top{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap;margin-bottom:10px}
+.tl-n{border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:rgba(0,0,0,.18);min-width:120px}
+.tl-n b{display:block;font-family:var(--f-disp);font-size:1.5rem;line-height:1.1}
+.tl-n b.vv{color:var(--signal)}
+.tl-n span{font-size:.6rem;color:var(--dim);letter-spacing:.08em;text-transform:uppercase}
+.tl-ctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-left:auto}
+.tl-ctl .tabs{display:flex;gap:3px}
+.tl-ctl .tabs button[aria-pressed="true"]{color:var(--txt);border-color:var(--signal)}
+.tl-box{position:relative;border:1px solid var(--line);border-radius:8px;background:radial-gradient(ellipse at 80% 0%,rgba(212,180,131,.05),transparent 60%),#0b0d10;overflow:hidden;touch-action:pan-y}
+.tl-box canvas{display:block;width:100%}
+.tl-tip{position:absolute;z-index:3;pointer-events:none;background:rgba(14,17,20,.95);border:1px solid var(--line2);border-radius:7px;padding:7px 10px;max-width:270px;font-size:.68rem;display:flex;flex-direction:column;gap:2px}
+.tl-tip[hidden]{display:none}
+.tl-tip b{font-family:var(--f-disp);font-size:.8rem}.tl-tip small{color:var(--dim)}.tl-tip em{font-style:normal;color:var(--signal);font-size:.6rem}
+.tl-cap{position:absolute;left:50%;top:10px;transform:translate(-50%,-8px);opacity:0;transition:.4s;pointer-events:none;background:rgba(14,17,20,.92);border:1px solid rgba(212,180,131,.5);border-radius:10px;padding:10px 16px;max-width:min(560px,90%);display:flex;flex-direction:column;gap:2px;text-align:center}
+.tl-cap.on{opacity:1;transform:translate(-50%,0)}
+.tl-cap small{color:var(--signal);letter-spacing:.08em;font-size:.62rem}.tl-cap b{font-family:var(--f-disp);font-size:1.05rem}.tl-cap span{color:#aab1b9;font-size:.72rem}
+.tl-det{margin-top:10px}
+.tl-card{border:1px solid var(--line);border-left:3px solid var(--c);border-radius:8px;padding:12px 14px;background:var(--panel2)}
+.tl-card small{color:var(--dim);font-size:.64rem;letter-spacing:.06em}
+.tl-card h3{font-family:var(--f-disp);font-size:1.1rem;margin:4px 0}
+.tl-card p{color:#aab1b9;font-size:.74rem;margin:0 0 8px}
+.tl-card .row{display:flex;gap:6px;flex-wrap:wrap}
+/* simulador */
+.xsim{min-height:min(86vh,860px);overflow:hidden;background:radial-gradient(ellipse at 60% 40%,#121a26 0%,#0a0d12 60%,#07090c 100%)}
+.xsim-v{position:absolute;inset:0;touch-action:pan-y}
+.xsim-v canvas{display:block;width:100%!important;height:100%!important}
+.xsim-ui{position:relative;z-index:2;width:min(420px,40%);margin:22px 0 22px 24px;padding:18px 20px;background:rgba(10,12,15,.78);backdrop-filter:blur(10px);border:1px solid var(--line2);border-radius:12px;display:flex;flex-direction:column;gap:10px}
+.xs-k{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--signal)}
+.xsim-ui h3{font-family:var(--f-disp);font-size:1.5rem;font-weight:600;margin:0;line-height:1.15}
+.xsim-ui p{margin:0;color:#c5cbd2;font-size:.82rem;line-height:1.6}
+.xs-row{display:flex;gap:6px;flex-wrap:wrap}
+.xs-row .xbtn[aria-pressed="true"]{border-color:var(--signal);color:var(--signal)}
+.xs-dots{display:flex;gap:5px}
+.xs-dots button{all:unset;cursor:pointer;flex:1;height:4px;border-radius:2px;background:var(--line2)}
+.xs-dots button[aria-current="true"]{background:var(--signal)}
+.xs-ask{display:flex;gap:6px}
+.xs-ask[hidden]{display:none}
+.xs-ask input{flex:1;min-width:0;background:var(--panel2);border:1px solid var(--line2);border-radius:6px;color:var(--txt);padding:7px 9px;font:inherit;font-size:.74rem}
+.xs-ans{font-size:.76rem;color:#dfe3e7;line-height:1.55;border-left:2px solid var(--signal);padding-left:10px;max-height:200px;overflow:auto;white-space:pre-wrap}
+.xs-ans[hidden]{display:none}
+@media (max-width:860px){.xsim{min-height:0;display:flex;flex-direction:column}.xsim-v{position:relative;inset:auto;height:56vh;min-height:340px}.xsim-ui{width:auto;margin:0;border-radius:0 0 10px 10px;border-width:1px 0 0}}
+/* radar 3D en móvil: lista de frentes en lugar de etiquetas flotantes */
+.xh-secm{display:none}
+@media (max-width:860px){.xh-secm{display:grid;order:2;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px;padding:10px 16px 0;font-size:.7rem}
+  .xh-secm span{display:flex;justify-content:space-between;gap:6px;border-bottom:1px solid var(--line);padding:3px 0}.xh-secm b{font-family:var(--f-disp)}}
+@media (max-width:620px){.tl-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.tl-n{min-width:0;padding:6px 8px}.tl-n b{font-size:1.15rem}.tl-n span{font-size:.52rem}.tl-ctl{grid-column:1/-1;margin-left:0}}

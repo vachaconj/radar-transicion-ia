@@ -10,14 +10,14 @@ def rep(a,bb,n=1):
     global s
     assert s.count(a)>=1,a[:80]
     s=s.replace(a,bb,n)
-rep("</style>", (aqui/"radar.css").read_text(encoding="utf-8")+(aqui/"consultoria.css").read_text(encoding="utf-8")+(aqui/"exp.css").read_text(encoding="utf-8")+(aqui/"pres.css").read_text(encoding="utf-8")+(aqui/"mapas.css").read_text(encoding="utf-8")+(aqui/"tema.css").read_text(encoding="utf-8")+"</style>")
-rep('  <div class="grid pane" data-pane="aof">', (aqui/"exp.html").read_text(encoding="utf-8")+(aqui/"radar.html").read_text(encoding="utf-8")+(aqui/"consultoria.html").read_text(encoding="utf-8")+'  <div class="grid pane" data-pane="aof">')
-rep("/* ================= NAVEGACIÓN UNIFICADA", (aqui/"radar.js").read_text(encoding="utf-8")+(aqui/"consultoria.js").read_text(encoding="utf-8")+(aqui/"exp.js").read_text(encoding="utf-8")+(aqui/"mapas.js").read_text(encoding="utf-8")+(aqui/"pres.js").read_text(encoding="utf-8")+"/* ================= NAVEGACIÓN UNIFICADA")
+rep("</style>", (aqui/"radar.css").read_text(encoding="utf-8")+(aqui/"consultoria.css").read_text(encoding="utf-8")+(aqui/"exp.css").read_text(encoding="utf-8")+(aqui/"pres.css").read_text(encoding="utf-8")+(aqui/"mapas.css").read_text(encoding="utf-8")+(aqui/"vivo.css").read_text(encoding="utf-8")+(aqui/"tema.css").read_text(encoding="utf-8")+"</style>")
+rep('  <div class="grid pane" data-pane="aof">', (aqui/"exp.html").read_text(encoding="utf-8")+(aqui/"vivo.html").read_text(encoding="utf-8")+(aqui/"radar.html").read_text(encoding="utf-8")+(aqui/"consultoria.html").read_text(encoding="utf-8")+'  <div class="grid pane" data-pane="aof">')
+rep("/* ================= NAVEGACIÓN UNIFICADA", (aqui/"radar.js").read_text(encoding="utf-8")+(aqui/"consultoria.js").read_text(encoding="utf-8")+(aqui/"exp.js").read_text(encoding="utf-8")+(aqui/"mapas.js").read_text(encoding="utf-8")+(aqui/"linea.js").read_text(encoding="utf-8")+(aqui/"simulador.js").read_text(encoding="utf-8")+(aqui/"pres.js").read_text(encoding="utf-8")+"/* ================= NAVEGACIÓN UNIFICADA")
 rep('const TABS=[["aof","Framework AOF"]','const TABS=[["inicio","Observatorio"],["radar","Radar"],["soberania","Soberanía IA"],["casos","Casos por sector"],["biblioteca","Biblioteca"],["aof","Framework AOF"]')
-rep('["futuro","Pronóstico 2027"]];','["futuro","Pronóstico 2027"],["atlas","Atlas agéntico"]];')
+rep('["futuro","Pronóstico 2027"]];','["futuro","Pronóstico 2027"],["linea","Línea de tiempo"],["simulador","Simulador"],["atlas","Atlas agéntico"]];')
 rep('if(!TABS.some(x=>x[0]===t))t="aof";','if(!TABS.some(x=>x[0]===t))t="inicio";')
 rep('(location.hash.slice(1)||"aof")','(location.hash.slice(1)||"inicio")')
-rep('ai2027(D); aof(D); nav(D);','ai2027(D); radar(D); consultoria(D); aof(D); nav(D); mapas(D); experiencia(D); presentacion(D);')
+rep('ai2027(D); aof(D); nav(D);','ai2027(D); radar(D); consultoria(D); aof(D); nav(D); mapas(D); experiencia(D); presentacion(D); lineaViva(D); simulador(D);')
 rep('const tiles=[["Repos vigilados"','const tiles=[["Índice ITA",K.ita||0,"ritmo de la transición",1],["Casos documentados",K.casos||0,"bitácora por sector, con fuente"],["Repos vigilados"')
 rep('<title>AOF · ADN Centro de Mando</title>','<title>AOF · ADN Radar</title>')
 rep('<p>FRAMEWORK AGÉNTICO + CENTRO DE MANDO VIVO</p>','<p>RADAR DE LA TRANSICIÓN · FRAMEWORK AGÉNTICO · CENTRO DE MANDO VIVO</p>')
@@ -35,8 +35,11 @@ if not s.lstrip().lower().startswith("<meta charset"): s='<meta charset="utf-8">
 import json as _json, re as _re0
 _at=(aqui.parent/"atlas.html")
 if _at.exists():
-    _caps=[{"n":int(n),"name":nm,"short":sh} for n,nm,sh in _re0.findall(r'\{n:(\d+),hue:"[^"]*",name:"([^"]+)",short:"([^"]+)"',_at.read_text(encoding="utf-8"))]
-    s=s.replace("const XATLAS={capas:[]};","const XATLAS={capas:"+_json.dumps(_caps,ensure_ascii=False)+"};",1)
+    _txt=_at.read_text(encoding="utf-8")
+    _caps=[{"n":int(n),"hue":hu,"name":nm,"short":sh} for n,hu,nm,sh in _re0.findall(r'\{n:(\d+),hue:"([^"]*)",name:"([^"]+)",short:"([^"]+)"',_txt)]
+    _m=_re0.search(r"const ERAS = (\[.*?\n\]);",_txt,_re0.S)
+    _eras=_json.loads(_m.group(1)) if _m else []
+    s=s.replace("const XATLAS={capas:[]};","const XATLAS={capas:"+_json.dumps(_caps,ensure_ascii=False)+",eras:"+_json.dumps(_eras,ensure_ascii=False)+"};",1)
 # tema metálico: los colores saturados escritos en el código pasan a su equivalente sobrio
 import re as _re
 METAL={"ffd34d":"d4b483","4ee0a0":"7cc2a0","ff7a45":"c8835f","7cc4ff":"8fb5d6","ff5a5a":"c97070","9be7c4":"a6cdb8","ffb98a":"d6a98a",
