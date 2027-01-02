@@ -1,23 +1,23 @@
 {
- "generado": "2027-01-01T18:51:36+00:00",
+ "generado": "2027-01-02T17:24:32+00:00",
  "estado": {
   "Hugging Face Hub": {
    "ok": true,
    "items": 70,
-   "seg": 5.6,
-   "fecha": "2027-01-01T18:51:36+00:00"
+   "seg": 4.4,
+   "fecha": "2027-01-02T17:24:32+00:00"
   },
   "arXiv": {
    "ok": true,
    "items": 50,
-   "seg": 0.4,
-   "fecha": "2027-01-01T18:51:36+00:00"
+   "seg": 15.7,
+   "fecha": "2027-01-02T17:24:32+00:00"
   },
   "Epoch AI": {
    "ok": true,
    "items": 127,
    "seg": 0.1,
-   "fecha": "2027-01-01T18:51:36+00:00"
+   "fecha": "2027-01-02T17:24:32+00:00"
   }
  },
  "noticias": [
@@ -1267,8 +1267,8 @@
    {
     "id": "TelegramMessenger/TinyASR",
     "autor": "TelegramMessenger",
-    "likes": 4092,
-    "descargas": 284439,
+    "likes": 4504,
+    "descargas": 391379,
     "tarea": "automatic-speech-recognition",
     "creado": "2026-12-17T03:48:21",
     "url": "https://huggingface.co/TelegramMessenger/TinyASR"
@@ -1276,8 +1276,8 @@
    {
     "id": "openbmb/MiniCPM-o-5_5",
     "autor": "openbmb",
-    "likes": 1037,
-    "descargas": 6204,
+    "likes": 1152,
+    "descargas": 11573,
     "tarea": "any-to-any",
     "creado": "2026-12-28T07:14:29",
     "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
@@ -1285,8 +1285,8 @@
    {
     "id": "Qwen/Qwen4-35B-A3B",
     "autor": "Qwen",
-    "likes": 12784,
-    "descargas": 657885,
+    "likes": 12905,
+    "descargas": 687671,
     "tarea": "image-text-to-text",
     "creado": "2026-12-03T02:45:46",
     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
@@ -1294,8 +1294,8 @@
    {
     "id": "sand-ai/MAGI-2",
     "autor": "sand-ai",
-    "likes": 719,
-    "descargas": 3198,
+    "likes": 785,
+    "descargas": 3764,
     "tarea": "text-to-video",
     "creado": "2026-12-20T10:55:29",
     "url": "https://huggingface.co/sand-ai/MAGI-2"
@@ -1303,244 +1303,262 @@
    {
     "id": "neuphonic/neutts-mini-1",
     "autor": "neuphonic",
-    "likes": 1055,
-    "descargas": 24637,
+    "likes": 1148,
+    "descargas": 27243,
     "tarea": "text-to-speech",
     "creado": "2026-12-15T14:57:55",
     "url": "https://huggingface.co/neuphonic/neutts-mini-1"
    },
    {
-    "id": "FermionResearch/Neutrino-2",
-    "autor": "FermionResearch",
-    "likes": 1265,
-    "descargas": 22745,
-    "tarea": "text-generation",
-    "creado": "2026-12-23T13:48:21",
-    "url": "https://huggingface.co/FermionResearch/Neutrino-2"
-   },
-   {
-    "id": "meta-models/Muse-Glimmer-1.5-30B",
-    "autor": "meta-models",
-    "likes": 2634,
-    "descargas": 120281,
-    "tarea": "image-text-to-text",
-    "creado": "2026-12-10T21:32:05",
-    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
-   },
-   {
     "id": "unsloth/Qwen4-35B-A3B-GGUF",
     "autor": "unsloth",
-    "likes": 5510,
-    "descargas": 53237403,
+    "likes": 5590,
+    "descargas": 54443922,
     "tarea": "image-text-to-text",
     "creado": "2026-12-03T04:11:31",
     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
    },
    {
-    "id": "Lightricks/LTX-2.5",
-    "autor": "Lightricks",
-    "likes": 18396,
-    "descargas": 3978334,
-    "tarea": "image-to-video",
-    "creado": "2026-07-23T07:55:24",
-    "url": "https://huggingface.co/Lightricks/LTX-2.5"
-   },
-   {
-    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "autor": "mistralai",
-    "likes": 3340,
-    "descargas": 66182,
-    "tarea": "image-text-to-text",
-    "creado": "2026-12-16T13:29:19",
-    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
-   },
-   {
-    "id": "zai-org/GLM-5.4",
-    "autor": "zai-org",
-    "likes": 1471,
-    "descargas": 28564,
-    "tarea": "image-text-to-text",
-    "creado": "2026-12-01T12:44:53",
-    "url": "https://huggingface.co/zai-org/GLM-5.4"
-   },
-   {
-    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "autor": "deepseek-ai",
-    "likes": 5781,
-    "descargas": 289252,
-    "tarea": "image-text-to-text",
-    "creado": "2026-12-12T15:40:56",
-    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-   },
-   {
     "id": "riverai-org/River-1-Base",
     "autor": "riverai-org",
-    "likes": 357,
-    "descargas": 15,
+    "likes": 481,
+    "descargas": 944,
     "tarea": "text-generation",
     "creado": "2026-12-31T02:52:44",
     "url": "https://huggingface.co/riverai-org/River-1-Base"
    },
    {
-    "id": "inclusionAI/Ling-3.3-flash",
-    "autor": "inclusionAI",
-    "likes": 677,
-    "descargas": 8451,
+    "id": "FermionResearch/Neutrino-2",
+    "autor": "FermionResearch",
+    "likes": 1327,
+    "descargas": 24029,
+    "tarea": "text-generation",
+    "creado": "2026-12-23T13:48:21",
+    "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+   },
+   {
+    "id": "Lightricks/LTX-2.5",
+    "autor": "Lightricks",
+    "likes": 18558,
+    "descargas": 3965429,
+    "tarea": "image-to-video",
+    "creado": "2026-07-23T07:55:24",
+    "url": "https://huggingface.co/Lightricks/LTX-2.5"
+   },
+   {
+    "id": "meta-models/Muse-Glimmer-1.5-30B",
+    "autor": "meta-models",
+    "likes": 2682,
+    "descargas": 127356,
     "tarea": "image-text-to-text",
-    "creado": "2026-12-24T06:30:25",
-    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+    "creado": "2026-12-10T21:32:05",
+    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+   },
+   {
+    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "autor": "mistralai",
+    "likes": 3354,
+    "descargas": 68579,
+    "tarea": "image-text-to-text",
+    "creado": "2026-12-16T13:29:19",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
    },
    {
     "id": "facebook/stem-fission",
     "autor": "facebook",
-    "likes": 418,
-    "descargas": 54478,
+    "likes": 475,
+    "descargas": 67195,
     "tarea": "audio-to-audio",
     "creado": "2026-12-24T07:45:33",
     "url": "https://huggingface.co/facebook/stem-fission"
    },
    {
-    "id": "Agnes-AI/Agnes-3.1-Flash",
-    "autor": "Agnes-AI",
-    "likes": 279,
-    "descargas": 98,
+    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "autor": "deepseek-ai",
+    "likes": 5808,
+    "descargas": 307598,
     "tarea": "image-text-to-text",
-    "creado": "2026-12-31T09:49:16",
-    "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash"
-   },
-   {
-    "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-    "autor": "nvidia",
-    "likes": 767,
-    "descargas": 243592,
-    "tarea": "text-generation",
-    "creado": "2026-12-22T16:14:25",
-    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
-   },
-   {
-    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "autor": "AtomicChat",
-    "likes": 5584,
-    "descargas": 22673218,
-    "tarea": "image-text-to-text",
-    "creado": "2026-12-04T06:23:33",
-    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
-   },
-   {
-    "id": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
-    "autor": "oracomputing",
-    "likes": 405,
-    "descargas": 256388,
-    "tarea": "image-text-to-text",
-    "creado": "2026-12-22T07:46:55",
-    "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF"
-   },
-   {
-    "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "autor": "nvidia",
-    "likes": 1474,
-    "descargas": 32667,
-    "tarea": "text-generation",
-    "creado": "2026-12-18T05:31:50",
-    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
-   },
-   {
-    "id": "black-forest-labs/flux-3-image-klein-comfy",
-    "autor": "black-forest-labs",
-    "likes": 6504,
-    "descargas": 1260314,
-    "tarea": "image-to-image",
-    "creado": "2026-10-14T12:00:13",
-    "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
-   },
-   {
-    "id": "vllm-sr/mobius-1-flash",
-    "autor": "vllm-sr",
-    "likes": 287,
-    "descargas": 1377,
-    "tarea": "zero-shot-classification",
-    "creado": "2026-12-28T01:36:24",
-    "url": "https://huggingface.co/vllm-sr/mobius-1-flash"
-   },
-   {
-    "id": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
-    "autor": "ISTA-DASLab",
-    "likes": 527,
-    "descargas": 1403637,
-    "tarea": "image-text-to-text",
-    "creado": "2026-12-24T12:38:00",
-    "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF"
-   },
-   {
-    "id": "Agnes-AI/Agnes-3.1-Pro",
-    "autor": "Agnes-AI",
-    "likes": 189,
-    "descargas": 65,
-    "tarea": "image-text-to-text",
-    "creado": "2026-12-31T09:50:00",
-    "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro"
+    "creado": "2026-12-12T15:40:56",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
    },
    {
     "id": "pewdsiepie/Ajax-9B-GGUF",
     "autor": "pewdsiepie",
-    "likes": 208,
-    "descargas": 574,
+    "likes": 466,
+    "descargas": 28286,
     "tarea": "",
     "creado": "2026-12-29T20:47:17",
     "url": "https://huggingface.co/pewdsiepie/Ajax-9B-GGUF"
    },
    {
-    "id": "tencent/Hy4.1-flash",
-    "autor": "tencent",
-    "likes": 766,
-    "descargas": 13063,
+    "id": "Agnes-AI/Agnes-3.1-Flash",
+    "autor": "Agnes-AI",
+    "likes": 369,
+    "descargas": 1552,
     "tarea": "image-text-to-text",
-    "creado": "2026-12-22T12:27:47",
-    "url": "https://huggingface.co/tencent/Hy4.1-flash"
+    "creado": "2026-12-31T09:49:16",
+    "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash"
    },
    {
-    "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+    "id": "zai-org/GLM-5.4",
+    "autor": "zai-org",
+    "likes": 1502,
+    "descargas": 31543,
+    "tarea": "image-text-to-text",
+    "creado": "2026-12-01T12:44:53",
+    "url": "https://huggingface.co/zai-org/GLM-5.4"
+   },
+   {
+    "id": "pewdsiepie/Ajax-9B",
+    "autor": "pewdsiepie",
+    "likes": 333,
+    "descargas": 230,
+    "tarea": "image-text-to-text",
+    "creado": "2026-12-29T20:47:05",
+    "url": "https://huggingface.co/pewdsiepie/Ajax-9B"
+   },
+   {
+    "id": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+    "autor": "oracomputing",
+    "likes": 462,
+    "descargas": 327980,
+    "tarea": "image-text-to-text",
+    "creado": "2026-12-22T07:46:55",
+    "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF"
+   },
+   {
+    "id": "Agnes-AI/Agnes-3.1-Pro",
+    "autor": "Agnes-AI",
+    "likes": 284,
+    "descargas": 923,
+    "tarea": "image-text-to-text",
+    "creado": "2026-12-31T09:50:00",
+    "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro"
+   },
+   {
+    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "autor": "AtomicChat",
-    "likes": 1520,
-    "descargas": 5866419,
+    "likes": 5666,
+    "descargas": 23251564,
     "tarea": "image-text-to-text",
-    "creado": "2026-12-18T22:33:28",
-    "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"
+    "creado": "2026-12-04T06:23:33",
+    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
    },
    {
-    "id": "inclusionAI/Agent-Venus-35BA3B",
+    "id": "vllm-sr/mobius-1-flash",
+    "autor": "vllm-sr",
+    "likes": 347,
+    "descargas": 1601,
+    "tarea": "zero-shot-classification",
+    "creado": "2026-12-28T01:36:24",
+    "url": "https://huggingface.co/vllm-sr/mobius-1-flash"
+   },
+   {
+    "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+    "autor": "nvidia",
+    "likes": 816,
+    "descargas": 269578,
+    "tarea": "text-generation",
+    "creado": "2026-12-22T16:14:25",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+   },
+   {
+    "id": "black-forest-labs/flux-3-image-klein-comfy",
+    "autor": "black-forest-labs",
+    "likes": 6583,
+    "descargas": 1270105,
+    "tarea": "image-to-image",
+    "creado": "2026-10-14T12:00:13",
+    "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
+   },
+   {
+    "id": "inclusionAI/Ling-3.3-flash",
     "autor": "inclusionAI",
-    "likes": 440,
-    "descargas": 11356,
+    "likes": 731,
+    "descargas": 9404,
     "tarea": "image-text-to-text",
-    "creado": "2026-12-22T08:24:24",
-    "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B"
+    "creado": "2026-12-24T06:30:25",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+   },
+   {
+    "id": "ByteDance/DreamLite2",
+    "autor": "ByteDance",
+    "likes": 226,
+    "descargas": 0,
+    "tarea": "text-to-image",
+    "creado": "2026-12-30T12:01:33",
+    "url": "https://huggingface.co/ByteDance/DreamLite2"
    },
    {
     "id": "facebook/sam-3d-body-dinov3",
     "autor": "facebook",
-    "likes": 4437,
-    "descargas": 27144,
+    "likes": 4498,
+    "descargas": 26698,
     "tarea": "",
     "creado": "2025-11-17T18:44:24",
     "url": "https://huggingface.co/facebook/sam-3d-body-dinov3"
    },
    {
+    "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "autor": "nvidia",
+    "likes": 1491,
+    "descargas": 34007,
+    "tarea": "text-generation",
+    "creado": "2026-12-18T05:31:50",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+   },
+   {
+    "id": "Alissonerdx/MAGI-2-ComfyUI",
+    "autor": "Alissonerdx",
+    "likes": 298,
+    "descargas": 0,
+    "tarea": "text-to-video",
+    "creado": "2026-12-28T16:49:27",
+    "url": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI"
+   },
+   {
     "id": "meta-llama/Meta-Llama-3-8B-Instruct",
     "autor": "meta-llama",
-    "likes": 8658,
-    "descargas": 379067,
+    "likes": 8742,
+    "descargas": 385567,
     "tarea": "text-generation",
     "creado": "2024-04-17T09:35:12",
     "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct"
+   },
+   {
+    "id": "openbmb/MiniCPM-o-5_5-gguf",
+    "autor": "openbmb",
+    "likes": 246,
+    "descargas": 567579,
+    "tarea": "any-to-any",
+    "creado": "2026-12-28T05:08:38",
+    "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf"
    }
   ],
   "recientes": [
    {
+    "id": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-32in1",
+    "autor": "inclusionAI",
+    "likes": 3,
+    "descargas": 0,
+    "tarea": "image-text-to-text",
+    "creado": "2027-01-02T11:07:39",
+    "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-32in1"
+   },
+   {
+    "id": "nvidia/gr00t2-robodojo",
+    "autor": "nvidia",
+    "likes": 7,
+    "descargas": 0,
+    "tarea": "robotics",
+    "creado": "2027-01-02T04:00:19",
+    "url": "https://huggingface.co/nvidia/gr00t2-robodojo"
+   },
+   {
     "id": "inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1",
     "autor": "inclusionAI",
-    "likes": 5,
-    "descargas": 0,
+    "likes": 7,
+    "descargas": 831,
     "tarea": "image-text-to-text",
     "creado": "2026-12-31T14:14:13",
     "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1"
@@ -1548,8 +1566,8 @@
    {
     "id": "inclusionAI/LLaDA3.0-Air-Preview",
     "autor": "inclusionAI",
-    "likes": 46,
-    "descargas": 596,
+    "likes": 48,
+    "descargas": 882,
     "tarea": "image-text-to-text",
     "creado": "2026-12-30T08:16:34",
     "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
@@ -1557,26 +1575,17 @@
    {
     "id": "inclusionAI/LLaDA3.0-Live-GUFF",
     "autor": "inclusionAI",
-    "likes": 5,
-    "descargas": 1309,
+    "likes": 6,
+    "descargas": 11335,
     "tarea": "audio-to-audio",
     "creado": "2026-12-30T08:13:26",
     "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF"
    },
    {
-    "id": "inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1",
-    "autor": "inclusionAI",
-    "likes": 4,
-    "descargas": 1213,
-    "tarea": "image-text-to-text",
-    "creado": "2026-12-30T06:45:55",
-    "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1"
-   },
-   {
     "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF",
     "autor": "nvidia",
-    "likes": 16,
-    "descargas": 5801,
+    "likes": 18,
+    "descargas": 9391,
     "tarea": "text-generation",
     "creado": "2026-12-28T18:57:24",
     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF"
@@ -1584,8 +1593,8 @@
    {
     "id": "microsoft/MoGe-4D",
     "autor": "microsoft",
-    "likes": 8,
-    "descargas": 908,
+    "likes": 10,
+    "descargas": 2240,
     "tarea": "depth-estimation",
     "creado": "2026-12-27T14:21:15",
     "url": "https://huggingface.co/microsoft/MoGe-4D"
@@ -1593,8 +1602,8 @@
    {
     "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
     "autor": "nvidia",
-    "likes": 767,
-    "descargas": 243592,
+    "likes": 816,
+    "descargas": 269578,
     "tarea": "text-generation",
     "creado": "2026-12-22T16:14:25",
     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
@@ -1611,7 +1620,7 @@
    {
     "id": "tencent/Joi-C1-Avatar",
     "autor": "tencent",
-    "likes": 84,
+    "likes": 130,
     "descargas": 0,
     "tarea": "image-to-video",
     "creado": "2026-12-22T14:03:38",
@@ -1621,7 +1630,7 @@
     "id": "tencent/Hy4.1-flash-INT4",
     "autor": "tencent",
     "likes": 68,
-    "descargas": 5839,
+    "descargas": 6071,
     "tarea": "image-text-to-text",
     "creado": "2026-12-22T12:28:13",
     "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4"
@@ -1629,8 +1638,8 @@
    {
     "id": "tencent/Hy4.1-flash",
     "autor": "tencent",
-    "likes": 766,
-    "descargas": 13063,
+    "likes": 793,
+    "descargas": 14134,
     "tarea": "image-text-to-text",
     "creado": "2026-12-22T12:27:47",
     "url": "https://huggingface.co/tencent/Hy4.1-flash"
@@ -1639,7 +1648,7 @@
     "id": "thinkingmachines/TML-d24-reward-seeker-research",
     "autor": "thinkingmachines",
     "likes": 19,
-    "descargas": 1122,
+    "descargas": 1144,
     "tarea": "image-text-to-text",
     "creado": "2026-12-21T21:02:21",
     "url": "https://huggingface.co/thinkingmachines/TML-d24-reward-seeker-research"
@@ -1647,26 +1656,17 @@
    {
     "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
     "autor": "nvidia",
-    "likes": 204,
-    "descargas": 5883,
+    "likes": 202,
+    "descargas": 6426,
     "tarea": "text-generation",
     "creado": "2026-12-20T00:57:35",
     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4"
    },
    {
-    "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-    "autor": "nvidia",
-    "likes": 483,
-    "descargas": 15447,
-    "tarea": "text-generation",
-    "creado": "2026-12-20T00:56:37",
-    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
-   },
-   {
     "id": "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
     "autor": "tencent",
-    "likes": 32,
-    "descargas": 3422,
+    "likes": 33,
+    "descargas": 3744,
     "tarea": "text-generation",
     "creado": "2026-12-18T07:36:57",
     "url": "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8"
@@ -1675,7 +1675,7 @@
     "id": "allenai/SamudrACE2-CM4",
     "autor": "allenai",
     "likes": 0,
-    "descargas": 598,
+    "descargas": 602,
     "tarea": "",
     "creado": "2026-12-16T19:37:04",
     "url": "https://huggingface.co/allenai/SamudrACE2-CM4"
@@ -1683,8 +1683,8 @@
    {
     "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "autor": "mistralai",
-    "likes": 3340,
-    "descargas": 66182,
+    "likes": 3354,
+    "descargas": 68579,
     "tarea": "image-text-to-text",
     "creado": "2026-12-16T13:29:19",
     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
@@ -1692,8 +1692,8 @@
    {
     "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
     "autor": "mistralai",
-    "likes": 1212,
-    "descargas": 15606,
+    "likes": 1246,
+    "descargas": 16242,
     "tarea": "image-text-to-text",
     "creado": "2026-12-16T13:27:53",
     "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
@@ -1702,7 +1702,7 @@
     "id": "google/gmr-v4",
     "autor": "google",
     "likes": 217,
-    "descargas": 289948,
+    "descargas": 304183,
     "tarea": "",
     "creado": "2026-12-16T11:04:45",
     "url": "https://huggingface.co/google/gmr-v4"
@@ -1711,7 +1711,7 @@
     "id": "google/glr-v4",
     "autor": "google",
     "likes": 47,
-    "descargas": 182313,
+    "descargas": 192121,
     "tarea": "",
     "creado": "2026-12-16T11:03:05",
     "url": "https://huggingface.co/google/glr-v4"
@@ -1720,7 +1720,7 @@
     "id": "google/gnm-expression-mapper-v4",
     "autor": "google",
     "likes": 19,
-    "descargas": 15149,
+    "descargas": 15631,
     "tarea": "",
     "creado": "2026-12-16T11:01:30",
     "url": "https://huggingface.co/google/gnm-expression-mapper-v4"
@@ -1728,7 +1728,7 @@
    {
     "id": "google/gnm-v4",
     "autor": "google",
-    "likes": 209,
+    "likes": 212,
     "descargas": 0,
     "tarea": "",
     "creado": "2026-12-15T15:45:16",
@@ -1738,7 +1738,7 @@
     "id": "allenai/Olmo-Research-Preview-72B-A4B-Base",
     "autor": "allenai",
     "likes": 26,
-    "descargas": 42,
+    "descargas": 44,
     "tarea": "text-generation",
     "creado": "2026-12-15T00:58:46",
     "url": "https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base"
@@ -1747,7 +1747,7 @@
     "id": "ibm-granite/granite-switch-4.2-preview",
     "autor": "ibm-granite",
     "likes": 3,
-    "descargas": 2386,
+    "descargas": 2484,
     "tarea": "text-generation",
     "creado": "2026-12-14T17:45:28",
     "url": "https://huggingface.co/ibm-granite/granite-switch-4.2-preview"
@@ -1755,8 +1755,8 @@
    {
     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "autor": "deepseek-ai",
-    "likes": 5781,
-    "descargas": 289252,
+    "likes": 5808,
+    "descargas": 307598,
     "tarea": "image-text-to-text",
     "creado": "2026-12-12T15:40:56",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
@@ -1765,7 +1765,7 @@
     "id": "allenai/molmoweb2_2B_stage2",
     "autor": "allenai",
     "likes": 1,
-    "descargas": 957,
+    "descargas": 1010,
     "tarea": "image-text-to-text",
     "creado": "2026-12-12T00:07:25",
     "url": "https://huggingface.co/allenai/molmoweb2_2B_stage2"
@@ -1774,7 +1774,7 @@
     "id": "allenai/molmoweb2_2B_stage1",
     "autor": "allenai",
     "likes": 2,
-    "descargas": 972,
+    "descargas": 1020,
     "tarea": "image-text-to-text",
     "creado": "2026-12-12T00:06:34",
     "url": "https://huggingface.co/allenai/molmoweb2_2B_stage1"
@@ -1809,8 +1809,8 @@
    {
     "id": "thinkingmachines/Inkling-2-Mini-Base",
     "autor": "thinkingmachines",
-    "likes": 710,
-    "descargas": 20018,
+    "likes": 712,
+    "descargas": 20477,
     "tarea": "image-text-to-text",
     "creado": "2026-12-09T21:59:57",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
@@ -1836,8 +1836,8 @@
    {
     "id": "Qwen/Qwen4-35B-A3B-FP8",
     "autor": "Qwen",
-    "likes": 1195,
-    "descargas": 582644,
+    "likes": 1188,
+    "descargas": 590725,
     "tarea": "image-text-to-text",
     "creado": "2026-12-03T02:46:44",
     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
@@ -1845,8 +1845,8 @@
    {
     "id": "Qwen/Qwen4-35B-A3B",
     "autor": "Qwen",
-    "likes": 12784,
-    "descargas": 657885,
+    "likes": 12905,
+    "descargas": 687671,
     "tarea": "image-text-to-text",
     "creado": "2026-12-03T02:45:46",
     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
@@ -1855,7 +1855,7 @@
     "id": "ibm-granite/granite-vision-5.0-4b-GGUF",
     "autor": "ibm-granite",
     "likes": 22,
-    "descargas": 25555,
+    "descargas": 24523,
     "tarea": "",
     "creado": "2026-12-01T22:49:13",
     "url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b-GGUF"
@@ -1863,8 +1863,8 @@
    {
     "id": "zai-org/GLM-5.4-BF16",
     "autor": "zai-org",
-    "likes": 224,
-    "descargas": 27786,
+    "likes": 221,
+    "descargas": 29481,
     "tarea": "image-text-to-text",
     "creado": "2026-12-01T12:45:26",
     "url": "https://huggingface.co/zai-org/GLM-5.4-BF16"
@@ -1872,8 +1872,8 @@
    {
     "id": "zai-org/GLM-5.4",
     "autor": "zai-org",
-    "likes": 1471,
-    "descargas": 28564,
+    "likes": 1502,
+    "descargas": 31543,
     "tarea": "image-text-to-text",
     "creado": "2026-12-01T12:44:53",
     "url": "https://huggingface.co/zai-org/GLM-5.4"
@@ -1882,7 +1882,7 @@
     "id": "zai-org/GLM-5.4-FP8",
     "autor": "zai-org",
     "likes": 33,
-    "descargas": 14225,
+    "descargas": 15955,
     "tarea": "image-text-to-text",
     "creado": "2026-12-01T12:44:34",
     "url": "https://huggingface.co/zai-org/GLM-5.4-FP8"
@@ -1891,7 +1891,7 @@
     "id": "meituan-longcat/VGR-Searcher-9B-SFT",
     "autor": "meituan-longcat",
     "likes": 3,
-    "descargas": 299,
+    "descargas": 306,
     "tarea": "image-text-to-text",
     "creado": "2026-11-27T07:52:17",
     "url": "https://huggingface.co/meituan-longcat/VGR-Searcher-9B-SFT"
@@ -3498,57 +3498,57 @@
   "OpenAI": {
    "ok": true,
    "items": 15,
-   "fecha": "2027-01-01T18:51:36+00:00"
+   "fecha": "2027-01-02T17:24:32+00:00"
   },
   "Google DeepMind": {
    "ok": true,
    "items": 15,
-   "fecha": "2027-01-01T18:51:36+00:00"
+   "fecha": "2027-01-02T17:24:32+00:00"
   },
   "Google AI": {
    "ok": true,
    "items": 15,
-   "fecha": "2027-01-01T18:51:36+00:00"
+   "fecha": "2027-01-02T17:24:32+00:00"
   },
   "Microsoft Research": {
    "ok": true,
    "items": 10,
-   "fecha": "2027-01-01T18:51:36+00:00"
+   "fecha": "2027-01-02T17:24:32+00:00"
   },
   "Hugging Face": {
    "ok": true,
    "items": 15,
-   "fecha": "2027-01-01T18:51:36+00:00"
+   "fecha": "2027-01-02T17:24:32+00:00"
   },
   "Model Context Protocol": {
    "ok": true,
    "items": 15,
-   "fecha": "2027-01-01T18:51:36+00:00"
+   "fecha": "2027-01-02T17:24:32+00:00"
   },
   "Linux Foundation": {
    "ok": true,
    "items": 10,
-   "fecha": "2027-01-01T18:51:36+00:00"
+   "fecha": "2027-01-02T17:24:32+00:00"
   },
   "NVIDIA Technical Blog": {
    "ok": true,
    "items": 15,
-   "fecha": "2027-01-01T18:51:36+00:00"
+   "fecha": "2027-01-02T17:24:32+00:00"
   },
   "NVIDIA Blog": {
    "ok": true,
    "items": 15,
-   "fecha": "2027-01-01T18:51:36+00:00"
+   "fecha": "2027-01-02T17:24:32+00:00"
   },
   "METR": {
    "ok": true,
    "items": 15,
-   "fecha": "2027-01-01T18:51:36+00:00"
+   "fecha": "2027-01-02T17:24:32+00:00"
   },
   "Anthropic": {
    "ok": true,
    "items": 15,
-   "fecha": "2027-01-01T18:51:36+00:00"
+   "fecha": "2027-01-02T17:24:32+00:00"
   }
  }
 }
